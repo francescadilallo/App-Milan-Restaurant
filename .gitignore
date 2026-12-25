@@ -24,3 +24,7 @@ MilanoLocali/Services/FoursquareConfig.local.swift
 
 # Python
 __pycache__/
+
+# Dati generati (stanno nel branch "data")
+docs/data/
+data/cache/

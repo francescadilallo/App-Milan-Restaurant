@@ -1,27 +1,38 @@
 #!/usr/bin/env python3
-"""Genera docs/places.json, i dati usati dalla web app.
+"""Genera docs/data/, i dati usati dalla web app per tutta Italia.
 
-Fonte: OpenStreetMap (Overpass API, nessuna chiave) per tutto il Comune di Milano.
-I locali curati a mano (MilanoLocali/Resources/locali.json) arricchiscono la scheda
-con descrizione, tag, prezzo e Instagram SOLO se il locale si ritrova in OpenStreetMap;
-gli altri finiscono in data/curati-da-verificare.json e non compaiono nell'app.
-Se manca Instagram lo si cerca nel sito del locale (risultati in data/instagram-dai-siti.json)
-e poi nelle altre sedi con lo stesso nome e lo stesso sito.
+Fonti:
+- OpenStreetMap per i locali, dagli estratti giornalieri di Geofabrik (circa 2,3 GB, si leggono con "osmium");
+- confini comunali ISTAT (openpolis/geojson-italy) per sapere in che comune si trovano.
+
+Risultato:
+- docs/data/index.json          comuni (nome, provincia, centro, numero di locali) e riquadri esistenti
+- docs/data/t/<lat>_<lon>.json  i locali di un riquadro di 0,1 x 0,1 gradi: l'app scarica solo quelli vicini
+Questi file non stanno in main: il workflow li conserva nel branch "data", senza storico.
+
+I locali curati a mano (MilanoLocali/Resources/locali.json, solo Milano) arricchiscono la scheda SOLO se
+il locale si ritrova in OpenStreetMap; gli altri finiscono in data/cache/curati-da-verificare.json.
+Se manca Instagram lo si cerca nel sito del locale: siti nuovi subito, gli altri a rotazione in 8 settimane.
 
 Uso:
-  python3 scripts/build_places.py                 # scarica e genera
-  python3 scripts/build_places.py --input f.json  # usa una risposta Overpass salvata
-  python3 scripts/build_places.py --no-sites      # non visita i siti, usa i profili già trovati
+  pip install osmium                            # una volta sola
+  python3 scripts/build_places.py               # scarica e genera
+  python3 scripts/build_places.py --raw DIR     # conserva e riusa in DIR gli estratti scaricati
+  python3 scripts/build_places.py --no-sites    # non visita i siti, usa i profili già trovati
 """
 import argparse
+import datetime
 import html
 import ipaddress
 import json
 import math
 import re
+import shutil
 import socket
 import sys
+import tempfile
 import time
+import zlib
 import unicodedata
 import urllib.parse
 import urllib.request
@@ -31,19 +42,18 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CURATED = ROOT / "MilanoLocali/Resources/locali.json"
-OUT = ROOT / "docs/places.json"
-REPORT = ROOT / "data/curati-da-verificare.json"
-SITES = ROOT / "data/instagram-dai-siti.json"
-OVERPASS = "https://overpass-api.de/api/interpreter"
-MIN_PLACES = 4000  # sotto questa soglia la risposta è incompleta: non sovrascrivere
-
-QUERY = """[out:json][timeout:150];
-area["boundary"="administrative"]["admin_level"="8"]["name"="Milano"]->.m;
-(
-  nwr["amenity"~"^(restaurant|bar|cafe|pub|fast_food|food_court|ice_cream)$"]["name"](area.m);
-  nwr["shop"~"^(pastry|bakery|confectionery)$"]["name"](area.m);
-);
-out tags center;"""
+OUT = ROOT / "docs/data"
+CACHE = ROOT / "data/cache"  # non versionata
+REPORT = CACHE / "curati-da-verificare.json"  # locali di locali.json non ritrovati
+SITES = CACHE / "instagram.json"
+COMUNI = CACHE / "comuni.geojson"
+COMUNI_URL = "https://raw.githubusercontent.com/openpolis/geojson-italy/master/geojson/limits_IT_municipalities.geojson"
+GEOFABRIK = "https://download.geofabrik.de/europe/italy/%s-latest.osm.pbf"
+AREAS = ("nord-ovest", "nord-est", "centro", "sud", "isole")
+AMENITIES = {"restaurant", "bar", "cafe", "pub", "fast_food", "food_court", "ice_cream"}
+SHOPS = {"pastry", "bakery", "confectionery"}
+MIN_PLACES = 130_000  # sotto questa soglia i dati sono incompleti: non pubblicare
+WEEKS = 8  # ogni sito già visto si ricontrolla dopo tante settimane
 
 ZONES = {
     "Navigli": (45.4506, 9.1700), "Brera": (45.4728, 9.1869),
@@ -260,7 +270,6 @@ def to_place(el):
     p = {
         "id": f"osm-{el['type'][0]}{el['id']}",
         "name": name,
-        "zona": zone_for(pos["lat"], pos["lon"]),
         "categoria": categorize(t),
         # a Milano i civici interni sono scritti "6n02": all'utente basta "6"
         "address": " ".join(filter(None, [t.get("addr:street"),
@@ -413,36 +422,44 @@ def fetch_instagram(url):
     """Profili trovati nel sito, oppure None se il sito non risponde."""
     try:
         check_public(url)
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; milano-web-app/2.0)"})
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; aperto-web-app/3.0)"})
         with urllib.request.build_opener(SafeRedirect).open(req, timeout=12) as r:
             return extract_instagram(r.read(3_000_000).decode("utf-8", "ignore"))
     except Exception:
         return None
 
 
-def add_from_sites(places, previous, fetch=fetch_instagram):
-    """Completa instagramHandle dai siti; restituisce {sito: profili} da conservare."""
+def due(url, week):
+    """Il turno di un sito già visitato."""
+    return zlib.crc32(url.encode()) % WEEKS == week % WEEKS
+
+
+def add_from_sites(places, previous, fetch=fetch_instagram, week=0):
+    """Completa instagramHandle dai siti; restituisce {sito: profili} da conservare ([] = visto, nessuno)."""
     todo = [p for p in places if p["websiteURL"] and not p["instagramHandle"]]
     urls = sorted({p["websiteURL"] for p in todo})
-    with ThreadPoolExecutor(24) as pool:
-        results = dict(zip(urls, pool.map(fetch, urls)))
-    # sito momentaneamente irraggiungibile: vale quanto trovato la volta prima
-    found = {u: (previous.get(u) if r is None else r) for u, r in results.items()}
+    visit = [u for u in urls if u not in previous or due(u, week)]
+    with ThreadPoolExecutor(64) as pool:
+        results = dict(zip(visit, pool.map(fetch, visit)))
+    # sito non visitato o momentaneamente irraggiungibile: vale quanto trovato la volta prima
+    found = {u: previous.get(u, []) if results.get(u) is None else results[u] for u in urls}
     names = defaultdict(set)
     for p in places:
         names[host_of(p["websiteURL"])].add(norm(p["name"]))
     for p in todo:
         host = host_of(p["websiteURL"])
         p["instagramHandle"] = choose_instagram(found[p["websiteURL"]] or [], p["name"], host, len(names[host]) > 2)
-    return {u: h for u, h in found.items() if h}
+    return found
 
 
 def share_between_branches(places):
-    """Stesso nome e stesso sito: è la stessa insegna, quindi lo stesso profilo (se è uno solo)."""
+    """Stesso nome, sito e comune: è la stessa insegna, quindi lo stesso profilo (se è uno solo).
+
+    Non tra comuni diversi: spesso le catene hanno un profilo per città."""
     groups = defaultdict(list)
     for p in places:
         if p["websiteURL"]:
-            groups[norm(p["name"]), host_of(p["websiteURL"])].append(p)
+            groups[norm(p["name"]), host_of(p["websiteURL"]), p.get("c")].append(p)
     n = 0
     for group in groups.values():
         handles = {p["instagramHandle"].lower(): p["instagramHandle"] for p in group if p["instagramHandle"]}
@@ -454,50 +471,224 @@ def share_between_branches(places):
     return n
 
 
-def download():
-    body = urllib.parse.urlencode({"data": QUERY}).encode()
-    for attempt in range(5):
-        try:
-            req = urllib.request.Request(OVERPASS, data=body, headers={"User-Agent": "milano-web-app/2.0"})
-            with urllib.request.urlopen(req, timeout=200) as r:
-                return json.load(r)
-        except Exception as e:  # Overpass è spesso occupato: riprova
-            print(f"Tentativo {attempt + 1} fallito: {e}", file=sys.stderr)
-            time.sleep(20 * (attempt + 1))
-    sys.exit("Overpass non disponibile: dati non aggiornati.")
+# --- Comuni ---
+
+def in_ring(x, y, ring):
+    inside, j = False, len(ring) - 1
+    for i in range(len(ring)):
+        xi, yi, xj, yj = ring[i][0], ring[i][1], ring[j][0], ring[j][1]
+        if (yi > y) != (yj > y) and x < (xj - xi) * (y - yi) / (yj - yi) + xi:
+            inside = not inside
+        j = i
+    return inside
+
+
+class Comuni:
+    CELL = 0.05
+
+    def __init__(self, geojson):
+        self.items, self.grid = [], defaultdict(list)
+        for f in geojson["features"]:
+            g, p = f["geometry"], f["properties"]
+            polys = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
+            n = len(self.items)
+            self.items.append((p["name"].split("/")[0].strip(), p["prov_acr"]))
+            for poly in polys:
+                xs, ys = [c[0] for c in poly[0]], [c[1] for c in poly[0]]
+                box = (min(xs), min(ys), max(xs), max(ys))
+                for gx in range(int(box[0] / self.CELL), int(box[2] / self.CELL) + 1):
+                    for gy in range(int(box[1] / self.CELL), int(box[3] / self.CELL) + 1):
+                        self.grid[gx, gy].append((n, box, poly))
+
+    def find(self, lat, lon):
+        for n, (x0, y0, x1, y1), poly in self.grid.get((int(lon / self.CELL), int(lat / self.CELL)), ()):
+            if x0 <= lon <= x1 and y0 <= lat <= y1 and in_ring(lon, lat, poly[0]) \
+                    and not any(in_ring(lon, lat, hole) for hole in poly[1:]):
+                return n
+        return None
+
+
+def assign_comuni(places, comuni):
+    """p["c"] = indice del comune. Moli e coste fuori dai confini semplificati: vale il locale più vicino."""
+    near, lost = defaultdict(list), []
+    for p in places:
+        p["c"] = comuni.find(p["latitude"], p["longitude"])
+        if p["c"] is None:
+            lost.append(p)
+        else:
+            near[int(p["latitude"] * 20), int(p["longitude"] * 20)].append(p)
+    out = []
+    for p in lost:
+        gy, gx = int(p["latitude"] * 20), int(p["longitude"] * 20)
+        around = [q for dy in (-1, 0, 1) for dx in (-1, 0, 1) for q in near.get((gy + dy, gx + dx), ())]
+        if around:
+            p["c"] = min(around, key=lambda q: distance_m(p["latitude"], p["longitude"], q["latitude"], q["longitude"]))["c"]
+        else:
+            out.append(p)
+    return [p for p in places if p["c"] is not None], len(lost), len(out)
+
+
+def center_of(group):
+    """Il punto con più locali intorno: è il centro che interessa a chi cerca dove mangiare."""
+    cells = defaultdict(list)
+    for p in group:
+        cells[int(p["latitude"] * 200), int(p["longitude"] * 200)].append(p)
+    best = max(cells, key=lambda k: (sum(len(cells.get((k[0] + a, k[1] + b), ())) for a in (-1, 0, 1) for b in (-1, 0, 1)), k))
+    pts = cells[best]
+    return (round(sum(p["latitude"] for p in pts) / len(pts), 5), round(sum(p["longitude"] for p in pts) / len(pts), 5))
+
+
+def tile_of(p):
+    return f'{math.floor(p["latitude"] * 10)}_{math.floor(p["longitude"] * 10)}'
+
+
+# --- Scaricamento e scrittura ---
+
+def download(area, folder):
+    path = Path(folder) / f"{area}.osm.pbf"
+    if not path.exists():
+        part = path.with_suffix(".part")
+        req = urllib.request.Request(GEOFABRIK % area, headers={"User-Agent": "aperto-web-app/3.0"})
+        for attempt in range(4):
+            try:
+                with urllib.request.urlopen(req, timeout=120) as r, open(part, "wb") as f:
+                    shutil.copyfileobj(r, f, 1 << 20)
+                    size = int(r.headers.get("Content-Length") or 0)
+                if size and part.stat().st_size != size:
+                    raise ValueError("file incompleto")
+                part.rename(path)
+                break
+            except Exception as e:
+                print(f"{area}, tentativo {attempt + 1} fallito: {e}", file=sys.stderr)
+                time.sleep(30 * (attempt + 1))
+        else:
+            sys.exit(f"Estratto {area} non disponibile: dati non aggiornati.")
+    return path
+
+
+def is_place(tags):
+    return bool(tags.get("name")) and (tags.get("amenity") in AMENITIES or tags.get("shop") in SHOPS)
+
+
+def read_extract(path):
+    """Data dell'estratto e locali. Edifici e aree contano come il centro del loro riquadro."""
+    import osmium
+    from osmium.filter import IdFilter, KeyFilter
+    from osmium.osm import NODE, RELATION, WAY
+    path = str(path)
+    found, refs, members = [], {}, {}
+    for o in osmium.FileProcessor(path, NODE | WAY | RELATION).with_filter(KeyFilter("amenity", "shop")):
+        if not is_place(o.tags):
+            continue
+        el = {"id": o.id, "tags": dict(o.tags)}
+        if o.is_node():
+            el.update(type="node", lat=o.location.lat, lon=o.location.lon)
+        elif o.is_way():
+            el["type"] = "way"
+            refs[o.id] = [n.ref for n in o.nodes]
+        else:
+            el["type"] = "relation"
+            members[o.id] = [m.ref for m in o.members if m.type == "w"]
+        found.append(el)
+    missing = {w for ways in members.values() for w in ways} - refs.keys()
+    if missing:
+        for w in osmium.FileProcessor(path, WAY).with_filter(IdFilter(missing)):
+            refs[w.id] = [n.ref for n in w.nodes]
+    where = {}
+    for n in osmium.FileProcessor(path, NODE).with_filter(IdFilter({n for nodes in refs.values() for n in nodes})):
+        where[n.id] = (n.location.lat, n.location.lon)
+    for el in found:
+        if el["type"] == "node":
+            continue
+        ways = [el["id"]] if el["type"] == "way" else members[el["id"]]
+        points = [where[n] for w in ways for n in refs.get(w, ()) if n in where]
+        if points:
+            lats, lons = zip(*points)
+            el["center"] = {"lat": (min(lats) + max(lats)) / 2, "lon": (min(lons) + max(lons)) / 2}
+    header = osmium.io.Reader(path).header()
+    return header.get("osmosis_replication_timestamp")[:10], found
+
+
+def load_comuni():
+    if not COMUNI.exists():
+        COMUNI.parent.mkdir(parents=True, exist_ok=True)
+        with urllib.request.urlopen(COMUNI_URL, timeout=120) as r:
+            COMUNI.write_bytes(r.read())
+    return Comuni(json.loads(COMUNI.read_text()))
+
+
+def write(places, comuni, updated):
+    groups, tiles = defaultdict(list), defaultdict(list)
+    for p in places:
+        groups[p["c"]].append(p)
+    order = sorted(groups, key=lambda c: (-len(groups[c]), comuni.items[c]))
+    renum, cities = {c: i for i, c in enumerate(order)}, []
+    for c in order:
+        name, prov = comuni.items[c]
+        lat, lon = (45.4642, 9.19) if (name, prov) == ("Milano", "MI") else center_of(groups[c])
+        cities.append([name, prov, lat, lon, len(groups[c])])
+    for p in places:
+        tiles[tile_of(p)].append({**p, "c": renum[p["c"]]})
+    dump = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":"))
+    tmp = OUT.with_name("data.tmp")
+    shutil.rmtree(tmp, ignore_errors=True)
+    (tmp / "t").mkdir(parents=True)
+    for key, items in tiles.items():
+        rows = [dump({k: v for k, v in p.items() if v not in (None, "", [])}) for p in items]
+        (tmp / "t" / f"{key}.json").write_text("[\n" + ",\n".join(rows) + "\n]\n")
+    (tmp / "index.json").write_text(dump({"updated": updated, "cities": cities,
+                                          "tiles": {k: len(v) for k, v in sorted(tiles.items())}}) + "\n")
+    shutil.rmtree(OUT, ignore_errors=True)
+    tmp.rename(OUT)
+    return cities, tiles
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--input")
+    ap.add_argument("--raw")
     ap.add_argument("--no-sites", action="store_true")
     args = ap.parse_args()
-    data = json.loads(Path(args.input).read_text()) if args.input else download()
-    places = [p for p in map(to_place, data.get("elements", [])) if p]
-    if len(places) < MIN_PLACES:
-        sys.exit(f"Solo {len(places)} locali ricevuti: dati non aggiornati.")
-    missing = merge_curated(places, json.loads(CURATED.read_text()))
+    by_id, updated = {}, ""
+    folder = args.raw or tempfile.mkdtemp()
+    for area in AREAS:
+        path = download(area, folder)
+        day, elements = read_extract(path)
+        if not args.raw:
+            path.unlink()  # sono file grandi
+        updated = max(updated, day)
+        for p in filter(None, map(to_place, elements)):
+            by_id[p["id"]] = p
+        print(f"{area}: totale {len(by_id)}", flush=True)
+    if len(by_id) < MIN_PLACES:
+        sys.exit(f"Solo {len(by_id)} locali ricevuti: dati non aggiornati.")
+    comuni = load_comuni()
+    places, lost, dropped = assign_comuni(list(by_id.values()), comuni)
+    milano = [p for p in places if comuni.items[p["c"]] == ("Milano", "MI")]
+    for p in milano:
+        p["zona"] = zone_for(p["latitude"], p["longitude"])
+    missing = merge_curated(milano, json.loads(CURATED.read_text()))
+    CACHE.mkdir(parents=True, exist_ok=True)
     previous = json.loads(SITES.read_text()) if SITES.exists() else {}
     before = sum(1 for p in places if p["instagramHandle"])
-    sites = add_from_sites(places, previous, (lambda url: None) if args.no_sites else fetch_instagram)
+    week = datetime.date.today().toordinal() // 7
+    if args.no_sites:
+        sites = add_from_sites(places, previous, lambda url: None, week)
+    else:
+        sites = add_from_sites(places, previous, fetch_instagram, week)
+        SITES.write_text(json.dumps(sites, ensure_ascii=False, indent=0, sort_keys=True) + "\n")
     from_sites = sum(1 for p in places if p["instagramHandle"]) - before
     from_branches = share_between_branches(places)
     places.sort(key=lambda p: p["id"])
     assert len({p["id"] for p in places}) == len(places), "ID duplicati"
-    # campi vuoti omessi; una riga per locale, così le differenze in git sono leggibili
-    rows = [json.dumps({k: v for k, v in p.items() if v not in (None, "", [])},
-                       ensure_ascii=False, separators=(",", ":")) for p in places]
-    updated = data.get("osm3s", {}).get("timestamp_osm_base", "")[:10]
-    OUT.write_text(f'{{"updated":"{updated}","places":[\n' + ",\n".join(rows) + "\n]}\n")
-    REPORT.parent.mkdir(exist_ok=True)
+    cities, tiles = write(places, comuni, updated)
     REPORT.write_text(json.dumps(missing, ensure_ascii=False, indent=2) + "\n")
-    SITES.write_text(json.dumps(sites, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
     n = lambda f: sum(1 for p in places if f(p))
-    print(f"{len(places)} locali · {n(lambda p: p.get('hours'))} con orari · "
-          f"{n(lambda p: p.get('hoursText'))} orari solo testo · "
-          f"{n(lambda p: p.get('instagramHandle') or p.get('websiteURL'))} con link · "
-          f"curati non trovati: {len(missing)}\n"
-          f"Instagram: {before} da OpenStreetMap + {from_sites} dai siti + {from_branches} da altre sedi")
+    print(f"{len(places)} locali in {len(cities)} comuni, {len(tiles)} riquadri (il più grande {max(map(len, tiles.values()))})\n"
+          f"fuori dai confini: {lost}, scartati {dropped}\n"
+          f"{n(lambda p: p.get('hours'))} con orari · {n(lambda p: p.get('hoursText'))} orari solo testo · "
+          f"{n(lambda p: p.get('websiteURL'))} con sito · {n(lambda p: p.get('phone'))} con telefono\n"
+          f"Instagram: {before} da OpenStreetMap + {from_sites} dai siti + {from_branches} da altre sedi\n"
+          f"curati non trovati: {len(missing)}")
 
 
 if __name__ == "__main__":

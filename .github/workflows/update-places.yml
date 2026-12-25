@@ -25,19 +25,31 @@ jobs:
         with:
           ref: main
       - name: Test
-        run: python3 tests/test_build_places.py && node --test tests/hours.test.js
+        run: python3 tests/test_build_places.py && node --test tests/hours.test.js tests/i18n.test.js
+      - name: Riprendi i profili Instagram già trovati
+        run: |
+          mkdir -p data/cache
+          if git fetch --depth 1 origin data; then
+            git show FETCH_HEAD:cache/instagram.json > data/cache/instagram.json
+          fi
       - name: Scarica da OpenStreetMap
-        run: python3 scripts/build_places.py
-      - name: Salva e pubblica
+        run: |
+          python3 -m venv "$RUNNER_TEMP/py" && "$RUNNER_TEMP/py/bin/pip" install --quiet osmium
+          "$RUNNER_TEMP/py/bin/python" scripts/build_places.py
+      - name: Salva nel branch "data" e pubblica
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git config user.name  "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add docs/places.json data/curati-da-verificare.json data/instagram-dai-siti.json
-          if git diff --cached --quiet; then echo "Nessuna novità"; exit 0; fi
-          git commit -m "chore: aggiorna dati OpenStreetMap"
-          git pull --rebase origin main
-          git push origin main
+          mkdir -p "$RUNNER_TEMP/dati/cache"
+          cp -R docs/data "$RUNNER_TEMP/dati/site"
+          cp data/cache/instagram.json data/cache/curati-da-verificare.json "$RUNNER_TEMP/dati/cache/"
+          # un solo commit, sempre sostituito: la storia dei dati non serve e peserebbe troppo
+          export GIT_WORK_TREE="$RUNNER_TEMP/dati" GIT_INDEX_FILE="$RUNNER_TEMP/indice"
+          export GIT_DIR="$GITHUB_WORKSPACE/.git"
+          export GIT_AUTHOR_NAME="github-actions[bot]" GIT_COMMITTER_NAME="github-actions[bot]"
+          export GIT_AUTHOR_EMAIL="github-actions[bot]@users.noreply.github.com" GIT_COMMITTER_EMAIL="github-actions[bot]@users.noreply.github.com"
+          cd "$GIT_WORK_TREE"
+          git add -A .
+          git push --force origin "$(git commit-tree "$(git write-tree)" -m 'Dati OpenStreetMap'):refs/heads/data"
           # i push fatti da un workflow non ne avviano altri: pubblica esplicitamente
-          gh workflow run deploy-pages.yml --ref main
+          gh workflow run deploy-pages.yml --ref main --repo "$GITHUB_REPOSITORY"

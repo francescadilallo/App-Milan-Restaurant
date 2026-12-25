@@ -32,11 +32,14 @@
     return `${t.getUTCMonth() + 1}-${t.getUTCDate()}`;
   }
 
-  // Festività nazionali (4 ottobre dal 2026) + Sant'Ambrogio, patrono di Milano
-  const FIXED = new Set(['1-1', '1-6', '4-25', '5-1', '6-2', '8-15', '11-1', '12-7', '12-8', '12-25', '12-26']);
-  function isHoliday(c) {
+  // Festività nazionali (4 ottobre dal 2026)
+  const FIXED = new Set(['1-1', '1-6', '4-25', '5-1', '6-2', '8-15', '11-1', '12-8', '12-25', '12-26']);
+  // Patroni delle città principali: molti locali cambiano orario, meglio dire "verifica"
+  const PATRON = { Milano: '12-7', Roma: '6-29', Torino: '6-24', Firenze: '6-24', Genova: '6-24', Napoli: '9-19', Bologna: '10-4', Palermo: '7-15',
+    Bari: '12-6', Catania: '2-5', Verona: '5-21', Padova: '6-13', Trieste: '11-3', Venezia: '11-21', Cagliari: '10-30', Lecce: '8-26' };
+  function isHoliday(c, city) {
     const k = `${c.m}-${c.d}`;
-    return FIXED.has(k) || (k === '10-4' && c.y >= 2026) || k === easterMonday(c.y);
+    return FIXED.has(k) || (k === '10-4' && c.y >= 2026) || k === easterMonday(c.y) || (!!city && PATRON[city] === k);
   }
 
   function parseRanges(str) {
@@ -49,7 +52,7 @@
 
   /* Fasce di un giorno; null = festivo senza orari dichiarati */
   function rangesFor(place, c) {
-    if (isHoliday(c)) return place.holidayHours ? parseRanges(place.holidayHours) : null;
+    if (isHoliday(c, place.city)) return place.holidayHours ? parseRanges(place.holidayHours) : null;
     return parseRanges(place.hours[weekday(c)]);
   }
 
@@ -85,18 +88,38 @@
     return { state: 'closed', opensAt: hhmm(next[0]), opensInDays, opensDay: weekday(shift(now, opensInDays)) };
   }
 
-  const SHORT = ['lun', 'mar', 'mer', 'gio', 'ven', 'sab', 'dom'];
-  function statusLabel(s) {
-    if (s.state === 'open') return s.allDay ? 'Aperto 24 ore' : s.closesIn <= 45 ? `Chiude tra ${s.closesIn} min` : `Aperto · chiude alle ${s.closesAt}`;
+  const DAYS = {
+    it: ['Lunedì', 'Martedì', 'Mercoledì', 'Giovedì', 'Venerdì', 'Sabato', 'Domenica'],
+    en: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+  };
+  const TEXT = {
+    it: { allDay: 'Aperto 24 ore', soon: n => `Chiude tra ${n} min`, open: h => `Aperto · chiude alle ${h}`, closed: 'Chiuso',
+      today: h => `apre alle ${h}`, tomorrow: h => `apre domani alle ${h}`, day: (d, h) => `apre ${d.slice(0, 3).toLowerCase()} alle ${h}`,
+      holiday: 'Festivo · verifica orari', unknown: 'Orari non disponibili', left: x => `Aperto ancora ${x}` },
+    en: { allDay: 'Open 24 hours', soon: n => `Closes in ${n} min`, open: h => `Open · closes at ${h}`, closed: 'Closed',
+      today: h => `opens at ${h}`, tomorrow: h => `opens tomorrow at ${h}`, day: (d, h) => `opens ${d.slice(0, 3)} at ${h}`,
+      holiday: 'Holiday · check hours', unknown: 'Hours not available', left: x => `Open for another ${x}` },
+  };
+
+  function statusLabel(s, lang) {
+    const T = TEXT[lang] || TEXT.it;
+    if (s.state === 'open') return s.allDay ? T.allDay : s.closesIn <= 45 ? T.soon(s.closesIn) : T.open(s.closesAt);
     if (s.state === 'closed') {
-      if (!s.opensAt) return 'Chiuso';
-      const when = s.opensInDays === 0 ? '' : s.opensInDays === 1 ? 'domani ' : `${SHORT[s.opensDay]} `;
-      return `Chiuso · apre ${when}alle ${s.opensAt}`;
+      if (!s.opensAt) return T.closed;
+      const when = s.opensInDays === 0 ? T.today(s.opensAt) : s.opensInDays === 1 ? T.tomorrow(s.opensAt) : T.day((DAYS[lang] || DAYS.it)[s.opensDay], s.opensAt);
+      return `${T.closed} · ${when}`;
     }
-    return s.state === 'holiday' ? 'Festivo · verifica orari' : 'Orari non disponibili';
+    return s.state === 'holiday' ? T.holiday : T.unknown;
   }
 
-  const api = { getStatus, statusLabel, isHoliday, romeNow, weekday };
+  /* Per chi è aperto: quanto resta, a parole */
+  function timeLeft(s, lang) {
+    if (s.allDay || s.closesIn <= 45) return statusLabel(s, lang);
+    const h = Math.floor(s.closesIn / 60), m = s.closesIn % 60;
+    return (TEXT[lang] || TEXT.it).left([h && `${h} h`, m && `${m} min`].filter(Boolean).join(' '));
+  }
+
+  const api = { getStatus, statusLabel, timeLeft, isHoliday, romeNow, weekday, DAYS };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.Hours = api;
 })(typeof self !== 'undefined' ? self : this);

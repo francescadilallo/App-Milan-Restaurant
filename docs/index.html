@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Milano. — aperto ora, vicino a te</title>
-  <meta name="description" content="Bar, ristoranti e pasticcerie di Milano aperti ora vicino a te, con Instagram, sito e indicazioni." />
+  <title>Aperto. — bar e ristoranti aperti ora, vicino a te</title>
+  <meta name="description" content="Bar, ristoranti e pasticcerie aperti ora vicino a te, in tutta Italia, con Instagram, sito e indicazioni." />
   <link rel="icon" href="icon.svg" type="image/svg+xml" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="theme-color" content="#ffffff" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="apple-mobile-web-app-title" content="Milano." />
+  <meta name="apple-mobile-web-app-title" content="Aperto" />
   <link rel="manifest" href="manifest.json" />
   <link rel="apple-touch-icon" href="icon-180.png" />
   <script>
@@ -25,33 +25,33 @@
     })();
   </script>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
-  <link rel="stylesheet" href="style.css?v=34" />
+  <link rel="stylesheet" href="style.css?v=35" />
 </head>
 <body>
   <div id="app">
 
     <!-- BENVENUTO -->
     <div id="onboarding" class="onboarding-screen">
-      <div class="logo">Milano.</div>
-      <p class="ob-tagline">Chi è aperto adesso, vicino a te.</p>
+      <div class="logo">Aperto.</div>
+      <p class="ob-tagline" data-t="tagline"></p>
       <ul class="ob-list">
-        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Bar, ristoranti e pasticcerie</li>
-        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Aperti ora, e fino a che ora</li>
-        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.2 6.8h.01"/></svg>Instagram e sito con un tocco</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-t="ob1"></span></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-t="ob2"></span></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.2 6.8h.01"/></svg><span data-t="ob3"></span></li>
       </ul>
-      <button class="btn solid" id="ob-start">Trova i locali vicino a me</button>
-      <p class="ob-note">La posizione serve solo a calcolare le distanze: non viene salvata.</p>
+      <button class="btn solid" id="ob-start" data-t="obStart"></button>
+      <p class="ob-note" data-t="obNote"></p>
     </div>
 
     <!-- VICINO A TE -->
     <div id="screen-vicino" class="screen active">
       <div class="scroll" id="vicino-scroll">
       <header class="hero">
-        <div class="hero-top"><span class="logo">Milano.</span><button class="icon-btn theme-btn"></button></div>
+        <div class="hero-top"><button class="logo city-btn" id="city-btn"></button><button class="icon-btn theme-btn" data-t-label="look"></button></div>
         <h1><span id="clock"></span> <span id="vicino-subtitle"></span></h1>
-        <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input type="search" id="vicino-search-input" placeholder="Cerca locale, via, cucina" aria-label="Cerca" autocomplete="off" /></div>
+        <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input type="search" id="search-input" data-t-ph="search" data-t-label="searchLabel" autocomplete="off" /></div>
       </header>
-      <div class="cat-scroll" id="vicino-cat-bar"></div>
+      <div class="cat-scroll" id="cat-bar"></div>
       <div id="geo-banner" class="geo-banner hidden"></div>
       <div id="vicino-list"></div>
       </div>
@@ -60,37 +60,36 @@
     <!-- MAPPA -->
     <div id="screen-mappa" class="screen">
       <div class="nav-bar">
-        <div class="nav-title"><h1>Mappa</h1><p id="map-hint">Carico i locali…</p></div>
-        <button class="icon-btn theme-btn"></button>
+        <div class="nav-title"><h1 data-t="tabMap"></h1><p id="map-hint"></p></div>
+        <button class="icon-btn theme-btn" data-t-label="look"></button>
       </div>
       <div id="main-map"></div>
-      <button class="btn map-locate-btn" id="map-locate-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 21 3l-8 18-2-8z"/></svg>La mia posizione</button>
+      <button class="btn map-locate-btn" id="map-locate-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 21 3l-8 18-2-8z"/></svg><span data-t="myPosition"></span></button>
       <div id="map-sheet" class="map-sheet hidden"></div>
     </div>
 
     <!-- SCOPRI -->
     <div id="screen-scopri" class="screen">
       <div class="nav-bar">
-        <div class="nav-title"><h1>Zone</h1><p>Scegli un quartiere</p></div>
-        <button class="icon-btn theme-btn"></button>
+        <div class="nav-title"><h1 data-t="tabCities"></h1><p data-t="citiesSub"></p></div>
+        <button class="icon-btn theme-btn" data-t-label="look"></button>
       </div>
-      <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input type="search" id="search-input" placeholder="Cerca locale, via, cucina" aria-label="Cerca" autocomplete="off" /></div>
-      <div class="cat-scroll" id="cat-bar"></div>
-      <div class="scroll zone-list" id="zone-list"></div>
+      <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input type="search" id="city-input" data-t-ph="searchCity" data-t-label="searchCity" autocomplete="off" /></div>
+      <div class="scroll" id="city-list"></div>
     </div>
 
     <!-- ZONA -->
     <div id="screen-zona" class="screen">
-      <div class="nav-bar"><button class="icon-btn" id="back-from-zona" aria-label="Indietro"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button><div class="nav-title"><h1 id="zona-title"></h1></div></div>
+      <div class="nav-bar"><button class="icon-btn" id="back-from-zona" data-t-label="back"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button><div class="nav-title"><h1 id="zona-title"></h1></div></div>
       <div class="scroll" id="zona-list"></div>
     </div>
 
     <!-- DETTAGLIO -->
     <div id="screen-detail" class="screen">
       <div class="nav-bar">
-        <button class="icon-btn" id="back-from-detail" aria-label="Indietro"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
-        <button class="icon-btn push" id="detail-share-btn" aria-label="Condividi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M7.5 7 12 3l4.5 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></button>
-        <button class="icon-btn" id="detail-fav" aria-label="Preferito"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+        <button class="icon-btn" id="back-from-detail" data-t-label="back"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+        <button class="icon-btn push" id="detail-share-btn" data-t-label="share"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M7.5 7 12 3l4.5 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></button>
+        <button class="icon-btn" id="detail-fav" data-t-label="favorite"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
       </div>
       <div class="scroll" id="detail-body"></div>
     </div>
@@ -98,46 +97,47 @@
     <!-- PREFERITI -->
     <div id="screen-preferiti" class="screen">
       <div class="nav-bar">
-        <div class="nav-title"><h1>Preferiti</h1></div>
-        <button class="icon-btn theme-btn"></button>
+        <div class="nav-title"><h1 data-t="tabFav"></h1></div>
+        <button class="icon-btn theme-btn" data-t-label="look"></button>
       </div>
       <div class="scroll" id="fav-list"></div>
       <div id="fav-empty" class="empty-state hidden">
         <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-        <p class="empty-title">Nessun preferito</p>
-        <p class="empty-sub">Premi il cuore su un locale per salvarlo qui.</p>
+        <p class="empty-title" data-t="favNone"></p>
+        <p class="empty-sub" data-t="favHint"></p>
       </div>
     </div>
 
     <nav class="tab-bar">
-      <button class="tab active" data-tab="vicino"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Vicino</button>
-      <button class="tab" data-tab="mappa"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15"/></svg>Mappa</button>
-      <button class="tab" data-tab="scopri"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>Zone</button>
-      <button class="tab" data-tab="preferiti"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>Preferiti<span id="fav-badge"></span></button>
+      <button class="tab active" data-tab="vicino"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-t="tabNear"></span></button>
+      <button class="tab" data-tab="mappa"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15"/></svg><span data-t="tabMap"></span></button>
+      <button class="tab" data-tab="scopri"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg><span data-t="tabCities"></span></button>
+      <button class="tab" data-tab="preferiti"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg><span data-t="tabFav"></span><span id="fav-badge"></span></button>
     </nav>
 
     <!-- SCELTA ZONA -->
     <div id="filter-overlay" class="overlay hidden"></div>
     <div id="filter-drawer" class="drawer hidden">
-      <p class="drawer-title">Scegli una zona</p>
+      <p class="drawer-title" data-t="pickZone"></p>
       <div class="drawer-options" id="drawer-zone-list"></div>
-      <button class="btn" id="drawer-clear">Azzera tutti i filtri</button>
-      <p class="data-credit">Dati © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a><span id="data-credit-date"></span></p>
+      <button class="btn" id="drawer-clear" data-t="clearFilters"></button>
     </div>
 
     <!-- ASPETTO -->
     <div id="look-drawer" class="drawer hidden">
-      <p class="drawer-title">Aspetto</p>
-      <div class="drawer-options" id="look-themes"></div>
-      <div class="swatches" id="look-colors"></div>
-      <button class="btn solid" id="look-done">Fatto</button>
+      <p class="drawer-title" data-t="look"></p>
+      <div id="look-options"></div>
+      <button class="btn solid" id="look-done" data-t="done"></button>
+      <p class="data-credit"><span data-t="dataFrom"></span> <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a><span id="data-credit-date"></span></p>
     </div>
 
     <div id="toast" class="toast" role="status"></div>
   </div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-  <script src="hours.js?v=34"></script>
-  <script src="app.js?v=34"></script>
+  <script src="hours.js?v=35"></script>
+  <script src="i18n.js?v=35"></script>
+  <script src="store.js?v=35"></script>
+  <script src="app.js?v=35"></script>
 </body>
 </html>

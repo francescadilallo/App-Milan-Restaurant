@@ -28,6 +28,19 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      # I dati dei locali stanno nel branch "data", generato da update-places.yml
+      - name: Checkout dati
+        uses: actions/checkout@v4
+        with:
+          ref: data
+          path: dati
+
+      - name: Unisci i dati
+        run: |
+          test -s dati/site/index.json
+          rm -rf docs/data
+          mv dati/site docs/data
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 

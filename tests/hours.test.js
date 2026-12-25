@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert');
-const { getStatus, statusLabel, isHoliday } = require('../docs/hours.js');
+const { getStatus, statusLabel, timeLeft, isHoliday } = require('../docs/hours.js');
 const week = s => Array(7).fill(s);
 const at = iso => new Date(iso); // orari con offset esplicito di Milano
 const lunchDinner = { hours: week('12:00-15:00,19:00-23:00') };
@@ -28,7 +28,7 @@ test('festività', () => {
   assert.equal(getStatus({ ...lunchDinner, holidayHours: 'off' }, xmas).state, 'closed');
   assert.equal(getStatus({ ...lunchDinner, holidayHours: '12:00-16:00' }, xmas).closesAt, '16:00');
   assert.ok(isHoliday({ y: 2026, m: 4, d: 6 })); assert.ok(isHoliday({ y: 2027, m: 3, d: 29 }));
-  assert.ok(isHoliday({ y: 2026, m: 12, d: 7 })); assert.ok(!isHoliday({ y: 2026, m: 12, d: 24 }));
+  assert.ok(isHoliday({ y: 2026, m: 12, d: 7 }, 'Milano')); assert.ok(!isHoliday({ y: 2026, m: 12, d: 7 }, 'Roma')); assert.ok(!isHoliday({ y: 2026, m: 12, d: 24 }));
 });
 test('prossima apertura e fuso', () => {
   const p = { hours: ['09:00-18:00', null, null, null, null, null, null] };
@@ -37,3 +37,9 @@ test('prossima apertura e fuso', () => {
   assert.equal(getStatus(p, at('2026-07-06T07:30Z')).state, 'open'); // ora legale
 });
 test('senza orari', () => assert.equal(getStatus({}).state, 'unknown'));
+test('testi in inglese', () => {
+  const p = { hours: ['09:00-18:00', null, null, null, null, null, null] };
+  assert.equal(statusLabel(getStatus(p, at('2026-11-14T10:00+01:00')), 'en'), 'Closed · opens Mon at 09:00');
+  assert.equal(timeLeft(getStatus(p, at('2026-11-09T12:30+01:00')), 'en'), 'Open for another 5 h 30 min');
+  assert.equal(timeLeft(getStatus(p, at('2026-11-09T17:30+01:00')), 'it'), 'Chiude tra 30 min');
+});

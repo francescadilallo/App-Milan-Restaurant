@@ -58,11 +58,12 @@ svg { display: block; flex-shrink: 0; }
 .cat-scroll { display: flex; gap: 8px; padding: 12px var(--pad); overflow-x: auto; scrollbar-width: none; flex-shrink: 0; }
 .cat-scroll::-webkit-scrollbar { display: none; }
 .cat-chip { flex-shrink: 0; height: 44px; padding: 0 16px; border-radius: 22px; background: var(--fill); font-size: 15px; font-weight: 500; white-space: nowrap; }
+.me-chip { display: inline-flex; align-items: center; gap: 7px; }
 .cat-chip.active { background: var(--accent); color: var(--on-accent); font-weight: 600; box-shadow: none; }
 
 /* ── Avvisi ── */
 .geo-banner { margin: 0 var(--pad) 8px; padding: 10px 14px; border-radius: 14px; background: var(--fill); font-size: 14px; flex-shrink: 0; }
-.retry-geo-btn { min-height: 28px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.retry-geo-btn { min-height: 44px; margin: 0 14px -8px 0; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .list-message { grid-column: 1 / -1; padding: 64px 16px; text-align: center; color: var(--mute); }
 
 /* ── Lista ── */
@@ -104,7 +105,10 @@ svg { display: block; flex-shrink: 0; }
 #vicino-scroll { padding: 0 0 calc(var(--tab-h) + var(--safe-b) + 24px); }
 .hero { padding: calc(10px + var(--safe-t)) 20px 20px; background: var(--brand); color: #fff; }
 .hero-top { display: flex; align-items: center; justify-content: space-between; }
+.hero-top { gap: 8px; }
 .hero .icon-btn { margin-right: -10px; background: none; }
+.city-btn { min-width: 0; min-height: 44px; text-align: left; line-height: 1.1; overflow-wrap: anywhere; }
+.city-btn u { text-decoration-thickness: 2px; text-underline-offset: 5px; text-decoration-color: rgb(255 255 255 / .45); }
 .hero h1 { margin: 26px 0 22px; font-size: 34px; line-height: 1.1; font-weight: 600; letter-spacing: -1.2px; text-wrap: balance; }
 #clock { display: block; color: rgb(255 255 255 / .66); }
 .hero .search-bar { margin: 0; background: rgb(255 255 255 / .15); color: #fff; }
@@ -168,7 +172,7 @@ svg { display: block; flex-shrink: 0; }
 }
 
 /* ── Zone ── */
-.zone-list { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; grid-auto-rows: max-content; align-content: start; }
+.zone-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; grid-auto-rows: max-content; align-content: start; }
 .zone-card { display: flex; flex-direction: column; padding: 0 0 14px; border-radius: 26px; background: var(--fill); text-align: left; overflow: hidden; }
 .zone-photo { width: 100%; height: 104px; margin-bottom: 10px; background: var(--line); display: flex; align-items: center; justify-content: center; color: var(--mute); overflow: hidden; }
 .zone-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -177,6 +181,14 @@ svg { display: block; flex-shrink: 0; }
 .zone-count { font-size: 14px; color: var(--mute); }
 .zone-count.open { color: var(--open); font-weight: 600; }
 .zona-desc { padding: 0 4px 14px; font-size: 15px; color: var(--mute); }
+
+.group-title { padding: 26px 4px 12px; font-size: 20px; font-weight: 700; letter-spacing: -.3px; }
+.city-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; width: 100%; min-height: 56px; padding: 10px 4px; border-bottom: 1px solid var(--line); text-align: left; }
+.city-row b { font-size: 17px; font-weight: 600; }
+.city-row small, .city-row > span:last-child { font-size: 14px; color: var(--mute); }
+.city-row > span:last-child { flex-shrink: 0; }
+#city-list { padding-top: 14px; }
+#city-list .btn { gap: 8px; }
 
 /* ── Dettaglio ── */
 .actions { display: flex; gap: 8px; margin: 20px 0 16px; }
@@ -237,6 +249,7 @@ svg { display: block; flex-shrink: 0; }
 .overlay { position: absolute; inset: 0; z-index: 700; background: rgb(0 0 0 / .45); }
 .drawer { position: absolute; inset: auto 0 0; z-index: 701; max-height: 82%; overflow-y: auto; overscroll-behavior: contain; padding: 22px var(--pad) calc(20px + var(--safe-b)); border-radius: 28px 28px 0 0; background: var(--bg); }
 .drawer-title { padding: 0 4px 14px; font-size: 22px; font-weight: 700; letter-spacing: -.4px; }
+.drawer-label { padding: 0 4px 10px; font-size: 14px; color: var(--mute); }
 .drawer-options { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
 .data-credit { padding-top: 14px; font-size: 13px; color: var(--mute); text-align: center; }
 

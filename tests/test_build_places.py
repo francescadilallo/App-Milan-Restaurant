@@ -2,7 +2,8 @@ import sys, unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 from build_places import (parse_hours, clean_url, clean_instagram, categorize, extract_instagram, choose_instagram,
-                          add_from_sites, share_between_branches, check_public)
+                          add_from_sites, share_between_branches, check_public,
+                          Comuni, assign_comuni, center_of, tile_of, due)
 
 class Hours(unittest.TestCase):
     def test_split_day(self):
@@ -62,9 +63,18 @@ class InstagramFromSites(unittest.TestCase):
     def test_unreachable_keeps_previous(self):
         ps = [place("Marchesi", "https://m.it"), place("Luini", "https://l.it")]
         kept = add_from_sites(ps, {"https://m.it": ["marchesi1824"], "https://l.it": ["luini"]},
-                              lambda u: None if "m.it" in u else [])
+                              lambda u: None if "m.it" in u else [], next(w for w in range(8) if due("https://l.it", w)))
         self.assertEqual([p["instagramHandle"] for p in ps], ["marchesi1824", None])
-        self.assertEqual(kept, {"https://m.it": ["marchesi1824"]})
+        self.assertEqual(kept, {"https://m.it": ["marchesi1824"], "https://l.it": []})
+    def test_rotation(self):
+        urls = [f"https://s{i}.it" for i in range(200)]
+        turns = [sum(due(u, w) for w in range(8)) for u in urls]
+        self.assertEqual(set(turns), {1})
+        seen = []
+        week = next(w for w in range(8) if not due("https://old.it", w))
+        add_from_sites([place("Old", "https://old.it"), place("New", "https://new.it")], {"https://old.it": []},
+                       lambda u: seen.append(u) or [], week)
+        self.assertEqual(seen, ["https://new.it"])
     def test_branches(self):
         ps = [place("Grom", "https://www.grom.it/a", "gromgelato"), place("GROM", "https://grom.it"), place("Altro", "https://grom.it")]
         self.assertEqual(share_between_branches(ps), 1)
@@ -74,6 +84,26 @@ class InstagramFromSites(unittest.TestCase):
     def test_private_addresses(self):
         for bad in ("http://127.0.0.1/", "http://192.168.1.1/", "http://169.254.169.254/", "http://1.1.1.1:8080/", "file:///etc/passwd"):
             with self.assertRaises(ValueError, msg=bad): check_public(bad)
+
+def square(name, x0, y0, x1, y1):
+    return {"properties": {"name": name, "prov_acr": "XX"},
+            "geometry": {"type": "Polygon", "coordinates": [[[x0, y0], [x1, y0], [x1, y1], [x0, y1], [x0, y0]]]}}
+
+class Geography(unittest.TestCase):
+    comuni = Comuni({"features": [square("Alfa/Alpha", 9.0, 45.0, 9.1, 45.1), square("Beta", 9.1, 45.0, 9.2, 45.1)]})
+    def test_comune(self):
+        self.assertEqual(self.comuni.items[self.comuni.find(45.05, 9.05)][0], "Alfa")
+        self.assertEqual(self.comuni.items[self.comuni.find(45.05, 9.15)][0], "Beta")
+        self.assertIsNone(self.comuni.find(45.05, 9.25))
+    def test_outside_takes_nearest(self):
+        ps = [{"latitude": 45.05, "longitude": x} for x in (9.19, 9.21, 12.0)]
+        kept, lost, dropped = assign_comuni(ps, self.comuni)
+        self.assertEqual(([p["c"] for p in kept], lost, dropped), ([1, 1], 2, 1))
+    def test_center_is_the_dense_part(self):
+        ps = [{"latitude": 45.0521, "longitude": 9.0521}] * 5 + [{"latitude": 45.09, "longitude": 9.01}] * 3
+        self.assertEqual(center_of(ps), (45.0521, 9.0521))
+    def test_tile(self):
+        self.assertEqual(tile_of({"latitude": 45.4655, "longitude": 9.189}), "454_91")
 
 if __name__ == "__main__":
     unittest.main()

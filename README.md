@@ -1,34 +1,43 @@
-# Milano. 🍽️
+# Aperto. 🍽️
 
-Bar, ristoranti e pasticcerie di Milano **aperti adesso, vicino a te**, con link diretto a Instagram, sito e indicazioni.
+Bar, ristoranti e pasticcerie **aperti adesso, vicino a te**, in tutta Italia, con link diretto a Instagram, sito e
+indicazioni. In italiano e in inglese; il titolo segue la città in cui ti trovi ("Aperto a Bologna.").
 
 Il repository contiene due versioni:
 - **Web app** (`docs/`), pubblicata con GitHub Pages: è quella aggiornata.
-- **App iOS** in SwiftUI (`MilanoLocali/`), che usa ancora solo `locali.json`.
+- **App iOS** in SwiftUI (`MilanoLocali/`), che copre solo Milano e usa ancora `locali.json`.
 
 ## Web app
 
 ```bash
+pip install osmium                                              # serve solo per scaricare i dati
+python3 scripts/build_places.py                                 # scarica i dati in docs/data (serve la prima volta)
+python3 scripts/build_places.py --no-sites                      # come sopra, senza cercare Instagram nei siti
 python3 -m http.server 8080 --bind 127.0.0.1 --directory docs   # poi apri http://localhost:8080
 python3 tests/test_build_places.py                              # test importazione dati
-node --test tests/hours.test.js                                 # test orari
-python3 scripts/build_places.py                                 # riscarica i dati
+node --test tests/hours.test.js tests/i18n.test.js              # test orari e testi
 ```
+
+Su Mac, se Python non trova i certificati: `SSL_CERT_FILE=/etc/ssl/cert.pem python3 scripts/build_places.py`.
 
 | File | Contenuto |
 |---|---|
 | `docs/app.js` | schermate, filtri, mappa, preferiti |
-| `docs/hours.js` | calcolo di aperto/chiuso, festività, prossima apertura |
-| `docs/places.json` | dati generati: **non modificarlo a mano** |
-| `scripts/build_places.py` | importa i dati da OpenStreetMap |
-| `data/curati-da-verificare.json` | locali di `locali.json` non ritrovati in OpenStreetMap, esclusi dalla web app |
-| `data/instagram-dai-siti.json` | profili Instagram trovati nei siti dei locali |
+| `docs/store.js` | carica solo i dati intorno al punto in cui si cerca |
+| `docs/i18n.js` | testi in italiano e inglese |
+| `docs/hours.js` | calcolo di aperto/chiuso, festività e patroni, prossima apertura |
+| `scripts/build_places.py` | importa i dati da OpenStreetMap e cerca i profili Instagram nei siti dei locali |
 
-I dati si aggiornano ogni lunedì con il workflow *Aggiorna locali*. GitHub esegue i workflow programmati
-solo dal branch predefinito, che quindi deve essere `main`.
+**I dati non stanno in `main`.** Il workflow *Aggiorna locali* li rigenera ogni lunedì e li salva nel branch `data`,
+che contiene sempre un solo commit; *Deploy GitHub Pages* li unisce a `docs/` al momento della pubblicazione.
+GitHub esegue i workflow programmati solo dal branch predefinito, che quindi deve essere `main`.
+
+- `docs/data/index.json`: i comuni con almeno un locale e l'elenco dei riquadri.
+- `docs/data/t/<lat>_<lon>.json`: i locali di un riquadro di 0,1 × 0,1 gradi.
 
 Se un orario manca o è ambiguo l'app lo dice, senza indovinare. Per correggerlo basta modificarlo su
 [OpenStreetMap](https://www.openstreetmap.org). Dati © OpenStreetMap contributors, licenza ODbL.
+Confini dei comuni: ISTAT, elaborati da [openpolis](https://github.com/openpolis/geojson-italy).
 
 # App iOS
 

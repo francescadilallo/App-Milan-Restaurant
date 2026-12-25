@@ -1,7 +1,7 @@
 {
-  "name": "Milano.",
-  "short_name": "Milano",
-  "description": "Bar, ristoranti e pasticcerie di Milano aperti ora vicino a te.",
+  "name": "Aperto.",
+  "short_name": "Aperto",
+  "description": "Bar, ristoranti e pasticcerie aperti ora vicino a te, in tutta Italia.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#ffffff",
