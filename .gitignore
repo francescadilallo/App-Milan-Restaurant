@@ -21,3 +21,6 @@ build/
 
 # Secrets locali (non committare mai)
 MilanoLocali/Services/FoursquareConfig.local.swift
+
+# Python
+__pycache__/

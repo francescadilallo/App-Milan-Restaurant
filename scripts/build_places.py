@@ -5,26 +5,35 @@ Fonte: OpenStreetMap (Overpass API, nessuna chiave) per tutto il Comune di Milan
 I locali curati a mano (MilanoLocali/Resources/locali.json) arricchiscono la scheda
 con descrizione, tag, prezzo e Instagram SOLO se il locale si ritrova in OpenStreetMap;
 gli altri finiscono in data/curati-da-verificare.json e non compaiono nell'app.
+Se manca Instagram lo si cerca nel sito del locale (risultati in data/instagram-dai-siti.json)
+e poi nelle altre sedi con lo stesso nome e lo stesso sito.
 
 Uso:
   python3 scripts/build_places.py                 # scarica e genera
   python3 scripts/build_places.py --input f.json  # usa una risposta Overpass salvata
+  python3 scripts/build_places.py --no-sites      # non visita i siti, usa i profili già trovati
 """
 import argparse
+import html
+import ipaddress
 import json
 import math
 import re
+import socket
 import sys
 import time
 import unicodedata
 import urllib.parse
 import urllib.request
+from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CURATED = ROOT / "MilanoLocali/Resources/locali.json"
 OUT = ROOT / "docs/places.json"
 REPORT = ROOT / "data/curati-da-verificare.json"
+SITES = ROOT / "data/instagram-dai-siti.json"
 OVERPASS = "https://overpass-api.de/api/interpreter"
 MIN_PLACES = 4000  # sotto questa soglia la risposta è incompleta: non sovrascrivere
 
@@ -331,6 +340,120 @@ def merge_curated(places, curated):
     return missing
 
 
+# --- Instagram dai siti dei locali ---
+
+NOT_PROFILES = set("p reel reels explore stories accounts tv embed.js about developer legal direct web share".split())
+# parole troppo comuni per riconoscere un locale dal nome del profilo
+COMMON = GENERIC | set("""milan italia italy official ufficiale restaurant ristoranti pizza food cucina
+    gelato sushi burger coffee hotel wine vino cocktail bistrot bistro house casa""".split())
+
+
+# siti che parlano del locale ma non sono suoi: il profilo linkato è il loro
+PORTALS = re.compile(r"(^|\.)(justeat|gamberorosso|thefork|tripadvisor|facebook|deliveroo|glovoapp|ubereats|quandoo"
+                     r"|google|superstudiogroup|linktr|paginegialle)\.[a-z.]+$")
+ABROAD = re.compile(r"(uk|usa|london|paris|dubai)$", re.I)
+
+
+def host_of(url):
+    return re.sub(r"^www\.", "", (urllib.parse.urlsplit(url or "").hostname or "").lower())
+
+
+def extract_instagram(page):
+    """Profili Instagram linkati in una pagina (anche dentro JSON con le barre "\\/")."""
+    page = html.unescape(page).replace("\\/", "/")
+    found = {}
+    for h in re.findall(r"(?<![\w.-])(?:www\.|m\.)?instagram\.com/([A-Za-z0-9_.]{2,30})(?![\w.%-])", page):
+        h = h.rstrip(".")
+        if h.lower() not in NOT_PROFILES:
+            found.setdefault(h.lower(), h)
+    return sorted(found.values())
+
+
+def resembles(handle, text):
+    """Il profilo contiene una parola distintiva del testo, o viceversa."""
+    h = re.sub(r"[^a-z0-9]", "", handle.lower())
+    words = norm(text).split()
+    if any(len(w) >= 4 and w not in COMMON and w in h for w in words):
+        return True
+    joined = "".join(words)
+    rest = h
+    for w in sorted(COMMON, key=len, reverse=True):
+        rest = rest.replace(w, "") if len(w) >= 4 else rest
+    return len(rest) >= 3 and len(h) >= 4 and len(joined) >= 4 and joined not in COMMON and (h in joined or joined in h)
+
+
+def choose_instagram(handles, name, host, shared_host):
+    """Un solo profilo, e che somigli al nome o al dominio; altrimenti è un caso dubbio."""
+    if len(handles) != 1 or ABROAD.search(handles[0]):
+        return None
+    if resembles(handles[0], name):
+        return handles[0]
+    # portali, hotel e centri commerciali ospitano più locali: lì il dominio non basta
+    domain = host.rsplit(".", 1)[0].replace(".", " ")
+    return handles[0] if not shared_host and not PORTALS.search(host) and resembles(handles[0], domain) else None
+
+
+def check_public(url):
+    """Gli indirizzi vengono da OpenStreetMap, dove chiunque può scrivere: niente reti private."""
+    u = urllib.parse.urlsplit(url)
+    if u.scheme not in ("http", "https") or not u.hostname or u.port not in (None, 80, 443):
+        raise ValueError("indirizzo non ammesso")
+    for info in socket.getaddrinfo(u.hostname, None):
+        if not ipaddress.ip_address(info[4][0].split("%")[0]).is_global:
+            raise ValueError("indirizzo non pubblico")
+
+
+class SafeRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        check_public(newurl)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+def fetch_instagram(url):
+    """Profili trovati nel sito, oppure None se il sito non risponde."""
+    try:
+        check_public(url)
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; milano-web-app/2.0)"})
+        with urllib.request.build_opener(SafeRedirect).open(req, timeout=12) as r:
+            return extract_instagram(r.read(3_000_000).decode("utf-8", "ignore"))
+    except Exception:
+        return None
+
+
+def add_from_sites(places, previous, fetch=fetch_instagram):
+    """Completa instagramHandle dai siti; restituisce {sito: profili} da conservare."""
+    todo = [p for p in places if p["websiteURL"] and not p["instagramHandle"]]
+    urls = sorted({p["websiteURL"] for p in todo})
+    with ThreadPoolExecutor(24) as pool:
+        results = dict(zip(urls, pool.map(fetch, urls)))
+    # sito momentaneamente irraggiungibile: vale quanto trovato la volta prima
+    found = {u: (previous.get(u) if r is None else r) for u, r in results.items()}
+    names = defaultdict(set)
+    for p in places:
+        names[host_of(p["websiteURL"])].add(norm(p["name"]))
+    for p in todo:
+        host = host_of(p["websiteURL"])
+        p["instagramHandle"] = choose_instagram(found[p["websiteURL"]] or [], p["name"], host, len(names[host]) > 2)
+    return {u: h for u, h in found.items() if h}
+
+
+def share_between_branches(places):
+    """Stesso nome e stesso sito: è la stessa insegna, quindi lo stesso profilo (se è uno solo)."""
+    groups = defaultdict(list)
+    for p in places:
+        if p["websiteURL"]:
+            groups[norm(p["name"]), host_of(p["websiteURL"])].append(p)
+    n = 0
+    for group in groups.values():
+        handles = {p["instagramHandle"].lower(): p["instagramHandle"] for p in group if p["instagramHandle"]}
+        if len(handles) == 1:
+            for p in group:
+                if not p["instagramHandle"]:
+                    p["instagramHandle"] = next(iter(handles.values()))
+                    n += 1
+    return n
+
+
 def download():
     body = urllib.parse.urlencode({"data": QUERY}).encode()
     for attempt in range(5):
@@ -347,12 +470,18 @@ def download():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--input")
+    ap.add_argument("--no-sites", action="store_true")
     args = ap.parse_args()
     data = json.loads(Path(args.input).read_text()) if args.input else download()
     places = [p for p in map(to_place, data.get("elements", [])) if p]
     if len(places) < MIN_PLACES:
         sys.exit(f"Solo {len(places)} locali ricevuti: dati non aggiornati.")
     missing = merge_curated(places, json.loads(CURATED.read_text()))
+    previous = json.loads(SITES.read_text()) if SITES.exists() else {}
+    before = sum(1 for p in places if p["instagramHandle"])
+    sites = add_from_sites(places, previous, (lambda url: None) if args.no_sites else fetch_instagram)
+    from_sites = sum(1 for p in places if p["instagramHandle"]) - before
+    from_branches = share_between_branches(places)
     places.sort(key=lambda p: p["id"])
     assert len({p["id"] for p in places}) == len(places), "ID duplicati"
     # campi vuoti omessi; una riga per locale, così le differenze in git sono leggibili
@@ -362,11 +491,13 @@ def main():
     OUT.write_text(f'{{"updated":"{updated}","places":[\n' + ",\n".join(rows) + "\n]}\n")
     REPORT.parent.mkdir(exist_ok=True)
     REPORT.write_text(json.dumps(missing, ensure_ascii=False, indent=2) + "\n")
+    SITES.write_text(json.dumps(sites, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
     n = lambda f: sum(1 for p in places if f(p))
     print(f"{len(places)} locali · {n(lambda p: p.get('hours'))} con orari · "
           f"{n(lambda p: p.get('hoursText'))} orari solo testo · "
           f"{n(lambda p: p.get('instagramHandle') or p.get('websiteURL'))} con link · "
-          f"curati non trovati: {len(missing)}")
+          f"curati non trovati: {len(missing)}\n"
+          f"Instagram: {before} da OpenStreetMap + {from_sites} dai siti + {from_branches} da altre sedi")
 
 
 if __name__ == "__main__":

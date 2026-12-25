@@ -22,6 +22,7 @@ python3 scripts/build_places.py                                 # riscarica i da
 | `docs/places.json` | dati generati: **non modificarlo a mano** |
 | `scripts/build_places.py` | importa i dati da OpenStreetMap |
 | `data/curati-da-verificare.json` | locali di `locali.json` non ritrovati in OpenStreetMap, esclusi dalla web app |
+| `data/instagram-dai-siti.json` | profili Instagram trovati nei siti dei locali |
 
 I dati si aggiornano ogni lunedì con il workflow *Aggiorna locali*. GitHub esegue i workflow programmati
 solo dal branch predefinito, che quindi deve essere `main`.

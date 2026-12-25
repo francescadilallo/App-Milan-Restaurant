@@ -1,7 +1,8 @@
 import sys, unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
-from build_places import parse_hours, clean_url, clean_instagram, categorize
+from build_places import (parse_hours, clean_url, clean_instagram, categorize, extract_instagram, choose_instagram,
+                          add_from_sites, share_between_branches, check_public)
 
 class Hours(unittest.TestCase):
     def test_split_day(self):
@@ -40,6 +41,39 @@ class Links(unittest.TestCase):
         self.assertIsNone(clean_instagram('"><img src=x>'))
     def test_pastry(self):
         self.assertEqual(categorize({"shop": "pastry", "name": "Rossi"}), "Pasticceria")
+
+def place(name, site, ig=None):
+    return {"name": name, "websiteURL": site, "instagramHandle": ig}
+
+class InstagramFromSites(unittest.TestCase):
+    def test_extract(self):
+        page = r'''<a href="https://www.instagram.com/Da_Mario/?hl=it"> "https:\/\/instagram.com\/da_mario"
+                   <a href="https://instagram.com/p/Cxyz"> <a href="https://notinstagram.com/altro">'''
+        self.assertEqual(extract_instagram(page), ["Da_Mario"])
+    def test_doubtful_is_rejected(self):
+        self.assertEqual(choose_instagram(["marchesi1824"], "Pasticceria Marchesi", "x.it", True), "marchesi1824")
+        self.assertEqual(choose_instagram(["luini_panzerotti"], "Panificio", "luini.it", False), "luini_panzerotti")
+        self.assertIsNone(choose_instagram(["thefork"], "Da Mario", "thefork.it", True))
+        self.assertIsNone(choose_instagram(["justeat_it"], "Pizzeria Olona", "justeat.it", False))
+        self.assertIsNone(choose_instagram(["starbucksuk"], "Starbucks", "starbucks.it", False))
+        self.assertIsNone(choose_instagram(["webstudio"], "Da Mario", "damario.it", False))
+        self.assertIsNone(choose_instagram(["ristorantemilano"], "Ristorante Milano Rossi", "rossi.it", False))
+        self.assertIsNone(choose_instagram(["damario", "damario_roma"], "Da Mario", "damario.it", False))
+    def test_unreachable_keeps_previous(self):
+        ps = [place("Marchesi", "https://m.it"), place("Luini", "https://l.it")]
+        kept = add_from_sites(ps, {"https://m.it": ["marchesi1824"], "https://l.it": ["luini"]},
+                              lambda u: None if "m.it" in u else [])
+        self.assertEqual([p["instagramHandle"] for p in ps], ["marchesi1824", None])
+        self.assertEqual(kept, {"https://m.it": ["marchesi1824"]})
+    def test_branches(self):
+        ps = [place("Grom", "https://www.grom.it/a", "gromgelato"), place("GROM", "https://grom.it"), place("Altro", "https://grom.it")]
+        self.assertEqual(share_between_branches(ps), 1)
+        self.assertEqual([p["instagramHandle"] for p in ps], ["gromgelato", "gromgelato", None])
+        ps = [place("A", "https://a.it", "a1"), place("A", "https://a.it", "a2"), place("A", "https://a.it")]
+        self.assertEqual(share_between_branches(ps), 0)
+    def test_private_addresses(self):
+        for bad in ("http://127.0.0.1/", "http://192.168.1.1/", "http://169.254.169.254/", "http://1.1.1.1:8080/", "file:///etc/passwd"):
+            with self.assertRaises(ValueError, msg=bad): check_public(bad)
 
 if __name__ == "__main__":
     unittest.main()
