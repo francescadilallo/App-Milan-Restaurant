@@ -468,6 +468,12 @@
  "https://gennaripizzeria.it/": [
   "pizzeriagennari"
  ],
+ "https://giacomomilano.com/": [
+  "giacomo_milano"
+ ],
+ "https://giacomomilano.com/it/i-luoghi/ristoranti/da-giacomo-milano": [
+  "giacomo_milano"
+ ],
  "https://giardinodigiada.it": [
   "giardino_di_giada"
  ],
@@ -1354,6 +1360,10 @@
  "https://www.arcamilano.eu/": [
   "arca__milano"
  ],
+ "https://www.arcibellezza.it/": [
+  "arci_bellezza",
+  "qodeinteractive"
+ ],
  "https://www.ariccionemilano.it/ariccione-bistrot/": [
   "ariccione.milano",
   "daberti.milano"
@@ -1436,6 +1446,11 @@
  "https://www.bicoccavillage.it/eat/bun-burgers/": [
   "bicocca_village",
   "bun.burgers"
+ ],
+ "https://www.birrificiolaribalta.com/": [
+  "birrificiolaribalta",
+  "birrificiolaribalta_",
+  "ribaltabarona"
  ],
  "https://www.bluesbikerspub.com/": [
   "bluesbikerspubmilano"
@@ -1926,6 +1941,10 @@
   "impronta_birraia",
   "improntabirraia"
  ],
+ "https://www.improntabirraia.it": [
+  "iliveitaliano",
+  "lepetitjournalcom"
+ ],
  "https://www.ingalera.it": [
   "ristorante_ingalera"
  ],
@@ -1966,6 +1985,12 @@
  "https://www.labrumabakery.com/": [
   "labrumabakery",
   "squarespace"
+ ],
+ "https://www.labuttiga.it": [
+  "labuttiga"
+ ],
+ "https://www.labuttiga.it/": [
+  "labuttiga"
  ],
  "https://www.lacassoeuladeltogn.it/": [
   "lacassoeuladeltogn"
