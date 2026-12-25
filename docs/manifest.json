@@ -1,7 +1,7 @@
 {
   "name": "Milano.",
   "short_name": "Milano",
-  "description": "I migliori ristoranti e locali della città, per zona.",
+  "description": "Bar, ristoranti e pasticcerie di Milano aperti ora vicino a te.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#F5F5F7",

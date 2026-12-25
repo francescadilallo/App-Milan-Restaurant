@@ -1,0 +1,737 @@
+[
+  {
+    "id": "el-brellin",
+    "name": "El Brellin",
+    "categoria": "Osteria",
+    "zona": "Navigli",
+    "address": "Vicolo dei Lavandai, 14"
+  },
+  {
+    "id": "upcycle",
+    "name": "Upcycle",
+    "categoria": "Cocktail Bar",
+    "zona": "Navigli",
+    "address": "Via Corsico, 8"
+  },
+  {
+    "id": "drogheria-milanese",
+    "name": "Drogheria Milanese",
+    "categoria": "Vineria",
+    "zona": "Navigli",
+    "address": "Via Cola di Rienzo, 7"
+  },
+  {
+    "id": "carlo-e-camilla",
+    "name": "Carlo e Camilla in Segheria",
+    "categoria": "Ristorante",
+    "zona": "Navigli",
+    "address": "Via Meda, 24"
+  },
+  {
+    "id": "al-pont-de-ferr",
+    "name": "Al Pont de Ferr",
+    "categoria": "Ristorante",
+    "zona": "Navigli",
+    "address": "Ripa di Porta Ticinese, 55"
+  },
+  {
+    "id": "pisacco",
+    "name": "Pisacco",
+    "categoria": "Ristorante",
+    "zona": "Brera",
+    "address": "Via Solferino, 48"
+  },
+  {
+    "id": "sushi-b",
+    "name": "Sushi B",
+    "categoria": "Sushi",
+    "zona": "Brera",
+    "address": "Via Luca Beltrami, 1"
+  },
+  {
+    "id": "champagne-socialist",
+    "name": "Champagne Socialist",
+    "categoria": "Vineria",
+    "zona": "Porta Venezia",
+    "address": "Via Lecco, 3"
+  },
+  {
+    "id": "radetzky",
+    "name": "Caffè Radetzky",
+    "categoria": "Caffè",
+    "zona": "Porta Venezia",
+    "address": "Corso Garibaldi, 105"
+  },
+  {
+    "id": "elita",
+    "name": "Elita",
+    "categoria": "Cocktail Bar",
+    "zona": "Porta Venezia",
+    "address": "Via Copernico, 38"
+  },
+  {
+    "id": "spaccanapoli",
+    "name": "Spaccanapoli",
+    "categoria": "Pizza",
+    "zona": "Porta Venezia",
+    "address": "Via Boscovich, 50"
+  },
+  {
+    "id": "lacerba",
+    "name": "Lacerba",
+    "categoria": "Cocktail Bar",
+    "zona": "Isola",
+    "address": "Via Benedetto Marcello, 7"
+  },
+  {
+    "id": "ceresio7-pool-bar",
+    "name": "Ceresio 7 Pool Bar",
+    "categoria": "Cocktail Bar",
+    "zona": "Isola",
+    "address": "Via Ceresio, 7"
+  },
+  {
+    "id": "pinch-isola",
+    "name": "Pinch",
+    "categoria": "Cocktail Bar",
+    "zona": "Isola",
+    "address": "Via Thaon di Revel, 21"
+  },
+  {
+    "id": "tokuyoshi",
+    "name": "Ristorante Tokuyoshi",
+    "categoria": "Ristorante",
+    "zona": "Tortona",
+    "address": "Via San Calocero, 3"
+  },
+  {
+    "id": "botanical-club",
+    "name": "The Botanical Club",
+    "categoria": "Cocktail Bar",
+    "zona": "Tortona",
+    "address": "Via Tortona, 33"
+  },
+  {
+    "id": "lume",
+    "name": "LUME Milano",
+    "categoria": "Ristorante",
+    "zona": "Tortona",
+    "address": "Via Watt, 37"
+  },
+  {
+    "id": "fingers-milan",
+    "name": "Finger's Milan",
+    "categoria": "Ristorante",
+    "zona": "Tortona",
+    "address": "Via Boccaccio, 54"
+  },
+  {
+    "id": "pescheria-claudio",
+    "name": "Pescheria da Claudio",
+    "categoria": "Ristorante",
+    "zona": "NoLo",
+    "address": "Via Felice Casati, 16"
+  },
+  {
+    "id": "sissi-pasticceria",
+    "name": "Pasticceria Sissi",
+    "categoria": "Caffè",
+    "zona": "NoLo",
+    "address": "Via Porro Lambertenghi, 13"
+  },
+  {
+    "id": "radici-wine",
+    "name": "Radici",
+    "categoria": "Vineria",
+    "zona": "NoLo",
+    "address": "Via Carmagnola, 5"
+  },
+  {
+    "id": "osteria-acquabella",
+    "name": "Osteria dell'Acquabella",
+    "categoria": "Osteria",
+    "zona": "Centrale",
+    "address": "Via San Gregorio, 46"
+  },
+  {
+    "id": "stazione-centrale-lounge",
+    "name": "Stazione Centrale Lounge",
+    "categoria": "Caffè",
+    "zona": "Centrale",
+    "address": "Piazza Duca d'Aosta, 1"
+  },
+  {
+    "id": "giulio-pane-ojo",
+    "name": "Giulio Pane e Ojo",
+    "categoria": "Osteria",
+    "zona": "Centrale",
+    "address": "Via Muratori, 10"
+  },
+  {
+    "id": "da-noi-in",
+    "name": "Da Noi In",
+    "categoria": "Ristorante",
+    "zona": "Centrale",
+    "address": "Via Castaldi, 30"
+  },
+  {
+    "id": "savini-tartufi",
+    "name": "Savini Tartufi",
+    "categoria": "Ristorante",
+    "zona": "Duomo",
+    "address": "Galleria Vittorio Emanuele II"
+  },
+  {
+    "id": "moscova-bar",
+    "name": "Bar Moscova",
+    "categoria": "Aperitivo",
+    "zona": "Moscova",
+    "address": "Via Moscova, 32"
+  },
+  {
+    "id": "vun-andrea-aprea",
+    "name": "Vun Andrea Aprea",
+    "categoria": "Ristorante",
+    "zona": "Moscova",
+    "address": "Via Gerolamo Silvio Fantoni, 7"
+  },
+  {
+    "id": "tano-passami-lolio",
+    "name": "Tano Passami l'Olio",
+    "categoria": "Ristorante",
+    "zona": "Moscova",
+    "address": "Via Villoresi, 16"
+  },
+  {
+    "id": "caffe-verdi",
+    "name": "Caffè Verdi",
+    "categoria": "Caffè",
+    "zona": "Moscova",
+    "address": "Via Giuseppe Verdi, 6"
+  },
+  {
+    "id": "princi-solferino",
+    "name": "Princi Solferino",
+    "categoria": "Caffè",
+    "zona": "Moscova",
+    "address": "Via Solferino, 12"
+  },
+  {
+    "id": "navigante-moscova",
+    "name": "Navigante",
+    "categoria": "Ristorante",
+    "zona": "Moscova",
+    "address": "Via Aristotele, 12"
+  },
+  {
+    "id": "officina-12",
+    "name": "Officina 12",
+    "categoria": "Cocktail Bar",
+    "zona": "Lambrate",
+    "address": "Via Ventura, 6"
+  },
+  {
+    "id": "biciclette-lambrate",
+    "name": "Biciclette",
+    "categoria": "Osteria",
+    "zona": "Lambrate",
+    "address": "Via Torti, 2"
+  },
+  {
+    "id": "materia-cafe",
+    "name": "Materia",
+    "categoria": "Caffè",
+    "zona": "Lambrate",
+    "address": "Via Ampere, 5"
+  },
+  {
+    "id": "pizza-zio",
+    "name": "Pizza Zio",
+    "categoria": "Pizza",
+    "zona": "Città Studi",
+    "address": "Via Camperio, 8"
+  },
+  {
+    "id": "fratelli-figurato",
+    "name": "Fratelli Figurato",
+    "categoria": "Ristorante",
+    "zona": "Città Studi",
+    "address": "Viale Abruzzi, 46"
+  },
+  {
+    "id": "spontini-cs",
+    "name": "Pizzeria Spontini",
+    "categoria": "Pizza",
+    "zona": "Città Studi",
+    "address": "Viale Abruzzi, 38"
+  },
+  {
+    "id": "baffo-bistro",
+    "name": "Baffo",
+    "categoria": "Ristorante",
+    "zona": "Città Studi",
+    "address": "Via Giacomo Ventura, 3"
+  },
+  {
+    "id": "crota-piemunteisa",
+    "name": "Crota Piemunteisa",
+    "categoria": "Osteria",
+    "zona": "Città Studi",
+    "address": "Via Hermada, 3"
+  },
+  {
+    "id": "ugo",
+    "name": "Ugo",
+    "categoria": "Aperitivo",
+    "zona": "Loreto",
+    "address": "Via Felice Cavallotti, 5"
+  },
+  {
+    "id": "taglio",
+    "name": "Taglio",
+    "categoria": "Pizza",
+    "zona": "Loreto",
+    "address": "Via Vigevano, 10"
+  },
+  {
+    "id": "nonostante-marisa",
+    "name": "Nonostante Marisa",
+    "categoria": "Osteria",
+    "zona": "Loreto",
+    "address": "Via Brunico, 4"
+  },
+  {
+    "id": "rocket-loreto",
+    "name": "Rocket",
+    "categoria": "Cocktail Bar",
+    "zona": "Loreto",
+    "address": "Via Donatello, 3"
+  },
+  {
+    "id": "american-graffiti-loreto",
+    "name": "American Graffiti",
+    "categoria": "Street Food",
+    "zona": "Loreto",
+    "address": "Via Imbonati, 18"
+  },
+  {
+    "id": "camparino-galleria",
+    "name": "Camparino in Galleria",
+    "categoria": "Cocktail Bar",
+    "zona": "Duomo",
+    "address": "Piazza del Duomo, 21 (Galleria Vittorio Emanuele II)"
+  },
+  {
+    "id": "terrazza-aperol",
+    "name": "Terrazza Aperol",
+    "categoria": "Rooftop",
+    "zona": "Duomo",
+    "address": "Il Mercato del Duomo, Piazza del Duomo"
+  },
+  {
+    "id": "backdoor43",
+    "name": "BackDoor 43",
+    "categoria": "Cocktail Bar",
+    "zona": "Navigli",
+    "address": "Ripa di Porta Ticinese, 43"
+  },
+  {
+    "id": "bulgari-bar",
+    "name": "Bulgari Bar",
+    "categoria": "Cocktail Bar",
+    "zona": "Brera",
+    "address": "Via Privata Fratelli Gabba, 7b"
+  },
+  {
+    "id": "seta-mandarin",
+    "name": "Seta by Antonio Guida",
+    "categoria": "Ristorante",
+    "zona": "Duomo",
+    "address": "Via Andegari, 9 (Mandarin Oriental)"
+  },
+  {
+    "id": "chinatown-sarpi-dumpling",
+    "name": "Sarpi Dumpling House",
+    "categoria": "Street Food",
+    "zona": "Chinatown",
+    "address": "Via Paolo Sarpi, 32, Milano"
+  },
+  {
+    "id": "chinatown-da-giulio",
+    "name": "Da Giulio",
+    "categoria": "Ristorante",
+    "zona": "Chinatown",
+    "address": "Via Paolo Sarpi, 6, Milano"
+  },
+  {
+    "id": "corvetto-vino-e-farinata",
+    "name": "Vino e Farinata",
+    "categoria": "Vineria",
+    "zona": "Corvetto",
+    "address": "Via Brembo, 17, Milano"
+  },
+  {
+    "id": "bovisa-spontini",
+    "name": "Pizzeria Spontini Bovisa",
+    "categoria": "Pizza",
+    "zona": "Bovisa",
+    "address": "Via Cosenz, 14, Milano"
+  },
+  {
+    "id": "bovisa-bere-bene",
+    "name": "Bere Bene",
+    "categoria": "Cocktail Bar",
+    "zona": "Bovisa",
+    "address": "Via Candiani, 8, Milano"
+  },
+  {
+    "id": "niguarda-pizzeria-tre-spighe",
+    "name": "Le Tre Spighe",
+    "categoria": "Pizza",
+    "zona": "Niguarda",
+    "address": "Via Selvanesco, 10, Milano"
+  },
+  {
+    "id": "niguarda-bar-centrale",
+    "name": "Bar Centrale Niguarda",
+    "categoria": "Caffè",
+    "zona": "Niguarda",
+    "address": "Piazza Gaetano Gasparotto, 4, Milano"
+  },
+  {
+    "id": "greco-osteria-al-greco",
+    "name": "Osteria al Greco",
+    "categoria": "Osteria",
+    "zona": "Greco",
+    "address": "Via Giacomo Carmagnola, 8, Milano"
+  },
+  {
+    "id": "greco-craft",
+    "name": "Greco Craft",
+    "categoria": "Cocktail Bar",
+    "zona": "Greco",
+    "address": "Via Ugo Foscolo, 5, Milano"
+  },
+  {
+    "id": "washington-la-latteria",
+    "name": "La Latteria",
+    "categoria": "Ristorante",
+    "zona": "Washington",
+    "address": "Via San Marco, 24, Milano"
+  },
+  {
+    "id": "washington-toldo",
+    "name": "Gelateria Toldo",
+    "categoria": "Gelateria",
+    "zona": "Washington",
+    "address": "Via Ponte Vetero, 9, Milano"
+  },
+  {
+    "id": "artico-gelateria",
+    "name": "Artico",
+    "categoria": "Gelateria",
+    "zona": "Ticinese",
+    "address": "Via Cappuccio, 21, Milano"
+  },
+  {
+    "id": "gelateria-della-musica",
+    "name": "Gelateria della Musica",
+    "categoria": "Gelateria",
+    "zona": "Navigli",
+    "address": "Via Pestalozzi, 4, Milano"
+  },
+  {
+    "id": "gelateria-magica-porta-venezia",
+    "name": "Il Gelatone",
+    "categoria": "Gelateria",
+    "zona": "Porta Venezia",
+    "address": "Via Lazzaro Palazzi, 3, Milano"
+  },
+  {
+    "id": "ciacco-lab-navigli",
+    "name": "Ciacco Lab",
+    "categoria": "Gelateria",
+    "zona": "Navigli",
+    "address": "Alzaia Naviglio Pavese, 2, Milano"
+  },
+  {
+    "id": "pasticceria-cova-duomo",
+    "name": "Pasticceria Cova",
+    "categoria": "Pasticceria",
+    "zona": "Duomo",
+    "address": "Via Montenapoleone, 8, Milano"
+  },
+  {
+    "id": "flower-burger-brera",
+    "name": "Flower Burger",
+    "categoria": "Hamburgheria",
+    "zona": "Brera",
+    "address": "Via Castelfidardo, 7, Milano"
+  },
+  {
+    "id": "honest-burgers-navigli",
+    "name": "Honest",
+    "categoria": "Hamburgheria",
+    "zona": "Navigli",
+    "address": "Via Vigevano, 30, Milano"
+  },
+  {
+    "id": "mo-burger-isola",
+    "name": "Mò Burger",
+    "categoria": "Hamburgheria",
+    "zona": "Isola",
+    "address": "Via Pollaiuolo, 3, Milano"
+  },
+  {
+    "id": "sempione-caffe-roma",
+    "name": "Caffè della Piazza",
+    "categoria": "Caffè",
+    "zona": "Sempione",
+    "address": "Piazza Sempione, 3, Milano"
+  },
+  {
+    "id": "sempione-trattoria-del-parco",
+    "name": "Trattoria del Parco",
+    "categoria": "Osteria",
+    "zona": "Sempione",
+    "address": "Viale Elvezia, 12, Milano"
+  },
+  {
+    "id": "porta-romana-osteria-acquabella",
+    "name": "Osteria dell'Acquabella",
+    "categoria": "Osteria",
+    "zona": "Porta Romana",
+    "address": "Via San Calimero, 6, Milano"
+  },
+  {
+    "id": "porta-romana-pizzeria-centrale",
+    "name": "Pizzeria Centrale",
+    "categoria": "Pizza",
+    "zona": "Porta Romana",
+    "address": "Corso di Porta Romana, 45, Milano"
+  },
+  {
+    "id": "ticinese-bar-colonne",
+    "name": "Bar alle Colonne",
+    "categoria": "Aperitivo",
+    "zona": "Ticinese",
+    "address": "Corso di Porta Ticinese, 52, Milano"
+  },
+  {
+    "id": "terrazza-gallia",
+    "name": "Terrazza Gallia",
+    "categoria": "Rooftop",
+    "zona": "Centrale",
+    "address": "Piazza Duca d'Aosta, 9 (Excelsior Hotel Gallia)"
+  },
+  {
+    "id": "sempione-bar-atomica",
+    "name": "Bar Atomica",
+    "categoria": "Cocktail Bar",
+    "zona": "Sempione",
+    "address": "Corso Sempione, 36, Milano"
+  },
+  {
+    "id": "sempione-latteria-canonica",
+    "name": "Latteria San Simpliciano",
+    "categoria": "Caffè",
+    "zona": "Sempione",
+    "address": "Via Canonica, 7, Milano"
+  },
+  {
+    "id": "sempione-pizzeria-procaccini",
+    "name": "Pizzeria Procaccini",
+    "categoria": "Pizza",
+    "zona": "Sempione",
+    "address": "Via Procaccini, 22, Milano"
+  },
+  {
+    "id": "sempione-ristorante-elvezia",
+    "name": "Ristorante Viale Elvezia",
+    "categoria": "Ristorante",
+    "zona": "Sempione",
+    "address": "Viale Elvezia, 20, Milano"
+  },
+  {
+    "id": "porta-romana-vineria-romana",
+    "name": "Vineria di Porta Romana",
+    "categoria": "Vineria",
+    "zona": "Porta Romana",
+    "address": "Corso di Porta Romana, 38, Milano"
+  },
+  {
+    "id": "porta-romana-sushi-romana",
+    "name": "Sushi Romana",
+    "categoria": "Sushi",
+    "zona": "Porta Romana",
+    "address": "Viale Isonzo, 5, Milano"
+  },
+  {
+    "id": "porta-romana-pasticceria-beatrice",
+    "name": "Pasticceria Beatrice",
+    "categoria": "Pasticceria",
+    "zona": "Porta Romana",
+    "address": "Viale Beatrice d'Este, 12, Milano"
+  },
+  {
+    "id": "ticinese-rita-cocktails",
+    "name": "Rita Cocktails",
+    "categoria": "Cocktail Bar",
+    "zona": "Ticinese",
+    "address": "Via Angelo Fumagalli, 1, Milano"
+  },
+  {
+    "id": "ticinese-osteria-piatti",
+    "name": "Osteria dei Piatti",
+    "categoria": "Osteria",
+    "zona": "Ticinese",
+    "address": "Via Amedei, 6, Milano"
+  },
+  {
+    "id": "ticinese-cantina-ticinese",
+    "name": "Cantina Ticinese",
+    "categoria": "Vineria",
+    "zona": "Ticinese",
+    "address": "Corso di Porta Ticinese, 65, Milano"
+  },
+  {
+    "id": "ticinese-atomic-burger",
+    "name": "Atomic Burger",
+    "categoria": "Hamburgheria",
+    "zona": "Ticinese",
+    "address": "Via Cesare Correnti, 18, Milano"
+  },
+  {
+    "id": "washington-trattoria-navigli-alti",
+    "name": "Trattoria dei Navigli Alti",
+    "categoria": "Ristorante",
+    "zona": "Washington",
+    "address": "Via Washington, 34, Milano"
+  },
+  {
+    "id": "washington-caffe-fiera",
+    "name": "Caffè della Fiera",
+    "categoria": "Caffè",
+    "zona": "Washington",
+    "address": "Via Gattamelata, 28, Milano"
+  },
+  {
+    "id": "washington-pizzeria-biscotti",
+    "name": "Pizzeria Biscotti",
+    "categoria": "Pizza",
+    "zona": "Washington",
+    "address": "Via Giambellino, 6, Milano"
+  },
+  {
+    "id": "washington-aperitivo-ovest",
+    "name": "Bar Ovest",
+    "categoria": "Aperitivo",
+    "zona": "Washington",
+    "address": "Via Lorenteggio, 12, Milano"
+  },
+  {
+    "id": "corvetto-pizzeria-vigentina",
+    "name": "Pizzeria Vigentina",
+    "categoria": "Pizza",
+    "zona": "Corvetto",
+    "address": "Via Meda, 2, Milano"
+  },
+  {
+    "id": "corvetto-osteria-ponti",
+    "name": "Osteria Ponti",
+    "categoria": "Osteria",
+    "zona": "Corvetto",
+    "address": "Via Ettore Ponti, 8, Milano"
+  },
+  {
+    "id": "corvetto-aperitivo-corvetto",
+    "name": "Spritz & Go",
+    "categoria": "Aperitivo",
+    "zona": "Corvetto",
+    "address": "Piazza Corvetto, 5, Milano"
+  },
+  {
+    "id": "corvetto-caffe-lodi",
+    "name": "Caffè del Lodi",
+    "categoria": "Caffè",
+    "zona": "Corvetto",
+    "address": "Corso Lodi, 78, Milano"
+  },
+  {
+    "id": "bovisa-birrificio-campus",
+    "name": "Birrificio Campus",
+    "categoria": "Cocktail Bar",
+    "zona": "Bovisa",
+    "address": "Via Candiani, 72, Milano"
+  },
+  {
+    "id": "bovisa-pizza-studenti",
+    "name": "Pizzeria degli Studenti",
+    "categoria": "Pizza",
+    "zona": "Bovisa",
+    "address": "Via Lambruschini, 4, Milano"
+  },
+  {
+    "id": "bovisa-osteria-baldinucci",
+    "name": "Osteria di Bovisa",
+    "categoria": "Osteria",
+    "zona": "Bovisa",
+    "address": "Via Baldinucci, 15, Milano"
+  },
+  {
+    "id": "bovisa-caffe-politecnico",
+    "name": "Caffè Politecnico",
+    "categoria": "Caffè",
+    "zona": "Bovisa",
+    "address": "Via Durando, 10, Milano"
+  },
+  {
+    "id": "niguarda-trattoria-nord",
+    "name": "Trattoria del Nord",
+    "categoria": "Ristorante",
+    "zona": "Niguarda",
+    "address": "Via Pellegrino Rossi, 52, Milano"
+  },
+  {
+    "id": "niguarda-pizzeria-ca-granda",
+    "name": "Pizzeria Ca' Granda",
+    "categoria": "Pizza",
+    "zona": "Niguarda",
+    "address": "Viale Ca' Granda, 15, Milano"
+  },
+  {
+    "id": "niguarda-caffe-parco-nord",
+    "name": "Caffè del Parco Nord",
+    "categoria": "Caffè",
+    "zona": "Niguarda",
+    "address": "Via Clerici, 3, Milano"
+  },
+  {
+    "id": "greco-osteria-del-tram",
+    "name": "Osteria del Tram",
+    "categoria": "Osteria",
+    "zona": "Greco",
+    "address": "Via Greco, 10, Milano"
+  },
+  {
+    "id": "greco-pizzeria-brianza",
+    "name": "Pizzeria Brianza",
+    "categoria": "Pizza",
+    "zona": "Greco",
+    "address": "Viale Brianza, 8, Milano"
+  },
+  {
+    "id": "greco-burger-republic",
+    "name": "Burger Republic",
+    "categoria": "Hamburgheria",
+    "zona": "Greco",
+    "address": "Via Greco, 45, Milano"
+  },
+  {
+    "id": "greco-caffe-stazione",
+    "name": "Caffè della Stazione",
+    "categoria": "Caffè",
+    "zona": "Greco",
+    "address": "Via Sarca, 24, Milano"
+  }
+]

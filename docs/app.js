@@ -1,9 +1,6 @@
-const DATA_URL = './locali.json';
-const OSM_URL  = './osm-data.json?v=1';
+/* Milano. — web app. Dati: places.json (generato da scripts/build_places.py), orari: hours.js */
 
 /* ── Zone config ── */
-/* `wiki` = Wikipedia page whose main image represents the zone.
-   Photos are fetched at runtime via the MediaWiki API (CORS-enabled). */
 const ZONE_META = {
   'Navigli':       { color: '#4A9EBF', wiki: 'Navigli',                          photo: '', desc: 'Il quartiere dei canali, cuore della movida milanese. Aperitivi sul Naviglio Grande, cocktail bar storici e osterie autentiche.' },
   'Brera':         { color: '#C4813A', wiki: 'Pinacoteca_di_Brera',              photo: '', desc: 'Il quartiere degli artisti. Gallerie, boutique e ristoranti raffinati in strade acciottolate. La Milano bohémienne.' },
@@ -28,6 +25,7 @@ const ZONE_META = {
   'Washington':    { color: '#D35400', wiki: 'Fieramilanocity',                 photo: '', desc: 'Quartiere residenziale vicino alla Fiera. Ristoranti di quartiere, enoteche e una gastronomia autentica milanese.' },
   'Niguarda':      { color: '#1ABC9C', wiki: 'Niguarda',                        photo: '', desc: 'Quartiere nord di Milano in crescita. Bar di quartiere, pizzerie e una scena locale genuina lontana dai turisti.' },
   'Greco':         { color: '#7F8C8D', wiki: 'Greco,_Milan',                   photo: '', desc: 'Quartiere operaio con carattere. Trattorie popolari, bar storici e un\'autenticità milanese difficile da trovare altrove.' },
+  'Altre zone':    { color: '#8E8E93', desc: 'Tutti gli altri quartieri di Milano.' },
 };
 
 /* Fetch zone hero images from Wikipedia at runtime (CORS-enabled).
@@ -44,13 +42,12 @@ async function loadZonePhotos() {
   for (const zona in cached) {
     if (ZONE_META[zona]) ZONE_META[zona].photo = cached[zona];
   }
-  if (fresh && Object.keys(cached).length === Object.keys(ZONE_META).length) return;
+  if (fresh && Object.keys(cached).length > 10) return;
 
   // Fetch missing/stale from Wikipedia
   const updated = { ...cached };
   await Promise.all(Object.entries(ZONE_META).map(async ([zona, meta]) => {
     if (!meta.wiki) return;
-    if (fresh && cached[zona]) return;
     try {
       const url = `https://en.wikipedia.org/w/api.php?action=query&titles=${encodeURIComponent(meta.wiki)}&prop=pageimages&format=json&pithumbsize=800&origin=*`;
       const r = await fetch(url);
@@ -85,1081 +82,715 @@ const CAT_META = {
   'Gelateria':    { color: '#00BCD4', icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22c-4 0-7-3.5-7-8a7 7 0 0 1 14 0c0 4.5-3 8-7 8z"/><path d="M12 22v-8"/><path d="M9 13l3-3 3 3"/></svg>' },
   'Pasticceria':  { color: '#FF9800', icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l19-9"/><path d="M3 11l9 9 9-9"/><path d="M12 20v-9"/></svg>' },
   'Hamburgheria': { color: '#8D4E1A', icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11h18"/><path d="M3 7a9 9 0 0 1 18 0"/><path d="M5 11v4a7 7 0 0 0 14 0v-4"/></svg>' },
+  'Bar':          { color: '#0A84C6', icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg>' },
+  'Pub':          { color: '#B7791F', icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 22h8"/><path d="M12 11v11"/><path d="m19 3-7 8-7-8z"/></svg>' },
+  'Panetteria':   { color: '#A9713A', icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l19-9"/><path d="M3 11l9 9 9-9"/><path d="M12 20v-9"/></svg>' },
 };
 
+const CAT_ORDER = ['Bar', 'Caffè', 'Pasticceria', 'Ristorante', 'Pizza', 'Osteria', 'Cocktail Bar', 'Aperitivo', 'Vineria', 'Pub',
+  'Gelateria', 'Panetteria', 'Street Food', 'Hamburgheria', 'Sushi', 'Rooftop'];
 const PRICE = ['', '€', '€€', '€€€', '€€€€'];
 const DAYS_IT = ['Lunedì','Martedì','Mercoledì','Giovedì','Venerdì','Sabato','Domenica'];
+const DUOMO = [45.4642, 9.1900];
+const NEAR_KM = 1.5;       // raggio di "vicino a te"
+const FAR_KM = 15;         // oltre, l'utente non è a Milano
+const PAGE = 20;           // locali mostrati per sezione
 
 /* ── State ── */
 let allLocali = [];
+let dataState = 'loading'; // 'loading'|'ready'|'error'
 let filterZona = null;
 let filterCat  = null;
 let filterOpenNow = false;
-let filterNew = false;
 let searchQuery = '';
-let favorites = new Set(JSON.parse(localStorage.getItem('mlFav') || '[]'));
+let favorites = new Set();
+try { favorites = new Set(JSON.parse(localStorage.getItem('mlFav') || '[]')); } catch { /* preferiti illeggibili */ }
 let detailMap = null;
 let mainMap   = null;
 let mainMarkers = [];
 let userLocationMarker = null;
-let previousScreen = 'scopri';
+let previousScreen = 'vicino';
+let zonaOrigin = 'scopri';  // da dove si è aperta la schermata zona
+let currentZona = null;
+let currentDetail = null;
 let mapDirty = true;
 let _searchTimer = null;
-let userLat = null, userLon = null, geoState = 'pending'; // 'pending'|'granted'|'denied'
-let osmLoaded = false; // guard against double osm merge
-let osmLoading = false;
-let zoneCircles = []; // Leaflet circle objects for zoom < 14
 let _mapMoveTimer = null;
-let _scopriRenderKey = null;
-let _vicinoRenderKey = null;
-const _scrollPos = {}; // { screenName: scrollTop }
+let userLat = null, userLon = null, geoState = 'pending'; // 'pending'|'granted'|'denied'
+const _shown = { open: PAGE, unknown: PAGE, closed: PAGE };
+const _scrollPos = {};
 let _filterVersion = 0, _filteredCache = null, _filteredCacheVer = -1;
-let _vicinoCacheVer = -1, _vicinoCacheGeoKey = null, _vicinoCached = null;
+let _statusCache = new Map(), _statusMinute = -1;
+
+/* ── Helpers ── */
+const $ = id => document.getElementById(id);
+const isActive = name => $(`screen-${name}`).classList.contains('active');
+
+/* I dati arrivano da OpenStreetMap, modificabile da chiunque:
+   ogni valore va neutralizzato prima di finire in innerHTML. */
+const ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+const esc = v => String(v == null ? '' : v).replace(/[&<>"']/g, c => ESC[c]);
+const safeUrl = u => /^https?:\/\//i.test(u || '') ? u : '';
+const igUrl = h => `https://www.instagram.com/${encodeURIComponent(h)}/`;
+const dirUrl = l => `https://www.google.com/maps/dir/?api=1&destination=${l.latitude},${l.longitude}`;
+const siteName = u => u.replace(/^https?:\/\/(www\.)?/i, '').replace(/[/?#].*$/, '');
+
+const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
 function haversine(lat1, lon1, lat2, lon2) {
-  const R = 6371;
-  const dLat = (lat2 - lat1) * Math.PI / 180;
-  const dLon = (lon2 - lon1) * Math.PI / 180;
-  const a = Math.sin(dLat/2)**2 + Math.cos(lat1*Math.PI/180)*Math.cos(lat2*Math.PI/180)*Math.sin(dLon/2)**2;
-  return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1-a));
+  const rad = Math.PI / 180;
+  const a = Math.sin((lat2 - lat1) * rad / 2) ** 2 +
+    Math.cos(lat1 * rad) * Math.cos(lat2 * rad) * Math.sin((lon2 - lon1) * rad / 2) ** 2;
+  return 12742 * Math.asin(Math.sqrt(a));
+}
+const formatDist = km => km < 1 ? `${Math.round(km * 100) * 10} m` : `${km.toFixed(1).replace('.', ',')} km`;
+
+/* Punto da cui si misurano le distanze: l'utente, altrimenti il Duomo */
+const origin = () => geoState === 'granted' ? [userLat, userLon] : DUOMO;
+const distOf = l => haversine(...origin(), l.latitude, l.longitude);
+
+function statusOf(l) {
+  const minute = Math.floor(Date.now() / 60000);
+  if (minute !== _statusMinute) { _statusMinute = minute; _statusCache = new Map(); }
+  let s = _statusCache.get(l.id);
+  if (!s) { s = Hours.getStatus(l); _statusCache.set(l.id, s); }
+  return s;
+}
+const isOpen = l => statusOf(l).state === 'open';
+const RANK = { open: 0, unknown: 1, holiday: 1, closed: 2 };
+const byOpenThenDistance = list => list
+  .map(l => ({ l, r: RANK[statusOf(l).state], d: distOf(l) }))
+  .sort((a, b) => a.r - b.r || a.d - b.d).map(x => x.l);
+
+function badgeHtml(l) {
+  const s = statusOf(l);
+  const cls = s.state === 'open' ? (s.closesIn <= 45 ? 'soon' : 'open') : s.state === 'closed' ? 'closed' : 'unknown';
+  return `<span class="hours-badge ${cls}">${esc(Hours.statusLabel(s))}</span>`;
 }
 
-function formatDist(km) {
-  return km < 1 ? `${Math.round(km*1000)} m` : `${km.toFixed(1)} km`;
+const ICONS = {
+  ig: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>',
+  web: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>',
+  dir: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>',
+  tel: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>',
+  pin: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>',
+  heart: on => `<svg width="18" height="18" viewBox="0 0 24 24" fill="${on ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`,
+  chev: '<svg class="info-chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>',
+};
+
+function quickLinks(l) {
+  const link = (href, cls, icon, text) =>
+    `<a class="quick-link ${cls}" href="${esc(href)}" target="_blank" rel="noopener noreferrer" aria-label="${text}: ${esc(l.name)}">${icon}<span>${text}</span></a>`;
+  return `<div class="quick-links">
+    ${l.instagramHandle ? link(igUrl(l.instagramHandle), 'ig', ICONS.ig, 'Instagram') : ''}
+    ${safeUrl(l.websiteURL) ? link(l.websiteURL, 'web', ICONS.web, 'Sito') : ''}
+    ${link(dirUrl(l), 'dir', ICONS.dir, 'Indicazioni')}
+  </div>`;
 }
 
-function renderLocaleList(el, locales, onClickFactory) {
-  el.innerHTML = '';
-  if (!locales.length) {
-    el.innerHTML = '<p style="text-align:center;color:var(--label3);padding:48px 16px;font-size:15px">Nessun risultato</p>';
-    return;
-  }
-  locales.forEach(l => el.appendChild(makeLocaleItem(l, onClickFactory(l))));
-}
-
-/* ── Hours helpers ── */
-function isOpenNow(locale) {
-  if (!locale.hours || !Array.isArray(locale.hours)) return null;
-  const now = new Date();
-  const dayIdx = (now.getDay() + 6) % 7; // 0=Mon...6=Sun
-  const todayStr = locale.hours[dayIdx];
-  if (checkHours(todayStr, now, false)) return true;
-  const yestStr = locale.hours[(dayIdx + 6) % 7];
-  return checkHours(yestStr, now, true);
-}
-
-function checkHours(str, now, yesterday) {
-  if (!str) return false;
-  const parts = str.split('-');
-  if (parts.length < 2) return false;
-  const openStr = parts[0];
-  const closeStr = parts[1];
-  const openParts = openStr.split(':').map(Number);
-  const closeParts = closeStr.split(':').map(Number);
-  if (openParts.length < 2 || closeParts.length < 2) return false;
-  const oh = openParts[0], om = openParts[1];
-  const ch = closeParts[0], cm = closeParts[1];
-  const curMin = now.getHours() * 60 + now.getMinutes();
-  const openMin = oh * 60 + om;
-  const closeMin = ch * 60 + cm;
-  const overnight = closeMin < openMin; // crosses midnight
-  if (!yesterday) {
-    if (!overnight) return curMin >= openMin && curMin < closeMin;
-    return curMin >= openMin; // open side of overnight
-  } else {
-    if (!overnight) return false; // yesterday didn't go overnight
-    return curMin < closeMin; // we're in the early-morning tail
-  }
-}
-
-function formatHoursToday(locale) {
-  if (!locale.hours || !Array.isArray(locale.hours)) return null;
-  const dayIdx = (new Date().getDay() + 6) % 7;
-  const str = locale.hours[dayIdx];
-  return str || null; // null = chiuso oggi
-}
+const message = text => `<p class="list-message">${esc(text)}</p>`;
 
 /* ── Boot ── */
-document.addEventListener('DOMContentLoaded', async () => {
-  // Register service worker for offline support
-  if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('./sw.js').catch(() => {});
-  }
+document.addEventListener('DOMContentLoaded', () => {
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => {});
 
-  // Onboarding — skip if deep link present
-  const obSeen = localStorage.getItem('mlObSeen');
-  const _deepLink = window.location.hash.startsWith('#locale=');
-  if (!obSeen && !_deepLink) {
-    document.getElementById('onboarding').classList.remove('hidden');
-  } else {
-    document.getElementById('onboarding').classList.add('hidden');
-  }
-  document.getElementById('ob-start').addEventListener('click', () => dismissOnboarding(false));
-  document.getElementById('ob-skip').addEventListener('click', () => dismissOnboarding(true));
+  const deepLink = location.hash.startsWith('#locale=');
+  $('onboarding').classList.toggle('hidden', !!localStorage.getItem('mlObSeen') || deepLink);
+  $('ob-start').addEventListener('click', () => {
+    localStorage.setItem('mlObSeen', '1');
+    $('onboarding').classList.add('hidden');
+    initGeolocation(); // il permesso si chiede dopo aver spiegato a cosa serve
+  });
 
-  function dismissOnboarding(permanent) {
-    if (permanent) localStorage.setItem('mlObSeen', '1');
-    document.getElementById('onboarding').classList.add('hidden');
-  }
+  const savedCat = localStorage.getItem('mlFilterCat');
+  if (CAT_META[savedCat]) filterCat = savedCat;
+  filterOpenNow = localStorage.getItem('mlFilterOpen') === 'true';
 
-  // Load curated data first → fast first paint
-  try {
-    const r = await fetch(DATA_URL);
-    allLocali = r.ok ? await r.json() : FALLBACK;
-  } catch { allLocali = FALLBACK; }
-
-  // Handle deep link (e.g. #locale=el-brellin) — open detail view directly
-  if (_deepLink) {
-    const _linkId = decodeURIComponent(window.location.hash.slice(8));
-    const _linked = allLocali.find(l => l.id === _linkId);
-    if (_linked) requestAnimationFrame(() => showDetail(_linked, 'scopri'));
-  }
-
-  // Fetch neighborhood photos from Wikipedia (uses localStorage cache).
-  // Don't block first paint: render now, re-render once photos resolve.
-  loadZonePhotos().then(() => renderScopri());
-
-  // Restore persisted filter state
-  const _savedCat = localStorage.getItem('mlFilterCat');
-  if (_savedCat) filterCat = _savedCat;
-  if (localStorage.getItem('mlFilterOpen') === 'true') filterOpenNow = true;
-
-  updateFavBadge();
   buildCatBar('cat-bar');
   buildCatBar('vicino-cat-bar');
-  renderScopri();
-  initMainMap();
-  initGeolocation();
-
-  // Load OSM data in background after first paint — merges without blocking UI
-  osmLoading = true;
-  if (geoState !== 'pending') renderVicino();
-  fetch(OSM_URL).then(r => r.ok ? r.json() : []).then(fsq => {
-    osmLoading = false;
-    if (osmLoaded || !fsq.length) { if (geoState !== 'pending') renderVicino(); return; }
-    const names = new Set(allLocali.map(l => l.name.toLowerCase()));
-    const extras = fsq.filter(l => !names.has(l.name.toLowerCase()));
-    if (!extras.length) { if (geoState !== 'pending') renderVicino(); return; }
-    allLocali = [...allLocali, ...extras];
-    osmLoaded = true;
-    invalidateFilters(); mapDirty = true;
-    renderScopri();
-    if (geoState !== 'pending') renderVicino();
-    if (document.getElementById('screen-mappa').classList.contains('active')) refreshMap();
-  }).catch(() => { osmLoading = false; if (geoState !== 'pending') renderVicino(); });
   bindTabs();
-  document.getElementById('search-input').addEventListener('input', e => {
-    clearTimeout(_searchTimer);
-    _searchTimer = setTimeout(() => {
-      searchQuery = e.target.value.trim();
-      document.getElementById('vicino-search-input').value = e.target.value;
-      invalidateFilters(); mapDirty = true; renderScopri();
-      if (document.getElementById('screen-vicino').classList.contains('active')) renderVicino();
-    }, 150);
+  bindSearch();
+  $('btn-filter').addEventListener('click', openDrawer);
+  $('filter-overlay').addEventListener('click', closeDrawer);
+  $('back-from-zona').addEventListener('click', () => goBack(zonaOrigin));
+  $('back-from-detail').addEventListener('click', () => {
+    try { history.replaceState(null, '', location.pathname + location.search); } catch { /* file:// */ }
+    goBack(previousScreen);
   });
-  document.getElementById('vicino-search-input').addEventListener('input', e => {
-    clearTimeout(_searchTimer);
-    _searchTimer = setTimeout(() => {
-      searchQuery = e.target.value.trim();
-      document.getElementById('search-input').value = e.target.value;
-      invalidateFilters(); mapDirty = true; renderVicino(); renderScopri();
-    }, 150);
-  });
-  document.getElementById('btn-filter').addEventListener('click', openDrawer);
-  document.getElementById('filter-overlay').addEventListener('click', closeDrawer);
-  document.getElementById('back-from-zona').addEventListener('click', () => {
-    const f = previousScreen; showScreen(f);
-    requestAnimationFrame(() => restoreScroll(f));
-    if (f === 'mappa' && mapDirty) refreshMap();
-  });
-  document.getElementById('back-from-detail').addEventListener('click', () => {
-    const f = previousScreen;
-    try { history.replaceState(null, '', location.pathname + location.search); } catch(e) {}
-    showScreen(f);
-    requestAnimationFrame(() => restoreScroll(f));
-    if (f === 'preferiti') renderFav();
-  });
+  window.addEventListener('hashchange', openDeepLink);
 
-  // Auto-refresh open/closed status every minute
+  initMainMap();
+  renderVicino();
+  loadData();
+  loadZonePhotos().then(renderScopri).catch(() => {});
+  if ($('onboarding').classList.contains('hidden')) initGeolocation();
+
+  // Aggiorna aperto/chiuso ogni minuto, senza disturbare chi sta scorrendo
   setInterval(() => {
     invalidateFilters();
-    if (document.getElementById('screen-scopri').classList.contains('active')) renderScopri();
-    if (document.getElementById('screen-vicino').classList.contains('active') && geoState !== 'pending') renderVicino();
+    renderCurrent();
   }, 60000);
 });
 
-/* ── Filtering ── */
-function invalidateFilters() { _filterVersion++; }
+async function loadData() {
+  dataState = 'loading';
+  renderCurrent();
+  try {
+    const r = await fetch('./places.json');
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    const data = await r.json();
+    allLocali = data.places;
+    allLocali.forEach(l => {
+      l.tags = l.tags || [];
+      l.address = l.address || '';
+      l._search = plain([l.name, l.categoria, l.zona, l.address, ...l.tags].join(' '));
+    });
+    dataState = 'ready';
+    if (data.updated) $('data-credit-date').textContent = ` · dati del ${data.updated.split('-').reverse().join('/')}`;
+  } catch {
+    dataState = 'error';
+  }
+  invalidateFilters();
+  updateFavBadge();
+  renderCurrent();
+  openDeepLink();
+}
+
+function openDeepLink() {
+  if (dataState !== 'ready' || !location.hash.startsWith('#locale=')) return;
+  let id = '';
+  try { id = decodeURIComponent(location.hash.slice(8)); } catch { /* link malformato */ }
+  const l = allLocali.find(x => x.id === id);
+  if (!l) showToast('Locale non trovato');
+  else if (!(isActive('detail') && currentDetail === l)) showDetail(l, 'vicino');
+}
+
+function goBack(target) {
+  showScreen(target);
+  renderCurrent();
+  requestAnimationFrame(() => restoreScroll(target));
+}
+
+function renderCurrent() {
+  if (isActive('vicino')) renderVicino();
+  else if (isActive('scopri')) renderScopri();
+  else if (isActive('zona')) renderZona();
+  else if (isActive('preferiti')) renderFav();
+  else if (isActive('mappa')) refreshMap();
+}
+
+/* ── Filtri ── */
+function invalidateFilters() { _filterVersion++; mapDirty = true; }
+
+function filtersChanged() {
+  _shown.open = _shown.unknown = _shown.closed = PAGE;
+  invalidateFilters();
+  syncChips();
+  renderCurrent();
+}
 
 function filtered() {
   if (_filterVersion === _filteredCacheVer) return _filteredCache;
+  const words = plain(searchQuery).split(/\s+/).filter(Boolean);
   _filteredCacheVer = _filterVersion;
-  _filteredCache = allLocali.filter(l => {
-    if (filterZona && l.zona !== filterZona) return false;
-    if (filterCat  && l.categoria !== filterCat) return false;
-    if (filterOpenNow && isOpenNow(l) !== true) return false;
-    if (filterNew  && !l.isNew) return false;
-    if (searchQuery) {
-      const q = searchQuery.toLowerCase();
-      if (!l.name.toLowerCase().includes(q) && !l.description.toLowerCase().includes(q) &&
-          !l.zona.toLowerCase().includes(q) && !(l.tags||[]).some(t=>t.toLowerCase().includes(q))) return false;
-    }
-    return true;
-  });
+  _filteredCache = allLocali.filter(l =>
+    (!filterZona || l.zona === filterZona) &&
+    (!filterCat || l.categoria === filterCat) &&
+    words.every(w => l._search.includes(w)) &&
+    (!filterOpenNow || isOpen(l)));
   return _filteredCache;
 }
 
-/* ── Scopri ── */
-function renderScopri() {
-  const scopriKey = `${_filterVersion}:${geoState}:${userLat}:${userLon}`;
-  if (_scopriRenderKey === scopriKey) return;
-  _scopriRenderKey = scopriKey;
-
-  const byZona = {};
-  filtered().forEach(l => { (byZona[l.zona] = byZona[l.zona]||[]).push(l); });
-  const grid = document.getElementById('zone-grid');
-  grid.innerHTML = '';
-
-  // Compute zone centers and distances when location is known
-  const zoneDist = {};
-  if (geoState === 'granted' && userLat != null) {
-    Object.entries(byZona).forEach(([zona, items]) => {
-      const valid = items.filter(l => l.latitude != null && l.longitude != null);
-      if (!valid.length) return;
-      const lat = valid.reduce((s, l) => s + l.latitude, 0) / valid.length;
-      const lon = valid.reduce((s, l) => s + l.longitude, 0) / valid.length;
-      zoneDist[zona] = haversine(userLat, userLon, lat, lon);
-    });
-  }
-
-  // Sort by distance when location is known, otherwise alphabetical
-  const zones = Object.entries(byZona).sort((a, b) =>
-    (zoneDist[a[0]] != null && zoneDist[b[0]] != null)
-      ? zoneDist[a[0]] - zoneDist[b[0]]
-      : a[0].localeCompare(b[0])
-  );
-  if (!zones.length) { grid.innerHTML = '<p style="grid-column:1/-1;text-align:center;color:var(--label3);padding:48px 0;font-size:15px">Nessun risultato</p>'; return; }
-  const gridFrag = document.createDocumentFragment();
-  zones.forEach(([zona, items]) => {
-    const meta  = ZONE_META[zona] || {};
-    const color = meta.color || '#888';
-    const photo = meta.photo || '';
-    const openCount = items.filter(l => isOpenNow(l) === true).length;
-    const distHtml = zoneDist[zona] != null
-      ? `<span class="zone-dist-badge">${formatDist(zoneDist[zona])}</span>`
-      : '';
-    const card  = document.createElement('div');
-    card.className = 'zone-card';
-    card.style.setProperty('--zone-color', color);
-    card.innerHTML = `
-      ${photo ? `<img class="zone-card-img" src="${photo}" alt="${zona}" loading="lazy" onerror="this.parentElement.style.background='linear-gradient(145deg,${color}e0,${color}88)';this.remove()" />` : `<div class="zone-card-img-placeholder" style="background:${color}"></div>`}
-      <div class="zone-card-overlay">
-        <div class="zone-name">${zona}</div>
-        <div class="zone-count">
-          <span class="zone-count-pill">${items.length}</span>
-          ${items.length === 1 ? 'locale' : 'locali'}
-          ${openCount ? `<span class="zone-open-pill">${openCount} aperti</span>` : ''}
-          ${distHtml}
-        </div>
-      </div>`;
-    card.addEventListener('click', () => showZona(zona));
-    gridFrag.appendChild(card);
-  });
-  grid.appendChild(gridFrag);
+function bindSearch() {
+  const inputs = [$('search-input'), $('vicino-search-input')];
+  inputs.forEach(input => input.addEventListener('input', () => {
+    clearTimeout(_searchTimer);
+    _searchTimer = setTimeout(() => {
+      searchQuery = input.value.trim();
+      inputs.forEach(other => { if (other !== input) other.value = input.value; });
+      filtersChanged();
+    }, 150);
+  }));
 }
 
-/* ── Category bar ── */
 function buildCatBar(containerId) {
-  const bar = document.getElementById(containerId || 'cat-bar');
-  if (!bar) return;
-
-  const openChip = document.createElement('button');
-  openChip.className = 'cat-chip open-now-chip';
-  openChip.innerHTML = '<span class="open-badge"></span> Aperto ora';
-  openChip.classList.toggle('active', filterOpenNow);
-  openChip.addEventListener('click', () => {
+  const bar = $(containerId);
+  const add = (cls, text, onClick) => {
+    const b = document.createElement('button');
+    b.className = `cat-chip ${cls}`;
+    b.textContent = text;
+    b.addEventListener('click', onClick);
+    bar.appendChild(b);
+    return b;
+  };
+  add('zone-chip', '', () => { filterZona = null; filtersChanged(); });
+  add('open-now-chip', 'Aperto ora', () => {
     filterOpenNow = !filterOpenNow;
     localStorage.setItem('mlFilterOpen', filterOpenNow);
-    invalidateFilters(); mapDirty = true;
-    document.querySelectorAll('.open-now-chip').forEach(c => c.classList.toggle('active', filterOpenNow));
-    renderScopri();
-    if (document.getElementById('screen-vicino').classList.contains('active')) renderVicino();
-    if (document.getElementById('screen-mappa').classList.contains('active')) refreshMap();
+    filtersChanged();
   });
-  bar.appendChild(openChip);
-
-  Object.entries(CAT_META).forEach(([name]) => {
-    const chip = document.createElement('button');
-    chip.className = 'cat-chip';
-    chip.dataset.cat = name;
-    chip.textContent = name;
-    chip.classList.toggle('active', filterCat === name);
-    chip.addEventListener('click', () => {
+  CAT_ORDER.forEach(name => {
+    add('', name, () => {
       filterCat = filterCat === name ? null : name;
       localStorage.setItem('mlFilterCat', filterCat || '');
-      invalidateFilters(); mapDirty = true;
-      document.querySelectorAll('.cat-chip[data-cat]').forEach(c => c.classList.toggle('active', c.dataset.cat === filterCat));
-      renderScopri();
-      if (document.getElementById('screen-vicino').classList.contains('active')) renderVicino();
-      if (document.getElementById('screen-mappa').classList.contains('active')) refreshMap();
-    });
-    bar.appendChild(chip);
+      filtersChanged();
+    }).dataset.cat = name;
   });
-
-  const newChip = document.createElement('button');
-  newChip.className = 'cat-chip new-filter-chip';
-  newChip.innerHTML = '<span class="badge-new" style="font-size:9px;padding:0 4px;line-height:16px">N</span> Nuovi';
-  newChip.classList.toggle('active', filterNew);
-  newChip.addEventListener('click', () => {
-    filterNew = !filterNew;
-    invalidateFilters(); mapDirty = true;
-    document.querySelectorAll('.new-filter-chip').forEach(c => c.classList.toggle('active', filterNew));
-    renderScopri();
-    if (document.getElementById('screen-vicino').classList.contains('active')) renderVicino();
-    if (document.getElementById('screen-mappa').classList.contains('active')) refreshMap();
-  });
-  bar.appendChild(newChip);
+  syncChips();
 }
 
-/* ── Zona list ── */
-function showZona(zona, from) {
-  saveScroll(from || 'scopri');
-  previousScreen = from || 'scopri';
-  document.getElementById('zona-title').textContent = zona;
-  const BACK_LABELS = { mappa: 'Mappa', vicino: 'Vicino', scopri: 'Scopri', preferiti: 'Preferiti' };
-  document.getElementById('back-zona-label').textContent = BACK_LABELS[previousScreen] || 'Scopri';
-
-  // Populate zona hero
-  const zonaMeta = ZONE_META[zona] || {};
-  const heroImg = document.getElementById('zona-hero-img');
-  const heroDesc = document.getElementById('zona-hero-desc');
-  if (zonaMeta.photo) {
-    heroImg.src = zonaMeta.photo;
-    heroImg.alt = zona;
-    heroImg.style.display = 'block';
-    document.getElementById('zona-hero').style.display = 'block';
-  } else {
-    document.getElementById('zona-hero').style.display = 'none';
-  }
-  heroDesc.textContent = zonaMeta.desc || '';
-
-  const list = document.getElementById('zona-list');
-  list.innerHTML = '';
-  showScreen('zona'); // start CSS transition immediately
-  requestAnimationFrame(() => {
-    const frag = document.createDocumentFragment();
-    filtered().filter(l => l.zona === zona).forEach(l => frag.appendChild(makeLocaleItem(l, () => showDetail(l, 'zona'))));
-    list.appendChild(frag);
+function syncChips() {
+  const set = (el, on) => { el.classList.toggle('active', on); el.setAttribute('aria-pressed', on); };
+  document.querySelectorAll('.open-now-chip').forEach(c => set(c, filterOpenNow));
+  document.querySelectorAll('.cat-chip[data-cat]').forEach(c => set(c, c.dataset.cat === filterCat));
+  document.querySelectorAll('.zone-chip').forEach(c => {
+    c.hidden = !filterZona;
+    c.textContent = `${filterZona} ✕`;
+    set(c, !!filterZona);
   });
+  $('btn-filter').classList.toggle('active', !!filterZona);
 }
 
-function makeLocaleItem(locale, onClick) {
-  const meta = CAT_META[locale.categoria] || { color:'#888', icon:'' };
-  const isFav = favorites.has(locale.id);
+/* ── Scheda in lista ── */
+function makeLocaleItem(l, from) {
+  const meta = CAT_META[l.categoria] || { color: '#888', icon: '' };
+  const fav = favorites.has(l.id);
   const div = document.createElement('div');
   div.className = 'locale-item';
-  const thumb = locale.imageURL
-    ? `<img class="locale-thumb" src="${locale.imageURL}" alt="${locale.name}" loading="lazy" />`
-    : `<div class="locale-icon-wrap" style="background:${meta.color}18">${meta.icon.replace('currentColor', meta.color)}</div>`;
-  const ratingHtml = locale.rating
-    ? `<span class="meta-sep">·</span><span style="font-size:11px;color:#FF9F0A;font-weight:700">★ ${locale.rating}</span>`
-    : '';
-
-  const openStatus = isOpenNow(locale);
-  const hoursBadge = openStatus === true
-    ? '<span class="hours-badge open" style="margin-left:4px"><span class="open-badge"></span>Aperto</span>'
-    : openStatus === false
-    ? '<span class="hours-badge closed" style="margin-left:4px">Chiuso</span>'
-    : '';
-
   div.innerHTML = `
-    ${thumb}
+    <div class="locale-icon-wrap" style="background:${meta.color}18">${meta.icon.replaceAll('currentColor', meta.color)}</div>
     <div class="locale-body">
-      <div class="locale-top">
-        <span class="locale-name">${locale.name}</span>
-        ${locale.isNew ? '<span class="badge-new">Nuovo</span>' : ''}
-      </div>
-      <div class="locale-meta">
-        <span class="cat-dot" style="background:${meta.color}"></span>
-        <span class="cat-text">${locale.categoria}</span>
-        <span class="meta-sep">·</span>
-        <span class="price-text">${PRICE[locale.priceRange]||''}</span>
-        ${ratingHtml}
-        ${hoursBadge}
-      </div>
-      <div class="locale-address">${locale.address}</div>
-    </div>
-    <div class="locale-actions">
-      <button class="fav-btn${isFav?' active':''}" data-id="${locale.id}">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="${isFav?'currentColor':'none'}" stroke="currentColor" stroke-width="2">
-          <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
-        </svg>
+      <button class="locale-open">
+        <span class="locale-name">${esc(l.name)}</span>
+        <span class="locale-meta">
+          <span class="dist-badge">${formatDist(distOf(l))}</span>
+          <span class="cat-text">${esc(l.categoria)}${l.priceRange ? ` · ${PRICE[l.priceRange] || ''}` : ''}</span>
+        </span>
+        ${badgeHtml(l)}
+        ${l.address ? `<span class="locale-address">${esc(l.address)}</span>` : ''}
       </button>
-      <svg class="chevron-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
-    </div>`;
-  div.querySelector('.locale-body').addEventListener('click', onClick);
-  const clickable = div.querySelector('.locale-thumb') || div.querySelector('.locale-icon-wrap');
-  if (clickable) clickable.addEventListener('click', onClick);
-  div.querySelector('.fav-btn').addEventListener('click', e => { e.stopPropagation(); toggleFav(locale, e.currentTarget); });
+      ${quickLinks(l)}
+    </div>
+    <button class="fav-btn${fav ? ' active' : ''}" data-id="${esc(l.id)}" aria-label="Preferito" aria-pressed="${fav}">${ICONS.heart(fav)}</button>`;
+  const open = () => showDetail(l, from);
+  div.querySelector('.locale-open').addEventListener('click', open);
+  div.querySelector('.locale-icon-wrap').addEventListener('click', open);
+  div.querySelector('.fav-btn').addEventListener('click', () => toggleFav(l));
   return div;
 }
 
-/* ── Share ── */
-async function shareLocale(locale) {
-  const text = `${locale.name} — ${locale.zona}, Milano\n${locale.address}`;
-  try {
-    if (navigator.share) {
-      await navigator.share({ title: locale.name, text, url: window.location.href });
-    } else {
-      await navigator.clipboard.writeText(text);
-      showToast('Copiato negli appunti!');
-    }
-  } catch (e) {
-    if (e.name !== 'AbortError') showToast('Copiato negli appunti!');
-  }
+function appendItems(el, items, from) {
+  const frag = document.createDocumentFragment();
+  items.forEach(l => frag.appendChild(makeLocaleItem(l, from)));
+  el.appendChild(frag);
 }
 
-function showToast(msg) {
-  let t = document.getElementById('toast');
-  if (!t) { t = document.createElement('div'); t.id = 'toast'; t.className = 'toast'; document.body.appendChild(t); }
-  t.textContent = msg;
-  t.classList.add('show');
-  setTimeout(() => t.classList.remove('show'), 2500);
+function moreButton(text, onClick) {
+  const b = document.createElement('button');
+  b.className = 'load-more-btn';
+  b.textContent = text;
+  b.addEventListener('click', onClick);
+  return b;
 }
 
-/* ── Detail ── */
-const _SCROLL_ELS = { vicino:'vicino-list', scopri:'zone-grid', zona:'zona-list', preferiti:'fav-list' };
-function saveScroll(screen) {
-  const id = _SCROLL_ELS[screen];
-  if (id) _scrollPos[screen] = document.getElementById(id)?.scrollTop ?? 0;
-}
-function restoreScroll(screen) {
-  const id = _SCROLL_ELS[screen];
-  if (id && _scrollPos[screen] != null) document.getElementById(id).scrollTop = _scrollPos[screen];
-}
-
-function updateFavBadge() {
-  const b = document.getElementById('fav-badge');
-  if (b) b.textContent = favorites.size || '';
-}
-
-function showDetail(locale, from) {
-  saveScroll(from);
-  previousScreen = from;
-  const meta = CAT_META[locale.categoria] || { color:'#888', icon:'' };
-  const isFav = favorites.has(locale.id);
-
-  // Hero photo
-  const heroImg = document.getElementById('detail-hero-img');
-  if (locale.imageURL) {
-    heroImg.src = locale.imageURL;
-    heroImg.style.display = 'block';
-  } else {
-    heroImg.src = '';
-    heroImg.style.display = 'none';
-    document.getElementById('detail-hero').style.background = `${meta.color}22`;
-  }
-
-  // Hero overlay text
-  document.getElementById('detail-hero-overlay').innerHTML = `
-    <div class="detail-hero-name">${locale.name}</div>
-    <div class="detail-hero-sub">
-      <span class="detail-hero-zona">${locale.zona}</span>
-      <span style="color:rgba(255,255,255,.5)">·</span>
-      <span class="detail-hero-price">${PRICE[locale.priceRange]||''}</span>
-      ${locale.rating ? `<span style="color:rgba(255,255,255,.5)">·</span><span style="color:#FFD60A;font-size:13px;font-weight:700">★ ${locale.rating}</span>` : ''}
-    </div>`;
-
-  // Floating fav button
-  const favBtn = document.getElementById('detail-fav-floating');
-  favBtn.classList.toggle('active', isFav);
-  favBtn.querySelector('svg').setAttribute('fill', isFav ? 'currentColor' : 'none');
-  favBtn.onclick = () => toggleFav(locale, favBtn);
-
-  // Share button
-  document.getElementById('detail-share-btn').onclick = () => shareLocale(locale);
-
-  // Stars helper
-  function starsHtml(rating) {
-    const full = Math.floor(rating);
-    const half = rating % 1 >= 0.5;
-    let s = '';
-    for (let i = 0; i < 5; i++) {
-      if (i < full) s += '<span class="star" style="color:#FF9F0A">★</span>';
-      else if (i === full && half) s += '<span class="star" style="color:#FF9F0A">½</span>';
-      else s += '<span class="star" style="color:#E5E5EA">★</span>';
-    }
-    return s;
-  }
-
-  // Hours line
-  const todayHours = formatHoursToday(locale);
-  const openNow = isOpenNow(locale);
-  let hoursLine = '';
-  if (todayHours) {
-    hoursLine = `<div style="margin-bottom:14px;display:flex;align-items:center;gap:8px">
-      ${openNow ? '<span class="hours-badge open"><span class="open-badge"></span>Aperto ora</span>' : '<span class="hours-badge closed">Chiuso ora</span>'}
-      <span style="font-size:13px;color:var(--label3)">Oggi ${todayHours}</span>
-    </div>`;
-  } else if (locale.hours && Array.isArray(locale.hours)) {
-    hoursLine = `<div style="margin-bottom:14px"><span class="hours-badge closed">Chiuso oggi</span></div>`;
-  }
-
-  const todayIdx = (new Date().getDay() + 6) % 7;
-  const scheduleHtml = (locale.hours && locale.hours.some(Boolean)) ? `
-    <div class="schedule-section">
-      <button class="schedule-toggle" id="d-schedule-toggle">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-        Orari settimanali
-        <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-      </button>
-      <div class="schedule-body" id="d-schedule-body">
-        ${DAYS_IT.map((day, i) => `
-          <div class="schedule-row${i === todayIdx ? ' today' : ''}">
-            <span class="schedule-day">${day}</span>
-            <span class="schedule-hours${!locale.hours[i] ? ' schedule-closed' : ''}">${locale.hours[i] || 'Chiuso'}</span>
-          </div>`).join('')}
-      </div>
-    </div>` : '';
-
-  document.getElementById('detail-body').innerHTML = `
-    ${locale.rating ? `
-    <div class="rating-row">
-      <div class="stars">${starsHtml(locale.rating)}</div>
-      <span class="rating-score">${locale.rating}</span>
-      <span class="rating-count">${locale.reviewCount ? `(${locale.reviewCount.toLocaleString('it')} recensioni)` : ''}</span>
-    </div>` : ''}
-
-    ${hoursLine}
-
-    ${scheduleHtml}
-
-    ${(locale.tags||[]).length ? `<div class="tag-row">${locale.tags.map(t=>`<span class="tag-chip">${t}</span>`).join('')}</div>` : ''}
-
-    <p class="detail-desc">${locale.description}</p>
-
-    ${locale.instagramHandle ? `
-    <a class="ig-card" href="https://instagram.com/${locale.instagramHandle}" target="_blank">
-      <div class="ig-icon">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
-          <rect x="2" y="2" width="20" height="20" rx="5"/>
-          <circle cx="12" cy="12" r="4"/>
-          <circle cx="17.5" cy="6.5" r="1.2" fill="white" stroke="none"/>
-        </svg>
-      </div>
-      <div class="ig-info">
-        <div class="ig-handle">@${locale.instagramHandle}</div>
-        <div class="ig-sub">Vedi su Instagram</div>
-      </div>
-      <svg class="info-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
-    </a>` : ''}
-
-    <div class="detail-card">
-      <div class="info-row">
-        <span class="info-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
-        <span class="info-text">${locale.address}</span>
-      </div>
-      ${locale.websiteURL ? `
-      <a class="info-row" href="${locale.websiteURL}" target="_blank">
-        <span class="info-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
-        <span class="info-text">${locale.websiteURL.replace(/^https?:\/\//,'')}</span>
-        <svg class="info-chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
-      </a>` : ''}
-    </div>
-
-    ${locale.latitude != null ? `
-    <button class="map-toggle-btn" id="d-map-toggle">
-      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
-      Mostra sulla mappa
-    </button>
-    <div class="map-collapsible" id="d-map-wrap">
-      <div id="detail-map"></div>
-    </div>
-    <div class="maps-row">
-      <a class="detail-maps-btn" href="https://maps.apple.com/?q=${encodeURIComponent(locale.name)}&ll=${locale.latitude},${locale.longitude}" target="_blank" rel="noopener">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/></svg>
-        Apple Maps
-      </a>
-      <a class="detail-maps-btn maps-btn-google" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(locale.name + ' Milano')}" target="_blank" rel="noopener">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/></svg>
-        Google Maps
-      </a>
-    </div>` : ''}`;
-
-  // Map toggle (only for locales with coordinates)
-  let mapOpen = false;
-  const mapToggleBtn = document.getElementById('d-map-toggle');
-  if (mapToggleBtn) mapToggleBtn.addEventListener('click', () => {
-    mapOpen = !mapOpen;
-    const wrap = document.getElementById('d-map-wrap');
-    wrap.classList.toggle('open', mapOpen);
-    document.getElementById('d-map-toggle').textContent = mapOpen ? '▲ Nascondi mappa' : '🗺 Mostra sulla mappa';
-    if (mapOpen) {
-      setTimeout(() => {
-        if (detailMap) { detailMap.remove(); detailMap = null; }
-        detailMap = L.map('detail-map', { zoomControl:false, attributionControl:false, dragging:false, scrollWheelZoom:false, touchZoom:false })
-          .setView([locale.latitude, locale.longitude], 15);
-        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19 }).addTo(detailMap);
-        const icon = L.divIcon({ className:'', html: makePin(meta.color), iconSize:[32,40], iconAnchor:[16,40] });
-        L.marker([locale.latitude, locale.longitude], { icon }).addTo(detailMap);
-        detailMap.invalidateSize();
-      }, 60);
-    }
-  });
-  const schedTog = document.getElementById('d-schedule-toggle');
-  if (schedTog) schedTog.addEventListener('click', () => {
-    const body = document.getElementById('d-schedule-body');
-    const isOpen = body.classList.toggle('open');
-    schedTog.classList.toggle('open', isOpen);
-  });
-
-  try { history.replaceState(null, '', '#locale=' + encodeURIComponent(locale.id)); } catch(e) {}
-  showScreen('detail');
+/* Mostra stato di caricamento/errore; true se i dati non sono pronti */
+function notReady(el) {
+  if (dataState === 'ready') return false;
+  el.innerHTML = message(dataState === 'loading' ? 'Carico i locali…' : 'Non riesco a caricare i locali. Controlla la connessione.');
+  if (dataState === 'error') el.appendChild(moreButton('Riprova', loadData));
+  return true;
 }
 
 /* ── Vicino a te ── */
 function renderVicino() {
-  const list = document.getElementById('vicino-list');
-  const banner = document.getElementById('geo-banner');
-  const subtitle = document.getElementById('vicino-subtitle');
+  const list = $('vicino-list'), banner = $('geo-banner'), subtitle = $('vicino-subtitle');
+  const scroll = list.scrollTop;
+  banner.classList.add('hidden');
+  subtitle.textContent = 'Vicino a te';
+  if (notReady(list)) return;
+  if (geoState === 'pending') { list.innerHTML = message('Cerco la tua posizione…'); return; }
 
-  if (geoState === 'pending') {
-    if (!list.querySelector('.geo-pending-msg')) {
-      list.innerHTML = '<p class="geo-pending-msg" style="text-align:center;color:var(--label3);padding:48px 16px;font-size:15px">Sto cercando la tua posizione…</p>';
-    }
-    return;
+  const far = geoState === 'granted' && haversine(userLat, userLon, ...DUOMO) > FAR_KM;
+  if (geoState === 'denied' || far) {
+    banner.classList.remove('hidden');
+    banner.innerHTML = far
+      ? 'Sembra che tu non sia a Milano: le distanze sono dalla tua posizione.'
+      : 'Posizione non disponibile: distanze dal Duomo. <button class="retry-geo-btn">Riprova</button>';
+    const retry = banner.querySelector('button');
+    if (retry) retry.addEventListener('click', initGeolocation);
   }
 
-  const geoKey = `${userLat},${userLon}`;
-  if (_vicinoCacheVer !== _filterVersion || _vicinoCacheGeoKey !== geoKey) {
-    const base = filtered().filter(l => l.latitude != null && l.longitude != null);
-    if (geoState === 'granted') {
-      base.sort((a, b) =>
-        haversine(userLat, userLon, a.latitude, a.longitude) -
-        haversine(userLat, userLon, b.latitude, b.longitude)
-      );
-    } else {
-      base.sort((a, b) => a.name.localeCompare(b.name));
-    }
-    _vicinoCached = base;
-    _vicinoCacheVer = _filterVersion;
-    _vicinoCacheGeoKey = geoKey;
+  const groups = { open: [], unknown: [], closed: [] };
+  filtered().map(l => ({ l, d: distOf(l) })).sort((a, b) => a.d - b.d).forEach(x => {
+    const s = statusOf(x.l).state;
+    groups[s === 'holiday' ? 'unknown' : s].push(x);
+  });
+  const near = groups.open.filter(x => x.d <= NEAR_KM);
+  subtitle.textContent = near.length ? `${near.length} ${near.length === 1 ? 'aperto' : 'aperti'} entro 1,5 km` : 'Vicino a te';
+
+  list.innerHTML = '';
+  // Gli aperti lontani non devono coprire quelli dietro l'angolo senza orari
+  const openList = filterOpenNow || searchQuery || near.length < 3 ? groups.open : near;
+  const festivo = groups.unknown.some(x => statusOf(x.l).state === 'holiday');
+  section(list, 'open', 'Aperti ora', openList,
+    openList === groups.open && near.length < 3 && groups.open.length ? 'Pochi aperti confermati qui vicino: ecco i più vicini in città.' : '');
+  section(list, 'unknown', 'Orari da verificare', groups.unknown,
+    festivo ? 'Oggi è festivo: controlla su Instagram, sul sito o per telefono.' : 'Potrebbero essere aperti: controlla su Instagram o sul sito.');
+  section(list, 'closed', 'Chiusi ora', groups.closed, '');
+  if (!list.children.length) {
+    list.innerHTML = message(filterOpenNow ? 'Nessun locale con orari confermati risulta aperto ora con questi filtri.' : 'Nessun risultato');
   }
-  const locales = _vicinoCached;
+  list.scrollTop = scroll;
+}
 
-  // Skip DOM rebuild if key unchanged
-  const domKey = `${_filterVersion}:${geoKey}:${geoState}:${osmLoading}`;
-  if (_vicinoRenderKey === domKey) return;
-  _vicinoRenderKey = domKey;
-
-  if (geoState === 'granted') {
-    banner.classList.add('hidden');
-    const openNearby = locales.filter(l => isOpenNow(l) === true).length;
-    subtitle.textContent = openNearby > 0 ? `${openNearby} aperti vicino a te` : 'Vicino a te';
-    list.innerHTML = '';
-    const LIMIT = 200;
-    const makeDistItem = l => {
-      const dist = haversine(userLat, userLon, l.latitude, l.longitude);
-      const item = makeLocaleItem(l, () => showDetail(l, 'vicino'));
-      const distBadge = document.createElement('span');
-      distBadge.className = 'dist-badge';
-      distBadge.textContent = formatDist(dist);
-      item.querySelector('.locale-address')?.insertAdjacentElement('beforebegin', distBadge);
-      return item;
-    };
-    const frag = document.createDocumentFragment();
-    locales.slice(0, LIMIT).forEach(l => frag.appendChild(makeDistItem(l)));
-    list.appendChild(frag);
-    if (locales.length > LIMIT) {
-      const moreBtn = document.createElement('button');
-      moreBtn.className = 'load-more-btn';
-      moreBtn.textContent = `Mostra tutti (${locales.length})`;
-      moreBtn.onclick = () => {
-        moreBtn.remove();
-        const frag2 = document.createDocumentFragment();
-        locales.slice(LIMIT).forEach(l => frag2.appendChild(makeDistItem(l)));
-        list.appendChild(frag2);
-      };
-      list.appendChild(moreBtn);
-    }
-  } else {
-    // denied — show banner + first 100 locales, lazy-load the rest
-    banner.className = 'geo-banner';
-    banner.innerHTML = '📍 Posizione non disponibile — <button class="retry-geo-btn" id="retry-geo">riprova</button>';
-    const retryBtn = document.getElementById('retry-geo');
-    if (retryBtn) retryBtn.onclick = () => { geoState = 'pending'; _vicinoRenderKey = null; renderVicino(); initGeolocation(); };
-    subtitle.textContent = 'Tutti i locali';
-    list.innerHTML = '';
-    const frag = document.createDocumentFragment();
-    const LIMIT = 100;
-    locales.slice(0, LIMIT).forEach(l => frag.appendChild(makeLocaleItem(l, () => showDetail(l, 'vicino'))));
-    list.appendChild(frag);
-    if (locales.length > LIMIT) {
-      const moreBtn = document.createElement('button');
-      moreBtn.className = 'load-more-btn';
-      moreBtn.textContent = `Mostra tutti (${locales.length})`;
-      moreBtn.onclick = () => {
-        moreBtn.remove();
-        const frag2 = document.createDocumentFragment();
-        locales.slice(LIMIT).forEach(l => frag2.appendChild(makeLocaleItem(l, () => showDetail(l, 'vicino'))));
-        list.appendChild(frag2);
-      };
-      list.appendChild(moreBtn);
-    }
-  }
-
-  if (osmLoading) {
-    const footer = document.createElement('div');
-    footer.className = 'osm-loading-footer';
-    footer.textContent = 'Caricamento locali in corso…';
-    list.appendChild(footer);
+function section(list, key, title, items, note) {
+  if (!items.length) return;
+  const head = document.createElement('div');
+  head.className = `section-head ${key}`;
+  head.innerHTML = `<h2>${title} <span>${items.length.toLocaleString('it')}</span></h2>${note ? `<p>${note}</p>` : ''}`;
+  list.appendChild(head);
+  appendItems(list, items.slice(0, _shown[key]).map(x => x.l), 'vicino');
+  if (items.length > _shown[key]) {
+    list.appendChild(moreButton('Mostra altri', () => { _shown[key] += PAGE * 2; renderVicino(); }));
   }
 }
 
 function initGeolocation() {
-  if (!navigator.geolocation) { geoState = 'denied'; renderVicino(); return; }
-  renderVicino(); // show spinner immediately
-  navigator.geolocation.getCurrentPosition(
-    pos => {
-      userLat = pos.coords.latitude; userLon = pos.coords.longitude; geoState = 'granted';
-      renderVicino();
-      if (mainMap) showUserLocation();
-    },
-    ()  => { geoState = 'denied'; renderVicino(); },
-    { timeout: 8000, maximumAge: 60000 }
-  );
+  const denied = () => { geoState = 'denied'; renderCurrent(); };
+  if (!navigator.geolocation) return denied();
+  geoState = 'pending';
+  renderCurrent();
+  navigator.geolocation.getCurrentPosition(pos => {
+    userLat = pos.coords.latitude; userLon = pos.coords.longitude; geoState = 'granted';
+    showUserLocation();
+    if (mainMap && haversine(userLat, userLon, ...DUOMO) <= FAR_KM) mainMap.setView([userLat, userLon], 15);
+    renderCurrent();
+  }, denied, { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 });
+}
+
+/* ── Scopri ── */
+function renderScopri() {
+  const grid = $('zone-grid');
+  if (notReady(grid)) return;
+  const scroll = grid.scrollTop;
+  const byZona = {};
+  filtered().forEach(l => { (byZona[l.zona] = byZona[l.zona] || []).push(l); });
+  const zones = Object.entries(byZona).map(([zona, items]) => {
+    const lat = items.reduce((s, l) => s + l.latitude, 0) / items.length;
+    const lon = items.reduce((s, l) => s + l.longitude, 0) / items.length;
+    return { zona, items, dist: zona === 'Altre zone' ? Infinity : haversine(...origin(), lat, lon) };
+  }).sort((a, b) => a.dist - b.dist);
+  grid.innerHTML = zones.length ? '' : message('Nessun risultato');
+  zones.forEach(({ zona, items, dist }) => {
+    const meta = ZONE_META[zona] || { color: '#888' };
+    const open = items.filter(isOpen).length;
+    const card = document.createElement('button');
+    card.className = 'zone-card';
+    card.style.background = `linear-gradient(145deg,${meta.color}e0,${meta.color}88)`;
+    card.innerHTML = `
+      ${meta.photo ? `<img class="zone-card-img" src="${esc(meta.photo)}" alt="" loading="lazy" />` : ''}
+      <span class="zone-card-overlay">
+        <span class="zone-name">${esc(zona)}</span>
+        <span class="zone-count">${items.length} locali${dist !== Infinity && geoState === 'granted' ? ` · ${formatDist(dist)}` : ''}</span>
+        ${open ? `<span class="zone-open-pill">${open} ${open === 1 ? 'aperto' : 'aperti'}</span>` : ''}
+      </span>`;
+    const img = card.querySelector('img');
+    if (img) img.addEventListener('error', () => img.remove());
+    card.addEventListener('click', () => showZona(zona, 'scopri'));
+    grid.appendChild(card);
+  });
+  grid.scrollTop = scroll;
+}
+
+/* ── Zona ── */
+let _zonaShown = 60;
+function showZona(zona, from) {
+  saveScroll(from);
+  zonaOrigin = from;
+  currentZona = zona;
+  _zonaShown = 60;
+  $('zona-title').textContent = zona;
+  $('back-zona-label').textContent = from === 'mappa' ? 'Mappa' : 'Scopri';
+  const meta = ZONE_META[zona] || {};
+  $('zona-hero').style.display = meta.photo ? 'block' : 'none';
+  if (meta.photo) $('zona-hero-img').src = meta.photo;
+  $('zona-hero-desc').textContent = meta.desc || '';
+  $('zona-list').scrollTop = 0;
+  showScreen('zona');
+  renderZona();
+}
+
+function renderZona() {
+  const list = $('zona-list'), scroll = list.scrollTop;
+  const items = byOpenThenDistance(filtered().filter(l => l.zona === currentZona));
+  list.innerHTML = items.length ? '' : message('Nessun risultato');
+  appendItems(list, items.slice(0, _zonaShown), 'zona');
+  if (items.length > _zonaShown) list.appendChild(moreButton(`Mostra altri (${items.length - _zonaShown})`, () => { _zonaShown += 60; renderZona(); }));
+  list.scrollTop = scroll;
+}
+
+/* ── Condividi, toast, scroll ── */
+async function shareLocale(l) {
+  const text = [`${l.name} — ${l.zona}, Milano`, l.address].filter(Boolean).join('\n');
+  try {
+    if (navigator.share) await navigator.share({ title: l.name, text, url: location.href });
+    else { await navigator.clipboard.writeText(`${text}\n${location.href}`); showToast('Link copiato'); }
+  } catch (e) {
+    if (e.name !== 'AbortError') showToast('Condivisione non riuscita');
+  }
+}
+
+let _toastTimer = null;
+function showToast(msg) {
+  const t = $('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(_toastTimer);
+  _toastTimer = setTimeout(() => t.classList.remove('show'), 2500);
+}
+
+const _SCROLL_ELS = { vicino: 'vicino-list', scopri: 'zone-grid', zona: 'zona-list', preferiti: 'fav-list' };
+function saveScroll(screen) { if (_SCROLL_ELS[screen]) _scrollPos[screen] = $(_SCROLL_ELS[screen]).scrollTop; }
+function restoreScroll(screen) { if (_SCROLL_ELS[screen] && _scrollPos[screen] != null) $(_SCROLL_ELS[screen]).scrollTop = _scrollPos[screen]; }
+
+/* ── Dettaglio ── */
+function showDetail(l, from) {
+  saveScroll(from);
+  previousScreen = from;
+  currentDetail = l;
+  const meta = CAT_META[l.categoria] || { color: '#888' };
+
+  $('detail-hero').style.background = `linear-gradient(145deg,${meta.color},${meta.color}99)`;
+  $('detail-hero-overlay').innerHTML = `
+    <div class="detail-hero-name">${esc(l.name)}</div>
+    <div class="detail-hero-sub">${esc([l.categoria, l.zona, PRICE[l.priceRange || 0]].filter(Boolean).join(' · '))}</div>`;
+  const favBtn = $('detail-fav-floating');
+  favBtn.dataset.id = l.id;
+  favBtn.onclick = () => toggleFav(l);
+  syncFavButtons(l.id);
+  $('detail-share-btn').onclick = () => shareLocale(l);
+
+  const today = Hours.weekday(Hours.romeNow());
+  const row = (day, hours, cls = '') => `
+    <div class="schedule-row ${cls}"><span class="schedule-day">${day}</span>
+    <span class="schedule-hours${hours ? '' : ' schedule-closed'}">${hours ? esc(hours.replaceAll(',', ' · ').replaceAll('-', '–')) : 'Chiuso'}</span></div>`;
+  const schedule = l.hours ? `
+    <details class="schedule-section">
+      <summary class="schedule-toggle">Orari settimanali</summary>
+      <div class="schedule-body">
+        ${DAYS_IT.map((d, i) => row(d, l.hours[i], i === today ? 'today' : '')).join('')}
+        ${l.holidayHours ? row('Festivi', l.holidayHours === 'off' ? null : l.holidayHours) : ''}
+      </div>
+    </details>` : l.hoursText ? `<p class="hours-text">Orari indicati: ${esc(l.hoursText)}</p>` : '';
+
+  const info = (href, icon, text) =>
+    `<a class="info-row" href="${esc(href)}" ${href.startsWith('tel:') ? '' : 'target="_blank" rel="noopener noreferrer"'}><span class="info-icon">${icon}</span><span class="info-text">${esc(text)}</span>${ICONS.chev}</a>`;
+  const place = `${l.latitude},${l.longitude}`;
+  const query = encodeURIComponent([l.name, l.address, 'Milano'].filter(Boolean).join(', '));
+
+  $('detail-body').innerHTML = `
+    <div class="detail-status">${badgeHtml(l)} <span class="dist-badge">${formatDist(distOf(l))}${geoState === 'granted' ? '' : ' dal Duomo'}</span></div>
+    <div class="detail-card">
+      ${l.instagramHandle ? info(igUrl(l.instagramHandle), ICONS.ig, `@${l.instagramHandle}`) : ''}
+      ${safeUrl(l.websiteURL) ? info(l.websiteURL, ICONS.web, siteName(l.websiteURL)) : ''}
+      ${l.phone ? info(`tel:${l.phone}`, ICONS.tel, l.phone) : ''}
+      ${info(dirUrl(l), ICONS.dir, l.address || 'Indicazioni stradali')}
+      ${!l.instagramHandle && !safeUrl(l.websiteURL) ? info(`https://www.google.com/search?q=${query}`, ICONS.web, 'Cerca orari e info su Google') : ''}
+    </div>
+    ${schedule}
+    ${l.tags.length ? `<div class="tag-row">${l.tags.map(t => `<span class="tag-chip">${esc(t)}</span>`).join('')}</div>` : ''}
+    ${l.description ? `<p class="detail-desc">${esc(l.description)}</p>` : ''}
+    <div class="map-collapsible open"><div id="detail-map"></div></div>
+    <div class="maps-row">
+      <a class="detail-maps-btn" href="https://maps.apple.com/?q=${encodeURIComponent(l.name)}&amp;ll=${place}" target="_blank" rel="noopener noreferrer">Apple Maps</a>
+      <a class="detail-maps-btn maps-btn-google" href="https://www.google.com/maps/search/?api=1&amp;query=${query}" target="_blank" rel="noopener noreferrer">Google Maps</a>
+    </div>
+    ${/^osm-[nwr]\d+$/.test(l.id) ? `<a class="osm-edit" href="https://www.openstreetmap.org/${{ n: 'node', w: 'way', r: 'relation' }[l.id[4]]}/${l.id.slice(5)}" target="_blank" rel="noopener noreferrer">Dati sbagliati? Correggili su OpenStreetMap</a>` : ''}`;
+  $('detail-body').scrollTop = 0;
+
+  try { history.replaceState(null, '', '#locale=' + encodeURIComponent(l.id)); } catch { /* file:// */ }
+  showScreen('detail');
+
+  if (detailMap) { detailMap.remove(); detailMap = null; }
+  if (!window.L) return;
+  detailMap = L.map('detail-map', { zoomControl: false, dragging: false, scrollWheelZoom: false, touchZoom: false, doubleClickZoom: false })
+    .setView([l.latitude, l.longitude], 16);
+  addTiles(detailMap);
+  L.marker([l.latitude, l.longitude], { icon: pinIcon(l) }).addTo(detailMap);
+}
+
+/* ── Mappa ── */
+function addTiles(map) {
+  map.attributionControl.setPrefix(false);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>',
+  }).addTo(map);
+}
+
+function pinIcon(l) {
+  const meta = CAT_META[l.categoria] || { color: '#007AFF', icon: '' };
+  return L.divIcon({
+    className: '', iconSize: [32, 40], iconAnchor: [16, 40],
+    html: `<div class="map-pin ${statusOf(l).state}"><div class="map-pin-circle">${meta.icon.replaceAll('currentColor', meta.color)}</div><div class="map-pin-tail"></div></div>`,
+  });
 }
 
 function showUserLocation() {
-  if (!mainMap || geoState !== 'granted' || userLat == null) return;
-  if (userLocationMarker) { userLocationMarker.remove(); userLocationMarker = null; }
+  if (!mainMap || geoState !== 'granted') return;
+  if (userLocationMarker) userLocationMarker.remove();
   const icon = L.divIcon({ className: '', html: '<div class="user-pin"></div>', iconSize: [20, 20], iconAnchor: [10, 10] });
   userLocationMarker = L.marker([userLat, userLon], { icon, zIndexOffset: 1000, interactive: false }).addTo(mainMap);
 }
 
-/* ── Map ── */
-function makePin(color) {
-  return `<div class="map-pin">
-    <div class="map-pin-circle" style="border-color:${color}33">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="2.5">
-        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="2.5" fill="${color}" stroke="none"/>
-      </svg>
-    </div>
-    <div class="map-pin-tail" style="background:${color}66"></div>
-  </div>`;
-}
-
 function initMainMap() {
-  const center = (geoState === 'granted' && userLat != null) ? [userLat, userLon] : [45.4654, 9.1859];
-  mainMap = L.map('main-map', { zoomControl:false, attributionControl:false }).setView(center, 13);
-  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19 }).addTo(mainMap);
-  L.control.zoom({ position:'topright' }).addTo(mainMap);
-  mainMap.on('zoomend', () => {
-    mapDirty = true;
-    if (document.getElementById('screen-mappa').classList.contains('active')) refreshMap();
-  });
+  if (!window.L) { $('main-map').innerHTML = message('Mappa non disponibile senza connessione.'); return; }
+  mainMap = L.map('main-map', { zoomControl: false }).setView(DUOMO, 14);
+  addTiles(mainMap);
+  L.control.zoom({ position: 'topright' }).addTo(mainMap);
   mainMap.on('moveend', () => {
-    if (mainMap.getZoom() >= 14 && document.getElementById('screen-mappa').classList.contains('active')) {
-      clearTimeout(_mapMoveTimer);
-      _mapMoveTimer = setTimeout(refreshMap, 150);
-    }
+    mapDirty = true;
+    clearTimeout(_mapMoveTimer);
+    _mapMoveTimer = setTimeout(() => { if (isActive('mappa')) refreshMap(); }, 150);
   });
-  document.getElementById('map-locate-btn').addEventListener('click', () => {
-    if (geoState === 'granted' && userLat != null) {
-      mainMap.flyTo([userLat, userLon], Math.max(mainMap.getZoom(), 15), { duration: 0.5 });
-    } else if (geoState === 'denied') {
-      showToast('Attiva la posizione nelle impostazioni del browser');
-    } else {
-      initGeolocation();
-    }
-  });
-  refreshMap();
-  showUserLocation();
-}
-
-function renderZoneCircles() {
-  zoneCircles.forEach(c => c.remove());
-  zoneCircles = [];
-  const byZona = {};
-  filtered().forEach(l => { (byZona[l.zona] = byZona[l.zona]||[]).push(l); });
-  Object.entries(byZona).forEach(([zona, items]) => {
-    const meta = ZONE_META[zona] || {};
-    const valid = items.filter(l => l.latitude != null && l.longitude != null);
-    if (!valid.length) return;
-    const center = valid.reduce((acc, l) => [acc[0]+l.latitude, acc[1]+l.longitude], [0,0]);
-    const lat = center[0] / valid.length;
-    const lon = center[1] / valid.length;
-    const radius = 200 + items.length * 15;
-    const c = L.circle([lat, lon], {
-      radius,
-      color: meta.color || '#007AFF',
-      fillColor: meta.color || '#007AFF',
-      fillOpacity: 0.25,
-      weight: 2,
-    }).addTo(mainMap);
-    const label = L.divIcon({
-      className: 'zone-label',
-      html: `<div class="zone-label-inner" style="color:${meta.color||'#007AFF'}">${zona}<br><small>${items.length}</small></div>`,
-      iconAnchor: [0, 0],
-    });
-    const marker = L.marker([lat, lon], { icon: label, interactive: true }).addTo(mainMap);
-    marker.on('click', () => showZona(zona, 'mappa'));
-    c.on('click', () => showZona(zona, 'mappa'));
-    zoneCircles.push(c, marker);
+  mainMap.on('click', () => $('map-sheet').classList.add('hidden'));
+  $('map-locate-btn').addEventListener('click', () => {
+    if (geoState === 'granted') mainMap.flyTo([userLat, userLon], Math.max(mainMap.getZoom(), 16), { duration: 0.5 });
+    else { if (geoState === 'denied') showToast('Consenti la posizione nelle impostazioni del browser'); initGeolocation(); }
   });
 }
 
+const MAX_PINS = 80;
 function refreshMap() {
+  if (!mainMap || !mapDirty || dataState !== 'ready') return;
   mapDirty = false;
-  const zoom = mainMap.getZoom();
-  if (zoom < 14) {
-    mainMarkers.forEach(m => m.remove()); mainMarkers = [];
-    renderZoneCircles();
-  } else {
-    zoneCircles.forEach(c => c.remove()); zoneCircles = [];
-    mainMarkers.forEach(m => m.remove()); mainMarkers = [];
-    const bounds = mainMap.getBounds().pad(0.15);
-    filtered()
-      .filter(l => l.latitude != null && l.longitude != null)
-      .filter(l => bounds.contains([l.latitude, l.longitude]))
-      .slice(0, 150)
-      .forEach(locale => {
-        const color = (CAT_META[locale.categoria]||{}).color || '#007AFF';
-        const icon = L.divIcon({ className:'', html: makePin(color), iconSize:[32,40], iconAnchor:[16,40] });
-        const m = L.marker([locale.latitude, locale.longitude], { icon }).addTo(mainMap);
-        m.on('click', () => showMapSheet(locale));
-        mainMarkers.push(m);
-      });
+  mainMarkers.forEach(m => m.remove());
+  mainMarkers = [];
+  const hint = $('map-hint');
+
+  if (mainMap.getZoom() < 14) {
+    hint.textContent = 'Ingrandisci o tocca una zona';
+    const count = {};
+    filtered().forEach(l => {
+      const z = count[l.zona] = count[l.zona] || { n: 0, lat: 0, lon: 0 };
+      z.n++; z.lat += l.latitude; z.lon += l.longitude;
+    });
+    Object.entries(count).forEach(([zona, z]) => {
+      if (zona === 'Altre zone') return;
+      const color = (ZONE_META[zona] || {}).color || '#007AFF';
+      const icon = L.divIcon({ className: '', iconSize: [0, 0], html: `<div class="zone-pill" style="background:${color}">${esc(zona)} <b>${z.n}</b></div>` });
+      mainMarkers.push(L.marker([z.lat / z.n, z.lon / z.n], { icon, title: zona }).addTo(mainMap).on('click', () => showZona(zona, 'mappa')));
+    });
+    return;
   }
+
+  const c = mainMap.getCenter(), bounds = mainMap.getBounds();
+  const visible = filtered().filter(l => bounds.contains([l.latitude, l.longitude]))
+    .map(l => ({ l, r: RANK[statusOf(l).state], d: haversine(c.lat, c.lng, l.latitude, l.longitude) }))
+    .sort((a, b) => a.r - b.r || a.d - b.d);
+  const open = visible.filter(x => x.r === 0).length;
+  hint.textContent = visible.length > MAX_PINS
+    ? `${open} aperti · ingrandisci per vedere tutti i ${visible.length} locali`
+    : `${open} aperti su ${visible.length} locali`;
+  visible.slice(0, MAX_PINS).forEach(({ l, r }) => {
+    mainMarkers.push(L.marker([l.latitude, l.longitude], { icon: pinIcon(l), title: l.name, zIndexOffset: r === 0 ? 500 : 0 })
+      .addTo(mainMap).on('click', () => showMapSheet(l)));
+  });
 }
 
-function showMapSheet(locale) {
-  const meta = CAT_META[locale.categoria] || { color:'#888' };
-  const isFav = favorites.has(locale.id);
-  const sheet = document.getElementById('map-sheet');
-  document.getElementById('map-sheet-content').innerHTML = `
-    <div class="sheet-name">${locale.name}</div>
-    <div class="sheet-sub">
-      <span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${meta.color};margin-right:5px;vertical-align:middle"></span>
-      ${locale.zona} · ${locale.categoria} · ${PRICE[locale.priceRange]||''}
-    </div>
-    <div class="sheet-desc">${locale.description}</div>
+function showMapSheet(l) {
+  const sheet = $('map-sheet'), fav = favorites.has(l.id);
+  $('map-sheet-content').innerHTML = `
+    <div class="sheet-name">${esc(l.name)}</div>
+    <div class="sheet-sub">${esc([l.categoria, l.address].filter(Boolean).join(' · '))}</div>
+    <div class="detail-status">${badgeHtml(l)}</div>
+    ${quickLinks(l)}
     <div class="sheet-actions">
-      <button class="sheet-detail-btn" id="s-detail">Vedi dettagli</button>
-      <button class="sheet-fav-btn${isFav?' active':''}" id="s-fav">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="${isFav?'currentColor':'none'}" stroke="currentColor" stroke-width="2">
-          <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
-        </svg>
-      </button>
+      <button class="sheet-detail-btn">Vedi dettagli</button>
+      <button class="sheet-fav-btn${fav ? ' active' : ''}" data-id="${esc(l.id)}" aria-label="Preferito">${ICONS.heart(fav)}</button>
     </div>`;
   sheet.classList.remove('hidden');
-  document.getElementById('s-detail').addEventListener('click', () => { sheet.classList.add('hidden'); showDetail(locale,'mappa'); });
-  document.getElementById('s-fav').addEventListener('click', e => toggleFav(locale, e.currentTarget));
+  sheet.querySelector('.sheet-detail-btn').addEventListener('click', () => showDetail(l, 'mappa'));
+  sheet.querySelector('.sheet-fav-btn').addEventListener('click', () => toggleFav(l));
 }
-
-document.addEventListener('click', e => {
-  const sheet = document.getElementById('map-sheet');
-  if (!sheet.classList.contains('hidden') && !sheet.contains(e.target) && !e.target.closest('.map-pin')) sheet.classList.add('hidden');
-});
 
 /* ── Preferiti ── */
 function renderFav() {
-  const favLocali = allLocali.filter(l => favorites.has(l.id));
-  const list = document.getElementById('fav-list');
-  const empty = document.getElementById('fav-empty');
+  const list = $('fav-list'), empty = $('fav-empty');
+  if (notReady(list)) return;
+  const items = byOpenThenDistance(allLocali.filter(l => favorites.has(l.id)));
+  empty.classList.toggle('hidden', items.length > 0);
+  list.style.display = items.length ? '' : 'none';
   list.innerHTML = '';
-  if (!favLocali.length) { empty.classList.remove('hidden'); list.style.display = 'none'; }
-  else { empty.classList.add('hidden'); list.style.display = ''; favLocali.forEach(l => list.appendChild(makeLocaleItem(l, ()=>showDetail(l,'preferiti')))); }
+  appendItems(list, items, 'preferiti');
 }
 
-/* ── Favorites ── */
-function toggleFav(locale, btn) {
-  favorites.has(locale.id) ? favorites.delete(locale.id) : favorites.add(locale.id);
+function syncFavButtons(id) {
+  const on = favorites.has(id);
+  document.querySelectorAll('[data-id]').forEach(b => {
+    if (b.dataset.id !== id) return;
+    b.classList.toggle('active', on);
+    b.setAttribute('aria-pressed', on);
+    b.querySelector('svg').setAttribute('fill', on ? 'currentColor' : 'none');
+  });
+}
+
+function updateFavBadge() {
+  $('fav-badge').textContent = allLocali.filter(l => favorites.has(l.id)).length || '';
+}
+
+function toggleFav(l) {
+  if (!favorites.delete(l.id)) favorites.add(l.id);
   localStorage.setItem('mlFav', JSON.stringify([...favorites]));
-  const filled = favorites.has(locale.id);
-
-  // update all instances
-  document.querySelectorAll(`.fav-btn[data-id="${locale.id}"]`).forEach(b => {
-    b.classList.toggle('active', filled);
-    b.querySelector('svg').setAttribute('fill', filled ? 'currentColor' : 'none');
-  });
-  [btn].forEach(b => {
-    if (!b.dataset.id) { // detail / sheet btn
-      b.classList.toggle('active', filled);
-      const svg = b.querySelector('svg');
-      if (svg) svg.setAttribute('fill', filled ? 'currentColor' : 'none');
-    }
-  });
+  syncFavButtons(l.id);
   updateFavBadge();
-  if (document.getElementById('screen-preferiti').classList.contains('active')) renderFav();
+  if (isActive('preferiti')) renderFav();
 }
 
-/* ── Tabs ── */
+/* ── Navigazione ── */
 function bindTabs() {
-  document.querySelectorAll('.tab').forEach(tab => {
-    tab.addEventListener('click', () => {
-      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
-      tab.classList.add('active');
-      const name = tab.dataset.tab;
-      showScreen(name);
-      if (name === 'vicino') requestAnimationFrame(renderVicino);
-      if (name === 'scopri') requestAnimationFrame(renderScopri);
-      if (name === 'preferiti') requestAnimationFrame(renderFav);
-      if (name === 'mappa') requestAnimationFrame(() => { if (mapDirty) refreshMap(); showUserLocation(); });
-    });
-  });
+  document.querySelectorAll('.tab').forEach(tab => tab.addEventListener('click', () => {
+    if (isActive('detail')) { try { history.replaceState(null, '', location.pathname + location.search); } catch { /* file:// */ } }
+    showScreen(tab.dataset.tab);
+    renderCurrent();
+  }));
 }
 
 function showScreen(name) {
-  document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
-  document.getElementById(`screen-${name}`).classList.add('active');
-  if (name === 'mappa' && mainMap) setTimeout(() => mainMap.invalidateSize(), 60);
+  document.querySelectorAll('.screen').forEach(s => s.classList.toggle('active', s.id === `screen-${name}`));
+  document.querySelectorAll('.tab').forEach(t => { if (_isTab(name)) t.classList.toggle('active', t.dataset.tab === name); });
+  $('map-sheet').classList.add('hidden');
+  if (name === 'mappa' && mainMap) { mainMap.invalidateSize(); mapDirty = true; }
 }
+const _isTab = name => !!document.querySelector(`.tab[data-tab="${name}"]`);
 
-/* ── Filter drawer ── */
+/* ── Selettore zona ── */
 function openDrawer() {
-  const list = document.getElementById('drawer-zone-list');
+  const list = $('drawer-zone-list');
   list.innerHTML = '';
-
-  const allItem = mkDrawerItem(null, 'Tutte le zone', '#AEAEB2');
-  list.appendChild(allItem);
-
-  const sep = document.createElement('div'); sep.style.cssText = 'height:1px;background:var(--sep);margin:0 18px'; list.appendChild(sep);
-
-  Object.entries(ZONE_META).forEach(([zona, meta]) => list.appendChild(mkDrawerItem(zona, zona, meta.color)));
-
+  const add = (zona, label, color) => {
+    const b = document.createElement('button');
+    b.className = 'drawer-item';
+    b.innerHTML = `<span class="drawer-item-left"><span class="drawer-zone-dot" style="background:${color}"></span>${esc(label)}</span>${filterZona === zona ? '<span class="drawer-check">✓</span>' : ''}`;
+    b.addEventListener('click', () => { filterZona = zona; closeDrawer(); filtersChanged(); });
+    list.appendChild(b);
+  };
+  add(null, 'Tutte le zone', '#AEAEB2');
+  Object.entries(ZONE_META).forEach(([zona, meta]) => add(zona, zona, meta.color));
   const clear = document.createElement('button');
   clear.className = 'drawer-clear';
-  clear.textContent = 'Azzera filtri';
+  clear.textContent = 'Azzera tutti i filtri';
   clear.addEventListener('click', () => {
-    filterZona = null; filterCat = null; filterOpenNow = false; filterNew = false;
-    localStorage.setItem('mlFilterCat', ''); localStorage.setItem('mlFilterOpen', 'false');
-    invalidateFilters(); mapDirty = true;
-    document.querySelectorAll('.cat-chip[data-cat]').forEach(c => c.classList.remove('active'));
-    document.querySelectorAll('.open-now-chip').forEach(c => c.classList.remove('active'));
-    document.querySelectorAll('.new-filter-chip').forEach(c => c.classList.remove('active'));
-    closeDrawer(); renderScopri();
-    if (document.getElementById('screen-vicino').classList.contains('active')) renderVicino();
+    filterZona = filterCat = null; filterOpenNow = false; searchQuery = '';
+    $('search-input').value = $('vicino-search-input').value = '';
+    localStorage.removeItem('mlFilterCat'); localStorage.removeItem('mlFilterOpen');
+    closeDrawer(); filtersChanged();
   });
   list.appendChild(clear);
-
-  document.getElementById('filter-overlay').classList.remove('hidden');
-  document.getElementById('filter-drawer').classList.remove('hidden');
-}
-
-function mkDrawerItem(zona, label, color) {
-  const item = document.createElement('div');
-  item.className = 'drawer-item';
-  const isActive = zona === null ? filterZona === null : filterZona === zona;
-  item.innerHTML = `
-    <div class="drawer-item-left">
-      <span class="drawer-zone-dot" style="background:${color}"></span>
-      ${label}
-    </div>
-    ${isActive ? '<svg class="drawer-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>' : ''}`;
-  item.addEventListener('click', () => { filterZona = zona; invalidateFilters(); mapDirty = true; closeDrawer(); renderScopri(); });
-  return item;
+  $('filter-overlay').classList.remove('hidden');
+  $('filter-drawer').classList.remove('hidden');
 }
 
 function closeDrawer() {
-  document.getElementById('filter-overlay').classList.add('hidden');
-  document.getElementById('filter-drawer').classList.add('hidden');
+  $('filter-overlay').classList.add('hidden');
+  $('filter-drawer').classList.add('hidden');
 }
-
-/* ── Fallback data ── */
-const FALLBACK = [
-  // NAVIGLI
-  { id:"el-brellin", name:"El Brellin", zona:"Navigli", categoria:"Osteria", address:"Vicolo dei Lavandai, 14", description:"Osteria storica milanese affacciata sul Naviglio Grande. Cucina tradizionale con risotto alla milanese e cotoletta.", latitude:45.4551, longitude:9.1730, priceRange:3, tags:["milanese","tradizionale","risotto"], instagramHandle:"elbrellin", websiteURL:"https://www.elbrellin.it", isNew:false, hours:["12:00-23:00","12:00-23:00","12:00-23:00","12:00-23:00","12:00-23:00","12:00-23:00",null] },
-  { id:"mag-cafe", name:"Mag Café", zona:"Navigli", categoria:"Cocktail Bar", address:"Ripa di Porta Ticinese, 43", description:"Uno dei cocktail bar più amati dei Navigli. Ottimo per l'aperitivo e il dopocena.", latitude:45.4540, longitude:9.1721, priceRange:2, tags:["cocktail","gin","aperitivo"], instagramHandle:"magcafemilano", websiteURL:null, isNew:false, hours:[null,"18:00-01:00","18:00-01:00","18:00-01:00","18:00-02:00","18:00-02:00","17:00-00:00"] },
-  { id:"upcycle", name:"Upcycle", zona:"Navigli", categoria:"Cocktail Bar", address:"Via Corsico, 8", description:"Cocktail bar sostenibile con ingredienti stagionali e zero sprechi. Cocktail creativi con botaniche artigianali.", latitude:45.4555, longitude:9.1740, priceRange:2, tags:["sustainable","cocktail","creative"], instagramHandle:"upcyclemilano", websiteURL:null, isNew:false, hours:[null,"18:00-01:00","18:00-01:00","18:00-01:00","18:00-02:00","18:00-02:00","17:00-00:00"] },
-  { id:"drogheria-milanese", name:"Drogheria Milanese", zona:"Navigli", categoria:"Vineria", address:"Via Cola di Rienzo, 7", description:"Vineria informale sui Navigli con vini naturali e piccola cucina stagionale.", latitude:45.4547, longitude:9.1712, priceRange:2, tags:["vino naturale","navigli","informale"], instagramHandle:"drogheramilanese", websiteURL:null, isNew:false, hours:["18:00-01:00","18:00-01:00","18:00-01:00","18:00-01:00","18:00-01:00","18:00-01:00",null] },
-  { id:"rita-navigli", name:"Rita", zona:"Navigli", categoria:"Cocktail Bar", address:"Via Angelo Fumagalli, 1", description:"Uno dei cocktail bar più amati di Milano. Vermouth fatto in casa, cocktail classici in uno spazio minimal.", latitude:45.4557, longitude:9.1732, priceRange:2, tags:["vermouth","cocktail","culto"], instagramHandle:"ritamilano", websiteURL:null, isNew:false, hours:[null,"18:30-01:30","18:30-01:30","18:30-01:30","18:30-02:00","18:30-02:00","17:30-01:00"] },
-  { id:"carlo-e-camilla", name:"Carlo e Camilla in Segheria", zona:"Navigli", categoria:"Ristorante", address:"Via Meda, 24", description:"Ristorante di Carlo Cracco in una ex segheria con lampadari scenografici e tavoli comuni. Cucina italiana creativa.", latitude:45.4547, longitude:9.1767, priceRange:3, tags:["cracco","design","italiano"], instagramHandle:"carloecamilla", websiteURL:"https://www.carloecamillainsegheria.it", isNew:false, hours:[null,"12:30-14:30","12:30-14:30","12:30-14:30","12:30-23:30","12:30-23:30","12:30-22:30"] },
-  { id:"al-pont-de-ferr", name:"Al Pont de Ferr", zona:"Navigli", categoria:"Ristorante", address:"Ripa di Porta Ticinese, 55", description:"Una stella Michelin sul Naviglio Grande. Cucina milanese contemporanea con ingredienti del territorio.", latitude:45.4553, longitude:9.1718, priceRange:3, tags:["michelin","milanese","canale"], instagramHandle:"alpontdeferr", websiteURL:"https://www.alpontdeferr.it", isNew:false, hours:[null,"12:30-14:00",null,"12:30-14:00","12:30-23:00","12:30-23:00","12:30-22:00"] },
-  { id:"contraste", name:"Contraste", zona:"Navigli", categoria:"Ristorante", address:"Via Meda, 2", description:"Due stelle Michelin. Lo chef Matias Perdomo propone menu surreali che ribaltano le aspettative. Indimenticabile.", latitude:45.4544, longitude:9.1764, priceRange:4, tags:["michelin","creativo","fine dining"], instagramHandle:"contrastemilano", websiteURL:"https://www.contrastemilano.it", isNew:false, hours:[null,null,"19:30-22:30","19:30-22:30","19:30-22:30","12:30-14:00","12:30-22:30"] },
-  { id:"28-posti", name:"28 Posti", zona:"Navigli", categoria:"Ristorante", address:"Via Corsico, 1", description:"Solo 28 posti. Cucina italiana creativa con forte attenzione al territorio. Uno dei tavoli più desiderati di Milano.", latitude:45.4556, longitude:9.1742, priceRange:3, tags:["creativo","intimo","territorio"], instagramHandle:"28postimilano", websiteURL:null, isNew:false, hours:[null,"12:30-14:30","12:30-14:30","12:30-14:30","12:30-23:00","12:30-23:00",null] },
-  { id:"backdoor43", name:"BackDoor 43", zona:"Navigli", categoria:"Cocktail Bar", address:"Ripa di Porta Ticinese, 43", description:"Il bar più piccolo del mondo: solo 3 posti, prenotazione obbligatoria. Cocktail a base di whisky e bartender mascherato.", latitude:45.4541, longitude:9.1720, priceRange:3, tags:["whisky","esclusivo","unico"], instagramHandle:"backdoor43_milano", websiteURL:"https://backdoor43.com", isNew:false, hours:[null,"18:00-23:00","18:00-23:00","18:00-23:00","18:00-23:00","18:00-23:00","18:00-23:00"] },
-  // BRERA
-  { id:"pisacco", name:"Pisacco", zona:"Brera", categoria:"Ristorante", address:"Via Solferino, 48", description:"Wine bar e ristorante nel cuore di Brera con oltre 300 etichette. Cucina mediterranea raffinata.", latitude:45.4740, longitude:9.1870, priceRange:3, tags:["wine","mediterraneo"], instagramHandle:"pisaccomilano", websiteURL:null, isNew:false, hours:[null,"12:00-23:00","12:00-23:00","12:00-23:00","12:00-23:00","12:00-23:00","12:00-22:00"] },
-  { id:"bar-brera", name:"Bar Brera", zona:"Brera", categoria:"Caffè", address:"Via Brera, 23", description:"Caffè storico frequentato da artisti e intellettuali. Colazioni e aperitivi nell'atmosfera di Brera.", latitude:45.4733, longitude:9.1880, priceRange:2, tags:["storico","arte","aperitivo"], instagramHandle:null, websiteURL:null, isNew:false, hours:["07:30-20:00","07:30-20:00","07:30-20:00","07:30-20:00","07:30-20:00","08:00-20:00","09:00-19:00"] },
-  { id:"dry-milano", name:"Dry Milano", zona:"Brera", categoria:"Pizza", address:"Via Solferino, 33", description:"Cocktail bar e pizzeria gourmet che ha rivoluzionato Milano. Impasto a lunga lievitazione, cocktail abbinati.", latitude:45.4737, longitude:9.1862, priceRange:2, tags:["pizza","cocktail","gourmet"], instagramHandle:"drymilano", websiteURL:"https://www.drymilano.it", isNew:false, hours:[null,"12:00-23:30","12:00-23:30","12:00-23:30","12:00-23:30","12:00-23:30","12:00-22:30"] },
-  { id:"sushi-b", name:"Sushi B", zona:"Brera", categoria:"Sushi", address:"Via Luca Beltrami, 1", description:"Omakase giapponese nel cuore di Brera. Solo 8 posti al bancone. Pesce importato direttamente dal Giappone.", latitude:45.4720, longitude:9.1871, priceRange:4, tags:["omakase","giapponese","esclusivo"], instagramHandle:"sushibmilano", websiteURL:"https://www.sushib.it", isNew:false, hours:[null,"12:00-14:30","12:00-14:30","12:00-14:30","12:00-23:00","12:00-23:00",null] },
-  { id:"nombra-de-vin", name:"N'Ombra de Vin", zona:"Brera", categoria:"Vineria", address:"Via San Marco, 2", description:"Enoteca storica in un refettorio agostiniano del XV secolo. Atmosfera magica, migliaia di etichette.", latitude:45.4741, longitude:9.1882, priceRange:2, tags:["storico","enoteca","atmosfera"], instagramHandle:"nombradevin", websiteURL:null, isNew:false, hours:["12:00-20:00","12:00-22:00","12:00-22:00","12:00-22:00","12:00-22:00","12:00-23:00","12:00-20:00"] },
-  { id:"latteria-san-marco", name:"Latteria di San Marco", zona:"Brera", categoria:"Osteria", address:"Via San Marco, 24", description:"Trattoria culto di Brera, frequentata da artisti per decenni. Cucina milanese casalinga autentica.", latitude:45.4743, longitude:9.1886, priceRange:2, tags:["tradizionale","culto","casalingo"], instagramHandle:null, websiteURL:null, isNew:false, hours:["12:00-14:30","12:00-22:00","12:00-22:00","12:00-22:00","12:00-22:00","12:00-22:00",null] },
-  { id:"fioraio-bianchi", name:"Fioraio Bianchi Caffè", zona:"Brera", categoria:"Caffè", address:"Via Montebello, 7", description:"Caffè romantico all'interno di una fioreria. Circondato da fiori freschi, perfetto per brunch e colazioni speciali.", latitude:45.4756, longitude:9.1895, priceRange:2, tags:["romantico","brunch","fiori"], instagramHandle:"fioraiobianchicaffe", websiteURL:null, isNew:false, hours:["09:00-18:00","09:00-22:00","09:00-22:00","09:00-22:00","09:00-22:00","09:00-22:00","10:00-18:00"] },
-  { id:"bulgari-bar", name:"Bulgari Bar", zona:"Brera", categoria:"Cocktail Bar", address:"Via Privata Fratelli Gabba, 7b", description:"Il bar più esclusivo di Milano nell'Hotel Bulgari. Cocktail d'autore affacciati sul giardino privato.", latitude:45.4716, longitude:9.1893, priceRange:4, tags:["luxury","hotel","esclusivo"], instagramHandle:"bulgarihotels", websiteURL:"https://www.bulgarihotels.com", isNew:false, hours:["07:00-01:00","07:00-01:00","07:00-01:00","07:00-01:00","07:00-01:00","07:00-01:00","07:00-01:00"] },
-  // PORTA VENEZIA
-  { id:"erba-brusca", name:"Erba Brusca", zona:"Porta Venezia", categoria:"Ristorante", address:"Alzaia Naviglio Pavese, 286", description:"Ristorante-orto con giardino estivo. Cucina vegetale e territoriale ispirata all'orto coltivato direttamente.", latitude:45.4458, longitude:9.1792, priceRange:3, tags:["vegetale","orto","romantico"], instagramHandle:"erbabrusca", websiteURL:"https://www.erbabrusca.it", isNew:false, hours:[null,"12:00-23:00","12:00-23:00","12:00-23:00","12:00-23:00","12:00-23:00","12:00-22:00"] },
-  { id:"champagne-socialist", name:"Champagne Socialist", zona:"Porta Venezia", categoria:"Vineria", address:"Via Lecco, 3", description:"Wine bar naturale e informale. Selezione di vini da piccoli produttori, taglieri e atmosfera conviviale.", latitude:45.4757, longitude:9.2068, priceRange:2, tags:["vino naturale","informale"], instagramHandle:"champagnesocialistmilano", websiteURL:null, isNew:true, hours:[null,"17:00-00:00","17:00-00:00","17:00-00:00","17:00-01:00","17:00-01:00","16:00-00:00"] },
-  { id:"radetzky", name:"Caffè Radetzky", zona:"Porta Venezia", categoria:"Caffè", address:"Corso Garibaldi, 105", description:"Storico caffè milanese con dehors su Corso Garibaldi. Perfetto per colazione, pranzo veloce e aperitivo.", latitude:45.4773, longitude:9.1916, priceRange:2, tags:["storico","dehors","aperitivo"], instagramHandle:null, websiteURL:null, isNew:false, hours:["07:30-20:00","07:30-20:00","07:30-20:00","07:30-20:00","07:30-20:00","08:00-20:00","09:00-19:00"] },
-  { id:"bar-basso", name:"Bar Basso", zona:"Porta Venezia", categoria:"Cocktail Bar", address:"Via Plinio, 39", description:"Inventore del Negroni Sbagliato. Dal 1947 un'istituzione: bicchieri enormi, atmosfera autentica.", latitude:45.4730, longitude:9.2089, priceRange:2, tags:["negroni","storico","istituzione"], instagramHandle:"barbassomilano", websiteURL:null, isNew:false, hours:["18:30-02:00","18:30-02:00","18:30-02:00","18:30-02:00","18:30-02:00","18:30-02:00",null] },
-  { id:"joia", name:"Joia", zona:"Porta Venezia", categoria:"Ristorante", address:"Via Panfilo Castaldi, 18", description:"Il primo ristorante vegetariano stellato d'Europa. Lo chef Pietro Leemann trasforma la cucina vegetale in arte.", latitude:45.4773, longitude:9.2063, priceRange:4, tags:["vegetariano","michelin","innovativo"], instagramHandle:"joiamilan", websiteURL:"https://www.joia.it", isNew:false, hours:[null,"12:30-14:00","12:30-14:00","12:30-14:00","12:30-23:00","12:30-23:00",null] },
-  { id:"elita", name:"Elita", zona:"Porta Venezia", categoria:"Cocktail Bar", address:"Via Copernico, 38", description:"Cocktail bar hipster molto frequentato. Vini naturali, distillati selezionati, DJ set nel weekend.", latitude:45.4743, longitude:9.2077, priceRange:2, tags:["cocktail","naturale","DJ"], instagramHandle:"elitamilano", websiteURL:null, isNew:true, hours:[null,"18:00-01:00","18:00-01:00","18:00-01:00","18:00-02:00","18:00-02:00","17:00-00:00"] },
-  { id:"spaccanapoli", name:"Spaccanapoli", zona:"Porta Venezia", categoria:"Pizza", address:"Via Boscovich, 50", description:"Pizzeria napoletana autentica. Forno a legna, mozzarella di bufala DOP, impasto tradizionale.", latitude:45.4782, longitude:9.2084, priceRange:1, tags:["napoletana","forno a legna","bufala"], instagramHandle:"spaccanapolimilano", websiteURL:null, isNew:false, hours:["12:00-23:30","12:00-23:30","12:00-23:30","12:00-23:30","12:00-23:30","12:00-23:30","12:00-23:00"] },
-  { id:"da-giacomo", name:"Da Giacomo", zona:"Porta Venezia", categoria:"Ristorante", address:"Via Pasquale Sottocorno, 6", description:"Istituzione milanese per il pesce fresco dal 1942. Frequentato da vip e intellettuali. Ambiente elegante e classico.", latitude:45.4693, longitude:9.2017, priceRange:4, tags:["pesce","lusso","classico","istituzione"], instagramHandle:"dagiacomomomilano", websiteURL:"https://giacomomilano.com", isNew:false, hours:[null,"12:30-14:30","12:30-14:30","12:30-14:30","12:30-23:00","12:30-23:00","12:30-14:30"] },
-  // ISOLA
-  { id:"ceresio7", name:"Ceresio 7", zona:"Isola", categoria:"Rooftop", address:"Via Ceresio, 7", description:"Ristorante e piscina rooftop con vista panoramica su Milano. Meta imperdibile per l'aperitivo al tramonto.", latitude:45.4839, longitude:9.1857, priceRange:4, tags:["rooftop","piscina","vista"], instagramHandle:"ceresio7", websiteURL:"https://www.ceresio7.com", isNew:false, hours:[null,null,"19:00-02:00","19:00-02:00","19:00-02:00","19:00-02:00","19:00-02:00"] },
-  { id:"lacerba", name:"Lacerba", zona:"Isola", categoria:"Cocktail Bar", address:"Via Benedetto Marcello, 7", description:"Cocktail bar raffinato con una delle migliori selezioni di gin e whisky a Milano. Atmosfera dark e curata.", latitude:45.4851, longitude:9.1888, priceRange:2, tags:["gin","whisky","dark"], instagramHandle:"lacerbamilano", websiteURL:null, isNew:false, hours:[null,"18:00-01:00","18:00-01:00","18:00-01:00","18:00-02:00","18:00-02:00","17:00-00:00"] },
-  { id:"frida", name:"Frida", zona:"Isola", categoria:"Aperitivo", address:"Via Antonio Pollaiuolo, 3", description:"Locale cult con cortile estivo. Aperitivo ricco e informale, ottima birra artigianale.", latitude:45.4855, longitude:9.1902, priceRange:1, tags:["aperitivo","cortile","birra artigianale"], instagramHandle:"fridaisola", websiteURL:null, isNew:false, hours:[null,"17:00-00:00","17:00-00:00","17:00-00:00","17:00-01:00","17:00-01:00","16:00-00:00"] },
-  { id:"ceresio7-pool-bar", name:"Ceresio 7 Pool Bar", zona:"Isola", categoria:"Cocktail Bar", address:"Via Ceresio, 7", description:"Cocktail bar con piscina e vista sullo skyline. Drink eccellenti, musica ambient, tramonto indimenticabile.", latitude:45.4840, longitude:9.1860, priceRange:3, tags:["rooftop","skyline","piscina"], instagramHandle:"ceresio7", websiteURL:"https://www.ceresio7.com", isNew:false, hours:[null,null,"19:00-02:00","19:00-02:00","19:00-02:00","19:00-02:00","19:00-02:00"] },
-  { id:"ratana", name:"Ratanà", zona:"Isola", categoria:"Ristorante", address:"Via Gaetano de Castillia, 28", description:"Bistrò moderno che celebra la cucina lombarda. Menu stagionale, ottima carta vini. Bib Gourmand Michelin.", latitude:45.4858, longitude:9.1896, priceRange:2, tags:["lombardo","stagionale","bib gourmand"], instagramHandle:"ristoranteratana", websiteURL:"https://www.ratana.it", isNew:false, hours:[null,"12:00-14:30","12:00-14:30","12:00-14:30","12:00-23:00","12:00-23:00","12:00-22:00"] },
-  { id:"berton", name:"Berton", zona:"Isola", categoria:"Ristorante", address:"Via Mike Bongiorno, 13", description:"Una stella Michelin dello chef Andrea Berton. Cucina italiana contemporanea essenziale in ambiente minimalista.", latitude:45.4849, longitude:9.1880, priceRange:4, tags:["michelin","contemporaneo","fine dining"], instagramHandle:"bertonmilano", websiteURL:"https://www.bertonmilano.it", isNew:false, hours:[null,"12:30-14:30","12:30-14:30","12:30-14:30","12:30-23:00","12:30-23:00",null] },
-  { id:"pinch-isola", name:"Pinch", zona:"Isola", categoria:"Cocktail Bar", address:"Via Thaon di Revel, 21", description:"Piccolo cocktail bar con grandi ambizioni. Ingredienti stagionali, tecniche innovative, atmosfera rilassata.", latitude:45.4860, longitude:9.1876, priceRange:2, tags:["cocktail","stagionale","emergente"], instagramHandle:"pinchmilano", websiteURL:null, isNew:true, hours:[null,"18:00-01:00","18:00-01:00","18:00-01:00","18:00-02:00","18:00-02:00","17:00-00:00"] },
-  // TORTONA
-  { id:"tokuyoshi", name:"Ristorante Tokuyoshi", zona:"Tortona", categoria:"Ristorante", address:"Via San Calocero, 3", description:"Una stella Michelin. Cucina di Yoji Tokuyoshi che fonde tradizione italiana e sensibilità giapponese.", latitude:45.4573, longitude:9.1768, priceRange:4, tags:["michelin","fusion","giapponese"], instagramHandle:"tokuyoshiristorante", websiteURL:"https://www.ristorantetokuyoshi.com", isNew:false, hours:[null,"12:00-14:30","12:00-14:30","12:00-14:30","12:00-23:00","12:00-23:00",null] },
-  { id:"botanical-club", name:"The Botanical Club", zona:"Tortona", categoria:"Cocktail Bar", address:"Via Tortona, 33", description:"Distilleria e cocktail bar botanico. Gin artigianale prodotto in loco con botaniche fresche.", latitude:45.4560, longitude:9.1697, priceRange:3, tags:["gin","artigianale","botanico"], instagramHandle:"thebotanicalclub", websiteURL:"https://www.thebotanicalclub.com", isNew:false, hours:[null,"18:00-01:00","18:00-01:00","18:00-01:00","18:00-02:00","18:00-02:00","17:00-00:00"] },
-  { id:"lume", name:"LUME Milano", zona:"Tortona", categoria:"Ristorante", address:"Via Watt, 37", description:"Due stelle Michelin. Una delle esperienze gastronomiche più straordinarie di Milano.", latitude:45.4534, longitude:9.1673, priceRange:4, tags:["michelin","fine dining"], instagramHandle:"lumemilano", websiteURL:"https://www.lumemilano.com", isNew:false, hours:[null,"19:30-23:00","19:30-23:00","19:30-23:00","19:30-23:00","19:30-23:00",null] },
-  { id:"langosteria", name:"Langosteria", zona:"Tortona", categoria:"Ristorante", address:"Via Savona, 10", description:"Il tempio milanese del pesce. Crudi eccezionali, astice, ricci di mare e bottarga. Prenotazione indispensabile.", latitude:45.4542, longitude:9.1660, priceRange:4, tags:["pesce","crudi","astice","lusso"], instagramHandle:"langosteria", websiteURL:"https://www.langosteria.com", isNew:false, hours:[null,"12:30-23:30","12:30-23:30","12:30-23:30","12:30-23:30","12:30-23:30","12:30-22:30"] },
-  { id:"zero-milano", name:"Zero Milano", zona:"Tortona", categoria:"Sushi", address:"Corso Magenta, 87", description:"Cucina giapponese kaiseki. Ramen con brodi cotti per ore, sushi di precisione e menu degustazione stagionali.", latitude:45.4622, longitude:9.1672, priceRange:3, tags:["giapponese","kaiseki","ramen"], instagramHandle:"zero_milano", websiteURL:null, isNew:false, hours:[null,"12:00-14:30","12:00-14:30","12:00-14:30","12:00-23:00","12:00-23:00","12:00-22:00"] },
-  { id:"fingers-milan", name:"Finger's Milan", zona:"Tortona", categoria:"Ristorante", address:"Via Boccaccio, 54", description:"La fusion giapponese-italiana di Roberto Okabe. Piatti creativi che fondono ingredienti mediterranei e tecnica giapponese.", latitude:45.4553, longitude:9.1706, priceRange:3, tags:["fusion","giapponese","moda"], instagramHandle:"fingersmilano", websiteURL:null, isNew:false, hours:[null,"12:30-14:30","12:30-14:30","12:30-14:30","12:30-23:00","12:30-23:00","12:30-22:00"] },
-  // NOLO
-  { id:"pave", name:"Pavé", zona:"NoLo", categoria:"Caffè", address:"Via Felice Casati, 27", description:"Pasticceria e caffetteria dal design curato. Croissant e dolci artigianali tra i migliori di Milano.", latitude:45.4802, longitude:9.2061, priceRange:2, tags:["pasticceria","colazione","design"], instagramHandle:"pavemilano", websiteURL:"https://www.pavemilano.com", isNew:false, hours:["07:30-20:00","07:30-20:00","07:30-20:00","07:30-20:00","07:30-20:00","08:00-20:00",null] },
-  { id:"pescheria-claudio", name:"Pescheria da Claudio", zona:"NoLo", categoria:"Ristorante", address:"Via Felice Casati, 16", description:"Pescheria e ristorante di pesce freschissimo. Crudi di mare eccellenti a prezzi onesti.", latitude:45.4799, longitude:9.2065, priceRange:2, tags:["pesce","crudi","fresco"], instagramHandle:null, websiteURL:null, isNew:false, hours:[null,"12:00-22:00","12:00-22:00","12:00-22:00","12:00-22:00","12:00-23:00","12:00-22:00"] },
-  { id:"casa-ramen-super", name:"Casa Ramen Super", zona:"NoLo", categoria:"Ristorante", address:"Via Porro Lambertenghi, 25", description:"Il miglior ramen di Milano. Brodi cotti per 18 ore, noodles freschi fatti a mano.", latitude:45.4812, longitude:9.2054, priceRange:2, tags:["ramen","giapponese","noodles","culto"], instagramHandle:"casaramensuper", websiteURL:null, isNew:false, hours:[null,"12:00-15:00","12:00-15:00","12:00-15:00","12:00-22:30","12:00-22:30","12:00-21:00"] },
-  { id:"sissi-pasticceria", name:"Pasticceria Sissi", zona:"NoLo", categoria:"Caffè", address:"Via Porro Lambertenghi, 13", description:"Pasticceria elegante con caffè di specialità. Colazioni memorabili con dolci stagionali.", latitude:45.4815, longitude:9.2052, priceRange:2, tags:["pasticceria","colazione","specialty coffee"], instagramHandle:"pasticceriasissi", websiteURL:null, isNew:false, hours:["07:30-19:00","07:30-19:00","07:30-19:00","07:30-19:00","07:30-19:00","08:00-19:00",null] },
-  { id:"radici-wine", name:"Radici", zona:"NoLo", categoria:"Vineria", address:"Via Carmagnola, 5", description:"Wine bar dedicato ai vini naturali e biodinamici. Piccoli produttori e piatti semplici di qualità.", latitude:45.4820, longitude:9.2070, priceRange:2, tags:["naturale","biodinamico","vino"], instagramHandle:"radicimilano", websiteURL:null, isNew:true, hours:[null,"18:00-00:00","18:00-00:00","18:00-00:00","18:00-01:00","18:00-01:00","16:00-00:00"] },
-  // CENTRALE
-  { id:"osteria-acquabella", name:"Osteria dell'Acquabella", zona:"Centrale", categoria:"Osteria", address:"Via San Gregorio, 46", description:"Osteria lombarda senza fronzoli vicino alla Stazione Centrale. Menu fisso a pranzo con piatti della tradizione.", latitude:45.4855, longitude:9.2045, priceRange:1, tags:["lombardo","tradizionale","pranzo"], instagramHandle:null, websiteURL:null, isNew:false, hours:["12:00-22:00","12:00-22:00","12:00-22:00","12:00-22:00","12:00-22:00","12:00-22:00",null] },
-  { id:"stazione-centrale-lounge", name:"Stazione Centrale Lounge", zona:"Centrale", categoria:"Caffè", address:"Piazza Duca d'Aosta, 1", description:"Bar nella storica e monumentale Stazione Centrale. Colazione veloce, spritz e panini.", latitude:45.4862, longitude:9.2045, priceRange:2, tags:["stazione","colazione","comodo"], instagramHandle:null, websiteURL:null, isNew:false, hours:["05:30-22:00","05:30-22:00","05:30-22:00","05:30-22:00","05:30-22:00","05:30-22:00","05:30-22:00"] },
-  { id:"giulio-pane-ojo", name:"Giulio Pane e Ojo", zona:"Centrale", categoria:"Osteria", address:"Via Muratori, 10", description:"Trattoria romana a Milano. Cacio e pepe perfetta, amatriciana autentica. Atmosfera vivace.", latitude:45.4837, longitude:9.2032, priceRange:2, tags:["romano","cacio e pepe","amatriciana"], instagramHandle:"giulioepaneolio", websiteURL:null, isNew:false, hours:[null,"12:00-23:00","12:00-23:00","12:00-23:00","12:00-23:00","12:00-23:00","12:00-22:00"] },
-  { id:"da-noi-in", name:"Da Noi In", zona:"Centrale", categoria:"Ristorante", address:"Via Castaldi, 30", description:"Piccolo ristorante di quartiere con cucina italiana creativa. Menu che cambia ogni giorno in base alla stagione.", latitude:45.4778, longitude:9.2059, priceRange:2, tags:["stagionale","creativo","quartiere"], instagramHandle:null, websiteURL:null, isNew:false, hours:[null,"12:00-14:30","12:00-14:30","12:00-14:30","12:00-23:00","12:00-23:00",null] },
-  { id:"acanto-restaurant", name:"Acanto", zona:"Centrale", categoria:"Ristorante", address:"Piazza della Repubblica, 17", description:"Ristorante elegante all'Hotel Principe di Savoia. Cucina italiana classica, servizio impeccabile.", latitude:45.4826, longitude:9.1978, priceRange:4, tags:["hotel","classico","elegante"], instagramHandle:"acantoristorante", websiteURL:null, isNew:false, hours:[null,"12:30-14:30","12:30-14:30","12:30-14:30","12:30-23:00","12:30-23:00","12:30-22:00"] },
-  { id:"terrazza-gallia", name:"Terrazza Gallia", zona:"Centrale", categoria:"Rooftop", address:"Piazza Duca d'Aosta, 9 (Hotel Gallia)", description:"Panoramico al 7° piano dell'Hotel Gallia. Cucina italiana con consulenza dei fratelli Cerea (3 stelle Michelin).", latitude:45.4861, longitude:9.2046, priceRange:4, tags:["rooftop","panoramico","hotel","michelin"], instagramHandle:"terrazzagallia", websiteURL:"https://www.galliadining.com", isNew:false, hours:["12:00-00:00","12:00-00:00","12:00-00:00","12:00-00:00","12:00-01:00","12:00-01:00","12:00-00:00"] },
-  // DUOMO
-  { id:"savini-tartufi", name:"Savini Tartufi", zona:"Duomo", categoria:"Ristorante", address:"Galleria Vittorio Emanuele II", description:"Elegante ristorante nella storica Galleria Vittorio Emanuele. Specialità al tartufo d'eccellenza.", latitude:45.4659, longitude:9.1897, priceRange:4, tags:["tartufo","lusso","galleria","storico"], instagramHandle:"savinitartufi", websiteURL:"https://www.savinitartufi.it", isNew:false, hours:[null,"12:00-23:00","12:00-23:00","12:00-23:00","12:00-23:00","12:00-23:00","12:00-22:00"] },
-  { id:"luini", name:"Luini", zona:"Duomo", categoria:"Street Food", address:"Via Santa Radegonda, 16", description:"Dal 1888 il panzerotto più famoso di Milano. Un must assoluto a pochi passi dal Duomo.", latitude:45.4662, longitude:9.1889, priceRange:1, tags:["panzerotto","storico","must"], instagramHandle:"luinimilano", websiteURL:"https://www.luini.it", isNew:false, hours:["11:00-21:00","11:00-21:00","11:00-21:00","11:00-21:00","11:00-21:00","11:00-21:00",null] },
-  { id:"trattoria-milanese", name:"Trattoria Milanese", zona:"Duomo", categoria:"Osteria", address:"Via Santa Marta, 11", description:"Dal 1933, la trattoria più autentica del centro. Casoeula, ossobuco e risotto alla milanese tradizionali.", latitude:45.4636, longitude:9.1856, priceRange:3, tags:["tradizionale","storico","ossobuco"], instagramHandle:null, websiteURL:null, isNew:false, hours:[null,"12:00-23:00","12:00-23:00","12:00-23:00","12:00-23:00","12:00-23:00","12:00-22:00"] },
-  { id:"sorbillo-milano", name:"Sorbillo Milano", zona:"Duomo", categoria:"Pizza", address:"Largo Corsia dei Servi, 11", description:"L'iconico pizzaiolo napoletano a Milano. Impasto perfetto, forno a legna, ingredienti DOP.", latitude:45.4641, longitude:9.1956, priceRange:2, tags:["napoletana","forno a legna","DOP"], instagramHandle:"sorbillomilano", websiteURL:null, isNew:false, hours:["12:00-23:00","12:00-23:00","12:00-23:00","12:00-23:00","12:00-23:00","12:00-23:00","12:00-23:00"] },
-  { id:"cracco-galleria", name:"Cracco in Galleria", zona:"Duomo", categoria:"Ristorante", address:"Galleria Vittorio Emanuele II, 8", description:"Il flagship di Carlo Cracco nella Galleria. Café, cioccolateria, wine bar e ristorante stellato su più livelli.", latitude:45.4660, longitude:9.1896, priceRange:4, tags:["michelin","galleria","cracco","lusso"], instagramHandle:"craccoinmilan", websiteURL:"https://www.ristorantecracco.it", isNew:false, hours:["09:00-00:00","09:00-00:00","09:00-00:00","09:00-00:00","09:00-00:00","09:00-00:00","10:00-22:00"] },
-  { id:"marchesi-duomo", name:"Pasticceria Marchesi", zona:"Duomo", categoria:"Caffè", address:"Via Santa Maria alla Porta, 11", description:"Pasticceria storica milanese dal 1824. Il miglior panettone e i marron glacés più ricercati di Milano.", latitude:45.4640, longitude:9.1838, priceRange:3, tags:["storico","panettone","pasticceria"], instagramHandle:"pasticceriamarchesi", websiteURL:"https://www.pasticceriamarchesi.com", isNew:false, hours:["09:00-20:00","09:00-20:00","09:00-20:00","09:00-20:00","09:00-20:00","09:00-20:00","09:00-19:00"] },
-  { id:"princi-duomo", name:"Princi", zona:"Duomo", categoria:"Street Food", address:"Via Speronari, 6", description:"Il forno artigianale più famoso di Milano. Pane appena sfornato, pizza al taglio e focaccia.", latitude:45.4642, longitude:9.1860, priceRange:1, tags:["forno","pizza al taglio","focaccia"], instagramHandle:"princimilano", websiteURL:"https://www.princi.com", isNew:false, hours:["07:30-20:00","07:30-20:00","07:30-20:00","07:30-20:00","07:30-20:00","07:30-20:00","09:00-19:00"] },
-  { id:"camparino-galleria", name:"Camparino in Galleria", zona:"Duomo", categoria:"Cocktail Bar", address:"Piazza del Duomo, 21 (Galleria Vittorio Emanuele II)", description:"Bar storico di Campari nella Galleria dal 1915. Interni Art Nouveau. Aperitivo Campari con vista sul Duomo.", latitude:45.4660, longitude:9.1899, priceRange:3, tags:["storico","campari","galleria","art nouveau"], instagramHandle:"camparino_in_galleria", websiteURL:"https://www.camparino.com", isNew:false, hours:["08:00-00:00","08:00-00:00","08:00-00:00","08:00-00:00","08:00-01:00","08:00-01:00","08:00-00:00"] },
-  { id:"terrazza-aperol", name:"Terrazza Aperol", zona:"Duomo", categoria:"Rooftop", address:"Il Mercato del Duomo, Piazza del Duomo", description:"La terrazza Aperol con la vista più desiderata di Milano, affacciata sul Duomo. L'aperitivo milanese per eccellenza.", latitude:45.4657, longitude:9.1905, priceRange:3, tags:["aperol","rooftop","aperitivo","duomo"], instagramHandle:"terrazza_aperol", websiteURL:null, isNew:false, hours:["11:00-23:00","11:00-23:00","11:00-23:00","11:00-23:00","11:00-00:00","11:00-00:00","11:00-23:00"] },
-  { id:"seta-mandarin", name:"Seta by Antonio Guida", zona:"Duomo", categoria:"Ristorante", address:"Via Andegari, 9 (Mandarin Oriental)", description:"Due stelle Michelin al Mandarin Oriental. Lo chef Antonio Guida fonde tecnica francese e anima italiana.", latitude:45.4693, longitude:9.1902, priceRange:4, tags:["michelin","fine dining","mandarin oriental"], instagramHandle:"setamilano", websiteURL:"https://www.mandarinoriental.com/milan/dining/seta", isNew:false, hours:[null,null,"19:30-22:30","19:30-22:30","19:30-22:30","19:30-22:30","19:30-22:30"] },
-  // MOSCOVA
-  { id:"moscova-bar", name:"Bar Moscova", zona:"Moscova", categoria:"Aperitivo", address:"Via Moscova, 32", description:"Classico bar milanese con dehors. Aperitivo con buffet generoso e atmosfera di quartiere.", latitude:45.4769, longitude:9.1922, priceRange:2, tags:["aperitivo","dehors","buffet"], instagramHandle:null, websiteURL:null, isNew:false, hours:[null,"17:00-00:00","17:00-00:00","17:00-00:00","17:00-01:00","17:00-01:00","16:00-00:00"] },
-  { id:"vun-andrea-aprea", name:"Vun Andrea Aprea", zona:"Moscova", categoria:"Ristorante", address:"Via Gerolamo Silvio Fantoni, 7", description:"Una stella Michelin al Park Hyatt. Cucina partenopea reinterpretata in chiave contemporanea.", latitude:45.4785, longitude:9.1915, priceRange:4, tags:["michelin","napoletano","fine dining"], instagramHandle:"vunrestaurant", websiteURL:null, isNew:false, hours:[null,"12:30-22:30","12:30-22:30","12:30-22:30","12:30-22:30","12:30-22:30",null] },
-  { id:"tano-passami-lolio", name:"Tano Passami l'Olio", zona:"Moscova", categoria:"Ristorante", address:"Via Villoresi, 16", description:"Ristorante stellato dedicato all'olio extravergine. Ogni piatto esalta un olio di produttore diverso.", latitude:45.4779, longitude:9.1908, priceRange:4, tags:["michelin","olio","innovativo"], instagramHandle:"tanopassamilolio", websiteURL:null, isNew:false, hours:[null,"19:30-23:00","19:30-23:00","19:30-23:00","19:30-23:00","19:30-23:00",null] },
-  { id:"caffe-verdi", name:"Caffè Verdi", zona:"Moscova", categoria:"Caffè", address:"Via Giuseppe Verdi, 6", description:"Caffè elegante vicino al Teatro alla Scala. Perfetto per un aperitivo pre-teatro.", latitude:45.4755, longitude:9.1912, priceRange:2, tags:["teatro","classico","aperitivo","scala"], instagramHandle:null, websiteURL:null, isNew:false, hours:["07:30-21:00","07:30-21:00","07:30-21:00","07:30-21:00","07:30-21:00","08:00-21:00","09:00-20:00"] },
-  { id:"princi-solferino", name:"Princi Solferino", zona:"Moscova", categoria:"Caffè", address:"Via Solferino, 12", description:"Il forno di Princi nel cuore di Moscova. Lunghi banconi in marmo, pane fragrante e caffè eccellente.", latitude:45.4748, longitude:9.1875, priceRange:1, tags:["forno","colazione","pane"], instagramHandle:"princimilano", websiteURL:"https://www.princi.com", isNew:false, hours:["07:00-20:00","07:00-20:00","07:00-20:00","07:00-20:00","07:00-20:00","07:00-20:00",null] },
-  { id:"navigante-moscova", name:"Navigante", zona:"Moscova", categoria:"Ristorante", address:"Via Aristotele, 12", description:"Cucina italiana contemporanea stagionale. Cocktail bar aperto fino a tardi, atmosfera rilassata.", latitude:45.4762, longitude:9.1931, priceRange:2, tags:["contemporaneo","stagionale","rilassato"], instagramHandle:null, websiteURL:null, isNew:true, hours:[null,"12:00-23:00","12:00-23:00","12:00-23:00","12:00-23:00","12:00-23:30","12:00-22:30"] },
-  { id:"iyo-restaurant", name:"IYO", zona:"Moscova", categoria:"Sushi", address:"Via Piero della Francesca, 74", description:"L'unico ristorante etnico con stella Michelin in Italia. Kaiseki e sushi d'autore in ambiente minimalista.", latitude:45.4766, longitude:9.1766, priceRange:4, tags:["michelin","kaiseki","sushi","giapponese"], instagramHandle:"iyorestaurant", websiteURL:"https://www.iyo-restaurant.com", isNew:false, hours:[null,"12:30-14:00","12:30-14:00","12:30-14:00","12:30-22:30","12:30-22:30",null] },
-  // LAMBRATE
-  { id:"birrificio-lambrate", name:"Birrificio Lambrate", zona:"Lambrate", categoria:"Aperitivo", address:"Via Adelchi, 5", description:"Il birrificio artigianale più storico di Milano, fondato nel 1996. Birre prodotte in loco.", latitude:45.4787, longitude:9.2385, priceRange:1, tags:["birra artigianale","pub","storico"], instagramHandle:"birrificio_lambrate", websiteURL:"https://www.birrificiolambrate.com", isNew:false, hours:[null,"17:00-00:00","17:00-00:00","17:00-00:00","17:00-01:00","17:00-01:00","16:00-00:00"] },
-  { id:"officina-12", name:"Officina 12", zona:"Lambrate", categoria:"Cocktail Bar", address:"Via Ventura, 6", description:"Cocktail bar creativo nell'ex distretto industriale. Birra artigianale, cocktail sperimentali, mattoni a vista.", latitude:45.4789, longitude:9.2398, priceRange:2, tags:["cocktail","industriale","alternativo"], instagramHandle:"officina12milano", websiteURL:null, isNew:false, hours:[null,"18:00-01:00","18:00-01:00","18:00-01:00","18:00-02:00","18:00-02:00","17:00-01:00"] },
-  { id:"trattoria-macello", name:"Trattoria del Nuovo Macello", zona:"Lambrate", categoria:"Osteria", address:"Via Cesare Lombroso, 20", description:"Trattoria leggendaria nell'ex quartiere del macello. Cucina milanese autentica: trippa, bollito, nervetti.", latitude:45.4770, longitude:9.2412, priceRange:2, tags:["tradizionale","autentico","milanese"], instagramHandle:null, websiteURL:null, isNew:false, hours:["12:00-14:30","12:00-22:00","12:00-22:00","12:00-22:00","12:00-22:00","12:00-22:00",null] },
-  { id:"biciclette-lambrate", name:"Biciclette", zona:"Lambrate", categoria:"Osteria", address:"Via Torti, 2", description:"Osteria moderna con selezione di vini naturali e cucina stagionale. Atmosfera rilassata da quartiere.", latitude:45.4793, longitude:9.2401, priceRange:2, tags:["vino naturale","stagionale","informale"], instagramHandle:"biciclettimilano", websiteURL:null, isNew:false, hours:[null,"18:00-23:30","18:00-23:30","18:00-23:30","12:00-23:30","12:00-23:30","12:00-22:30"] },
-  { id:"materia-cafe", name:"Materia", zona:"Lambrate", categoria:"Caffè", address:"Via Ampere, 5", description:"Caffè di specialità e co-working space. Terza ondata, metodi filtro, latte art. Hub per i creativi di Lambrate.", latitude:45.4796, longitude:9.2379, priceRange:1, tags:["specialty coffee","co-working","terza ondata"], instagramHandle:"materiacafe", websiteURL:null, isNew:true, hours:["07:30-19:00","07:30-19:00","07:30-19:00","07:30-19:00","07:30-19:00","08:00-18:00",null] },
-  // CITTÀ STUDI
-  { id:"pizza-zio", name:"Pizza Zio", zona:"Città Studi", categoria:"Pizza", address:"Via Camperio, 8", description:"Pizzeria napoletana nel quartiere universitario. Impasto con farina di grano antico e lievito madre.", latitude:45.4764, longitude:9.2262, priceRange:1, tags:["napoletana","lievito madre","universitario"], instagramHandle:"pizzazio_milano", websiteURL:null, isNew:false, hours:[null,"12:00-23:30","12:00-23:30","12:00-23:30","12:00-23:30","12:00-23:30","12:00-22:30"] },
-  { id:"fratelli-figurato", name:"Fratelli Figurato", zona:"Città Studi", categoria:"Ristorante", address:"Viale Abruzzi, 46", description:"Gastronomia e ristorante con una delle migliori selezioni di salumi e formaggi di Milano.", latitude:45.4791, longitude:9.2284, priceRange:3, tags:["salumi","formaggi","gastronomia"], instagramHandle:"fratelli_figurato", websiteURL:null, isNew:false, hours:["08:00-21:00","08:00-21:00","08:00-21:00","08:00-21:00","08:00-21:00","08:00-21:00",null] },
-  { id:"spontini-cs", name:"Pizzeria Spontini", zona:"Città Studi", categoria:"Pizza", address:"Viale Abruzzi, 38", description:"La pizza al taglio più famosa di Milano dal 1953. Alta, soffice, con pomodoro abbondante. Un rito milanese.", latitude:45.4780, longitude:9.2258, priceRange:1, tags:["pizza al taglio","storico","milanese"], instagramHandle:"pizzeriaspontini", websiteURL:null, isNew:false, hours:["11:30-23:00","11:30-23:00","11:30-23:00","11:30-23:00","11:30-23:00","11:30-23:00","12:00-22:30"] },
-  { id:"baffo-bistro", name:"Baffo", zona:"Città Studi", categoria:"Ristorante", address:"Via Giacomo Ventura, 3", description:"Bistrot creativo di quartiere con menu che cambia ogni giorno. Vini naturali, atmosfera gioiosa.", latitude:45.4769, longitude:9.2244, priceRange:2, tags:["creativo","bistrot","vino naturale"], instagramHandle:"baffomilano", websiteURL:null, isNew:false, hours:[null,"12:00-14:30","12:00-14:30","12:00-14:30","12:00-23:00","12:00-23:00",null] },
-  { id:"crota-piemunteisa", name:"Crota Piemunteisa", zona:"Città Studi", categoria:"Osteria", address:"Via Hermada, 3", description:"Cucina piemontese autentica. Vitello tonnato, tajarin al ragù. Cantina eccezionale con i migliori nebbioli.", latitude:45.4757, longitude:9.2232, priceRange:3, tags:["piemontese","vitello tonnato","nebbiolo"], instagramHandle:null, websiteURL:null, isNew:false, hours:[null,"12:00-14:30","12:00-14:30","12:00-14:30","12:00-23:00","12:00-23:00","12:00-22:00"] },
-  // LORETO
-  { id:"ugo", name:"Ugo", zona:"Loreto", categoria:"Aperitivo", address:"Via Felice Cavallotti, 5", description:"Bar di quartiere moderno nel cuore di Loreto. Aperitivo informale con ottimi spritz e terrazza estiva.", latitude:45.4863, longitude:9.2098, priceRange:1, tags:["aperitivo","spritz","loreto","terrazza"], instagramHandle:"ugomilano", websiteURL:null, isNew:false, hours:[null,"17:00-01:00","17:00-01:00","17:00-01:00","17:00-01:00","17:00-01:00","17:00-01:00"] },
-  { id:"taglio", name:"Taglio", zona:"Loreto", categoria:"Pizza", address:"Via Vigevano, 10", description:"Pizza al taglio gourmet. Impasto ad alta idratazione con farciture creative che cambiano ogni giorno.", latitude:45.4858, longitude:9.2071, priceRange:1, tags:["pizza al taglio","gourmet","creativo"], instagramHandle:"tagliomilano", websiteURL:null, isNew:true, hours:["11:30-22:00","11:30-22:00","11:30-22:00","11:30-22:00","11:30-22:00","11:30-22:00",null] },
-  { id:"nonostante-marisa", name:"Nonostante Marisa", zona:"Loreto", categoria:"Osteria", address:"Via Brunico, 4", description:"Trattoria bizzarra e amatissima. Arredamento kitsch, cucina lombarda della nonna, grande selezione di grappa.", latitude:45.4867, longitude:9.2112, priceRange:2, tags:["culto","lombardo","kitsch","grappa"], instagramHandle:"nonostantemarisa", websiteURL:null, isNew:false, hours:[null,"12:30-14:30","12:30-14:30","12:30-14:30","12:30-23:00","12:30-23:00",null] },
-  { id:"rocket-loreto", name:"Rocket", zona:"Loreto", categoria:"Cocktail Bar", address:"Via Donatello, 3", description:"Bar energico vicino a Piazza Loreto. DJ set il fine settimana, spritz generosi, cocktail solidi.", latitude:45.4871, longitude:9.2120, priceRange:1, tags:["DJ","cocktail","notturno"], instagramHandle:"rocketmilano", websiteURL:null, isNew:false, hours:[null,"18:00-01:00","18:00-01:00","18:00-01:00","18:00-02:30","18:00-02:30","17:00-01:00"] },
-  { id:"american-graffiti-loreto", name:"American Graffiti", zona:"Loreto", categoria:"Street Food", address:"Via Imbonati, 18", description:"Hamburgeria americana di culto. Hamburger spessi, patatine croccanti e milkshake anni '50.", latitude:45.4878, longitude:9.2108, priceRange:1, tags:["hamburger","americano","studenti"], instagramHandle:"americangraffitimilano", websiteURL:null, isNew:false, hours:["12:00-23:00","12:00-23:00","12:00-23:00","12:00-23:00","12:00-23:30","12:00-23:30","12:00-22:30"] }
-];

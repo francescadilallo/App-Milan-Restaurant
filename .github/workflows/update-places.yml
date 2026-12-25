@@ -1,0 +1,43 @@
+name: Aggiorna locali
+
+# Nota: GitHub esegue "schedule" solo dal branch predefinito del repository.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 4 * * 1'  # ogni lunedì alle 04:00 UTC
+  push:
+    branches: [main]
+    paths: ['scripts/build_places.py', 'MilanoLocali/Resources/locali.json']
+
+concurrency:
+  group: update-places
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write  # per avviare la pubblicazione
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Test
+        run: python3 tests/test_build_places.py && node --test tests/hours.test.js
+      - name: Scarica da OpenStreetMap
+        run: python3 scripts/build_places.py
+      - name: Salva e pubblica
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/places.json data/curati-da-verificare.json
+          if git diff --cached --quiet; then echo "Nessuna novità"; exit 0; fi
+          git commit -m "chore: aggiorna dati OpenStreetMap"
+          git pull --rebase origin main
+          git push origin main
+          # i push fatti da un workflow non ne avviano altri: pubblica esplicitamente
+          gh workflow run deploy-pages.yml --ref main

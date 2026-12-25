@@ -1,6 +1,35 @@
-# Milano Locali 🍽️
+# Milano. 🍽️
 
-App iOS nativa per scoprire ristoranti e locali di Milano, organizzati per zona.
+Bar, ristoranti e pasticcerie di Milano **aperti adesso, vicino a te**, con link diretto a Instagram, sito e indicazioni.
+
+Il repository contiene due versioni:
+- **Web app** (`docs/`), pubblicata con GitHub Pages: è quella aggiornata.
+- **App iOS** in SwiftUI (`MilanoLocali/`), che usa ancora solo `locali.json`.
+
+## Web app
+
+```bash
+python3 -m http.server 8080 --bind 127.0.0.1 --directory docs   # poi apri http://localhost:8080
+python3 tests/test_build_places.py                              # test importazione dati
+node --test tests/hours.test.js                                 # test orari
+python3 scripts/build_places.py                                 # riscarica i dati
+```
+
+| File | Contenuto |
+|---|---|
+| `docs/app.js` | schermate, filtri, mappa, preferiti |
+| `docs/hours.js` | calcolo di aperto/chiuso, festività, prossima apertura |
+| `docs/places.json` | dati generati: **non modificarlo a mano** |
+| `scripts/build_places.py` | importa i dati da OpenStreetMap |
+| `data/curati-da-verificare.json` | locali di `locali.json` non ritrovati in OpenStreetMap, esclusi dalla web app |
+
+I dati si aggiornano ogni lunedì con il workflow *Aggiorna locali*. GitHub esegue i workflow programmati
+solo dal branch predefinito, che quindi deve essere `main`.
+
+Se un orario manca o è ambiguo l'app lo dice, senza indovinare. Per correggerlo basta modificarlo su
+[OpenStreetMap](https://www.openstreetmap.org). Dati © OpenStreetMap contributors, licenza ODbL.
+
+# App iOS
 
 ## Setup Xcode
 

@@ -1,4 +1,4 @@
-const CACHE = 'milano-v1';
+const CACHE = 'milano-v2';
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => {
