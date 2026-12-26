@@ -71,4 +71,8 @@ xcrun simctl listapps "$udid" | grep -a "aperto" | tee -a "$log"
 for atteso in '"ready":true,"fonte":"gps","citta":"Milano"' '"gl":true' '"senzaRete":true' 'widget aperti=' 'dal widget: '; do
   grep -qaF "$atteso" "$log" || { echo "PROVA FALLITA: $atteso" | tee -a "$log"; exit 1; }
 done
+# app e widget devono contare gli stessi locali; pochi di scarto: il widget esclude chi chiude entro 15 minuti
+app=$(sed -n 's/.*"aperti":"\([0-9]*\).*/\1/p' "$log" | head -1)
+widget=$(sed -n 's/.*widget aperti=\([0-9]*\).*/\1/p' "$log" | tail -1)
+[ $((app - widget)) -ge -3 ] && [ $((app - widget)) -le 3 ] || { echo "PROVA FALLITA: app $app aperti, widget $widget" | tee -a "$log"; exit 1; }
 echo "PROVE SUPERATE" | tee -a "$log"

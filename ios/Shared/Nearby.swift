@@ -26,7 +26,7 @@ enum NearbyState {
 /// Se è aperto o no lo decide hours.js, lo stesso file che usa l'app.
 struct Nearby {
     static let site = URL(string: "https://francescadilallo.github.io/App-Milan-Restaurant/")!
-    static let nearKm = 1.5, farKm = 6.0, maxPlaces = 500
+    static let nearKm = 1.5, farKm = 6.0, maxPlaces = 1500 // più di quanti ne abbia il centro di Roma o Firenze entro nearKm
 
     private struct Place { let id, name, tile, json: String; let km: Double }
     private let places: [Place]
@@ -107,15 +107,22 @@ struct Nearby {
     private struct Point: Decodable { let latitude, longitude: Double }
     private struct Times: Encodable { let city: String; let hours: [String?]; let holidayHours: String? }
 
+    /// Stessa formula di distKm in docs/store.js, così app e widget contano gli stessi locali.
+    private static func distance(from a: CLLocationCoordinate2D, to b: Point) -> Double {
+        let rad = Double.pi / 180
+        let x = pow(sin((b.latitude - a.latitude) * rad / 2), 2)
+            + cos(a.latitude * rad) * cos(b.latitude * rad) * pow(sin((b.longitude - a.longitude) * rad / 2), 2)
+        return 12742 * asin(sqrt(x))
+    }
+
     /// Ogni riga del file è un locale. Restituisce quelli con gli orari e quanti ce ne sono in tutto entro nearKm.
     private static func read(_ data: Data, tile: String, cities: [String], around point: CLLocationCoordinate2D) -> ([Place], Int) {
-        let here = CLLocation(latitude: point.latitude, longitude: point.longitude)
         let decoder = JSONDecoder(), encoder = JSONEncoder(), mark = Data(#""hours":["#.utf8)
         var near = 0
         let places = data.split(separator: UInt8(ascii: "\n")).compactMap { line in autoreleasepool { () -> Place? in
             let json = Data(line.last == UInt8(ascii: ",") ? line.dropLast() : line)
             guard let at = try? decoder.decode(Point.self, from: json) else { return nil }
-            let km = here.distance(from: CLLocation(latitude: at.latitude, longitude: at.longitude)) / 1000
+            let km = distance(from: point, to: at)
             if km <= nearKm { near += 1 }
             guard km <= farKm, json.range(of: mark) != nil, let row = try? decoder.decode(Row.self, from: json) else { return nil }
             let times = Times(city: cities.indices.contains(row.c) ? cities[row.c] : "", hours: row.hours, holidayHours: row.holidayHours)
