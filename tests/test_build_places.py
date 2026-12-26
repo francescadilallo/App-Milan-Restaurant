@@ -169,6 +169,22 @@ class Overture(unittest.TestCase):
         self.assertEqual((osm["facebook"], osm["id"], osm["address"]), ("292098690892967", "osm-n1", "Corso Vittorio Emanuele II, 45"))
         self.assertNotIn("_key", osm)
 
+    def test_doppioni(self):
+        def osm(id, name, lat=41.5604, hours=None, **k):
+            tags = {"amenity": "bar", "name": name, **k, **({"opening_hours": hours} if hours else {})}
+            return b.to_place({"type": "node", "id": id, "lat": lat, "lon": 14.6628, "tags": tags})
+        open_, phone = osm(1, "Bar Da Po'", hours="Mo-Su 08:00-20:00"), osm(2, "Bar da Po", phone="+39 0874 000000")
+        kept, n = b.merge_twins([phone, open_])
+        self.assertEqual((n, [p["id"] for p in kept]), (1, ["osm-n1"]))
+        self.assertTrue(kept[0]["hours"] and kept[0]["phone"])
+        separate = [[osm(1, "Bar Sport"), osm(2, "Bar Sport", lat=41.561)],                        # 67 metri
+                    [osm(1, "Bar Roma"), osm(2, "Bar Milano")], [osm(1, "Bar"), osm(2, "Caffè")],  # nomi solo generici
+                    [osm(1, "Bar Sport", hours="Mo-Su 08:00-20:00"), osm(2, "Bar Sport", hours="Mo-Su 18:00-23:00")],
+                    [osm(1, "Il Cibreo"), osm(2, "Il Cibreo Trattoria", amenity="restaurant")]]
+        for pair in separate:
+            self.assertEqual(b.merge_twins(pair)[1], 0, pair)
+        self.assertEqual(b.merge_twins([osm(1, "La Palma Bar"), osm(2, "La Palma")])[1], 1)
+
     def test_facebook(self):
         self.assertEqual(b.clean_facebook("https://it-it.facebook.com/pages/Bar-Sport/123456?ref=x"), "123456")
         self.assertIsNone(b.clean_facebook("https://www.facebook.com/profile.php?id=1"))

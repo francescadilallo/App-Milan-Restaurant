@@ -32,7 +32,7 @@ Su Mac, se Python non trova i certificati: `SSL_CERT_FILE=/etc/ssl/cert.pem pyth
 | `docs/sw.js` | uso senza rete |
 | `docs/i18n.js` | testi in italiano e inglese |
 | `docs/hours.js` | calcolo di aperto/chiuso, festività e patroni, prossima apertura |
-| `scripts/build_places.py` | unisce i dati di OpenStreetMap e Overture Maps e cerca nei loro siti Instagram e orari |
+| `scripts/build_places.py` | unisce i dati di OpenStreetMap e Overture Maps, toglie i doppioni e cerca nei loro siti Instagram e orari |
 | `scripts/site_hours.py` | legge gli orari dal sito di un locale; nel dubbio non restituisce nulla |
 
 **I dati non stanno in `main`.** Il workflow *Aggiorna locali* li rigenera il lunedì, il mercoledì e il venerdì e li salva nel branch `data`,

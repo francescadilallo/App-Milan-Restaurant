@@ -490,7 +490,7 @@ def merge_overture(places, extra):
         if near:
             m = min(near, key=lambda p: (name_key(p)[0] != name_key(e)[0],
                                          distance_m(p["latitude"], p["longitude"], e["latitude"], e["longitude"])))
-            missing = [k for k in ("address", "instagramHandle", "websiteURL", "facebook", "phone") if e[k] and not m[k]]
+            missing = [k for k in CONTACTS if e[k] and not m[k]]
             m.update({k: e[k] for k in missing})
             filled += bool(missing)
         else:
@@ -500,6 +500,42 @@ def merge_overture(places, extra):
     for p in places:
         p.pop("_key", None)
     return filled, added
+
+
+CONTACTS = ("address", "instagramHandle", "websiteURL", "facebook", "phone")
+
+
+def is_twin(a, b):
+    """Due schede dello stesso posto: stesso nome a pochi metri, o stesso nome a parte "bar", "ristorante" e simili."""
+    d = distance_m(a["latitude"], a["longitude"], b["latitude"], b["longitude"])
+    if d > 40 or (a.get("hours") and b.get("hours") and a["hours"] != b["hours"]):
+        return False
+    names = [norm(re.sub(r"['’`´]", "", p["name"])).split() for p in (a, b)]
+    if "".join(names[0]) == "".join(names[1]):
+        return True
+    cores = ["".join(w for w in n if w not in GENERIC) for n in names]
+    if d > 25 or cores[0] != cores[1] or len(cores[0]) < 4 or (a["phone"] and b["phone"] and a["phone"][-9:] != b["phone"][-9:]):
+        return False
+    return a["categoria"] == b["categoria"] or bool(exact_key(a) and exact_key(a)[1:] == (exact_key(b) or (0,))[1:])
+
+
+def merge_twins(places):
+    """Tiene la scheda più completa e ci aggiunge quello che sa solo l'altra. Restituisce (locali, unioni)."""
+    cell = lambda p: (math.floor(p["latitude"] * 2000), math.floor(p["longitude"] * 1500))  # circa 55 m
+    richness = lambda p: (bool(p.get("hours")), sum(bool(p.get(k)) for k in CONTACTS), p["id"].startswith("osm-"))
+    grid, out = defaultdict(list), []
+    for p in sorted(places, key=richness, reverse=True):
+        y, x = cell(p)
+        twin = next((q for dy in (-1, 0, 1) for dx in (-1, 0, 1) for q in grid.get((y + dy, x + dx), ()) if is_twin(q, p)), None)
+        if not twin:
+            grid[y, x].append(p)
+            out.append(p)
+            continue
+        twin.update({k: p[k] for k in CONTACTS if p.get(k) and not twin.get(k)})
+        if not twin.get("hours") and not twin.get("hoursText") and p.get("hoursText"):
+            twin["hoursText"] = p["hoursText"]
+        twin["tags"] = list(dict.fromkeys((twin["tags"] or []) + (p["tags"] or [])))[:8]
+    return out, len(places) - len(out)
 
 
 # --- Instagram dai siti dei locali ---
@@ -907,6 +943,8 @@ def main():
     if added < 150_000:
         sys.exit(f"Solo {added} locali aggiunti da Overture: dati non aggiornati.")
     print(f"Overture: {filled} schede completate, {added} locali aggiunti", flush=True)
+    osm, twins = merge_twins(osm)
+    print(f"doppioni uniti: {twins}", flush=True)
     comuni = load_comuni()
     places, lost, dropped = assign_comuni(osm, comuni)
     milano = [p for p in places if comuni.items[p["c"]] == ("Milano", "MI")]
