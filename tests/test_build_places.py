@@ -1,6 +1,7 @@
 import sys, unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+import build_places as b
 from build_places import (parse_hours, clean_url, clean_instagram, categorize, extract_instagram, choose_instagram,
                           add_from_sites, share_between_branches, check_public,
                           Comuni, assign_comuni, center_of, tile_of, due)
@@ -104,6 +105,44 @@ class Geography(unittest.TestCase):
         self.assertEqual(center_of(ps), (45.0521, 9.0521))
     def test_tile(self):
         self.assertEqual(tile_of({"latitude": 45.4655, "longitude": 9.189}), "454_91")
+
+class Overture(unittest.TestCase):
+    ROW = {"id": "0123abcd-0000-4000-8000-000000000000", "name": "Caffe Brisotti S.r.l.", "confidence": 0.98, "cat": "coffee_shop",
+           "address": "CORSO VITTORIO EMANUELE II, 45", "websites": None, "socials": ["https://www.facebook.com/292098690892967"],
+           "phones": ["+390874000000"], "meta": True, "lat": 41.5603, "lon": 14.6627}
+
+    def place(self, **k):
+        return b.from_overture({**self.ROW, **k})
+
+    def test_conversione(self):
+        p = self.place()
+        self.assertEqual((p["name"], p["categoria"], p["facebook"]), ("Caffe Brisotti", "Caffè", "292098690892967"))
+        self.assertEqual(p["address"], "Corso Vittorio Emanuele II, 45")
+        self.assertEqual(self.place(websites=["https://www.instagram.com/shabby/?hl=it"])["instagramHandle"], "shabby")
+
+    def test_scarti(self):
+        self.assertIsNone(self.place(confidence=0.5))
+        self.assertIsNone(self.place(cat="winery"))
+        self.assertIsNone(self.place(meta=False, confidence=0.7))
+        self.assertIsNone(self.place(socials=None, phones=None))
+        self.assertIsNone(self.place(meta=False, socials=None, name="Elettromeccanica Di Rienzo"))
+        self.assertIsNotNone(self.place(meta=False, socials=None, name="Cafe Prestige"))
+
+    def test_unione(self):
+        osm = b.to_place({"type": "node", "id": 1, "lat": 41.5604, "lon": 14.6628, "tags": {"amenity": "cafe", "name": "Brisotti"}})
+        places = [osm]
+        far = self.place(id="ffff", lat=41.60)
+        shifted = self.place(id="dddd", lat=41.605)  # stesso indirizzo, segnaposto spostato
+        other = self.place(id="eeee", name="Bar Centrale", socials=["https://facebook.com/barcentrale"], phones=None)
+        self.assertEqual(b.merge_overture(places, [self.place(), far, shifted, other]), (1, 2))
+        self.assertEqual((osm["facebook"], osm["id"], osm["address"]), ("292098690892967", "osm-n1", "Corso Vittorio Emanuele II, 45"))
+        self.assertNotIn("_key", osm)
+
+    def test_facebook(self):
+        self.assertEqual(b.clean_facebook("https://it-it.facebook.com/pages/Bar-Sport/123456?ref=x"), "123456")
+        self.assertIsNone(b.clean_facebook("https://www.facebook.com/profile.php?id=1"))
+        self.assertIsNone(b.clean_facebook("https://evil.example/x"))
+
 
 if __name__ == "__main__":
     unittest.main()

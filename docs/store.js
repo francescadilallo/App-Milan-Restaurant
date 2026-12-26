@@ -24,6 +24,7 @@ const Store = (() => {
   async function loadIndex() {
     const data = await getJson('./data/index.json', { cache: 'no-cache' });
     data.cities = data.cities.map(([name, prov, lat, lon, n]) => ({ name, prov, lat, lon, n, key: plain(name) }));
+    data.regions = data.regions.map(([name, ids]) => ({ name, cities: ids.map(i => data.cities[i]) }));
     index = data;
   }
 

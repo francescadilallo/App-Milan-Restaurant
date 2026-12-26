@@ -3,6 +3,7 @@
 
 Fonti:
 - OpenStreetMap per i locali, dagli estratti giornalieri di Geofabrik (circa 2,3 GB, si leggono con "osmium");
+- Overture Maps (dati di Meta, Foursquare e registri delle imprese) per i locali e i contatti che mancano lì;
 - confini comunali ISTAT (openpolis/geojson-italy) per sapere in che comune si trovano.
 
 Risultato:
@@ -15,13 +16,14 @@ il locale si ritrova in OpenStreetMap; gli altri finiscono in data/cache/curati-
 Se manca Instagram lo si cerca nel sito del locale: siti nuovi subito, gli altri a rotazione in 8 settimane.
 
 Uso:
-  pip install osmium                            # una volta sola
+  pip install osmium duckdb                         # una volta sola
   python3 scripts/build_places.py               # scarica e genera
   python3 scripts/build_places.py --raw DIR     # conserva e riusa in DIR gli estratti scaricati
   python3 scripts/build_places.py --no-sites    # non visita i siti, usa i profili già trovati
 """
 import argparse
 import datetime
+import difflib
 import html
 import ipaddress
 import json
@@ -252,6 +254,16 @@ def clean_instagram(raw):
     return handle if re.fullmatch(r"[A-Za-z0-9_.]{1,30}", handle) else None
 
 
+def clean_facebook(raw):
+    """Il nome o il numero della pagina: "https://www.facebook.com/<questo>"."""
+    raw = (raw or "").split(";")[0].strip()
+    m = re.match(r"^(?:https?://)?(?:[\w-]+\.)?facebook\.com/(?:pages/[^/?#]+/|people/[^/?#]+/|pg/)?([^/?#]+)", raw, re.I)
+    page = m[1] if m else raw.lstrip("@")
+    if page.lower() in ("profile.php", "groups", "events", "sharer", "watch", "pages", "people", "search", "p", "story.php"):
+        return None
+    return page if re.fullmatch(r"[A-Za-z0-9.\-_]{3,100}", page) else None
+
+
 def clean_phone(raw):
     p = re.sub(r"[^\d+]", "", re.split(r"[;,/]", raw or "")[0])
     return p if 6 <= len(p) <= 16 else None
@@ -267,6 +279,9 @@ def to_place(el):
     ig = clean_instagram(t.get("contact:instagram") or t.get("instagram"))
     if website and "instagram.com" in website.lower():
         ig, website = ig or clean_instagram(website), None
+    fb = clean_facebook(t.get("contact:facebook") or t.get("facebook"))
+    if website and "facebook.com" in website.lower():
+        fb, website = fb or clean_facebook(website), None
     p = {
         "id": f"osm-{el['type'][0]}{el['id']}",
         "name": name,
@@ -279,6 +294,7 @@ def to_place(el):
         "tags": build_tags(t),
         "instagramHandle": ig,
         "websiteURL": website,
+        "facebook": fb,
         "phone": clean_phone(t.get("phone") or t.get("contact:phone")),
     }
     raw = t.get("opening_hours")
@@ -347,6 +363,160 @@ def merge_curated(places, curated):
         m["instagramHandle"] = m["instagramHandle"] or clean_instagram(c.get("instagramHandle"))
         m["websiteURL"] = m["websiteURL"] or clean_url(c.get("websiteURL"))
     return missing
+
+
+# --- Overture Maps ---
+
+OVERTURE = "https://overturemaps-us-west-2.s3.amazonaws.com/?list-type=2&prefix=release/&delimiter=/"
+BEVERAGE = {"wine_bar": {"amenity": "bar", "bar": "wine_bar"}, "cafe": {"amenity": "cafe"}, "tea_room": {"amenity": "cafe"},
+            "coffee_shop": {"amenity": "cafe"}, "coffee_roastery": {"amenity": "cafe"}, "bubble_tea_shop": {"amenity": "cafe"},
+            "smoothie_juice_bar": {"amenity": "cafe"}, "bakery": {"shop": "bakery"}, "bistro": {"amenity": "restaurant"}}
+for _names, _tags in (
+        ("cocktail_bar speakeasy lounge", {"amenity": "bar", "cocktails": "yes"}),
+        ("pub irish_pub gastropub beer_bar beer_garden brewery", {"amenity": "pub"}),
+        ("bar bar_tabac sports_bar dive_bar hotel_bar beach_bar gay_bar hookah_bar tapas_bar", {"amenity": "bar"}),
+        ("ice_cream_shop gelato_shop frozen_yogurt_shop", {"amenity": "ice_cream"}),
+        ("cupcake_shop dessert_shop pancake_house chocolatier donut_shop", {"shop": "pastry"}),
+        ("fast_food_restaurant food_truck_stand doner_kebab_restaurant piadina_restaurant falafel_restaurant "
+         "fish_and_chips_restaurant hot_dog_restaurant", {"amenity": "fast_food"}),
+        ("sandwich_shop", {"amenity": "fast_food", "cuisine": "sandwich"}), ("diner salad_bar", {"amenity": "restaurant"}),
+        ("burger_restaurant", {"amenity": "restaurant", "cuisine": "burger"}), ("steakhouse", {"amenity": "restaurant", "cuisine": "steak_house"})):
+    BEVERAGE.update({n: _tags for n in _names.split()})
+LEGAL = re.compile(r"[\s,]+(s\.?\s?r\.?\s?l\.?\s?s?\.?|s\.?n\.?c\.?|s\.?a\.?s\.?|s\.?p\.?a\.?)(?=\s|$).*$", re.I)
+
+
+# registri e Foursquare elencano anche titolari e ditte di altro tipo: senza sito né social, il nome deve parlare di cibo
+FOOD = re.compile(r"bar\b|caff|cafe|coffee|pizz|risto|restaurant|trattor|oster|hoster|tavern|locanda|panific|panett|forno|\bpane\b|pasticc|dolc|gelat"
+                  r"|crep|pub\b|birr|beer|\bvin[io]\b|enotec|wine|sushi|poke|kebab|doner|burger|panin|piadin|focacc|grill|griglia|brace|bracer"
+                  r"|cucin|bistro|buffet|tavola|cibo|food|gusto|sapor|cocktail|lounge|bakery|ramen|wok|agritur|rosticc|frigg|pescat|\bpesce\b", re.I)
+
+
+def overture_tags(cat):
+    """La categoria di Overture con le etichette di OpenStreetMap. None: cantine, gastronomie, mense e simili."""
+    if cat in BEVERAGE:
+        return dict(BEVERAGE[cat])
+    if cat == "cafeteria" or not (cat or "").endswith("restaurant"):
+        return None
+    cuisine = cat[:-len("restaurant")].strip("_")
+    return {"amenity": "restaurant", "cuisine": cuisine if cuisine in CUISINE_IT or cuisine in ("pizza", "sushi", "poke", "ramen") else ""}
+
+
+def nice_case(s):
+    """I registri scrivono tutto maiuscolo: "VIA DEI MILLE 3" -> "Via dei Mille 3"."""
+    if s != s.upper():
+        return s
+    small = {"di", "del", "della", "dei", "degli", "delle", "da", "la", "e", "al", "alla"}
+    words = s.lower().split()
+    return " ".join(w if i and w in small else w.upper() if re.fullmatch(r"[ivx]{2,},?", w)
+                    else re.sub(r"(^|['.(\-/])([^\W\d_])", lambda m: m[1] + m[2].upper(), w) for i, w in enumerate(words))
+
+
+def from_overture(row):
+    name = LEGAL.sub("", " ".join((row["name"] or "").split())).strip(" -,")
+    tags = overture_tags(row["cat"])
+    links = [u for u in (row["websites"] or []) + (row["socials"] or []) if u]
+    phone = next(filter(None, map(clean_phone, row["phones"] or [])), None)
+    ig = next(filter(None, (clean_instagram(u) for u in links if "instagram.com/" in u.lower())), None)
+    fb = next(filter(None, (clean_facebook(u) for u in links if "facebook.com/" in u.lower())), None)
+    site = next((u for u in map(clean_url, row["websites"] or []) if u and not PORTALS.search(host_of(u))
+                 and "instagram.com" not in host_of(u)), None)
+    if not name or not tags or row["confidence"] < (0.6 if row["meta"] else 0.75) or not (phone or ig or fb or site):
+        return None
+    if not row["meta"] and not (ig or fb or site or FOOD.search(norm(name))):
+        return None
+    tags["name"] = name
+    return {
+        "id": "ov-" + row["id"].replace("-", "")[:16], "name": name, "categoria": categorize(tags),
+        "address": nice_case(" ".join((row["address"] or "").replace("\\n", " ").split())),
+        "latitude": round(row["lat"], 6), "longitude": round(row["lon"], 6), "tags": build_tags(tags),
+        "instagramHandle": ig, "websiteURL": site, "facebook": fb, "phone": phone,
+    }
+
+
+def read_overture(folder):
+    """Locali italiani non chiusi, prima quelli con una pagina Facebook e più affidabili."""
+    import duckdb
+    db, path = duckdb.connect(), Path(folder) / "overture.parquet"
+    if not path.exists():
+        with urllib.request.urlopen(OVERTURE, timeout=60) as r:
+            release = max(re.findall(r"release/(\d[^/<]*)/", r.read().decode()))
+        print("Overture", release, flush=True)
+        db.execute("install httpfs; load httpfs; set s3_region='us-west-2'")
+        db.execute(f"""copy (
+            select id, names.primary as name, confidence, taxonomy.primary as cat, addresses[1].freeform as address,
+                   websites, socials, phones, len(list_filter(sources, lambda s: s.dataset = 'meta')) > 0 as meta,
+                   bbox.xmin as lon, bbox.ymin as lat
+            from read_parquet('s3://overturemaps-us-west-2/release/{release}/theme=places/type=place/*')
+            where bbox.xmin between 6.5 and 18.6 and bbox.ymin between 35.4 and 47.2
+              and list_contains(taxonomy.hierarchy, 'food_and_drink') and confidence >= 0.6
+              and coalesce(addresses[1].country, 'IT') = 'IT' and coalesce(operating_status, 'open') = 'open'
+        ) to '{path}.part' (format parquet)""")
+        Path(f"{path}.part").rename(path)
+    cur = db.execute(f"select * from '{path}' order by meta desc, confidence desc, id")
+    cols = [d[0] for d in cur.description]
+    while rows := cur.fetchmany(10_000):
+        yield from filter(None, (from_overture(dict(zip(cols, r))) for r in rows))
+
+
+def name_key(p):
+    if "_key" not in p:
+        n = norm(p["name"])
+        core = [w for w in n.split() if w not in GENERIC and len(w) > 1]
+        p["_key"] = (n, frozenset(core), "".join(core), (p["phone"] or "")[-9:])
+    return p["_key"]
+
+
+def same_place(a, b):
+    """Stesso telefono, stesso nome o nome quasi uguale, a pochi passi."""
+    d = distance_m(a["latitude"], a["longitude"], b["latitude"], b["longitude"])
+    if d > 400:
+        return False
+    (na, ca, ja, ta), (nb, cb, jb, tb) = name_key(a), name_key(b)
+    if na == nb:
+        return True
+    if not ca or not cb or d > 150:
+        return False
+    if ca <= cb or cb <= ca or (ta and ta == tb and ca & cb):
+        return True
+    short, long = sorted((ja, jb), key=len)
+    return (len(short) >= 6 and short in long) or (len(short) >= 5 and difflib.SequenceMatcher(None, ja, jb).ratio() >= 0.88)
+
+
+def exact_key(p):
+    """Stesso nome, via e civico: è lo stesso posto anche se il segnaposto è spostato."""
+    number, street = house_number(p["address"]), frozenset(street_key(p["address"]))
+    return number and street and (norm(p["name"]), street, number)
+
+
+def merge_overture(places, extra):
+    """Completa i locali già presenti e aggiunge gli altri. Restituisce (completati, aggiunti)."""
+    cell = lambda p: (math.floor(p["latitude"] * 250), math.floor(p["longitude"] * 200))  # circa 400 m
+    grid, exact = defaultdict(list), defaultdict(list)
+    def add(p):
+        grid[cell(p)].append(p)
+        if exact_key(p):
+            exact[exact_key(p)].append(p)
+    for p in places:
+        add(p)
+    filled = added = 0
+    for e in extra:
+        y, x = cell(e)
+        near = [p for dy in (-1, 0, 1) for dx in (-1, 0, 1) for p in grid.get((y + dy, x + dx), ()) if same_place(p, e)]
+        near = near or [p for p in exact.get(exact_key(e), ())
+                        if distance_m(p["latitude"], p["longitude"], e["latitude"], e["longitude"]) < 3000]
+        if near:
+            m = min(near, key=lambda p: (name_key(p)[0] != name_key(e)[0],
+                                         distance_m(p["latitude"], p["longitude"], e["latitude"], e["longitude"])))
+            missing = [k for k in ("address", "instagramHandle", "websiteURL", "facebook", "phone") if e[k] and not m[k]]
+            m.update({k: e[k] for k in missing})
+            filled += bool(missing)
+        else:
+            places.append(e)
+            add(e)
+            added += 1
+    for p in places:
+        p.pop("_key", None)
+    return filled, added
 
 
 # --- Instagram dai siti dei locali ---
@@ -483,16 +653,26 @@ def in_ring(x, y, ring):
     return inside
 
 
+# capoluoghi che non si chiamano come la provincia
+CAPITALS = {"RC": ["Reggio di Calabria"], "FC": ["Forlì", "Cesena"], "MB": ["Monza"], "PU": ["Pesaro", "Urbino"], "VB": ["Verbania"],
+            "BT": ["Barletta", "Andria", "Trani"], "MS": ["Massa", "Carrara"], "AO": ["Aosta"], "OT": ["Olbia"], "VS": ["Sanluri"],
+            "OG": ["Tortolì"], "CI": ["Carbonia", "Iglesias"]}
+
+
 class Comuni:
     CELL = 0.05
 
     def __init__(self, geojson):
         self.items, self.grid = [], defaultdict(list)
+        self.regions = defaultdict(list)  # regione -> capoluoghi
         for f in geojson["features"]:
             g, p = f["geometry"], f["properties"]
             polys = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
             n = len(self.items)
-            self.items.append((p["name"].split("/")[0].strip(), p["prov_acr"]))
+            name, prov = p["name"].split("/")[0].strip(), p["prov_acr"]
+            self.items.append((name, prov))
+            if name in CAPITALS.get(prov, [p.get("prov_name", "").split("/")[0]]):
+                self.regions[p["reg_name"].split("/")[0]].append(n)
             for poly in polys:
                 xs, ys = [c[0] for c in poly[0]], [c[1] for c in poly[0]]
                 box = (min(xs), min(ys), max(xs), max(ys))
@@ -637,6 +817,7 @@ def write(places, comuni, updated):
         rows = [dump({k: v for k, v in p.items() if v not in (None, "", [])}) for p in items]
         (tmp / "t" / f"{key}.json").write_text("[\n" + ",\n".join(rows) + "\n]\n")
     (tmp / "index.json").write_text(dump({"updated": updated, "cities": cities,
+                                          "regions": [[r, sorted(renum[c] for c in cs if c in renum)] for r, cs in sorted(comuni.regions.items())],
                                           "tiles": {k: len(v) for k, v in sorted(tiles.items())}}) + "\n")
     shutil.rmtree(OUT, ignore_errors=True)
     tmp.rename(OUT)
@@ -661,8 +842,13 @@ def main():
         print(f"{area}: totale {len(by_id)}", flush=True)
     if len(by_id) < MIN_PLACES:
         sys.exit(f"Solo {len(by_id)} locali ricevuti: dati non aggiornati.")
+    osm = list(by_id.values())
+    filled, added = merge_overture(osm, read_overture(folder))
+    if added < 150_000:
+        sys.exit(f"Solo {added} locali aggiunti da Overture: dati non aggiornati.")
+    print(f"Overture: {filled} schede completate, {added} locali aggiunti", flush=True)
     comuni = load_comuni()
-    places, lost, dropped = assign_comuni(list(by_id.values()), comuni)
+    places, lost, dropped = assign_comuni(osm, comuni)
     milano = [p for p in places if comuni.items[p["c"]] == ("Milano", "MI")]
     for p in milano:
         p["zona"] = zone_for(p["latitude"], p["longitude"])
@@ -687,7 +873,8 @@ def main():
           f"fuori dai confini: {lost}, scartati {dropped}\n"
           f"{n(lambda p: p.get('hours'))} con orari · {n(lambda p: p.get('hoursText'))} orari solo testo · "
           f"{n(lambda p: p.get('websiteURL'))} con sito · {n(lambda p: p.get('phone'))} con telefono\n"
-          f"Instagram: {before} da OpenStreetMap + {from_sites} dai siti + {from_branches} da altre sedi\n"
+          f"{n(lambda p: p.get('facebook'))} con Facebook · {n(lambda p: not any(p.get(k) for k in ('facebook', 'instagramHandle', 'websiteURL', 'phone')))} senza contatti\n"
+          f"Instagram: {before} dalle fonti + {from_sites} dai siti + {from_branches} da altre sedi\n"
           f"curati non trovati: {len(missing)}")
 
 

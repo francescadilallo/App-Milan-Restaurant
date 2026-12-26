@@ -32,9 +32,9 @@ jobs:
           if git fetch --depth 1 origin data; then
             git show FETCH_HEAD:cache/instagram.json > data/cache/instagram.json
           fi
-      - name: Scarica da OpenStreetMap
+      - name: Scarica i locali
         run: |
-          python3 -m venv "$RUNNER_TEMP/py" && "$RUNNER_TEMP/py/bin/pip" install --quiet osmium
+          python3 -m venv "$RUNNER_TEMP/py" && "$RUNNER_TEMP/py/bin/pip" install --quiet osmium duckdb
           "$RUNNER_TEMP/py/bin/python" scripts/build_places.py
       - name: Salva nel branch "data" e pubblica
         env:
@@ -50,6 +50,6 @@ jobs:
           export GIT_AUTHOR_EMAIL="github-actions[bot]@users.noreply.github.com" GIT_COMMITTER_EMAIL="github-actions[bot]@users.noreply.github.com"
           cd "$GIT_WORK_TREE"
           git add -A .
-          git push --force origin "$(git commit-tree "$(git write-tree)" -m 'Dati OpenStreetMap'):refs/heads/data"
+          git push --force origin "$(git commit-tree "$(git write-tree)" -m 'Dati dei locali'):refs/heads/data"
           # i push fatti da un workflow non ne avviano altri: pubblica esplicitamente
           gh workflow run deploy-pages.yml --ref main --repo "$GITHUB_REPOSITORY"

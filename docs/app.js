@@ -62,6 +62,9 @@ const CATEGORIES = ['Bar', 'Caffè', 'Pasticceria', 'Ristorante', 'Pizza', 'Oste
   'Gelateria', 'Panetteria', 'Street Food', 'Hamburgheria', 'Sushi', 'Rooftop'];
 const PRICE = ['', '€', '€€', '€€€', '€€€€'];
 const NEAR_KM = 1.5;                  // raggio di "intorno a te"
+const FEW_KM = 6;                     // se lì sono pochi, fin dove cercarne altri
+const HAS = { instagram: l => l.instagramHandle, facebook: l => l.facebook, site: l => safeUrl(l.websiteURL), phone: l => l.phone };
+const SERVICES = ['dehor', 'asporto', 'vegetariano', 'vegano', 'senza glutine', 'accessibile'];
 const RINGS = [3, 8, 15, 25, 40];     // si allarga la ricerca finché ci sono abbastanza locali
 const ENOUGH = 150;
 const PAGE = 20;                      // locali mostrati per sezione
@@ -71,10 +74,11 @@ let dataState = 'loading';            // 'loading' | 'ready' | 'error'
 let geoState = 'pending';             // 'pending' | 'granted' | 'denied'
 let me = null;                        // posizione dell'utente
 let here = null;                      // punto da cui si cerca: {lat, lon, source: 'gps'|'city', city, km, notice}
-let filterZona = null, filterCat = null, filterOpenNow = false, searchQuery = '';
+let filterZona = null, filterOpenNow = false, searchQuery = '';
+const filterCats = new Set(), filterHas = new Set(), filterTags = new Set(); // tipi (uno qualsiasi), contatti e servizi (tutti)
 let openView = localStorage.getItem('mlOpenView') === 'lista' ? 'lista' : 'carte';
 let previousScreen = 'vicino', currentZona = null, currentDetail = null;
-let detailMap = null, mainMap = null, mainMarkers = [], userMarker = null, mapDirty = true;
+let detailMap = null, mainMap = null, mainMarkers = new Map(), mapSelected = null, userMarker = null, mapDirty = true;
 let _searchTimer = null, _mapTimer = null, _hereToken = 0;
 const _shown = { open: PAGE, unknown: PAGE, closed: PAGE };
 const _scrollPos = {};
@@ -93,6 +97,7 @@ const ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;
 const esc = v => String(v == null ? '' : v).replace(/[&<>"']/g, c => ESC[c]);
 const safeUrl = u => /^https?:\/\//i.test(u || '') ? u : '';
 const igUrl = h => `https://www.instagram.com/${encodeURIComponent(h)}/`;
+const fbUrl = p => `https://www.facebook.com/${encodeURIComponent(p)}`;
 const dirUrl = l => `https://www.google.com/maps/dir/?api=1&destination=${l.latitude},${l.longitude}`;
 const siteName = u => u.replace(/^https?:\/\/(www\.)?/i, '').replace(/[/?#].*$/, '');
 const metaLine = parts => esc(parts.filter(Boolean).join(' · '));
@@ -129,11 +134,13 @@ function badgeHtml(l) {
 const icon = path => `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${path}</svg>`;
 const ICONS = {
   ig: icon('<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.2 6.8h.01"/>'),
+  fb: icon('<path d="M10.5 21v-8H8V9.5h2.5V7c0-2.8 1.7-4.5 4.5-4.5h2V6h-1.5c-1 0-1.5.5-1.5 1.5v2h3L16.5 13H14v8z"/>'),
   web: icon('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/>'),
   dir: icon('<path d="M3 11 21 3l-8 18-2-8z"/>'),
   tel: icon('<path d="M21 16.9v2.6a2 2 0 0 1-2.2 2A18 18 0 0 1 2.5 5.2 2 2 0 0 1 4.5 3h2.6l2 5-2 1.6a14 14 0 0 0 6.3 6.3L15 14z"/>'),
   search: icon('<circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/>'),
   pin: icon('<path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>'),
+  filter: icon('<path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.5"/><circle cx="8" cy="17" r="2.5"/>'),
   look: icon('<circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/>'),
 };
 const heart = on => `<svg width="20" height="20" viewBox="0 0 24 24" fill="${on ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`;
@@ -151,17 +158,23 @@ document.addEventListener('DOMContentLoaded', () => {
     locate(); // il permesso si chiede dopo aver spiegato a cosa serve
   });
 
-  const savedCat = localStorage.getItem('mlFilterCat');
-  if (CATEGORIES.includes(savedCat)) filterCat = savedCat;
-  filterOpenNow = localStorage.getItem('mlFilterOpen') === 'true';
+  try {
+    const f = JSON.parse(localStorage.getItem('apFilters')) || {};
+    (f.cats || []).filter(c => CATEGORIES.includes(c)).forEach(c => filterCats.add(c));
+    (f.has || []).filter(h => h in HAS).forEach(h => filterHas.add(h));
+    (f.tags || []).filter(x => SERVICES.includes(x)).forEach(x => filterTags.add(x));
+    filterOpenNow = !!f.open;
+  } catch { /* filtri illeggibili */ }
 
-  buildCatBar();
+  document.querySelectorAll('.filter-bar').forEach(buildFilterBar);
+  buildFilterPanel();
   bindLook();
   bindTabs();
   bindSearch();
   $('city-btn').addEventListener('click', () => openTab('scopri'));
   $('filter-overlay').addEventListener('click', closeDrawer);
-  $('drawer-clear').addEventListener('click', clearFilters);
+  $('filters-clear').addEventListener('click', clearFilters);
+  $('filters-show').addEventListener('click', closeDrawer);
   $('back-from-zona').addEventListener('click', () => goBack('scopri'));
   $('back-from-detail').addEventListener('click', () => { clearHash(); goBack(previousScreen); });
   window.addEventListener('hashchange', openDeepLink);
@@ -235,11 +248,12 @@ async function setHere(next) {
   const token = ++_hereToken;
   here = { ...next, km: 0 };
   filterZona = null;
-  searchQuery = $('search-input').value = '';
+  setQuery('');
   dataState = 'loading';
   resetShown();
   invalidate();
   syncChips();
+  deselect();
   if (mainMap) mainMap.setView([here.lat, here.lon], 15, { animate: false });
   renderCurrent();
   for (const km of RINGS) {
@@ -304,8 +318,10 @@ function invalidate() { _version++; mapDirty = true; }
 function resetShown() { _shown.open = _shown.unknown = _shown.closed = PAGE; }
 
 function filtersChanged() {
+  localStorage.setItem('apFilters', JSON.stringify({ cats: [...filterCats], has: [...filterHas], tags: [...filterTags], open: filterOpenNow }));
   resetShown();
   invalidate();
+  if (mapSelected && !filtered().includes(mapSelected)) deselect();
   syncChips();
   renderCurrent();
 }
@@ -324,7 +340,9 @@ function filtered() {
   _filteredVersion = _version;
   _filtered = Store.all().filter(l =>
     (!filterZona || l.zona === filterZona) &&
-    (!filterCat || l.categoria === filterCat) &&
+    (!filterCats.size || filterCats.has(l.categoria)) &&
+    [...filterHas].every(h => HAS[h](l)) &&
+    [...filterTags].every(x => l.tags.includes(x)) &&
     words.every(w => searchText(l).includes(w)) &&
     (!filterOpenNow || isOpen(l)));
   return _filtered;
@@ -333,57 +351,93 @@ function filtered() {
 /* ...e che stanno nel raggio di ricerca, dal più vicino */
 const nearby = () => filtered().map(l => ({ l, d: distOf(l) })).filter(x => x.d <= here.km).sort((a, b) => a.d - b.d);
 
-function bindSearch() {
-  const later = fn => () => { clearTimeout(_searchTimer); _searchTimer = setTimeout(fn, 150); };
-  $('search-input').addEventListener('input', later(() => { searchQuery = $('search-input').value.trim(); filtersChanged(); }));
-  $('city-input').addEventListener('input', later(renderCities));
+function setQuery(text) {
+  searchQuery = text.trim();
+  ['search-input', 'map-input'].forEach(id => { if ($(id).value.trim() !== searchQuery) $(id).value = searchQuery; });
 }
 
-function buildCatBar() {
-  const bar = $('cat-bar');
-  bar.innerHTML = '';
-  const add = (cls, onClick) => {
-    const b = document.createElement('button');
-    b.className = `cat-chip ${cls}`;
-    b.addEventListener('click', onClick);
-    bar.appendChild(b);
-    return b;
-  };
-  add('me-chip', () => decideHere(true));
-  add('zone-chip', () => { if (filterZona) { filterZona = null; filtersChanged(); } else openZones(); });
-  add('open-now-chip', () => {
-    filterOpenNow = !filterOpenNow;
-    localStorage.setItem('mlFilterOpen', filterOpenNow);
+function bindSearch() {
+  const later = fn => () => { clearTimeout(_searchTimer); _searchTimer = setTimeout(fn, 150); };
+  ['search-input', 'map-input'].forEach(id => $(id).addEventListener('input', later(() => { setQuery($(id).value); filtersChanged(); })));
+  $('city-input').addEventListener('input', later(renderCities));
+  // sulla mappa il nome di una città ci porta lì
+  $('map-input').addEventListener('keydown', e => {
+    if (e.key !== 'Enter') return;
+    const text = $('map-input').value.trim(), english = I18N.cityByEn(text)[0];
+    const city = Store.index && text && (Store.searchCities(text, 1)[0] || (english && Store.city(english)));
+    $('map-input').blur();
+    if (!city || !mainMap || (plain(city.name) !== plain(text) && !english)) return;
+    clearTimeout(_searchTimer);
+    setQuery('');
     filtersChanged();
+    mainMap.setView([city.lat, city.lon], 15);
   });
-  CATEGORIES.forEach(name => {
-    add('', () => {
-      filterCat = filterCat === name ? null : name;
-      localStorage.setItem('mlFilterCat', filterCat || '');
-      filtersChanged();
-    }).dataset.cat = name;
-  });
-  syncChips();
+}
+
+const toggle = (set, v) => { if (!set.delete(v)) set.add(v); filtersChanged(); };
+const toggleOpen = () => { filterOpenNow = !filterOpenNow; filtersChanged(); };
+
+function addChip(parent, cls, onClick, data = {}) {
+  const b = document.createElement('button');
+  b.className = `cat-chip ${cls}`;
+  Object.assign(b.dataset, data);
+  b.addEventListener('click', onClick);
+  parent.appendChild(b);
+  return b;
+}
+
+/* La stessa barra sta sopra l'elenco e sopra la mappa */
+function buildFilterBar(bar) {
+  addChip(bar, 'all-chip', () => openPanel('filters-drawer'));
+  addChip(bar, 'me-chip', () => decideHere(true));
+  addChip(bar, 'zone-chip', () => { if (filterZona) { filterZona = null; filtersChanged(); } else openZones(); });
+  addChip(bar, 'open-now-chip', toggleOpen);
+  CATEGORIES.forEach(name => addChip(bar, '', () => toggle(filterCats, name), { cat: name }));
+}
+
+function buildFilterPanel() {
+  const box = $('filters-options');
+  const group = key => {
+    const p = document.createElement('p'), d = document.createElement('div');
+    p.className = 'drawer-label';
+    p.dataset.t = key;
+    d.className = 'drawer-options';
+    box.append(p, d);
+    return d;
+  };
+  addChip(group('when'), 'open-now-chip', toggleOpen);
+  const cats = group('kind'), has = group('contacts'), services = group('services');
+  CATEGORIES.forEach(name => addChip(cats, '', () => toggle(filterCats, name), { cat: name }));
+  Object.keys(HAS).forEach(h => addChip(has, '', () => toggle(filterHas, h), { has: h }));
+  SERVICES.forEach(x => addChip(services, '', () => toggle(filterTags, x), { service: x }));
 }
 
 const setPressed = (el, on) => { el.classList.toggle('active', on); el.setAttribute('aria-pressed', on); };
+const capital = s => s[0].toUpperCase() + s.slice(1);
 
 function syncChips() {
-  const bar = $('cat-bar'), meChip = bar.querySelector('.me-chip'), open = bar.querySelector('.open-now-chip'), zone = bar.querySelector('.zone-chip');
-  meChip.innerHTML = `${ICONS.dir}${esc(t('backToMe'))}`;
-  meChip.hidden = !(here && here.source === 'city' && geoState === 'granted' && !here.notice);
-  open.textContent = t('openNow');
-  setPressed(open, filterOpenNow);
-  zone.hidden = !inMilano();
-  zone.textContent = filterZona ? `${I18N.zoneName(filterZona)} ✕` : t('zone');
-  setPressed(zone, !!filterZona);
-  bar.querySelectorAll('[data-cat]').forEach(c => { c.textContent = I18N.cat(c.dataset.cat); setPressed(c, c.dataset.cat === filterCat); });
+  const n = filterCats.size + filterHas.size + filterTags.size + filterOpenNow;
+  const each = (sel, text, on) => document.querySelectorAll(sel).forEach(b => { b.textContent = text(b); setPressed(b, on(b)); });
+  document.querySelectorAll('.all-chip').forEach(b => {
+    b.innerHTML = `${ICONS.filter}${esc(t('filters'))}${n ? `<b>${n}</b>` : ''}`;
+  });
+  document.querySelectorAll('.me-chip').forEach(b => {
+    b.innerHTML = `${ICONS.dir}${esc(t('backToMe'))}`;
+    b.hidden = b.parentElement.id === 'map-bar' || !(here && here.source === 'city' && geoState === 'granted' && !here.notice);
+  });
+  each('.zone-chip', () => filterZona ? `${I18N.zoneName(filterZona)} ✕` : t('zone'), () => !!filterZona);
+  document.querySelectorAll('.zone-chip').forEach(b => { b.hidden = !inMilano(); });
+  each('.open-now-chip', () => t('openNow'), () => filterOpenNow);
+  each('[data-cat]', b => I18N.cat(b.dataset.cat), b => filterCats.has(b.dataset.cat));
+  each('[data-has]', b => ({ facebook: 'Facebook' })[b.dataset.has] || t(b.dataset.has), b => filterHas.has(b.dataset.has));
+  each('[data-service]', b => capital(I18N.tag(b.dataset.service)), b => filterTags.has(b.dataset.service));
+  if (here && dataState === 'ready') $('filters-show').textContent = count('showN', isActive('mappa') ? inView().length : nearby().length);
 }
 
 function clearFilters() {
-  filterZona = filterCat = null; filterOpenNow = false; searchQuery = $('search-input').value = '';
-  localStorage.removeItem('mlFilterCat'); localStorage.removeItem('mlFilterOpen');
-  closeDrawer();
+  filterZona = null; filterOpenNow = false;
+  [filterCats, filterHas, filterTags].forEach(s => s.clear());
+  setQuery('');
   filtersChanged();
 }
 
@@ -395,11 +449,14 @@ const timeBar = s => `<span class="left" aria-hidden="true"><i style="width:${s.
 
 /* ── Scheda in lista ── */
 function quickLinks(l) {
+  const web = !!l.instagramHandle + !!safeUrl(l.websiteURL) + !!l.facebook; // al massimo tre tasti: con pochi link c'è posto per il telefono
   const link = (href, svg, text) =>
     `<a class="quick-link" href="${esc(href)}" target="_blank" rel="noopener noreferrer" aria-label="${text}: ${esc(l.name)}">${svg}${text}</a>`;
   return `<div class="quick-links">
     ${l.instagramHandle ? link(igUrl(l.instagramHandle), ICONS.ig, t('instagram')) : ''}
     ${safeUrl(l.websiteURL) ? link(l.websiteURL, ICONS.web, t('site')) : ''}
+    ${l.facebook && !(l.instagramHandle && safeUrl(l.websiteURL)) ? link(fbUrl(l.facebook), ICONS.fb, 'Facebook') : ''}
+    ${l.phone && web < 2 ? `<a class="quick-link" href="tel:${esc(l.phone)}" aria-label="${t('call')}: ${esc(l.name)}">${ICONS.tel}${t('call')}</a>` : ''}
     ${link(dirUrl(l), ICONS.dir, t('directions'))}
   </div>`;
 }
@@ -485,13 +542,14 @@ function renderVicino() {
     groups[s === 'holiday' ? 'unknown' : s].push(x);
   });
   const near = groups.open.filter(x => x.d <= NEAR_KM);
-  subtitle.textContent = near.length ? count(here.source === 'gps' ? 'nearMe' : 'nearCity', near.length) : t('nearNone');
+  const toCheck = groups.unknown.filter(x => x.d <= NEAR_KM).length;
+  subtitle.textContent = near.length ? count(here.source === 'gps' ? 'nearMe' : 'nearCity', near.length) : toCheck ? count('nearCheck', toCheck) : t('nearNone');
 
   list.innerHTML = '';
   // Gli aperti lontani non devono coprire quelli dietro l'angolo senza orari
-  const few = near.length < 3, openList = filterOpenNow || searchQuery || few ? groups.open : near;
+  const few = near.length < 3, openList = filterOpenNow || searchQuery ? groups.open : few ? groups.open.filter(x => x.d <= FEW_KM) : near;
   const festivo = groups.unknown.some(x => statusOf(x.l).state === 'holiday');
-  section(list, 'open', openList, few && groups.open.length ? t('fewOpen') : '');
+  section(list, 'open', openList, few && openList.length ? t('fewOpen') : '');
   section(list, 'unknown', groups.unknown, t(festivo ? 'noteHoliday' : 'noteUnknown'));
   section(list, 'closed', groups.closed, '');
   if (!list.children.length) list.innerHTML = message(t(filterOpenNow ? 'noOpen' : 'noResults'));
@@ -576,6 +634,7 @@ function cityRow(c, d) {
   return b;
 }
 
+const _openRegions = new Set();
 function renderCities() {
   const list = $('city-list'), scroll = list.scrollTop, text = $('city-input').value.trim();
   if (!Store.index) { if (dataState === 'error') notReady(list); else list.innerHTML = message(t('loading')); return; }
@@ -620,6 +679,16 @@ function renderCities() {
   BIG_CITIES.forEach(([name, prov]) => {
     const c = Store.city(name, prov);
     if (c) g.appendChild(photoCard(photos[`città:${name}`], I18N.city(name), `<span class="zone-count">${count('places', c.n)}</span>`, () => chooseCity(c)));
+  });
+  title('capitals');
+  Store.index.regions.forEach(r => {
+    const d = document.createElement('details');
+    d.className = 'region';
+    d.innerHTML = `<summary>${esc(I18N.region(r.name))}</summary>`;
+    r.cities.forEach(c => d.appendChild(cityRow(c)));
+    d.open = _openRegions.has(r.name);
+    d.addEventListener('toggle', () => _openRegions[d.open ? 'add' : 'delete'](r.name));
+    list.appendChild(d);
   });
   list.scrollTop = scroll;
 }
@@ -706,7 +775,8 @@ function renderDetail() {
   const actions = [
     l.instagramHandle && [ext(igUrl(l.instagramHandle)), ICONS.ig, t('instagram')],
     site && [ext(site), ICONS.web, t('site')],
-    !l.instagramHandle && !site && [ext(`https://www.google.com/search?q=${query}`), ICONS.search, t('google')],
+    l.facebook && [ext(fbUrl(l.facebook)), ICONS.fb, 'Facebook'],
+    !l.instagramHandle && !site && !l.facebook && [ext(`https://www.google.com/search?q=${query}`), ICONS.search, t('google')],
     l.phone && [`href="tel:${esc(l.phone)}"`, ICONS.tel, t('call')],
     [ext(dirUrl(l)), ICONS.dir, t('directions')],
   ].filter(Boolean);
@@ -744,20 +814,97 @@ function drawDetailMap() {
   const at = [currentDetail.latitude, currentDetail.longitude];
   detailMap = L.map('detail-map', { zoomControl: false, dragging: false, scrollWheelZoom: false, touchZoom: false, doubleClickZoom: false }).setView(at, 16);
   addTiles(detailMap);
-  L.marker(at, { icon: pinIcon(currentDetail) }).addTo(detailMap);
+  L.marker(at, { icon: pinIcon(bubbleHtml(currentDetail, 'selected')) }).addTo(detailMap);
 }
 
 /* ── Mappa ── */
-function addTiles(map) {
-  map.attributionControl.setPrefix(false);
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>',
-  }).addTo(map);
+/* Sfondo vettoriale di OpenFreeMap (gratuito, senza chiave), ricolorato con i toni dell'app.
+   La libreria si scarica solo alla prima mappa; se non parte (telefoni vecchi, rete assente) resta la mappa classica. */
+const GL = [
+  ['https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js', 'sha256-vpYzxNhw4m+zfxz+XFp3GBZnEUAD6hYgeseFDY2ordE='],
+  ['https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.1.1/leaflet-maplibre-gl.js', 'sha256-x8Cjg/A4b5PItlhNceMiluJQYYh88VyVu1gRLRfbYFg='],
+];
+const PALETTE = {
+  light: { ground: '#f2f3f6', urban: '#edeff3', green: '#d8ead9', water: '#bdd7f1', building: '#e5e8ee', road: '#ffffff', edge: '#dfe3ea', path: '#e6e9ef', text: '#5f687b', waterText: '#4f7db0' },
+  dark: { ground: '#12151d', urban: '#151923', green: '#172a22', water: '#1a3350', building: '#1b202b', road: '#2d3445', edge: '#12151d', path: '#20263a', text: '#8a94aa', waterText: '#6f97c4' },
+};
+let _mainTiles = false, _gl = null, _style = null;
+const loadScript = ([src, integrity]) => new Promise((ok, no) => {
+  const s = document.createElement('script');
+  Object.assign(s, { src, integrity, crossOrigin: 'anonymous', onload: ok, onerror: no });
+  document.head.appendChild(s);
+});
+
+function loadGl() {
+  if (!_gl) {
+    _gl = (async () => {
+      const style = fetch('https://tiles.openfreemap.org/styles/positron').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+      style.catch(() => {}); // l'errore si gestisce sotto, con la mappa di riserva
+      await loadScript(GL[0]);
+      await loadScript(GL[1]);
+      _style = await style;
+    })();
+    _gl.catch(() => { _gl = null; });
+  }
+  return _gl;
 }
 
-function pinIcon(l) {
-  return L.divIcon({ className: '', iconSize: [44, 44], iconAnchor: [22, 22], html: `<div class="pin ${statusOf(l).state}"></div>` });
+function mapStyle() {
+  const c = PALETTE[document.documentElement.dataset.theme] || PALETTE.light, style = structuredClone(_style);
+  const color = l => /water/.test(l.id) ? c.water : /park|wood/.test(l.id) ? c.green : l.id === 'building' ? c.building : /residential/.test(l.id) ? c.urban
+    : /casing|boundary|railway/.test(l.id) ? c.edge : /path/.test(l.id) ? c.path : /highway|tunnel|aeroway/.test(l.id) ? c.road : c.ground;
+  style.layers = style.layers.filter(l => l.type !== 'raster' && !/shield|dashline/.test(l.id));
+  style.layers.forEach(l => {
+    if (l.type === 'symbol') {
+      l.paint = { ...l.paint, 'text-color': /water/.test(l.id) ? c.waterText : c.text, 'text-halo-color': c.ground, 'text-halo-width': 1.2 };
+      if (l.layout && l.layout['text-field']) l.layout['text-field'] = ['coalesce', ['get', `name:${I18N.lang}`], ['get', 'name']];
+      if (/label_(city|town|village|other)/.test(l.id)) l.minzoom = Math.max(l.minzoom || 0, PIN_ZOOM); // da lontano le città sono le nostre etichette
+    } else {
+      l.paint = { ...l.paint, [`${l.type}-color`]: color(l) };
+      if (l.id === 'building') l.paint['fill-outline-color'] = c.edge;
+    }
+  });
+  return style;
 }
+
+const mapLayers = new Set();
+async function addTiles(map) {
+  map.attributionControl.setPrefix(false);
+  let gone = false;
+  map.on('unload', () => { gone = true; });
+  try {
+    await loadGl();
+    if (gone) return;
+    const layer = L.maplibreGL({ style: mapStyle(), interactive: false }).addTo(map);
+    mapLayers.add(layer);
+    map.on('unload', () => mapLayers.delete(layer));
+  } catch {
+    if (!gone) L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>',
+    }).addTo(map);
+  }
+}
+const restyleMaps = () => mapLayers.forEach(l => { const m = l.getMaplibreMap(); if (m) m.setStyle(mapStyle()); });
+
+const GLYPH = {
+  cup: '<path d="M4 8h13v8a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM17 9h1a3 3 0 0 1 0 6h-1M8 2v2M13 2v2"/>',
+  fork: '<path d="M4 3v5a3 3 0 0 0 6 0V3M7 3v18M19 21V3c-2.5 1-4 4-4 7v4h4"/>',
+  pizza: '<path d="M12 21 3.5 6.5c5.5-3 11.5-3 17 0zM10 9.5h.01M14 9.5h.01M12 14h.01"/>',
+  glass: '<path d="M4 4h16l-8 9zM12 13v8M8 21h8"/>',
+  wine: '<path d="M8 3h8l1 6a5 5 0 0 1-10 0zM12 14v7M8 21h8"/>',
+  beer: '<path d="M5 8h11v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2zM16 11h2a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-2M5 8a3 3 0 0 1 3-4 4 4 0 0 1 6 0 3 3 0 0 1 2 4"/>',
+  cone: '<path d="m7 11 5 10 5-10M6.5 11a2.5 2.5 0 0 1 .5-4.5 5 5 0 0 1 10 0 2.5 2.5 0 0 1 .5 4.5z"/>',
+  cake: '<path d="m5.5 12 1.5 9h10l1.5-9M5 12a3 3 0 0 1 1-5.5 6 6 0 0 1 12 0A3 3 0 0 1 19 12zM10 15v3M14 15v3"/>',
+  bread: '<path d="M6 11a3.5 3.5 0 0 1 1-7h10a3.5 3.5 0 0 1 1 7v7a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/>',
+  burger: '<path d="M4 10c0-7 16-7 16 0zM3 14h18M5 17.5h14c0 2-1 3-3 3H8c-2 0-3-1-3-3z"/>',
+  fish: '<path d="M3 12c4-6.5 11-6.5 14.5 0C14 18.5 7 18.5 3 12zM17.5 12 21 8.5v7zM8 11h.01"/>',
+};
+const GLYPH_OF = { 'Bar': 'cup', 'Caffè': 'cup', 'Pasticceria': 'cake', 'Pizza': 'pizza', 'Cocktail Bar': 'glass', 'Aperitivo': 'glass', 'Rooftop': 'glass',
+  'Vineria': 'wine', 'Pub': 'beer', 'Gelateria': 'cone', 'Panetteria': 'bread', 'Street Food': 'burger', 'Hamburgheria': 'burger', 'Sushi': 'fish' };
+
+const bubbleHtml = (l, extra = '', label = '') =>
+  `<div class="pin ${statusOf(l).state} ${extra}">${icon(GLYPH[GLYPH_OF[l.categoria] || 'fork'])}</div>${label ? `<span class="pin-label">${esc(label)}</span>` : ''}`;
+const pinIcon = html => L.divIcon({ className: 'pin-box', iconSize: [44, 44], iconAnchor: [22, 22], html });
 
 function showUserMarker() {
   if (!mainMap || !me) return;
@@ -773,33 +920,50 @@ function initMainMap() {
   });
   if (!window.L) { $('main-map').innerHTML = message(t('mapOffline')); return; }
   mainMap = L.map('main-map', { zoomControl: false, minZoom: 5 }).setView([42.5, 12.5], 6);
-  addTiles(mainMap);
   mainMap.on('moveend', () => {
     mapDirty = true;
     clearTimeout(_mapTimer);
     _mapTimer = setTimeout(() => { if (isActive('mappa')) refreshMap(); }, 150);
   });
-  mainMap.on('click', () => $('map-sheet').classList.add('hidden'));
+  mainMap.on('click', () => { if (mapSelected) { deselect(); mapDirty = true; refreshMap(); } });
 }
 
-const MAX_PINS = 80, PIN_ZOOM = 13;
+const PIN_ZOOM = 13, LABEL_ZOOM = 16, MAX_BUBBLES = 45, MAX_DOTS = 130;
+
+/* Locali filtrati nella parte di mappa che si vede */
+function inView() {
+  if (!mainMap || mainMap.getZoom() < PIN_ZOOM) return [];
+  const b = mainMap.getBounds();
+  return filtered().filter(l => b.contains([l.latitude, l.longitude]));
+}
+
+/* Tiene i segnaposto già presenti e cambia solo gli altri, così la mappa non lampeggia */
+function setMarkers(wanted) {
+  mainMarkers.forEach((m, key) => { if (!wanted.has(key)) { m.remove(); mainMarkers.delete(key); } });
+  wanted.forEach(({ at, icon, options, onClick }, key) => {
+    if (!mainMarkers.has(key)) mainMarkers.set(key, L.marker(at, { icon, ...options }).addTo(mainMap).on('click', onClick));
+  });
+}
+
 async function refreshMap() {
   if (!mainMap || !mapDirty || !Store.index) return;
   mapDirty = false;
   const b = mainMap.getBounds(), hint = $('map-hint');
   if (mainMap.getZoom() < PIN_ZOOM) {
-    clearMarkers();
     hint.textContent = t('mapZoom');
-    const taken = [];
+    const taken = [], wanted = new Map(), size = mainMap.getSize();
     for (const c of Store.index.cities) { // già in ordine di grandezza
       if (taken.length >= 14) break;
-      if (!b.contains([c.lat, c.lon])) continue;
       const p = mainMap.latLngToContainerPoint([c.lat, c.lon]);
-      if (taken.some(q => Math.abs(q.x - p.x) < 120 && Math.abs(q.y - p.y) < 42)) continue;
+      const name = I18N.city(c.name), half = 32 + name.length * 4; // mezza larghezza dell'etichetta
+      if (p.x < half || p.x > size.x - half || p.y < 150 || p.y > size.y - 120) continue; // sotto ricerca e barre non si leggono
+      if (taken.some(q => Math.abs(q.x - p.x) < q.half + half + 4 && Math.abs(q.y - p.y) < 46)) continue;
+      p.half = half;
       taken.push(p);
-      const icon = L.divIcon({ className: '', iconSize: [0, 0], html: `<div class="zone-pill">${esc(I18N.city(c.name))} <span>${c.n.toLocaleString(I18N.lang)}</span></div>` });
-      mainMarkers.push(L.marker([c.lat, c.lon], { icon, title: c.name }).addTo(mainMap).on('click', () => mainMap.setView([c.lat, c.lon], 15)));
+      const icon = L.divIcon({ className: '', iconSize: [0, 0], html: `<div class="zone-pill">${esc(name)} <span>${c.n.toLocaleString(I18N.lang)}</span></div>` });
+      wanted.set(`c:${name}`, { at: [c.lat, c.lon], icon, options: { title: name }, onClick: () => mainMap.setView([c.lat, c.lon], 15) });
     }
+    setMarkers(wanted);
     return;
   }
   const missing = Store.keysInBounds(b.getSouth(), b.getWest(), b.getNorth(), b.getEast());
@@ -807,32 +971,63 @@ async function refreshMap() {
   if (!mainMap.getBounds().equals(b)) return; // si è spostata mentre caricava: ci pensa moveend
   invalidate();
   mapDirty = false;
-  clearMarkers();
-  const c = mainMap.getCenter();
-  const visible = filtered().filter(l => b.contains([l.latitude, l.longitude]))
-    .map(l => ({ l, r: RANK[statusOf(l).state], d: distKm(c.lat, c.lng, l.latitude, l.longitude) }))
-    .sort((x, y) => x.r - y.r || x.d - y.d);
-  const o = visible.filter(x => x.r === 0).length;
-  hint.textContent = t(visible.length > MAX_PINS ? 'mapMore' : 'mapCount', { o, n: visible.length });
-  visible.slice(0, MAX_PINS).forEach(({ l, r }) => {
-    mainMarkers.push(L.marker([l.latitude, l.longitude], { icon: pinIcon(l), title: l.name, zIndexOffset: r === 0 ? 500 : 0 })
-      .addTo(mainMap).on('click', () => showMapSheet(l)));
-  });
+  drawPins();
 }
-function clearMarkers() { mainMarkers.forEach(m => m.remove()); mainMarkers = []; }
+
+/* Prima il locale scelto, poi gli aperti dal centro in fuori: chi non trova posto diventa un puntino */
+function drawPins() {
+  const c = mainMap.getCenter(), wanted = new Map(), bubbles = [], dots = [], boxes = [];
+  const visible = inView().map(l => ({ l, r: l === mapSelected ? -1 : RANK[statusOf(l).state], d: distKm(c.lat, c.lng, l.latitude, l.longitude) }))
+    .sort((x, y) => x.r - y.r || x.d - y.d);
+  if (mapSelected && !visible.some(x => x.l === mapSelected)) visible.unshift({ l: mapSelected, r: -1, d: 0 });
+  for (const x of visible) {
+    x.p = mainMap.latLngToContainerPoint([x.l.latitude, x.l.longitude]);
+    const near = (list, r) => list.some(q => Math.hypot(q.p.x - x.p.x, q.p.y - x.p.y) < r);
+    if (bubbles.length < MAX_BUBBLES && !near(bubbles, 38)) bubbles.push(x);
+    else if (dots.length < MAX_DOTS && !near(dots, 13) && !near(bubbles, 20)) dots.push(x);
+  }
+  bubbles.forEach(({ p }) => boxes.push([p.x - 18, p.y - 18, p.x + 18, p.y + 18]));
+  bubbles.forEach(x => {
+    if (mainMap.getZoom() < LABEL_ZOOM) return;
+    const name = x.l.name.length > 20 ? `${x.l.name.slice(0, 19).trim()}…` : x.l.name;
+    const box = [x.p.x + 19, x.p.y - 9, x.p.x + 26 + name.length * 7.2, x.p.y + 9];
+    if (boxes.some(q => box[0] < q[2] && box[2] > q[0] && box[1] < q[3] && box[3] > q[1])) return;
+    boxes.push(box);
+    x.label = name;
+  });
+  const put = (x, html, z) => wanted.set(`${x.l.id}|${html}`, {
+    at: [x.l.latitude, x.l.longitude], icon: pinIcon(html), options: { title: x.l.name, zIndexOffset: z }, onClick: () => showMapSheet(x.l),
+  });
+  dots.forEach(x => put(x, `<div class="dot ${statusOf(x.l).state}"></div>`, 0));
+  bubbles.forEach(x => put(x, bubbleHtml(x.l, x.r < 0 ? 'selected' : '', x.label), x.r < 0 ? 2000 : x.r === 0 ? 900 : 500));
+  setMarkers(wanted);
+  const open = visible.filter(x => isOpen(x.l)).length, n = visible.length;
+  $('map-hint').textContent = open ? t('mapCount', { o: open.toLocaleString(I18N.lang), n: n.toLocaleString(I18N.lang) }) : n ? count('places', n) : t('noResults');
+}
+
+function deselect() {
+  mapSelected = null;
+  $('map-sheet').classList.add('hidden');
+}
 
 function showMapSheet(l) {
+  mapSelected = l;
   const sheet = $('map-sheet');
   sheet.innerHTML = `
-    <div class="sheet-name">${esc(l.name)}</div>
+    <button class="sheet-open">
+      <span class="sheet-name">${esc(l.name)}</span>
+      <span class="locale-meta">${metaLine([here && formatDist(distOf(l)), I18N.cat(l.categoria), l.address])}</span>
+      ${badgeHtml(l)}<span class="sheet-more">${t('details')}</span>
+    </button>
     ${favButton(l)}
-    <p class="locale-meta">${metaLine([here && formatDist(distOf(l)), I18N.cat(l.categoria), l.address])}</p>
-    ${badgeHtml(l)}
-    ${quickLinks(l)}
-    <button class="btn solid sheet-detail-btn">${t('details')}</button>`;
+    ${quickLinks(l)}`;
   sheet.classList.remove('hidden');
-  sheet.querySelector('.sheet-detail-btn').addEventListener('click', () => showDetail(l, 'mappa'));
+  sheet.querySelector('.sheet-open').addEventListener('click', () => showDetail(l, 'mappa'));
   sheet.querySelector('.fav-btn').addEventListener('click', () => toggleFav(l));
+  drawPins();
+  // il segnaposto non deve finire sotto la scheda o sotto i filtri
+  const y = mainMap.latLngToContainerPoint([l.latitude, l.longitude]).y, bottom = sheet.offsetTop - 40;
+  if (y > bottom) mainMap.panBy([0, y - bottom]); else if (y < 150) mainMap.panBy([0, y - 150]);
 }
 
 /* ── Preferiti ──
@@ -907,8 +1102,12 @@ function showScreen(name) {
   document.querySelectorAll('.screen').forEach(s => s.classList.toggle('active', s.id === `screen-${name}`));
   const tabs = [...document.querySelectorAll('.tab')];
   if (tabs.some(x => x.dataset.tab === name)) tabs.forEach(x => x.classList.toggle('active', x.dataset.tab === name));
-  $('map-sheet').classList.add('hidden');
-  if (name === 'mappa' && mainMap) { mainMap.invalidateSize(); mapDirty = true; }
+  if (name !== 'detail' && name !== 'mappa') deselect(); // tornando dal dettaglio la scheda resta
+  if (name === 'mappa' && mainMap) {
+    mainMap.invalidateSize();
+    mapDirty = true;
+    if (!_mainTiles) { _mainTiles = true; addTiles(mainMap); }
+  }
 }
 
 /* ── Pannelli ── */
@@ -927,6 +1126,7 @@ function openZones() {
 }
 
 function openPanel(id) {
+  syncChips();
   $('filter-overlay').classList.remove('hidden');
   $(id).classList.remove('hidden');
 }
@@ -974,7 +1174,7 @@ function applyTexts() {
 }
 
 function bindLook() {
-  const update = () => { applyLook(); applyTexts(); renderCurrent(); if (isActive('detail') && currentDetail) { renderDetail(); drawDetailMap(); } };
+  const update = () => { applyLook(); applyTexts(); restyleMaps(); mapDirty = true; renderCurrent(); if (isActive('detail') && currentDetail) { renderDetail(); drawDetailMap(); } };
   $('look-options').addEventListener('click', e => {
     const b = e.target.closest('[data-look]');
     if (b) { localStorage.setItem(LOOK[b.dataset.look].key, b.dataset.value); update(); }

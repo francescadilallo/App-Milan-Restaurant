@@ -10,7 +10,7 @@ Il repository contiene due versioni:
 ## Web app
 
 ```bash
-pip install osmium                                              # serve solo per scaricare i dati
+pip install osmium duckdb                                       # serve solo per scaricare i dati
 python3 scripts/build_places.py                                 # scarica i dati in docs/data (serve la prima volta)
 python3 scripts/build_places.py --no-sites                      # come sopra, senza cercare Instagram nei siti
 python3 -m http.server 8080 --bind 127.0.0.1 --directory docs   # poi apri http://localhost:8080
@@ -26,7 +26,7 @@ Su Mac, se Python non trova i certificati: `SSL_CERT_FILE=/etc/ssl/cert.pem pyth
 | `docs/store.js` | carica solo i dati intorno al punto in cui si cerca |
 | `docs/i18n.js` | testi in italiano e inglese |
 | `docs/hours.js` | calcolo di aperto/chiuso, festività e patroni, prossima apertura |
-| `scripts/build_places.py` | importa i dati da OpenStreetMap e cerca i profili Instagram nei siti dei locali |
+| `scripts/build_places.py` | unisce i dati di OpenStreetMap e Overture Maps e cerca i profili Instagram nei siti dei locali |
 
 **I dati non stanno in `main`.** Il workflow *Aggiorna locali* li rigenera ogni lunedì e li salva nel branch `data`,
 che contiene sempre un solo commit; *Deploy GitHub Pages* li unisce a `docs/` al momento della pubblicazione.
@@ -37,6 +37,9 @@ GitHub esegue i workflow programmati solo dal branch predefinito, che quindi dev
 
 Se un orario manca o è ambiguo l'app lo dice, senza indovinare. Per correggerlo basta modificarlo su
 [OpenStreetMap](https://www.openstreetmap.org). Dati © OpenStreetMap contributors, licenza ODbL.
+Locali e contatti mancanti: [Overture Maps Foundation](https://overturemaps.org) (Meta, Microsoft e altri, CDLA Permissive 2.0;
+Foursquare, Apache 2.0).
+Mappa: [OpenFreeMap](https://openfreemap.org) © OpenMapTiles, senza chiave; se non si carica resta quella classica di OpenStreetMap.
 Confini dei comuni: ISTAT, elaborati da [openpolis](https://github.com/openpolis/geojson-italy).
 
 # App iOS
