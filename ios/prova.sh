@@ -20,7 +20,6 @@ xcrun simctl spawn "$udid" defaults write -g AppleLanguages -array it-IT
 xcrun simctl spawn "$udid" defaults write -g AppleLocale it_IT
 xcrun simctl shutdown "$udid"; xcrun simctl boot "$udid"; xcrun simctl bootstatus "$udid" -b >/dev/null
 xcrun simctl status_bar "$udid" override --time 18:30 --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3
-xcrun simctl location "$udid" set 45.4655,9.189
 xcrun simctl install "$udid" "$app" || exit 1
 
 wait_data='const until = async (f, s) => { for (let i = 0; i < s * 10; i++) { try { if (f()) return true; } catch {} await new Promise(r => setTimeout(r, 100)); } return false; };
@@ -32,17 +31,27 @@ quando="2026-12-18T17:30:00Z" # un venerdì normale, 18:30 in Italia
 scena() {
   echo "== $1" | tee -a "$log"
   xcrun simctl terminate "$udid" $id 2>/dev/null
+  xcrun simctl location "$udid" set 45.4655,9.189 2>&1 | tee -a "$log"
   SIMCTL_CHILD_APERTO_DATE="$quando" SIMCTL_CHILD_APERTO_JS="$4" xcrun simctl launch --console-pty "$udid" $id -AppleLanguages "($2)" -AppleLocale "$2_IT" > /tmp/scena.txt 2>&1 &
   for _ in $(seq 100); do grep -qa "APERTO_RESULT" /tmp/scena.txt && break; sleep 1; done
   sleep "$3"
   foto "$1"
+  grep -a "APERTO_POSIZIONE" /tmp/scena.txt | tee -a "$log"
   grep -a "APERTO_RESULT" /tmp/scena.txt | tee -a "$log" || { echo "NESSUNA RISPOSTA" | tee -a "$log"; tail -20 /tmp/scena.txt >> "$log"; }
+}
+# il simulatore a volte non dà la posizione appena acceso: fino a tre tentativi, tutti nel registro
+con_posizione() {
+  for _ in 1 2 3; do
+    scena "$@"
+    grep -qaE 'widget senza posizione|"fonte":"city"' /tmp/scena.txt || return 0
+    xcrun simctl location "$udid" clear; sleep 5
+  done
 }
 foto() { xcrun simctl io "$udid" screenshot --type=jpeg "$out/$1.jpg" >/dev/null 2>&1; }
 
 scena 0-benvenuto it 2 'return "benvenuto";'
 xcrun simctl privacy "$udid" grant location $id
-scena 1-vicino it 2 "if (!localStorage.mlObSeen) document.getElementById('ob-start').click(); $wait_data
+con_posizione 1-vicino it 2 "if (!localStorage.mlObSeen) document.getElementById('ob-start').click(); $wait_data
   const l = Store.all().find(x => x.instagramHandle);
   const before = history.length; showDetail(l); const deep = location.hash; history.back(); await pause(1);
   return JSON.stringify({ ready, fonte: here.source, citta: here.city.name, aperti: document.getElementById('vicino-subtitle').textContent, lingua: I18N.lang,
@@ -57,7 +66,9 @@ scena 6-scuro-inglese en 2 "localStorage.mlTheme = 'dark'; applyLook(); applyTex
 export SIMCTL_CHILD_APERTO_OFFLINE=1
 scena 7-senza-rete it 1 "$wait_data return JSON.stringify({ senzaRete: ready, locali: Store.all().length });"
 unset SIMCTL_CHILD_APERTO_OFFLINE
-SIMCTL_CHILD_APERTO_WIDGET=1 scena 8-widget it 2 ""
+export SIMCTL_CHILD_APERTO_WIDGET=1
+con_posizione 8-widget it 2 ""
+unset SIMCTL_CHILD_APERTO_WIDGET
 
 # un locale toccato nel widget apre la sua scheda
 link=$(grep -ao 'apertoapp://[^ ]*' "$log" | tail -1)
@@ -72,7 +83,7 @@ for atteso in '"ready":true,"fonte":"gps","citta":"Milano"' '"gl":true' '"senzaR
   grep -qaF "$atteso" "$log" || { echo "PROVA FALLITA: $atteso" | tee -a "$log"; exit 1; }
 done
 # app e widget devono contare gli stessi locali; pochi di scarto: il widget esclude chi chiude entro 15 minuti
-app=$(sed -n 's/.*"aperti":"\([0-9]*\).*/\1/p' "$log" | head -1)
+app=$(sed -n 's/.*"fonte":"gps".*"aperti":"\([0-9]*\).*/\1/p' "$log" | head -1)
 widget=$(sed -n 's/.*widget aperti=\([0-9]*\).*/\1/p' "$log" | tail -1)
 [ $((app - widget)) -ge -3 ] && [ $((app - widget)) -le 3 ] || { echo "PROVA FALLITA: app $app aperti, widget $widget" | tee -a "$log"; exit 1; }
 echo "PROVE SUPERATE" | tee -a "$log"

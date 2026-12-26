@@ -40,5 +40,10 @@ final class Locator: NSObject, CLLocationManagerDelegate {
     }
 
     func locationManager(_ manager: CLLocationManager, didUpdateLocations locations: [CLLocation]) { finish(locations.last) }
-    func locationManager(_ manager: CLLocationManager, didFailWithError error: Error) { finish(manager.location) }
+    func locationManager(_ manager: CLLocationManager, didFailWithError error: Error) {
+        #if DEBUG
+        print("APERTO_POSIZIONE \(error)") // per le prove automatiche
+        #endif
+        finish(manager.location)
+    }
 }
