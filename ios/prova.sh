@@ -15,6 +15,10 @@ print(best[-1]['udid'], best[-1]['name'])")
 echo "telefono: $phone" | tee -a "$log"
 udid=${phone%% *}
 xcrun simctl boot "$udid"; xcrun simctl bootstatus "$udid" -b >/dev/null
+# telefono in italiano, con l'ora su 24
+xcrun simctl spawn "$udid" defaults write -g AppleLanguages -array it-IT
+xcrun simctl spawn "$udid" defaults write -g AppleLocale it_IT
+xcrun simctl shutdown "$udid"; xcrun simctl boot "$udid"; xcrun simctl bootstatus "$udid" -b >/dev/null
 xcrun simctl status_bar "$udid" override --time 18:30 --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3
 xcrun simctl location "$udid" set 45.4655,9.189
 xcrun simctl install "$udid" "$app" || exit 1
@@ -24,28 +28,46 @@ const pause = s => new Promise(r => setTimeout(r, s * 1000));
 const ready = await until(() => dataState === "ready" && here.km >= 8, 60);'
 
 # scena <nome> <lingua> <secondi> <script>: apre l'app, esegue lo script e fotografa
+quando="2026-12-18T17:30:00Z" # un venerdì normale, 18:30 in Italia
 scena() {
   echo "== $1" | tee -a "$log"
   xcrun simctl terminate "$udid" $id 2>/dev/null
-  SIMCTL_CHILD_APERTO_JS="$4" xcrun simctl launch --console-pty "$udid" $id -AppleLanguages "($2)" -AppleLocale "$2_IT" > /tmp/scena.txt 2>&1 &
-  for _ in $(seq 100); do grep -q "APERTO_" /tmp/scena.txt && break; sleep 1; done
+  SIMCTL_CHILD_APERTO_DATE="$quando" SIMCTL_CHILD_APERTO_JS="$4" xcrun simctl launch --console-pty "$udid" $id -AppleLanguages "($2)" -AppleLocale "$2_IT" > /tmp/scena.txt 2>&1 &
+  for _ in $(seq 100); do grep -qa "APERTO_RESULT" /tmp/scena.txt && break; sleep 1; done
   sleep "$3"
-  xcrun simctl io "$udid" screenshot --type=jpeg "$out/$1.jpg" >/dev/null 2>&1
-  grep "APERTO_" /tmp/scena.txt | tee -a "$log" || { echo "NESSUNA RISPOSTA" | tee -a "$log"; tail -20 /tmp/scena.txt >> "$log"; }
+  foto "$1"
+  grep -a "APERTO_RESULT" /tmp/scena.txt | tee -a "$log" || { echo "NESSUNA RISPOSTA" | tee -a "$log"; tail -20 /tmp/scena.txt >> "$log"; }
 }
+foto() { xcrun simctl io "$udid" screenshot --type=jpeg "$out/$1.jpg" >/dev/null 2>&1; }
 
 scena 0-benvenuto it 2 'return "benvenuto";'
+scena 0-permesso it 3 "document.getElementById('ob-start').click(); return 'permesso';"
 xcrun simctl privacy "$udid" grant location $id
-scena 1-vicino it 2 "localStorage.mlObSeen = '1'; if (geoState === 'pending') locate(); $wait_data
+scena 1-vicino it 2 "$wait_data
   const l = Store.all().find(x => x.instagramHandle);
   const before = history.length; showDetail(l); const deep = location.hash; history.back(); await pause(1);
   return JSON.stringify({ ready, fonte: here.source, citta: here.city.name, aperti: document.getElementById('vicino-subtitle').textContent, lingua: I18N.lang,
-    native: !!nativeApp, cronologia: history.length > before && deep.startsWith('#locale=') && isActive('vicino'), memoria: localStorage.mlObSeen, indirizzo: location.href });"
+    native: !!nativeApp, cronologia: history.length > before && deep.startsWith('#locale=') && isActive('vicino'), benvenuto: localStorage.mlObSeen });"
 scena 2-mappa it 3 "$wait_data openTab('mappa'); const gl = await until(() => mapLayers.size > 0, 40); await pause(6);
   return JSON.stringify({ gl, pin: document.querySelectorAll('.pin').length, riserva: document.querySelectorAll('.leaflet-tile').length });"
-scena 3-quartieri it 2 "$wait_data openTab('scopri'); await pause(1); document.querySelector('[data-rail=districts]').scrollIntoView({ block: 'center' }); await pause(5);
+scena 3-quartieri it 2 "$wait_data openTab('scopri'); await pause(6);
   return JSON.stringify({ foto: [...document.querySelectorAll('#city-list img')].filter(i => i.naturalWidth).length });"
 scena 4-dettaglio it 2 "$wait_data showDetail(Store.all().find(x => x.id === 'marchesi-duomo')); await pause(5); return currentDetail.name;"
 scena 5-condividi it 3 "$wait_data shareLocale(Store.all().find(x => x.id === 'marchesi-duomo')); return 'condividi';"
 scena 6-scuro-inglese en 2 "localStorage.mlTheme = 'dark'; applyLook(); applyTexts(); $wait_data const lingua = I18N.lang; showZona('Milano', 'Navigli'); await pause(4); localStorage.removeItem('mlTheme'); return lingua;"
-grep -q '"ready":true,"fonte":"gps","citta":"Milano"' "$log" || { echo "PROVA FALLITA" | tee -a "$log"; exit 1; }
+export SIMCTL_CHILD_APERTO_OFFLINE=1
+scena 7-senza-rete it 1 "$wait_data return JSON.stringify({ senzaRete: ready, locali: Store.all().length });"
+unset SIMCTL_CHILD_APERTO_OFFLINE
+SIMCTL_CHILD_APERTO_WIDGET=1 scena 8-widget it 2 ""
+
+# un locale toccato nel widget apre la sua scheda
+link=$(grep -ao 'apertoapp://[^ ]*' "$log" | tail -1)
+scena 9-dal-widget it 1 "$wait_data return 'pronta';"
+xcrun simctl openurl "$udid" "$link"; sleep 4; foto 9-dal-widget
+echo "aperto $link" | tee -a "$log"
+
+xcrun simctl listapps "$udid" | grep -a "aperto" | tee -a "$log"
+for atteso in '"ready":true,"fonte":"gps","citta":"Milano"' '"gl":true' '"senzaRete":true' 'widget aperti='; do
+  grep -qaF "$atteso" "$log" || { echo "PROVA FALLITA: $atteso" | tee -a "$log"; exit 1; }
+done
+echo "PROVE SUPERATE" | tee -a "$log"

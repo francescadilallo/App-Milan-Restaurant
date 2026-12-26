@@ -32,3 +32,4 @@ data/cache/
 # App iPhone: generato da XcodeGen
 ios/Aperto/Info.plist
 ios/build/
+ios/Widget/Info.plist

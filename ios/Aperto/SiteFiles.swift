@@ -6,7 +6,7 @@ import WebKit
 final class SiteFiles: NSObject, WKURLSchemeHandler {
     static let scheme = "aperto"
     static let home = URL(string: "aperto://app/index.html")!
-    static let site = URL(string: "https://francescadilallo.github.io/App-Milan-Restaurant/")!
+    static let site = Nearby.site
 
     private static let maxTiles = 200
     private let web = Bundle.main.bundleURL.appendingPathComponent("web", isDirectory: true)
@@ -59,6 +59,9 @@ final class SiteFiles: NSObject, WKURLSchemeHandler {
         components.query = query
         let request = URLRequest(url: components.url!, cachePolicy: .reloadRevalidatingCacheData, timeoutInterval: oldData == nil ? 25 : 6)
         do {
+            #if DEBUG
+            if Automation.offline { throw URLError(.notConnectedToInternet) }
+            #endif
             let (data, response) = try await URLSession.shared.data(for: request)
             guard (response as? HTTPURLResponse)?.statusCode == 200 else { throw URLError(.badServerResponse) }
             save(data, to: file, replacing: isTile ? copies(of: name) : [])

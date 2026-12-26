@@ -1,4 +1,3 @@
-import CoreLocation
 import UIKit
 import WebKit
 
@@ -44,43 +43,4 @@ final class Bridge: NSObject, WKScriptMessageHandlerWithReply {
         let items = ([body["text"] as? String, link] as [Any?]).compactMap { $0 }
         presenter.present(UIActivityViewController(activityItems: items, applicationActivities: nil), animated: true)
     }
-}
-
-/// Una posizione alla volta, solo mentre si usa l'app.
-final class Locator: NSObject, CLLocationManagerDelegate {
-    private let manager = CLLocationManager()
-    private var waiting: [(CLLocation?) -> Void] = []
-
-    override init() {
-        super.init()
-        manager.delegate = self
-        manager.desiredAccuracy = kCLLocationAccuracyNearestTenMeters
-    }
-
-    func find(_ done: @escaping (CLLocation?) -> Void) {
-        waiting.append(done)
-        ask()
-    }
-
-    private func ask() {
-        guard !waiting.isEmpty else { return }
-        switch manager.authorizationStatus {
-        case .notDetermined: manager.requestWhenInUseAuthorization()
-        case .authorizedWhenInUse, .authorizedAlways: manager.requestLocation()
-        default: finish(nil)
-        }
-    }
-
-    private func finish(_ location: CLLocation?) {
-        let done = waiting
-        waiting = []
-        done.forEach { $0(location) }
-    }
-
-    func locationManagerDidChangeAuthorization(_ manager: CLLocationManager) {
-        if manager.authorizationStatus != .notDetermined { ask() }
-    }
-
-    func locationManager(_ manager: CLLocationManager, didUpdateLocations locations: [CLLocation]) { finish(locations.last) }
-    func locationManager(_ manager: CLLocationManager, didFailWithError error: Error) { finish(manager.location) }
 }

@@ -8,6 +8,8 @@ final class WebViewController: UIViewController {
     private let bridge = Bridge()
     private var webView: WKWebView!
     private var lightStatusBar = true
+    private var ready = false
+    private var pendingPlace: String?
 
     override var preferredStatusBarStyle: UIStatusBarStyle { lightStatusBar ? .lightContent : .darkContent }
 
@@ -42,8 +44,23 @@ final class WebViewController: UIViewController {
         }
         #if DEBUG
         webView.isInspectable = true
+        if let clock = Automation.clock { configuration.userContentController.addUserScript(clock) }
         #endif
-        webView.load(URLRequest(url: SiteFiles.home))
+        loadHome()
+    }
+
+    private func loadHome() {
+        var home = URLComponents(url: SiteFiles.home, resolvingAgainstBaseURL: false)!
+        home.percentEncodedFragment = pendingPlace
+        pendingPlace = nil
+        webView.load(URLRequest(url: home.url!))
+    }
+
+    /// Un locale toccato nel widget.
+    func open(place fragment: String) {
+        guard isViewLoaded, ready else { pendingPlace = fragment; return }
+        presentedViewController?.dismiss(animated: false)
+        webView.callAsyncJavaScript("location.hash = place", arguments: ["place": "#" + fragment], in: nil, in: .page, completionHandler: nil)
     }
 
     private func openOutside(_ url: URL) {
@@ -72,29 +89,16 @@ extension WebViewController: WKNavigationDelegate, WKUIDelegate {
 
     func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
         view.backgroundColor = .systemBackground
+        ready = true
+        if let place = pendingPlace { pendingPlace = nil; open(place: place) }
         #if DEBUG
-        runAutomation()
+        Automation.run(in: webView)
         #endif
     }
 
     /// iOS può chiudere la pagina per liberare memoria: si riparte invece di restare con lo schermo vuoto.
     func webViewWebContentProcessDidTerminate(_ webView: WKWebView) {
-        webView.load(URLRequest(url: SiteFiles.home))
+        ready = false
+        loadHome()
     }
 }
-
-#if DEBUG
-private extension WebViewController {
-    /// Usata dalle prove automatiche (.github/workflows/build.yml): esegue APERTO_JS e stampa il risultato.
-    func runAutomation() {
-        guard let script = ProcessInfo.processInfo.environment["APERTO_JS"] else { return }
-        webView.callAsyncJavaScript(script, arguments: [:], in: nil, in: .page) { result in
-            switch result {
-            case .success(let value): print("APERTO_RESULT \(value)")
-            case .failure(let error): print("APERTO_ERROR \(error) \((error as NSError).userInfo)")
-            }
-            fflush(stdout)
-        }
-    }
-}
-#endif

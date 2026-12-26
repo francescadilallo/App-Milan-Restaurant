@@ -60,6 +60,7 @@ Confini dei comuni: ISTAT, elaborati da [openpolis](https://github.com/openpolis
 | `ios/Aperto/WebViewController.swift` | mostra le pagine; i link esterni si aprono nelle loro app |
 | `ios/Aperto/SiteFiles.swift` | pagine incluse e copia dei dati per l'uso senza rete |
 | `ios/Aperto/Bridge.swift`, `bridge.js` | posizione, condivisione, vibrazione, barra di stato |
+| `ios/Widget/`, `ios/Shared/` | widget "Aperti vicino a te" (schermata Home e di blocco); usa lo stesso `docs/hours.js` dell'app |
 | `ios/prova.sh` | prova l'app nel simulatore e fotografa le schermate |
 
 Non serve un Mac con Xcode: il workflow *App iPhone* la compila su GitHub e salva schermate e registro nel branch `ios-anteprime`.
