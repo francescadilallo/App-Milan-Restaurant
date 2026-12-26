@@ -94,6 +94,14 @@ class InstagramFromSites(unittest.TestCase):
         self.assertEqual(ps[1]["hours"][0], "08:00-20:00"); self.assertNotIn("hours", ps[2])
         self.assertEqual(kept["https://marchesi.it"], {"i": ["m"], "h": h})
         add_from_sites(ps[:1], kept, lambda u: self.fail("già visto"), week)
+    def test_small_towns_do_not_wait(self):
+        """Prima gli orari, poi Instagram; il paese con 4 siti si completa mentre la città da 400 avanza."""
+        ps = [{**place(f"Trattoria Numero{i:03}", f"https://numero{i:03}.it"), "c": int(i >= 400)} for i in range(404)]
+        ps += [{**place("Zeta", "https://nomediverso.it"), "c": 2}]
+        seen = []
+        add_from_sites(ps, {}, lambda u: seen.append(u) or ([], None), limit=60)
+        self.assertEqual(len(seen), 60); self.assertNotIn("https://nomediverso.it", seen)
+        self.assertEqual(sum(u >= "https://numero400" for u in seen), 4)
     def test_chain_site_is_nobodys(self):
         ps = [place("Roadhouse", "https://roadhouse.it"), place("Roadhouse", "https://roadhouse.it"), place("Luini", "https://luini.it")]
         ps[1]["latitude"] += 1

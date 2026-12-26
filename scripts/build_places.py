@@ -13,8 +13,8 @@ Questi file non stanno in main: il workflow li conserva nel branch "data", senza
 
 I locali curati a mano (MilanoLocali/Resources/locali.json, solo Milano) arricchiscono la scheda SOLO se
 il locale si ritrova in OpenStreetMap; gli altri finiscono in data/cache/curati-da-verificare.json.
-Se mancano Instagram o gli orari si cercano nel sito del locale (gli orari con site_hours.py): prima i siti
-mai visti, poi quelli in cui non si sono ancora cercati gli orari, infine gli altri a rotazione in 8 settimane.
+Se mancano Instagram o gli orari si cercano nel sito del locale (gli orari con site_hours.py): prima quelli
+che possono dare gli orari, poi gli altri mai visti, infine tutti a rotazione in 8 settimane.
 
 Uso:
   pip install osmium duckdb                         # una volta sola
@@ -639,13 +639,19 @@ def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS)
     no_hours = {p["websiteURL"] for p in places if not p.get("hours") and p["websiteURL"] in owned and site_matches(p)}
     todo = [p for p in places if p["websiteURL"] and (not p["instagramHandle"] or p["websiteURL"] in no_hours)]
     urls = sorted({p["websiteURL"] for p in todo})
-    # quanto è urgente: mai visto, visto senza cercare gli orari, da ricontrollare; None = non ora
+    # quanto è urgente: 0 = può dare gli orari e non si sono cercati, 1 = mai visto, 2 = da ricontrollare, None = non ora
     def turn(u):
-        return 0 if u not in previous else 1 if u in no_hours and "h" not in previous[u] else 2 if due(u, week) else None
-    visit = sorted((u for u in urls if turn(u) is not None), key=lambda u: (turn(u), zlib.crc32(u.encode())))
+        return 0 if u in no_hours and "h" not in previous.get(u, {}) else 1 if u not in previous else 2 if due(u, week) else None
+    # a giro tra i comuni: i centri piccoli si completano prima, ma anche le città grandi avanzano a ogni esecuzione
+    lines = defaultdict(list)
+    town = {p["websiteURL"]: p.get("c") for p in todo}
+    for u in sorted(urls, key=lambda u: zlib.crc32(u.encode())):
+        if turn(u) is not None:
+            lines[turn(u), town[u]].append(u)
+    visit = [u for *_, u in sorted((t, i / math.sqrt(len(line)), zlib.crc32(u.encode()), u) for (t, _), line in lines.items() for i, u in enumerate(line))]
     count = [sum(turn(u) == n for u in visit) for n in range(3)]
     visit = visit[:limit]
-    print(f"siti: {len(urls)} · mai visti {count[0]} · senza aver cercato gli orari {count[1]} · da ricontrollare {count[2]}"
+    print(f"siti: {len(urls)} · orari da cercare {count[0]} · mai visti {count[1]} · da ricontrollare {count[2]}"
           f" · da visitare ora {len(visit)}", flush=True)
     with ThreadPoolExecutor(64) as pool:
         results = dict(zip(visit, pool.map(fetch, visit)))
