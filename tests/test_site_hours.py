@@ -21,7 +21,7 @@ class Text(unittest.TestCase):
     def test_english(self):
         self.same("Monday - Saturday 7:00 am - 12:00 am, Sunday closed", *["07:00-24:00"] * 6, None)
     def test_doubts(self):
-        for t in ("Orari uffici: lun-ven 9:00-13:00, sab 9:00-12:00", "Orari di consegna: tutti i giorni 19:00-22:00", "Orario estivo: tutti i giorni 9:00-24:00",
+        for t in ("Orari uffici: lun-ven 9:00-13:00, sab 9:00-12:00", "Tutti i giorni 00:00-23:59", "Tutti i giorni 00:00-24:00", "Orari di consegna: tutti i giorni 19:00-22:00", "Orario estivo: tutti i giorni 9:00-24:00",
                   "Tutti i giorni 12:00-15:00 19:00-23:00, chiuso domenica sera", "Lunedì chiuso, da lunedì a venerdì 12:00-24:00, sab-dom 10:00-24:00",
                   "Lunedì dalle 18:00 da martedì a sabato 12:00-14:00 domenica chiuso", "Lun-Ven 9:00-18:00 sab e dom chiuso", "Venerdì 21:00-24:00 musica dal vivo",
                   "Via Roma: lun-dom 12:00-15:00. Prenota ora il tuo tavolo nella nostra seconda sede di via Verdi, aperta: lun-dom 19:00-23:00"):

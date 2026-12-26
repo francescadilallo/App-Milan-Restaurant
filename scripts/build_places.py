@@ -712,7 +712,7 @@ def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS)
         site, host = found.get(p["websiteURL"], {}), host_of(p["websiteURL"])
         if not p["instagramHandle"]:
             p["instagramHandle"] = choose_instagram(site.get("i") or [], p["name"], host, len(names[host]) > 2)
-        if not p.get("hours") and site.get("h") and p["websiteURL"] in no_hours and site_matches(p) and not SEASONAL.search(norm(p["name"])):
+        if not p.get("hours") and site.get("h") and not site_hours.round_the_clock(site["h"]) and p["websiteURL"] in no_hours and site_matches(p) and not SEASONAL.search(norm(p["name"])):
             p["hours"], p["hoursFrom"] = site["h"], "site"
             p.pop("hoursText", None)
     return found
@@ -902,9 +902,9 @@ def write(places, comuni, updated):
     for c in order:
         name, prov = comuni.items[c]
         lat, lon = (45.4642, 9.19) if (name, prov) == ("Milano", "MI") else center_of(groups[c])
-        cities.append([name, prov, lat, lon, len(groups[c])])
+        cities.append([name, prov, lat, lon, len(groups[c]), c])  # c non cambia da un aggiornamento all'altro
     for p in places:
-        tiles[tile_of(p)].append({**p, "c": renum[p["c"]]})
+        tiles[tile_of(p)].append(p)
     dump = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":"))
     tmp = OUT.with_name("data.tmp")
     shutil.rmtree(tmp, ignore_errors=True)
@@ -912,7 +912,7 @@ def write(places, comuni, updated):
     for key, items in tiles.items():
         rows = [dump({k: v for k, v in p.items() if v not in (None, "", [])}) for p in items]
         (tmp / "t" / f"{key}.json").write_text("[\n" + ",\n".join(rows) + "\n]\n")
-    (tmp / "index.json").write_text(dump({"updated": updated, "cities": cities,
+    (tmp / "index.json").write_text(dump({"updated": updated, "build": int(time.time()), "cities": cities,
                                           "regions": [[r, sorted(renum[c] for c in cs if c in renum)] for r, cs in sorted(comuni.regions.items())],
                                           "tiles": {k: len(v) for k, v in sorted(tiles.items())}}) + "\n")
     shutil.rmtree(OUT, ignore_errors=True)

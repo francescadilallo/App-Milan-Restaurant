@@ -52,7 +52,7 @@
     if (!str || str === 'off') return [];
     return str.split(',').map(r => {
       const [a, b] = r.split('-').map(t => { const [h, m] = t.split(':').map(Number); return h * 60 + m; });
-      return [a, b <= a ? b + DAY : b];
+      return [a, b <= a ? b + DAY : b === DAY - 1 ? DAY : b]; // "23:59" vuol dire mezzanotte
     }).filter(([a, b]) => Number.isFinite(a) && Number.isFinite(b));
   }
 

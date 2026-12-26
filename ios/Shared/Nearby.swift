@@ -34,10 +34,10 @@ struct Nearby {
     private let context: JSContext
 
     init(around point: CLLocationCoordinate2D) async throws {
-        let cities = try await Self.cityNames()
+        let (cities, version) = try await Self.readIndex()
         var found: [Place] = [], total = 0
         for tile in Self.tiles(around: point, km: Self.farKm) {
-            guard let data = try await Self.fetch("data/t/\(tile).json") else { continue }
+            guard let data = try await Self.tile(tile, version: version) else { continue }
             let (places, near) = Self.read(data, tile: tile, cities: cities, around: point)
             found += places
             total += near
@@ -79,16 +79,42 @@ struct Nearby {
         return data
     }
 
-    /// Il nome della città serve per il giorno del patrono.
-    private static func cityNames() async throws -> [String] {
+    /// Il riquadro si scarica una volta per versione dei dati e si legge dal disco, senza portarlo tutto in memoria.
+    private static func tile(_ name: String, version: String) async throws -> Data? {
+        let manager = FileManager.default
+        let folder = manager.urls(for: .cachesDirectory, in: .userDomainMask)[0].appendingPathComponent("riquadri")
+        let file = folder.appendingPathComponent("\(name)@\(version)")
+        if let copy = try? Data(contentsOf: file, options: .alwaysMapped) { return copy }
+        var parts = URLComponents(url: site.appendingPathComponent("data/t/\(name).json"), resolvingAgainstBaseURL: false)!
+        parts.query = "v=\(version)"
+        let (download, response) = try await URLSession.shared.download(for: URLRequest(url: parts.url!, timeoutInterval: 20))
+        defer { try? manager.removeItem(at: download) }
+        let status = (response as? HTTPURLResponse)?.statusCode ?? 0
+        if status == 404 { return nil }
+        guard status == 200 else { throw URLError(.badServerResponse) }
+        try? manager.createDirectory(at: folder, withIntermediateDirectories: true)
+        // si tengono solo i riquadri di questa versione, e non troppi
+        let saved = (try? manager.contentsOfDirectory(at: folder, includingPropertiesForKeys: nil)) ?? []
+        let current = saved.filter { $0.lastPathComponent.hasSuffix("@\(version)") }
+        (current.count >= 12 ? saved : saved.filter { !current.contains($0) }).forEach { try? manager.removeItem(at: $0) }
+        try? manager.moveItem(at: download, to: file)
+        return try Data(contentsOf: manager.fileExists(atPath: file.path) ? file : download, options: .alwaysMapped)
+    }
+
+    /// I nomi dei comuni (servono per il giorno del patrono) e la versione dei dati.
+    private static func readIndex() async throws -> ([Int: String], String) {
         guard let data = try await fetch("data/index.json") else { throw URLError(.badServerResponse) }
         // "cities":[["Roma","RM",…],["Milano",…  Letto a mano: aprire tutto il JSON costerebbe troppa memoria
         let quote = UInt8(ascii: "\""), bracket = UInt8(ascii: "[")
-        guard let start = data.range(of: Data(#""cities":["#.utf8))?.upperBound, let end = data.range(of: Data(#""regions":"#.utf8))?.lowerBound else { return [] }
-        return data[start..<end].split(separator: bracket).compactMap { city in
-            guard city.first == quote, let close = city.dropFirst().firstIndex(of: quote) else { return nil }
-            return String(decoding: city[(city.startIndex + 1)..<close], as: UTF8.self)
+        guard let start = data.range(of: Data(#""cities":["#.utf8))?.upperBound, let end = data.range(of: Data(#""regions":"#.utf8))?.lowerBound else { throw URLError(.cannotParseResponse) }
+        var names: [Int: String] = [:]
+        for city in data[start..<end].split(separator: bracket) {
+            guard city.first == quote, let close = city.dropFirst().firstIndex(of: quote), let comma = city.dropLast(2).lastIndex(of: UInt8(ascii: ",")) else { continue }
+            let number = String(decoding: city[(comma + 1)...].prefix { $0 >= 48 && $0 <= 57 }, as: UTF8.self)
+            if let id = Int(number) { names[id] = String(decoding: city[(city.startIndex + 1)..<close], as: UTF8.self) }
         }
+        let head = String(decoding: data[..<start], as: UTF8.self) // {"updated":"2026-12-26","build":1798300000,"cities":[
+        return (names, head.filter(\.isNumber))
     }
 
     static func tiles(around point: CLLocationCoordinate2D, km: Double) -> [String] {
@@ -116,7 +142,7 @@ struct Nearby {
     }
 
     /// Ogni riga del file è un locale. Restituisce quelli con gli orari e quanti ce ne sono in tutto entro nearKm.
-    private static func read(_ data: Data, tile: String, cities: [String], around point: CLLocationCoordinate2D) -> ([Place], Int) {
+    private static func read(_ data: Data, tile: String, cities: [Int: String], around point: CLLocationCoordinate2D) -> ([Place], Int) {
         let decoder = JSONDecoder(), encoder = JSONEncoder(), mark = Data(#""hours":["#.utf8)
         var near = 0
         let places = data.split(separator: UInt8(ascii: "\n")).compactMap { line in autoreleasepool { () -> Place? in
@@ -125,7 +151,7 @@ struct Nearby {
             let km = distance(from: point, to: at)
             if km <= nearKm { near += 1 }
             guard km <= farKm, json.range(of: mark) != nil, let row = try? decoder.decode(Row.self, from: json) else { return nil }
-            let times = Times(city: cities.indices.contains(row.c) ? cities[row.c] : "", hours: row.hours, holidayHours: row.holidayHours)
+            let times = Times(city: cities[row.c] ?? "", hours: row.hours, holidayHours: row.holidayHours)
             guard let text = try? encoder.encode(times) else { return nil }
             return Place(id: row.id, name: row.name, tile: tile, json: String(decoding: text, as: UTF8.self), km: km)
         } }

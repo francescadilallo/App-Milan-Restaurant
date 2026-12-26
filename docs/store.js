@@ -24,8 +24,9 @@ const Store = (() => {
 
   async function loadIndex() {
     const data = await getJson('./data/index.json', { cache: 'no-cache' });
-    data.cities = data.cities.map(([name, prov, lat, lon, n]) => ({ name, prov, lat, lon, n, key: plain(name), tight: plain(name).replace(/ /g, '') }));
+    data.cities = data.cities.map(([name, prov, lat, lon, n, id], i) => ({ id: id ?? i, name, prov, lat, lon, n, key: plain(name), tight: plain(name).replace(/ /g, '') }));
     data.regions = data.regions.map(([name, ids]) => ({ name, cities: ids.map(i => data.cities[i]) }));
+    data.byId = new Map(data.cities.map(c => [c.id, c]));
     index = data;
   }
 
@@ -34,9 +35,10 @@ const Store = (() => {
   function loadTile(key) {
     if (!index.tiles[key]) return Promise.resolve();
     if (!tiles.has(key)) {
-      tiles.set(key, getJson(`./data/t/${key}.json?v=${index.updated}`).then(items => {
+      tiles.set(key, getJson(`./data/t/${key}.json?v=${index.build || index.updated}`).then(items => {
         items.forEach(l => {
-          const city = index.cities[l.c];
+          const city = index.byId.get(l.c);
+          if (!city) return; // copia vecchia di un comune che non c'è più
           delete l.c;
           l.city = city.name;
           l.prov = city.prov;
@@ -46,7 +48,7 @@ const Store = (() => {
           l.address = l.address || '';
           places.set(l.id, l);
         });
-        onAdd(items);
+        onAdd(items.filter(l => l.city));
       }).catch(e => { tiles.delete(key); throw e; }));
     }
     return tiles.get(key);

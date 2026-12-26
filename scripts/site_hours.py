@@ -329,9 +329,14 @@ def site_hours(pages, parse_text):
         found += good + written
         others += extra
         doubt |= unsure or unclear
-    if not found or doubt or any(h != found[0] for h in found) or found[0] in others or _office(found[0]):
+    if not found or doubt or any(h != found[0] for h in found) or found[0] in others or _office(found[0]) or round_the_clock(found[0]):
         return None
     return found[0]
+
+
+def round_the_clock(hours):
+    """Sui siti "24 ore" è la reception dell'albergo o un valore mai compilato."""
+    return any(h in ("00:00-24:00", "00:00-23:59") for h in hours)
 
 
 def _office(hours):

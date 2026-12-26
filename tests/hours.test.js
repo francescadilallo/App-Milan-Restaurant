@@ -21,6 +21,8 @@ test('fasce contigue a mezzanotte e 24 ore', () => {
   const p = { hours: ['10:00-24:00', '00:00-03:00', null, null, null, null, null] };
   assert.equal(getStatus(p, at('2026-11-09T23:00+01:00')).closesAt, '03:00');
   assert.equal(getStatus({ hours: week('00:00-24:00') }, at('2026-11-10T10:00+01:00')).allDay, true);
+  assert.equal(getStatus({ hours: week('00:00-23:59') }, at('2026-11-10T10:00+01:00')).allDay, true);
+  assert.equal(getStatus({ hours: week('18:00-23:59') }, at('2026-11-10T20:00+01:00')).closesAt, '00:00');
 });
 test('festività', () => {
   const xmas = at('2026-12-25T13:00+01:00');

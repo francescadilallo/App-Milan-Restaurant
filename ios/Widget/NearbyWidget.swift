@@ -30,7 +30,18 @@ final class NearbyProvider: @preconcurrency TimelineProvider {
         }
     }
 
+    /// iOS chiede insieme i widget di ogni formato: il calcolo si fa una volta sola.
+    private static var recent: (date: Date, task: Task<[NearbyEntry], Never>)?
     private func entries() async -> [NearbyEntry] {
+        if let recent = Self.recent, Date.now.timeIntervalSince(recent.date) < 60 { return await recent.task.value }
+        let task = Task { await compute() }
+        Self.recent = (.now, task)
+        let result = await task.value
+        if result.count == 1 { Self.recent = nil } // non riuscito: al prossimo giro si riprova
+        return result
+    }
+
+    private func compute() async -> [NearbyEntry] {
         let location = await withCheckedContinuation { done in locator.find { done.resume(returning: $0) } }
         guard let location else { return [NearbyEntry(date: .now, state: .noLocation)] }
         guard let nearby = try? await Nearby(around: location.coordinate) else { return [NearbyEntry(date: .now, state: .offline)] }
