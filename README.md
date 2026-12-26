@@ -19,6 +19,7 @@ python3 -m http.server 8080 --bind 127.0.0.1 --directory docs   # poi apri http:
 python3 tests/test_build_places.py                              # test importazione dati
 python3 tests/test_site_hours.py                               # test orari letti dai siti
 node --test tests/*.test.js                                     # test orari, testi e quartieri
+node tests/browser.mjs                                         # prove nel browser come su iPhone (serve Chrome)
 ```
 
 Su Mac, se Python non trova i certificati: `SSL_CERT_FILE=/etc/ssl/cert.pem python3 scripts/build_places.py`.
