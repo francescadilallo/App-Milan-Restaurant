@@ -59,7 +59,7 @@ AMENITIES = {"restaurant", "bar", "cafe", "pub", "fast_food", "food_court", "ice
 SHOPS = {"pastry", "bakery", "confectionery"}
 MIN_PLACES = 130_000  # sotto questa soglia i dati sono incompleti: non pubblicare
 WEEKS = 8  # ogni sito già visto si ricontrolla dopo tante settimane
-MAX_VISITS = 25_000  # siti per esecuzione: con 100.000 in una volta GitHub ha spento la macchina
+MAX_VISITS = 40_000  # siti per esecuzione: 25.000 richiedono 22 minuti in tutto, con 100.000 GitHub ha spento la macchina
 
 DAYS = ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"]
 _DAY = r"(?:Mo|Tu|We|Th|Fr|Sa|Su|PH)"
