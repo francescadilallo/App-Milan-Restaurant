@@ -1,62 +1,4 @@
-/* Aperto. — web app. Testi: i18n.js · dati: store.js · orari: hours.js */
-
-/* ── Milano è divisa in zone ── */
-const ZONES = {
-  'Navigli': 'Il quartiere dei canali, cuore della movida milanese. Aperitivi sul Naviglio Grande, cocktail bar storici e osterie autentiche.',
-  'Brera': 'Il quartiere degli artisti. Gallerie, boutique e ristoranti raffinati in strade acciottolate. La Milano bohémienne.',
-  'Porta Venezia': 'Quartiere multiculturale e vivace. Wine bar naturali, caffè indipendenti e una scena gastronomica in continua evoluzione.',
-  'Isola': 'Il quartiere creativo per eccellenza. Dal Ceresio 7 ai cortili nascosti, Isola mescola design e autenticità.',
-  'Tortona': 'Ex zona industriale diventata capitale del design. Spazi creativi, ristoranti stellati e cocktail bar botanici.',
-  'NoLo': 'North of Loreto: il quartiere più trendy di Milano. Pasticcerie di design, pescherie informali e locali indipendenti.',
-  'Centrale': 'Intorno alla maestosa stazione. Osterie autentiche, bar storici e una cucina popolare milanese rimasta intatta.',
-  'Duomo': 'Il cuore di Milano. Dalla Galleria Vittorio Emanuele alle trattorie nascoste nei vicoli del centro storico.',
-  'Moscova': 'Quartiere elegante e residenziale. Ristoranti stellati, bar raffinati e una clientela che sa cosa vuole.',
-  'Lambrate': 'Quartiere east side in piena trasformazione. Il birrificio storico, spazi industriali e una vibe autentica.',
-  'Città Studi': 'Il quartiere universitario di Milano. Pizzerie economiche, gastronomie di qualità e caffè da mattina a notte.',
-  'Loreto': 'Crocevia tra NoLo e Porta Venezia. Pizza al taglio gourmet, bar di quartiere moderni e una scena in rapida crescita.',
-  'Chinatown': 'Il quartiere cinese di Milano lungo Via Paolo Sarpi. Ristoranti autentici, dim sum, pasticcerie e una vivace scena gastronomica asiatica.',
-  'Sempione': 'Il polmone verde di Milano. Bar e ristoranti intorno al Parco Sempione, tra l\'Arco della Pace e il Castello Sforzesco.',
-  'Porta Romana': 'Quartiere residenziale e gastronomico. Ristoranti di qualità, wine bar e caffè nel cuore della Milano borghese.',
-  'Ticinese': 'Tra le Colonne di San Lorenzo e i Navigli. Aperitivo al tramonto, osterie storiche e locali bohémien.',
-  'Repubblica': 'Centro business e hotel di lusso. Ristoranti di qualità, cocktail bar e una gastronomia internazionale.',
-  'Corvetto': 'Quartiere multiculturale in trasformazione. Cucine del mondo, locali di quartiere e una scena gastronomica autentica.',
-  'Bovisa': 'Il quartiere del Politecnico. Pizzerie, bar universitari e una vibrante scena giovane intorno al campus.',
-  'Washington': 'Quartiere residenziale vicino alla Fiera. Ristoranti di quartiere, enoteche e una gastronomia autentica milanese.',
-  'Niguarda': 'Quartiere nord di Milano in crescita. Bar di quartiere, pizzerie e una scena locale genuina lontana dai turisti.',
-  'Greco': 'Quartiere operaio con carattere. Trattorie popolari, bar storici e un\'autenticità milanese difficile da trovare altrove.',
-  'Altre zone': 'Tutti gli altri quartieri di Milano.',
-};
-
-
-/* Città in evidenza, con la voce di Wikipedia (inglese) da cui prendere la foto; poi le zone di Milano */
-const BIG_CITIES = [['Roma', 'RM', 'Rome'], ['Milano', 'MI', 'Milan'], ['Napoli', 'NA', 'Naples'], ['Torino', 'TO', 'Turin'], ['Firenze', 'FI', 'Florence'],
-  ['Bologna', 'BO', 'Bologna'], ['Venezia', 'VE', 'Venice'], ['Palermo', 'PA', 'Palermo'], ['Genova', 'GE', 'Genoa'], ['Verona', 'VR', 'Verona'],
-  ['Bari', 'BA', 'Bari'], ['Catania', 'CT', 'Catania'], ['Padova', 'PD', 'Padua'], ['Trieste', 'TS', 'Trieste'], ['Lecce', 'LE', 'Lecce'], ['Cagliari', 'CA', 'Cagliari']];
-const WIKI = {
-  'Navigli': 'Navigli',
-  'Brera': 'Pinacoteca_di_Brera',
-  'Porta Venezia': 'Porta_Venezia',
-  'Isola': 'Bosco_Verticale',
-  'Tortona': 'Fondazione_Prada',
-  'NoLo': 'Via_Padova',
-  'Centrale': 'Milano_Centrale_railway_station',
-  'Duomo': 'Milan_Cathedral',
-  'Moscova': 'Giardini_Pubblici_Indro_Montanelli',
-  'Lambrate': 'Parco_Lambro',
-  'Città Studi': 'University_of_Milan',
-  'Loreto': 'Piazzale_Loreto',
-  'Chinatown': 'Via_Paolo_Sarpi',
-  'Sempione': 'Parco_Sempione',
-  'Porta Romana': 'Porta_Romana,_Milan',
-  'Ticinese': 'Colonne_di_San_Lorenzo',
-  'Repubblica': 'Piazza_della_Repubblica,_Milan',
-  'Corvetto': 'Corvetto',
-  'Bovisa': 'Politecnico_di_Milano',
-  'Washington': 'Fieramilanocity',
-  'Niguarda': 'Niguarda',
-  'Greco': 'Greco,_Milan',
-};
-BIG_CITIES.forEach(([name, , page]) => { WIKI[`città:${name}`] = page; });
+/* Aperto. — web app. Testi: i18n.js · dati: store.js · orari: hours.js · quartieri: zones.js */
 
 const CATEGORIES = ['Bar', 'Caffè', 'Pasticceria', 'Ristorante', 'Pizza', 'Osteria', 'Cocktail Bar', 'Aperitivo', 'Vineria', 'Pub',
   'Gelateria', 'Panetteria', 'Street Food', 'Hamburgheria', 'Sushi', 'Rooftop'];
@@ -77,7 +19,7 @@ let here = null;                      // punto da cui si cerca: {lat, lon, sourc
 let filterZona = null, filterOpenNow = false, searchQuery = '';
 const filterCats = new Set(), filterHas = new Set(), filterTags = new Set(); // tipi (uno qualsiasi), contatti e servizi (tutti)
 let openView = localStorage.getItem('mlOpenView') === 'lista' ? 'lista' : 'carte';
-let previousScreen = 'vicino', currentZona = null, currentDetail = null;
+let currentZona = null, currentDetail = null; // currentZona: {city, name}
 let detailMap = null, mainMap = null, mainMarkers = new Map(), mapSelected = null, userMarker = null, mapDirty = true;
 let _searchTimer = null, _mapTimer = null, _hereToken = 0;
 const _shown = { open: PAGE, unknown: PAGE, closed: PAGE };
@@ -102,7 +44,6 @@ const dirUrl = l => `https://www.google.com/maps/dir/?api=1&destination=${l.lati
 const siteName = u => u.replace(/^https?:\/\/(www\.)?/i, '').replace(/[/?#].*$/, '');
 const metaLine = parts => esc(parts.filter(Boolean).join(' · '));
 const message = text => `<p class="list-message">${esc(text)}</p>`;
-const clearHash = () => { try { history.replaceState(null, '', location.pathname + location.search); } catch { /* file:// */ } };
 
 function formatDist(km) {
   if (km < 1) return `${Math.round(km * 100) * 10} m`;
@@ -171,25 +112,25 @@ document.addEventListener('DOMContentLoaded', () => {
   bindLook();
   bindTabs();
   bindSearch();
-  $('fav-map').addEventListener('click', showFavMap);
+  $('fav-map').addEventListener('click', () => showFavMap());
   $('fav-near').addEventListener('click', () => openTab('vicino'));
   $('city-btn').addEventListener('click', () => openTab('scopri'));
   $('filter-overlay').addEventListener('click', closeDrawer);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && document.querySelector('.drawer:not(.hidden)')) closeDrawer(); });
   $('filters-clear').addEventListener('click', clearFilters);
   $('filters-show').addEventListener('click', closeDrawer);
-  $('back-from-zona').addEventListener('click', () => goBack('scopri'));
-  $('back-from-detail').addEventListener('click', () => { clearHash(); goBack(previousScreen); });
-  window.addEventListener('hashchange', openDeepLink);
+  bindHistory();
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) comeBack(); });
   $('vicino-scroll').addEventListener('scroll', () => {
     const bar = $('cat-bar'), box = $('vicino-scroll');
     bar.classList.toggle('stuck', box.scrollTop > 0 && bar.getBoundingClientRect().top <= box.getBoundingClientRect().top + 1);
   }, { passive: true });
 
+  localStorage.removeItem('apPhotos'); // le foto ora sono in zones.js
   Store.onAdd = refreshFavorites;
   initMainMap();
   updateFavBadge();
   start();
-  loadPhotos().then(renderCurrent).catch(() => {});
   if ($('onboarding').classList.contains('hidden')) locate();
 
   // Aggiorna aperto/chiuso ogni minuto, senza disturbare chi sta scorrendo
@@ -221,9 +162,25 @@ function locate() {
   navigator.geolocation.getCurrentPosition(pos => {
     me = { lat: pos.coords.latitude, lon: pos.coords.longitude };
     geoState = 'granted';
+    _locatedAt = Date.now();
     showUserMarker();
     decideHere();
   }, denied, { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 });
+}
+
+/* Si riapre l'app dopo un po': orari aggiornati e, se ci si è spostati, locali del posto nuovo */
+let _locatedAt = 0;
+function comeBack() {
+  invalidate();
+  renderCurrent();
+  if (geoState !== 'granted' || Date.now() - _locatedAt < 2 * 60000) return;
+  _locatedAt = Date.now();
+  navigator.geolocation.getCurrentPosition(pos => {
+    me = { lat: pos.coords.latitude, lon: pos.coords.longitude };
+    showUserMarker();
+    // chi sta cercando, o guarda un'altra città, non va interrotto
+    if (here && here.source === 'gps' && !searchQuery && !filterZona && !isActive('mappa') && distOf({ latitude: me.lat, longitude: me.lon }) > 0.2) decideHere();
+  }, () => {}, { enableHighAccuracy: true, timeout: 10000, maximumAge: 5000 });
 }
 
 /* Parte dalla posizione; se manca, o si è all'estero, dall'ultima città scelta (o Milano) */
@@ -262,7 +219,7 @@ async function setHere(next) {
   invalidate();
   syncChips();
   deselect();
-  if (mainMap) mainMap.setView([here.lat, here.lon], 15, { animate: false });
+  if (mainMap && !favOnly) mainMap.setView([here.lat, here.lon], 15, { animate: false });
   renderCurrent();
   for (const km of RINGS) {
     try { await Store.loadWithin(here.lat, here.lon, km); } catch {
@@ -272,7 +229,7 @@ async function setHere(next) {
     if (token !== _hereToken) return; // nel frattempo si è cambiata città
     here.km = km;
     dataState = 'ready';
-    if (here.source === 'gps') here.city = cityAround() || here.city;
+    if (here.source === 'gps') { here.city = cityAround() || here.city; syncChips(); }
     invalidate();
     const found = nearby().length;
     if (found || km === RINGS[RINGS.length - 1]) renderCurrent();
@@ -287,7 +244,24 @@ function cityAround() {
   return best && d < 5 ? Store.city(best.city, best.prov) : null;
 }
 
-const inMilano = () => !!here && here.city.name === 'Milano' && here.city.prov === 'MI';
+/* I quartieri della città in cui si cerca, se li abbiamo */
+const zonesHere = () => (here && ZONES[here.city.name]) || null;
+const inZone = (l, city, zona) => l.zona === zona && l.city === city;
+
+/* Sceglie un quartiere: carica i suoi locali (può essere dall'altra parte della città) e ci porta la mappa */
+async function setZone(zona) {
+  filterZona = zona;
+  resetShown();
+  filtersChanged();
+  $('vicino-scroll').scrollTop = 0;
+  const at = zona && zonesHere()[zona];
+  if (!at) return;
+  if (mainMap) mainMap.setView([at[0], at[1]], 15, { animate: false });
+  await loadZone(at);
+}
+async function loadZone(at) {
+  try { await Store.loadWithin(at[0], at[1], ZONE_KM); invalidate(); renderCurrent(); } catch { showToast(t('loadError')); }
+}
 
 /* ── Link condivisi: #locale=<id>@<riquadro> ── */
 async function openDeepLink() {
@@ -303,13 +277,7 @@ async function openDeepLink() {
     const city = Store.city(l.city, l.prov);
     here = { lat: city.lat, lon: city.lon, source: 'city', city, km: 0, notice: 'geoDenied' };
   }
-  if (!(isActive('detail') && currentDetail === l)) showDetail(l, 'vicino');
-}
-
-function goBack(target) {
-  showScreen(target);
-  renderCurrent();
-  requestAnimationFrame(() => restoreScroll(target));
+  if (!(isActive('detail') && currentDetail === l)) showDetail(l, false);
 }
 
 function renderCurrent() {
@@ -319,6 +287,7 @@ function renderCurrent() {
   else if (isActive('zona')) renderZona();
   else if (isActive('preferiti')) renderFav();
   else if (isActive('mappa')) refreshMap();
+  else if (isActive('detail') && currentDetail) $('detail-hero').outerHTML = heroHtml(currentDetail);
 }
 
 /* ── Filtri ── */
@@ -351,7 +320,7 @@ function filtered() {
   _filteredVersion = _version;
   if (favOnly) return (_filtered = favOnly.filter(l => favorites.has(l.id)));
   _filtered = Store.all().filter(l =>
-    (!filterZona || l.zona === filterZona) &&
+    (!filterZona || inZone(l, here.city.name, filterZona)) &&
     (!filterCats.size || filterCats.has(l.categoria)) &&
     [...filterHas].every(h => HAS[h](l)) &&
     [...filterTags].every(x => l.tags.includes(x)) &&
@@ -360,8 +329,8 @@ function filtered() {
   return _filtered;
 }
 
-/* ...e che stanno nel raggio di ricerca, dal più vicino */
-const nearby = () => filtered().map(l => ({ l, d: distOf(l) })).filter(x => x.d <= here.km).sort((a, b) => a.d - b.d);
+/* ...e che stanno nel raggio di ricerca (un quartiere vale tutto), dal più vicino */
+const nearby = () => filtered().map(l => ({ l, d: distOf(l) })).filter(x => filterZona || x.d <= here.km).sort((a, b) => a.d - b.d);
 
 function setQuery(text) {
   searchQuery = text.trim();
@@ -372,6 +341,8 @@ function bindSearch() {
   const later = fn => () => { clearTimeout(_searchTimer); _searchTimer = setTimeout(fn, 150); };
   ['search-input', 'map-input'].forEach(id => $(id).addEventListener('input', later(() => { setQuery($(id).value); filtersChanged(); })));
   $('city-input').addEventListener('input', later(renderCities));
+  // "Cerca" sulla tastiera del telefono la chiude e lascia vedere i risultati
+  ['search-input', 'city-input'].forEach(id => $(id).addEventListener('keydown', e => { if (e.key === 'Enter') $(id).blur(); }));
   // sulla mappa il nome di una città ci porta lì
   $('map-input').addEventListener('keydown', e => {
     if (e.key !== 'Enter') return;
@@ -403,7 +374,7 @@ function buildFilterBar(bar) {
   if (bar.id === 'map-bar') addChip(bar, 'fav-chip active', () => { favOnly = null; mapDirty = true; filtersChanged(); });
   addChip(bar, 'all-chip', () => openPanel('filters-drawer'));
   addChip(bar, 'me-chip', () => decideHere(true));
-  addChip(bar, 'zone-chip', () => { if (filterZona) { filterZona = null; filtersChanged(); } else openZones(); });
+  addChip(bar, 'zone-chip', () => { if (filterZona) setZone(null); else openZones(); });
   addChip(bar, 'open-now-chip', toggleOpen);
   CATEGORIES.forEach(name => addChip(bar, '', () => toggle(filterCats, name), { cat: name }));
 }
@@ -428,8 +399,10 @@ function buildFilterPanel() {
 const setPressed = (el, on) => { el.classList.toggle('active', on); el.setAttribute('aria-pressed', on); };
 const capital = s => s[0].toUpperCase() + s.slice(1);
 
+const activeFilters = () => filterCats.size + filterHas.size + filterTags.size + filterOpenNow;
+
 function syncChips() {
-  const n = filterCats.size + filterHas.size + filterTags.size + filterOpenNow;
+  const n = activeFilters();
   const each = (sel, text, on) => document.querySelectorAll(sel).forEach(b => { b.textContent = text(b); setPressed(b, on(b)); });
   document.querySelectorAll('.all-chip').forEach(b => {
     b.innerHTML = `${ICONS.filter}${esc(t('filters'))}${n ? `<b>${n}</b>` : ''}`;
@@ -442,7 +415,7 @@ function syncChips() {
     b.hidden = b.parentElement.id === 'map-bar' || !(here && here.source === 'city' && geoState === 'granted' && !here.notice);
   });
   each('.zone-chip', () => filterZona ? `${I18N.zoneName(filterZona)} ✕` : t('zone'), () => !!filterZona);
-  document.querySelectorAll('.zone-chip').forEach(b => { b.hidden = !inMilano(); });
+  document.querySelectorAll('.zone-chip').forEach(b => { b.hidden = !zonesHere(); });
   each('.open-now-chip', () => t('openNow'), () => filterOpenNow);
   each('[data-cat]', b => I18N.cat(b.dataset.cat), b => filterCats.has(b.dataset.cat));
   each('[data-has]', b => ({ facebook: 'Facebook' })[b.dataset.has] || t(b.dataset.has), b => filterHas.has(b.dataset.has));
@@ -478,8 +451,9 @@ function quickLinks(l) {
 }
 
 const cityUnlessHere = l => l.city && l.city !== here.city.name ? I18N.city(l.city) : '';
+const zoneOf = l => l.zona && l.zona !== OTHER_ZONE ? l.zona : '';
 
-function makeLocaleItem(l, from) {
+function makeLocaleItem(l) {
   const div = document.createElement('div'), s = statusOf(l), open = s.state === 'open';
   div.className = 'locale-item';
   if (closingSoon(s)) div.classList.add('soon');
@@ -491,14 +465,14 @@ function makeLocaleItem(l, from) {
     </button>
     ${favButton(l)}
     ${quickLinks(l)}`;
-  div.querySelector('.locale-open').addEventListener('click', () => showDetail(l, from));
+  div.querySelector('.locale-open').addEventListener('click', () => showDetail(l));
   div.querySelector('.fav-btn').addEventListener('click', () => toggleFav(l));
   return div;
 }
 
-function appendItems(el, items, from) {
+function appendItems(el, items) {
   const frag = document.createDocumentFragment();
-  items.forEach(l => frag.appendChild(makeLocaleItem(l, from)));
+  items.forEach(l => frag.appendChild(makeLocaleItem(l)));
   el.appendChild(frag);
 }
 
@@ -557,21 +531,37 @@ function renderVicino() {
     const s = statusOf(x.l).state;
     groups[s === 'holiday' ? 'unknown' : s].push(x);
   });
-  const near = groups.open.filter(x => x.d <= NEAR_KM);
-  const toCheck = groups.unknown.filter(x => x.d <= NEAR_KM).length;
-  subtitle.textContent = near.length ? count(here.source === 'gps' ? 'nearMe' : 'nearCity', near.length) : toCheck ? count('nearCheck', toCheck) : t('nearNone');
+  const close = x => filterZona || x.d <= NEAR_KM;
+  const near = groups.open.filter(close), toCheck = groups.unknown.filter(close).length;
+  const where = filterZona ? t(filterZona === OTHER_ZONE ? 'whereOther' : 'whereZone', { z: filterZona }) : t(here.source === 'gps' ? 'whereMe' : 'whereCity');
+  subtitle.textContent = near.length ? count('nearOpen', near.length, { where }) : toCheck ? count('nearCheck', toCheck, { where }) : t('nearNone', { where });
 
   list.innerHTML = '';
   // Gli aperti lontani non devono coprire quelli dietro l'angolo senza orari
-  const few = near.length < 3, openList = filterOpenNow || searchQuery ? groups.open : few ? groups.open.filter(x => x.d <= FEW_KM) : near;
+  const go = cityFromSearch();
+  if (go) list.appendChild(cityRow(go, null, t('goTo', { city: I18N.city(go.name) })));
+  const few = !filterZona && near.length < 3, openList = filterOpenNow || searchQuery ? groups.open : few ? groups.open.filter(x => x.d <= FEW_KM) : near;
   const festivo = groups.unknown.some(x => statusOf(x.l).state === 'holiday');
   section(list, 'open', openList, few && openList.length ? t('fewOpen') : '');
   section(list, 'unknown', groups.unknown, t(festivo ? 'noteHoliday' : 'noteUnknown'));
   section(list, 'closed', groups.closed, '');
-  if (!list.children.length) list.innerHTML = message(t(filterOpenNow ? 'noOpen' : 'noResults'));
+  if (!groups.open.length && !groups.unknown.length && !groups.closed.length) {
+    list.insertAdjacentHTML('beforeend', message(t(filterOpenNow ? 'noOpen' : 'noResults')));
+    if (activeFilters() || filterZona || searchQuery) list.appendChild(moreButton(t('clearFilters'), clearFilters));
+  }
   $('vicino-scroll').scrollTop = scroll;
   const newDeck = list.querySelector('.deck');
   if (newDeck) newDeck.scrollLeft = deckScroll;
+}
+
+/* Chi scrive il nome di una città nella ricerca dei locali di solito vuole andarci */
+function cityFromSearch() {
+  const text = plain(searchQuery);
+  if (text.length < 3) return null;
+  const english = I18N.cityByEn(text)[0], c = (english && Store.city(english)) || Store.searchCities(text, 1)[0];
+  if (!c || c === here.city) return null;
+  const exact = c.key === text || plain(I18N.cityKeys(c.name)) === text;
+  return exact || (text.length > 3 && c.n >= 300 && c.key.startsWith(text)) ? c : null;
 }
 
 const SECTION = { open: 'secOpen', unknown: 'secUnknown', closed: 'secClosed' };
@@ -599,37 +589,13 @@ function section(list, key, items, note) {
       list.appendChild(target);
     }
   }
-  appendItems(target, items.slice(0, _shown[key]).map(x => x.l), 'vicino');
+  appendItems(target, items.slice(0, _shown[key]).map(x => x.l));
   if (items.length > _shown[key]) {
     target.appendChild(moreButton(t('more'), () => { _shown[key] += PAGE * 2; renderVicino(); }));
   }
 }
 
 /* ── Città ── */
-const photos = {};
-
-/* Foto da Wikipedia, conservate per 7 giorni */
-async function loadPhotos() {
-  let cached = {}, at = 0;
-  try { ({ at, urls: cached } = JSON.parse(localStorage.getItem('apPhotos')) || { at: 0, urls: {} }); } catch { /* cache illeggibile */ }
-  Object.assign(photos, cached);
-  if (Date.now() - at < 7 * 864e5) return;
-  const pages = Object.entries(WIKI);
-  // l'API accetta fino a 50 voci per richiesta
-  const url = `https://en.wikipedia.org/w/api.php?action=query&redirects=1&titles=${encodeURIComponent(pages.map(p => p[1].replaceAll('_', ' ')).join('|'))}&prop=pageimages&pilimit=50&format=json&pithumbsize=500&origin=*`;
-  const { query } = await (await fetch(url)).json();
-  const rename = {};
-  [...(query.normalized || []), ...(query.redirects || [])].forEach(r => { rename[r.from] = r.to; });
-  const byTitle = {};
-  Object.values(query.pages).forEach(p => { if (p.thumbnail) byTitle[p.title] = p.thumbnail.source; });
-  pages.forEach(([key, page]) => {
-    let title = page.replaceAll('_', ' ');
-    for (let i = 0; i < 3 && rename[title]; i++) title = rename[title];
-    if (byTitle[title]) photos[key] = byTitle[title];
-  });
-  localStorage.setItem('apPhotos', JSON.stringify({ at: Date.now(), urls: photos }));
-}
-
 function photoCard(photo, name, lines, onClick) {
   const card = document.createElement('button');
   card.className = 'zone-card';
@@ -642,10 +608,10 @@ function photoCard(photo, name, lines, onClick) {
   return card;
 }
 
-function cityRow(c, d) {
+function cityRow(c, d, label) {
   const b = document.createElement('button');
   b.className = 'city-row';
-  b.innerHTML = `<span><b>${esc(I18N.city(c.name))}</b> <small>${esc(c.prov)}</small></span><span>${metaLine([count('places', c.n), d != null && formatDist(d)])}</span>`;
+  b.innerHTML = `<span><b>${esc(label || I18N.city(c.name))}</b> <small>${esc(c.prov)}</small></span><span>${metaLine([count('places', c.n), d != null && formatDist(d)])}</span>`;
   b.addEventListener('click', () => chooseCity(c));
   return b;
 }
@@ -659,10 +625,10 @@ function renderCities() {
   const railScroll = {};
   list.querySelectorAll('.rail').forEach(x => { railScroll[x.dataset.rail] = x.scrollLeft; });
   list.innerHTML = '';
-  const title = key => { const h = document.createElement('h2'); h.className = 'group-title'; h.textContent = t(key); list.appendChild(h); };
-  const rail = (key, cards) => {
+  const title = (key, vars) => { const h = document.createElement('h2'); h.className = 'group-title'; h.textContent = t(key, vars); list.appendChild(h); };
+  const rail = (key, cards, vars) => {
     if (!cards.length) return;
-    title(key);
+    title(key, vars);
     const el = document.createElement('div');
     el.className = 'rail';
     el.dataset.rail = key;
@@ -712,15 +678,15 @@ function renderCities() {
     return b;
   }));
 
-  if (here && dataState === 'ready' && inMilano()) {
-    const by = {};
-    Store.all().forEach(l => { if (l.zona) (by[l.zona] = by[l.zona] || []).push(l); });
-    rail('districts', Object.entries(by).map(([zona, items]) => ({ zona, items, d: zona === 'Altre zone' ? Infinity : Math.min(...items.map(distOf)) }))
-      .sort((a, b) => a.d - b.d || b.items.length - a.items.length).map(({ zona, items }) => {
-        const open = items.filter(isOpen).length;
-        return photoCard(photos[zona], I18N.zoneName(zona),
-          `<span class="zone-count${open ? ' open' : ''}">${open ? count('open', open) : count('places', items.length)}</span>`, () => showZona(zona));
-      }));
+  if (zonesHere() && dataState === 'ready') {
+    const by = {}, city = here.city.name;
+    Store.all().forEach(l => { if (l.city === city) (by[l.zona] = by[l.zona] || []).push(l); });
+    const zones = Object.entries(zonesHere()).map(([name, z]) => ({ name, photo: photoUrl(z[2]), d: distKm(here.lat, here.lon, z[0], z[1]) })).sort((a, b) => a.d - b.d);
+    rail('districts', [...zones, { name: OTHER_ZONE }].map(({ name, photo }) => {
+      const items = by[name] || [], open = items.filter(isOpen).length;
+      return photoCard(photo, I18N.zoneName(name),
+        `<span class="zone-count${open ? ' open' : ''}">${open ? count('open', open) : items.length ? count('places', items.length) : ''}</span>`, () => showZona(city, name));
+    }), { city: I18N.city(city) });
   }
   if (here) {
     // non i paesi più vicini in assoluto, ma quelli dove vale la pena andare: tanti locali e poca strada
@@ -729,8 +695,8 @@ function renderCities() {
     if (around.length) title('around');
     around.sort((a, b) => a.d - b.d).forEach(({ c, d }) => list.appendChild(cityRow(c, d)));
   }
-  rail('bigCities', BIG_CITIES.map(([name, prov]) => Store.city(name, prov)).filter(c => c && !(here && c === here.city))
-    .map(c => photoCard(photos[`città:${c.name}`], I18N.city(c.name), `<span class="zone-count">${count('places', c.n)}</span>`, () => chooseCity(c))));
+  rail('bigCities', BIG_CITIES.map(([name, prov, photo]) => ({ c: Store.city(name, prov), photo: photoUrl(photo) })).filter(({ c }) => c && !(here && c === here.city))
+    .map(({ c, photo }) => photoCard(photo, I18N.city(c.name), `<span class="zone-count">${count('places', c.n)}</span>`, () => chooseCity(c))));
 
   title('capitals');
   const home = here && Store.index.regions.find(r => r.cities.some(c => c.prov === here.city.prov));
@@ -747,23 +713,41 @@ function renderCities() {
   list.scrollTop = scroll;
 }
 
-/* ── Zona di Milano ── */
+/* ── Quartiere ── */
 let _zonaShown = 60;
-function showZona(zona) {
-  saveScroll('scopri');
-  currentZona = zona;
+function showZona(city, name, push = true) {
+  if (push) saveScroll();
+  currentZona = { city, name };
   _zonaShown = 60;
   $('zona-list').scrollTop = 0;
   showScreen('zona');
+  if (push) remember({ zona: currentZona });
   renderZona();
+  const at = ZONES[city][name];
+  if (at) loadZone(at);
 }
 
+/* Tutti i locali del quartiere: i filtri di "Vicino" qui non si vedono, quindi non valgono */
 function renderZona() {
-  const list = $('zona-list'), scroll = list.scrollTop;
-  $('zona-title').textContent = I18N.zoneName(currentZona);
-  const items = byOpenThenDistance(filtered().filter(l => l.zona === currentZona));
-  list.innerHTML = `<p class="zona-desc">${esc(I18N.zoneDesc(currentZona, ZONES[currentZona] || ''))}</p>${items.length ? '' : message(t('noResults'))}`;
-  appendItems(list, items.slice(0, _zonaShown), 'zona');
+  const list = $('zona-list'), scroll = list.scrollTop, { city, name } = currentZona, at = ZONES[city][name];
+  $('zona-title').textContent = I18N.zoneName(name);
+  if (!here) { list.innerHTML = message(t('loading')); return; }
+  const items = byOpenThenDistance(Store.all().filter(l => inZone(l, city, name))), open = items.filter(isOpen).length;
+  $('zona-count').textContent = [I18N.city(city), items.length && count('places', items.length), open && count('openNowN', open)].filter(Boolean).join(' · ');
+  list.innerHTML = `${at && at[2] ? `<img class="zona-photo" src="${esc(photoUrl(at[2]))}" alt="" />` : ''}
+    <p class="zona-desc">${esc(at ? at[I18N.lang === 'en' ? 4 : 3] : t('otherZones', { city: I18N.city(city) }))}</p>
+    <div class="btn-row"><button class="btn solid">${ICONS.search}${t('searchHere')}</button>${at && mainMap ? `<button class="btn">${ICONS.pin}${t('tabMap')}</button>` : ''}</div>
+    ${items.length ? '' : message(t('noResults'))}`;
+  const photo = list.querySelector('img'), [search, map] = list.querySelectorAll('.btn-row .btn');
+  if (photo) photo.addEventListener('error', () => photo.remove());
+  const go = tab => () => {
+    if (here.city.name !== city) chooseCity(Store.city(city));
+    openTab(tab);
+    setZone(name);
+  };
+  search.addEventListener('click', go('vicino'));
+  if (map) map.addEventListener('click', go('mappa'));
+  appendItems(list, items.slice(0, _zonaShown));
   if (items.length > _zonaShown) list.appendChild(moreButton(t('more'), () => { _zonaShown += 60; renderZona(); }));
   list.scrollTop = scroll;
 }
@@ -795,13 +779,48 @@ function showToast(msg, action, onAction) {
 }
 
 const SCROLLERS = { vicino: 'vicino-scroll', scopri: 'city-list', zona: 'zona-list', preferiti: 'fav-list' };
-function saveScroll(screen) { if (SCROLLERS[screen]) _scrollPos[screen] = $(SCROLLERS[screen]).scrollTop; }
+const activeScreen = () => document.querySelector('.screen.active').id.slice(7);
+function saveScroll() { const s = activeScreen(); if (SCROLLERS[s]) _scrollPos[s] = $(SCROLLERS[s]).scrollTop; }
 function restoreScroll(screen) { if (SCROLLERS[screen] && _scrollPos[screen] != null) $(SCROLLERS[screen]).scrollTop = _scrollPos[screen]; }
 
+/* ── Cronologia ──
+   Ogni schermata è una voce: il tasto indietro del telefono (o il gesto) torna alla precedente, invece di uscire. */
+let _nav = { screen: 'vicino', depth: 0 };
+const placeHash = l => '#locale=' + encodeURIComponent(l.tile ? `${l.id}@${l.tile}` : l.id);
+
+function remember(extra = {}, replace = false) {
+  _nav = { screen: activeScreen(), depth: replace ? 0 : _nav.depth + 1, ...extra };
+  const url = _nav.place ? extra.hash : location.pathname + location.search;
+  try { history[replace ? 'replaceState' : 'pushState'](_nav, '', url); } catch { _nav.depth = 0; /* file:// */ }
+}
+
+function bindHistory() {
+  if (!location.hash) remember({}, true);
+  const back = () => { if (_nav.depth > 0) history.back(); else openTab('vicino', true); };
+  $('back-from-zona').addEventListener('click', back);
+  $('back-from-detail').addEventListener('click', back);
+  window.addEventListener('hashchange', openDeepLink);
+  window.addEventListener('popstate', e => {
+    if (document.querySelector('.drawer:not(.hidden)')) { // prima si chiude il pannello
+      closeDrawer();
+      try { history.pushState(_nav, '', _nav.hash || location.pathname + location.search); } catch { /* file:// */ }
+      return;
+    }
+    if (!e.state) return; // un link #locale= aperto a mano: ci pensa hashchange
+    _nav = e.state;
+    const { screen, place, zona, fav } = _nav, l = place && Store.get(place);
+    if (screen !== 'mappa' || !fav) leaveFavMap();
+    if (screen === 'detail') { if (l) showDetail(l, false); return; } // se manca, hashchange lo scarica
+    if (screen === 'zona') showZona(zona.city, zona.name, false);
+    else if (fav && !favOnly) showFavMap(false);
+    else { showScreen(screen); renderCurrent(); }
+    requestAnimationFrame(() => restoreScroll(screen));
+  });
+}
+
 /* ── Dettaglio ── */
-function showDetail(l, from) {
-  saveScroll(from);
-  previousScreen = from;
+function showDetail(l, push = true) {
+  if (push) saveScroll();
   currentDetail = l;
   $('detail-fav').dataset.id = l.id;
   $('detail-fav').onclick = () => toggleFav(l);
@@ -809,13 +828,23 @@ function showDetail(l, from) {
   $('detail-share-btn').onclick = () => shareLocale(l);
   renderDetail();
   $('detail-body').scrollTop = 0;
-  try { history.replaceState(null, '', '#locale=' + encodeURIComponent(l.tile ? `${l.id}@${l.tile}` : l.id)); } catch { /* file:// */ }
   showScreen('detail');
+  if (push || _nav.place !== l.id) remember({ place: l.id, hash: placeHash(l) }, !push);
   drawDetailMap();
 }
 
+function heroHtml(l) {
+  const s = statusOf(l);
+  return `<div id="detail-hero" class="detail-hero${s.state === 'open' ? '' : ' off'}">
+      <h1 class="detail-name">${esc(l.name)}</h1>
+      <p class="detail-sub">${metaLine([I18N.cat(l.categoria), zoneOf(l) || I18N.city(l.city || ''), PRICE[l.priceRange || 0], distLabel(l)])}</p>
+      <p class="detail-status">${esc(statusLabel(l))}</p>
+      ${s.state === 'open' ? timeBar(s) : ''}
+    </div>`;
+}
+
 function renderDetail() {
-  const l = currentDetail, s = statusOf(l), today = Hours.weekday(Hours.romeNow());
+  const l = currentDetail, today = Hours.weekday(Hours.romeNow());
   const row = (day, hours, cls = '') => `
     <div class="schedule-row ${cls}"><span>${day}</span>
     <span>${hours ? esc(hours.replaceAll(',', ' · ').replaceAll('-', '–')) : t('closed')}</span></div>`;
@@ -846,15 +875,9 @@ function renderDetail() {
     l.phone && info(`href="tel:${esc(l.phone)}"`, t('phone'), l.phone),
     info(ext(dirUrl(l)), t('address'), [l.address, l.city].filter(Boolean).join(', ')),
   ].filter(Boolean);
-  const place = l.zona && l.zona !== 'Altre zone' ? l.zona : I18N.city(l.city || '');
 
   $('detail-body').innerHTML = `
-    <div class="detail-hero${s.state === 'open' ? '' : ' off'}">
-      <h1 class="detail-name">${esc(l.name)}</h1>
-      <p class="detail-sub">${metaLine([I18N.cat(l.categoria), place, PRICE[l.priceRange || 0], distLabel(l)])}</p>
-      <p class="detail-status">${esc(statusLabel(l))}</p>
-      ${s.state === 'open' ? timeBar(s) : ''}
-    </div>
+    ${heroHtml(l)}
     <div class="actions">${actions.map(([attrs, svg, text]) => `<a class="action" ${attrs}>${svg}${text}</a>`).join('')}</div>
     <div class="card">${rows.join('')}</div>
     ${schedule}
@@ -918,6 +941,7 @@ function mapStyle() {
     if (l.type === 'symbol') {
       l.paint = { ...l.paint, 'text-color': /water/.test(l.id) ? c.waterText : c.text, 'text-halo-color': c.ground, 'text-halo-width': 1.2 };
       if (l.layout && l.layout['text-field']) l.layout['text-field'] = ['coalesce', ['get', `name:${I18N.lang}`], ['get', 'name']];
+      if (/water_name_point/.test(l.id)) l.maxzoom = PIN_ZOOM; // da vicino sarebbero i nomi delle fontane
       if (/label_(city|town|village|other)/.test(l.id)) l.minzoom = Math.max(l.minzoom || 0, PIN_ZOOM); // da lontano le città sono le nostre etichette
     } else {
       l.paint = { ...l.paint, [`${l.type}-color`]: color(l) };
@@ -1083,7 +1107,7 @@ function showMapSheet(l) {
     ${favButton(l)}
     ${quickLinks(l)}`;
   sheet.classList.remove('hidden');
-  sheet.querySelector('.sheet-open').addEventListener('click', () => showDetail(l, 'mappa'));
+  sheet.querySelector('.sheet-open').addEventListener('click', () => showDetail(l));
   sheet.querySelector('.fav-btn').addEventListener('click', () => toggleFav(l));
   drawPins();
   // il segnaposto non deve finire sotto la scheda o sotto i filtri
@@ -1097,6 +1121,7 @@ function showMapSheet(l) {
 let favorites = new Map();
 try {
   favorites = new Map(Object.entries(JSON.parse(localStorage.getItem('apFav') || '{}')));
+  favorites.forEach(l => { if (l) l.zona = zoneFor(l.city, l.latitude, l.longitude); });
   JSON.parse(localStorage.getItem('mlFav') || '[]').forEach(id => { if (!favorites.has(id)) favorites.set(id, null); });
 } catch { /* preferiti illeggibili */ }
 
@@ -1180,7 +1205,7 @@ function renderFav() {
       h.textContent = I18N.city(items[0].city);
       list.appendChild(h);
     }
-    appendItems(list, byOpenThenDistance(items), 'preferiti');
+    appendItems(list, byOpenThenDistance(items));
   });
   list.scrollTop = scroll;
 }
@@ -1188,11 +1213,16 @@ function renderFav() {
 const shownFavorites = () => savedPlaces().filter(l => (!favFilter.city || `${l.city}|${l.prov}` === favFilter.city)
   && (!favFilter.cat || l.categoria === favFilter.cat) && (!favFilter.open || isOpen(l)));
 
-function showFavMap() {
+function leaveFavMap() {
+  if (favOnly) { favOnly = null; invalidate(); syncChips(); }
+}
+
+function showFavMap(push = true) {
   const items = shownFavorites();
-  if (!mainMap) return openTab('mappa');
-  if (!items.length) return;
+  if (!mainMap || !items.length) return openTab('mappa');
+  saveScroll();
   showScreen('mappa');
+  if (push) remember({ fav: true });
   favOnly = items;
   deselect();
   invalidate();
@@ -1228,17 +1258,26 @@ function bindTabs() {
   document.querySelectorAll('.tab').forEach(tab => tab.addEventListener('click', () => openTab(tab.dataset.tab)));
 }
 
-function openTab(name) {
-  if (favOnly) { favOnly = null; invalidate(); syncChips(); }
-  if (isActive('detail')) clearHash();
-  showScreen(name);
+function openTab(name, replace = false) {
+  leaveFavMap();
+  const before = activeScreen();
+  if (before === name) { if (SCROLLERS[name]) $(SCROLLERS[name]).scrollTo({ top: 0, behavior: 'smooth' }); } // come nelle app per iPhone
+  else {
+    saveScroll();
+    showScreen(name);
+    remember({}, replace);
+  }
   renderCurrent();
+  if (before !== name) restoreScroll(name);
 }
 
 function showScreen(name) {
   document.querySelectorAll('.screen').forEach(s => s.classList.toggle('active', s.id === `screen-${name}`));
   const tabs = [...document.querySelectorAll('.tab')];
-  if (tabs.some(x => x.dataset.tab === name)) tabs.forEach(x => x.classList.toggle('active', x.dataset.tab === name));
+  if (tabs.some(x => x.dataset.tab === name)) tabs.forEach(x => {
+    x.classList.toggle('active', x.dataset.tab === name);
+    if (x.dataset.tab === name) x.setAttribute('aria-current', 'page'); else x.removeAttribute('aria-current');
+  });
   if (name !== 'detail' && name !== 'mappa') deselect(); // tornando dal dettaglio la scheda resta
   if (name === 'mappa' && mainMap) {
     mainMap.invalidateSize();
@@ -1251,26 +1290,33 @@ function showScreen(name) {
 function openZones() {
   const list = $('drawer-zone-list');
   list.innerHTML = '';
-  [null, ...Object.keys(ZONES)].forEach(zona => {
+  const zones = Object.entries(zonesHere()).sort(([, a], [, b]) => distKm(here.lat, here.lon, a[0], a[1]) - distKm(here.lat, here.lon, b[0], b[1]));
+  [null, ...zones.map(z => z[0]), OTHER_ZONE].forEach(zona => {
     const b = document.createElement('button');
     b.className = 'cat-chip';
     b.textContent = zona ? I18N.zoneName(zona) : t('allZones');
     setPressed(b, filterZona === zona);
-    b.addEventListener('click', () => { filterZona = zona; closeDrawer(); filtersChanged(); });
+    b.addEventListener('click', () => { closeDrawer(); setZone(zona); });
     list.appendChild(b);
   });
   openPanel('filter-drawer');
 }
 
+let _focusBefore = null;
 function openPanel(id) {
   syncChips();
   $('filter-overlay').classList.remove('hidden');
   $(id).classList.remove('hidden');
+  _focusBefore = document.activeElement;
+  $(id).scrollTop = 0;
+  $(id).focus({ preventScroll: true });
 }
 
 function closeDrawer() {
   $('filter-overlay').classList.add('hidden');
   document.querySelectorAll('.drawer').forEach(d => d.classList.add('hidden'));
+  if (_focusBefore) _focusBefore.focus({ preventScroll: true });
+  _focusBefore = null;
 }
 
 /* ── Aspetto e lingua ── */

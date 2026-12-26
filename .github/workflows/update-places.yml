@@ -4,7 +4,7 @@ name: Aggiorna locali
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 4 * * 1'  # ogni lunedì alle 04:00 UTC
+    - cron: '0 4 * * 1,4'  # lunedì e giovedì alle 04:00 UTC
   push:
     branches: [main]
     paths: ['scripts/build_places.py', 'MilanoLocali/Resources/locali.json']
@@ -20,12 +20,13 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
       - name: Test
-        run: python3 tests/test_build_places.py && node --test tests/hours.test.js tests/i18n.test.js
+        run: python3 tests/test_build_places.py && node --test tests/*.test.js
       - name: Riprendi i profili Instagram già trovati
         run: |
           mkdir -p data/cache

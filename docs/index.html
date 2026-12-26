@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Aperto. — bar e ristoranti aperti ora, vicino a te</title>
   <meta name="description" content="Bar, ristoranti e pasticcerie aperti ora vicino a te, in tutta Italia, con Instagram, sito e indicazioni." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Aperto. — chi è aperto adesso, vicino a te" />
+  <meta property="og:description" content="Bar, ristoranti e pasticcerie aperti ora in tutta Italia, con Instagram, sito e indicazioni." />
+  <meta property="og:url" content="https://francescadilallo.github.io/App-Milan-Restaurant/" />
+  <meta property="og:image" content="https://francescadilallo.github.io/App-Milan-Restaurant/anteprima.png" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="icon.svg" type="image/svg+xml" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="theme-color" content="#ffffff" />
@@ -25,7 +31,7 @@
     })();
   </script>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
-  <link rel="stylesheet" href="style.css?v=38" />
+  <link rel="stylesheet" href="style.css?v=39" />
 </head>
 <body>
   <div id="app">
@@ -49,7 +55,7 @@
       <header class="hero">
         <div class="hero-top"><button class="logo city-btn" id="city-btn"></button><button class="icon-btn theme-btn" data-t-label="look"></button></div>
         <h1><span id="clock"></span> <span id="vicino-subtitle"></span></h1>
-        <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input type="search" id="search-input" data-t-ph="search" data-t-label="searchLabel" autocomplete="off" /></div>
+        <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input type="search" id="search-input" enterkeyhint="search" data-t-ph="search" data-t-label="searchLabel" autocomplete="off" /></div>
       </header>
       <div class="cat-scroll filter-bar" id="cat-bar"></div>
       <div id="geo-banner" class="geo-banner hidden"></div>
@@ -75,13 +81,13 @@
         <div class="nav-title"><h1 data-t="tabCities"></h1><p data-t="citiesSub"></p></div>
         <button class="icon-btn theme-btn" data-t-label="look"></button>
       </div>
-      <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input type="search" id="city-input" data-t-ph="searchCity" data-t-label="searchCity" autocomplete="off" /></div>
+      <div class="search-bar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input type="search" id="city-input" enterkeyhint="search" data-t-ph="searchCity" data-t-label="searchCity" autocomplete="off" /></div>
       <div class="scroll" id="city-list"></div>
     </div>
 
     <!-- ZONA -->
     <div id="screen-zona" class="screen">
-      <div class="nav-bar"><button class="icon-btn" id="back-from-zona" data-t-label="back"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button><div class="nav-title"><h1 id="zona-title"></h1></div></div>
+      <div class="nav-bar"><button class="icon-btn" id="back-from-zona" data-t-label="back"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button><div class="nav-title"><h1 id="zona-title"></h1><p id="zona-count"></p></div></div>
       <div class="scroll" id="zona-list"></div>
     </div>
 
@@ -121,14 +127,14 @@
 
     <!-- SCELTA ZONA -->
     <div id="filter-overlay" class="overlay hidden"></div>
-    <div id="filter-drawer" class="drawer hidden">
-      <p class="drawer-title" data-t="pickZone"></p>
+    <div id="filter-drawer" class="drawer hidden" role="dialog" aria-modal="true" aria-labelledby="filter-drawer-title" tabindex="-1">
+      <p class="drawer-title" id="filter-drawer-title" data-t="pickZone"></p>
       <div class="drawer-options" id="drawer-zone-list"></div>
     </div>
 
     <!-- FILTRI -->
-    <div id="filters-drawer" class="drawer hidden">
-      <p class="drawer-title" data-t="filters"></p>
+    <div id="filters-drawer" class="drawer hidden" role="dialog" aria-modal="true" aria-labelledby="filters-drawer-title" tabindex="-1">
+      <p class="drawer-title" id="filters-drawer-title" data-t="filters"></p>
       <div id="filters-options"></div>
       <p class="drawer-note" data-t="servicesNote"></p>
       <div class="btn-row drawer-foot">
@@ -138,20 +144,21 @@
     </div>
 
     <!-- ASPETTO -->
-    <div id="look-drawer" class="drawer hidden">
-      <p class="drawer-title" data-t="look"></p>
+    <div id="look-drawer" class="drawer hidden" role="dialog" aria-modal="true" aria-labelledby="look-drawer-title" tabindex="-1">
+      <p class="drawer-title" id="look-drawer-title" data-t="look"></p>
       <div id="look-options"></div>
       <button class="btn solid" id="look-done" data-t="done"></button>
-      <p class="data-credit"><span data-t="dataFrom"></span> <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>, <a href="https://docs.overturemaps.org/attribution/" target="_blank" rel="noopener">Overture Maps</a><span id="data-credit-date"></span></p>
+      <p class="data-credit"><span data-t="dataFrom"></span> <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>, <a href="https://docs.overturemaps.org/attribution/" target="_blank" rel="noopener">Overture Maps</a><span id="data-credit-date"></span><br /><span data-t="photosFrom"></span> <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a></p>
     </div>
 
     <div id="toast" class="toast" role="status"></div>
   </div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-  <script src="hours.js?v=38"></script>
-  <script src="i18n.js?v=38"></script>
-  <script src="store.js?v=38"></script>
-  <script src="app.js?v=38"></script>
+  <script src="hours.js?v=39"></script>
+  <script src="i18n.js?v=39"></script>
+  <script src="zones.js?v=39"></script>
+  <script src="store.js?v=39"></script>
+  <script src="app.js?v=39"></script>
 </body>
 </html>

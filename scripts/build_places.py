@@ -56,22 +56,7 @@ AMENITIES = {"restaurant", "bar", "cafe", "pub", "fast_food", "food_court", "ice
 SHOPS = {"pastry", "bakery", "confectionery"}
 MIN_PLACES = 130_000  # sotto questa soglia i dati sono incompleti: non pubblicare
 WEEKS = 8  # ogni sito già visto si ricontrolla dopo tante settimane
-
-ZONES = {
-    "Navigli": (45.4506, 9.1700), "Brera": (45.4728, 9.1869),
-    "Porta Venezia": (45.4740, 9.2025), "Isola": (45.4883, 9.1889),
-    "Tortona": (45.4540, 9.1631), "NoLo": (45.4930, 9.2170),
-    "Centrale": (45.4862, 9.2046), "Duomo": (45.4641, 9.1919),
-    "Moscova": (45.4796, 9.1870), "Lambrate": (45.4793, 9.2380),
-    "Città Studi": (45.4753, 9.2259), "Loreto": (45.4861, 9.2143),
-    "Chinatown": (45.4820, 9.1745), "Sempione": (45.4765, 9.1705),
-    "Porta Romana": (45.4540, 9.2000), "Ticinese": (45.4570, 9.1810),
-    "Repubblica": (45.4800, 9.1985), "Corvetto": (45.4400, 9.2220),
-    "Bovisa": (45.5030, 9.1590), "Washington": (45.4630, 9.1570),
-    "Niguarda": (45.5140, 9.1920), "Greco": (45.5020, 9.2110),
-}
-ZONE_MAX_M = 1100
-OTHER_ZONE = "Altre zone"
+MAX_VISITS = 25_000  # siti per esecuzione: con 100.000 in una volta GitHub ha spento la macchina
 
 DAYS = ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"]
 _DAY = r"(?:Mo|Tu|We|Th|Fr|Sa|Su|PH)"
@@ -166,11 +151,6 @@ def distance_m(a, b, c, d):
     r = math.radians
     x = math.sin(r(c - a) / 2) ** 2 + math.cos(r(a)) * math.cos(r(c)) * math.sin(r(d - b) / 2) ** 2
     return 12742000 * math.asin(math.sqrt(x))
-
-
-def zone_for(lat, lon):
-    name, dist = min(((z, distance_m(lat, lon, *c)) for z, c in ZONES.items()), key=lambda t: t[1])
-    return name if dist <= ZONE_MAX_M else OTHER_ZONE
 
 
 def categorize(t):
@@ -604,11 +584,13 @@ def due(url, week):
     return zlib.crc32(url.encode()) % WEEKS == week % WEEKS
 
 
-def add_from_sites(places, previous, fetch=fetch_instagram, week=0):
+def add_from_sites(places, previous, fetch=fetch_instagram, week=0, limit=MAX_VISITS):
     """Completa instagramHandle dai siti; restituisce {sito: profili} da conservare ([] = visto, nessuno)."""
     todo = [p for p in places if p["websiteURL"] and not p["instagramHandle"]]
     urls = sorted({p["websiteURL"] for p in todo})
-    visit = [u for u in urls if u not in previous or due(u, week)]
+    # prima i siti mai visti; quelli che non ci stanno aspettano la prossima esecuzione
+    visit = sorted((u for u in urls if u not in previous or due(u, week)), key=lambda u: (u in previous, zlib.crc32(u.encode())))[:limit]
+    print(f"siti: {len(urls)} · mai visti {sum(u not in previous for u in urls)} · da visitare ora {len(visit)}", flush=True)
     with ThreadPoolExecutor(64) as pool:
         results = dict(zip(visit, pool.map(fetch, visit)))
     # sito non visitato o momentaneamente irraggiungibile: vale quanto trovato la volta prima
@@ -619,7 +601,7 @@ def add_from_sites(places, previous, fetch=fetch_instagram, week=0):
     for p in todo:
         host = host_of(p["websiteURL"])
         p["instagramHandle"] = choose_instagram(found[p["websiteURL"]] or [], p["name"], host, len(names[host]) > 2)
-    return found
+    return {u: v for u, v in found.items() if u in previous or u in results}
 
 
 def share_between_branches(places):
@@ -850,8 +832,6 @@ def main():
     comuni = load_comuni()
     places, lost, dropped = assign_comuni(osm, comuni)
     milano = [p for p in places if comuni.items[p["c"]] == ("Milano", "MI")]
-    for p in milano:
-        p["zona"] = zone_for(p["latitude"], p["longitude"])
     missing = merge_curated(milano, json.loads(CURATED.read_text()))
     CACHE.mkdir(parents=True, exist_ok=True)
     previous = json.loads(SITES.read_text()) if SITES.exists() else {}

@@ -76,6 +76,12 @@ class InstagramFromSites(unittest.TestCase):
         add_from_sites([place("Old", "https://old.it"), place("New", "https://new.it")], {"https://old.it": []},
                        lambda u: seen.append(u) or [], week)
         self.assertEqual(seen, ["https://new.it"])
+    def test_visit_limit(self):
+        """I siti rimasti fuori non risultano visti: toccherà a loro la volta dopo."""
+        ps, kept = [place(f"P{i}", f"https://p{i}.it") for i in range(5)], {}
+        for n in (2, 4, 5):
+            kept = add_from_sites(ps, kept, lambda u: [], next(w for w in range(8) if not any(due(p["websiteURL"], w) for p in ps)), limit=2)
+            self.assertEqual(len(kept), n)
     def test_branches(self):
         ps = [place("Grom", "https://www.grom.it/a", "gromgelato"), place("GROM", "https://grom.it"), place("Altro", "https://grom.it")]
         self.assertEqual(share_between_branches(ps), 1)

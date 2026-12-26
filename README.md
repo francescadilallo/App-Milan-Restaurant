@@ -15,7 +15,7 @@ python3 scripts/build_places.py                                 # scarica i dati
 python3 scripts/build_places.py --no-sites                      # come sopra, senza cercare Instagram nei siti
 python3 -m http.server 8080 --bind 127.0.0.1 --directory docs   # poi apri http://localhost:8080
 python3 tests/test_build_places.py                              # test importazione dati
-node --test tests/hours.test.js tests/i18n.test.js              # test orari e testi
+node --test tests/*.test.js                                     # test orari, testi e quartieri
 ```
 
 Su Mac, se Python non trova i certificati: `SSL_CERT_FILE=/etc/ssl/cert.pem python3 scripts/build_places.py`.
@@ -24,22 +24,28 @@ Su Mac, se Python non trova i certificati: `SSL_CERT_FILE=/etc/ssl/cert.pem pyth
 |---|---|
 | `docs/app.js` | schermate, filtri, mappa, preferiti |
 | `docs/store.js` | carica solo i dati intorno al punto in cui si cerca |
+| `docs/zones.js` | quartieri di 12 grandi città: centro, foto e descrizione nelle due lingue |
+| `docs/sw.js` | uso senza rete |
 | `docs/i18n.js` | testi in italiano e inglese |
 | `docs/hours.js` | calcolo di aperto/chiuso, festività e patroni, prossima apertura |
 | `scripts/build_places.py` | unisce i dati di OpenStreetMap e Overture Maps e cerca i profili Instagram nei siti dei locali |
 
-**I dati non stanno in `main`.** Il workflow *Aggiorna locali* li rigenera ogni lunedì e li salva nel branch `data`,
+**I dati non stanno in `main`.** Il workflow *Aggiorna locali* li rigenera il lunedì e il giovedì e li salva nel branch `data`,
 che contiene sempre un solo commit; *Deploy GitHub Pages* li unisce a `docs/` al momento della pubblicazione.
+A ogni esecuzione cerca Instagram in al massimo 25.000 siti (`MAX_VISITS`): i siti nuovi si completano in più volte.
 GitHub esegue i workflow programmati solo dal branch predefinito, che quindi deve essere `main`.
 
 - `docs/data/index.json`: i comuni con almeno un locale e l'elenco dei riquadri.
 - `docs/data/t/<lat>_<lon>.json`: i locali di un riquadro di 0,1 × 0,1 gradi.
+
+Per aggiungere un quartiere basta una riga in `docs/zones.js`: ogni locale va al quartiere con il centro più vicino, entro 1,1 km.
 
 Se un orario manca o è ambiguo l'app lo dice, senza indovinare. Per correggerlo basta modificarlo su
 [OpenStreetMap](https://www.openstreetmap.org). Dati © OpenStreetMap contributors, licenza ODbL.
 Locali e contatti mancanti: [Overture Maps Foundation](https://overturemaps.org) (Meta, Microsoft e altri, CDLA Permissive 2.0;
 Foursquare, Apache 2.0).
 Mappa: [OpenFreeMap](https://openfreemap.org) © OpenMapTiles, senza chiave; se non si carica resta quella classica di OpenStreetMap.
+Foto di città e quartieri: [Wikimedia Commons](https://commons.wikimedia.org).
 Confini dei comuni: ISTAT, elaborati da [openpolis](https://github.com/openpolis/geojson-italy).
 
 # App iOS

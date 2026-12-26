@@ -3,8 +3,10 @@ name: Build
 on:
   push:
     branches: [main, "claude/**", "fix/**", "feat/**"]
+    paths: [MilanoLocali/**, project.yml, .github/workflows/build.yml]  # la web app non riguarda iOS
   pull_request:
     branches: [main]
+    paths: [MilanoLocali/**, project.yml, .github/workflows/build.yml]
 
 jobs:
   build:

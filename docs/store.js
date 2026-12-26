@@ -40,6 +40,7 @@ const Store = (() => {
           l.city = city.name;
           l.prov = city.prov;
           l.tile = key;
+          l.zona = zoneFor(city.name, l.latitude, l.longitude);
           l.tags = l.tags || [];
           l.address = l.address || '';
           places.set(l.id, l);
