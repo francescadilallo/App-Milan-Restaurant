@@ -35,7 +35,7 @@ Apri l'app e vedi quanti posti sono aperti intorno a te in questo momento, quant
 
 Nessun account, nessuna pubblicità. La posizione si usa solo sul telefono per calcolare le distanze.
 
-Gli orari vengono da OpenStreetMap e non ci sono per tutti i locali. Quando mancano, o è un giorno festivo, l'app lo dice chiaramente: meglio una telefonata in più che una serranda abbassata.
+Gli orari vengono da OpenStreetMap o dal sito del locale, e non ci sono per tutti. Quando mancano, o è un giorno festivo, l'app lo dice chiaramente: meglio una telefonata in più che una serranda abbassata.
 
 Dati © OpenStreetMap contributors e Overture Maps Foundation. Aperto. non è collegata ai locali elencati.
 
@@ -62,7 +62,7 @@ Open the app to see how many places are open around you right now, how far they 
 
 No account, no ads. Your location is only used on your phone to work out distances.
 
-Opening hours come from OpenStreetMap and are not available for every place. When they're missing, or it's a public holiday, the app says so clearly.
+Opening hours come from OpenStreetMap or the venue's own website, and are not available for every place. When they're missing, or it's a public holiday, the app says so clearly.
 
 Data © OpenStreetMap contributors and Overture Maps Foundation. Aperto. is not affiliated with the venues listed.
 

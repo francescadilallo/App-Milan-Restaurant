@@ -35,7 +35,7 @@ Su Mac, se Python non trova i certificati: `SSL_CERT_FILE=/etc/ssl/cert.pem pyth
 | `scripts/build_places.py` | unisce i dati di OpenStreetMap e Overture Maps e cerca nei loro siti Instagram e orari |
 | `scripts/site_hours.py` | legge gli orari dal sito di un locale; nel dubbio non restituisce nulla |
 
-**I dati non stanno in `main`.** Il workflow *Aggiorna locali* li rigenera il lunedì e il giovedì e li salva nel branch `data`,
+**I dati non stanno in `main`.** Il workflow *Aggiorna locali* li rigenera il lunedì, il mercoledì e il venerdì e li salva nel branch `data`,
 che contiene sempre un solo commit; *Deploy GitHub Pages* li unisce a `docs/` al momento della pubblicazione.
 A ogni esecuzione cerca Instagram e orari in al massimo 40.000 siti (`MAX_VISITS`): i siti nuovi si completano in più volte.
 Gli orari trovati così hanno `hoursFrom: "site"`; valgono solo se il sito è di quel locale e quelli di OpenStreetMap mancano.
@@ -66,9 +66,21 @@ Confini dei comuni: ISTAT, elaborati da [openpolis](https://github.com/openpolis
 | `ios/Aperto/Bridge.swift`, `bridge.js` | posizione, condivisione, vibrazione, barra di stato |
 | `ios/Widget/`, `ios/Shared/` | widget "Aperti vicino a te" (schermata Home e di blocco); usa lo stesso `docs/hours.js` dell'app |
 | `ios/prova.sh` | prova l'app nel simulatore e fotografa le schermate |
+| `ios/archivia.sh` | compila la versione per lo store e ne controlla il contenuto |
 
 Non serve un Mac con Xcode: il workflow *App iPhone* la compila su GitHub e salva schermate e registro nel branch `ios-anteprime`.
 Le modifiche a `docs/` arrivano sull'app solo con una nuova versione; i dati dei locali invece sono sempre quelli del sito.
+
+### Pubblicare
+
+Serve un account Apple Developer. Una volta sola:
+
+1. In [App Store Connect](https://appstoreconnect.apple.com) → *Utenti e accessi* → *Integrazioni* → *API di App Store Connect* crea una chiave con ruolo *Admin* e scarica il file `.p8` (si scarica una volta sola).
+2. Nel repository, *Settings → Secrets and variables → Actions*, aggiungi: `APPLE_KEY` (tutto il contenuto del file `.p8`), `APPLE_KEY_ID`, `APPLE_ISSUER_ID` e `APPLE_TEAM_ID`. Non vanno mai scritti nel codice o in chat.
+3. In [Identifiers](https://developer.apple.com/account/resources/identifiers/list) registra `com.francescadilallo.aperto` e `com.francescadilallo.aperto.widget`.
+4. In App Store Connect crea l'app con l'ID `com.francescadilallo.aperto` e i testi di `ios/store/testi.md`.
+
+Poi, a ogni versione: *Actions → TestFlight → Run workflow*. Il numero di build aumenta da solo; quello di versione è `MARKETING_VERSION` in `ios/project.yml`.
 
 Dopo aver cambiato una foto in `docs/zones.js` va rilanciato `python3 scripts/build_credits.py`, che aggiorna autori e licenze in `docs/crediti.html`.
 
