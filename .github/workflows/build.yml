@@ -1,71 +1,44 @@
-name: Build
+name: App iPhone
 
+# Costruisce l'app in ios/, la prova nel simulatore e salva schermate e registro nel branch "ios-anteprime"
 on:
+  workflow_dispatch:
   push:
-    branches: [main, "claude/**", "fix/**", "feat/**"]
-    paths: [MilanoLocali/**, project.yml, .github/workflows/build.yml]  # la web app non riguarda iOS
-  pull_request:
     branches: [main]
-    paths: [MilanoLocali/**, project.yml, .github/workflows/build.yml]
+    paths: ['ios/**', .github/workflows/build.yml]
+
+concurrency:
+  group: ios
+  cancel-in-progress: true
+
+permissions:
+  contents: write
 
 jobs:
   build:
-    name: Build iOS (Simulator)
-    runs-on: macos-15
-
+    name: Simulatore
+    runs-on: macos-26
+    timeout-minutes: 45
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Xcode version
-        run: xcodebuild -version
-
-      - name: Inject Foursquare API key
-        env:
-          FSQ_KEY: ${{ secrets.FOURSQUARE_API_KEY }}
+      - uses: actions/checkout@v4
+      - name: Costruisci
         run: |
-          if [ -n "$FSQ_KEY" ]; then
-            sed -i '' "s/static let apiKey = \"\"/static let apiKey = \"${FSQ_KEY}\"/" \
-              MilanoLocali/Services/FoursquareConfig.swift
-            echo "Foursquare API key injected."
-          else
-            echo "FOURSQUARE_API_KEY not set, skipping."
-          fi
-
-      - name: Install XcodeGen
-        run: brew install xcodegen
-
-      - name: Generate Xcode project
-        run: xcodegen generate --spec project.yml
-
-      - name: List schemes
-        run: xcodebuild -project MilanoLocali.xcodeproj -list
-
-      - name: Build for simulator
-        id: build
-        continue-on-error: true
-        run: |
-          UDID=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; phones=[s for v in d.values() for s in v if 'iPhone' in s.get('name','') and s.get('isAvailable')]; print(phones[0]['udid'] if phones else '')")
-          echo "Simulator UDID: $UDID"
-          xcodebuild \
-            -project MilanoLocali.xcodeproj \
-            -scheme MilanoLocali \
-            -destination "platform=iOS Simulator,id=$UDID" \
-            -configuration Debug \
-            CODE_SIGNING_ALLOWED=NO \
-            ONLY_ACTIVE_ARCH=NO \
-            build 2>&1 | tee /tmp/build.log
-
-      - name: Write errors to summary
+          mkdir -p out
+          xcodebuild -version | tee out/registro.txt
+          brew install xcodegen >/dev/null
+          cd ios && xcodegen generate
+          set -o pipefail
+          xcodebuild -project Aperto.xcodeproj -scheme Aperto -configuration Debug -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build 2>&1 \
+            | tee /tmp/build.log | grep -E "error:|warning:|BUILD" | tee -a ../out/registro.txt
+      - name: Prova nel simulatore
+        run: ios/prova.sh out
+      - name: Salva il risultato
         if: always()
         run: |
-          echo "## Build log (errors + last 60 lines)" >> $GITHUB_STEP_SUMMARY
-          echo '```' >> $GITHUB_STEP_SUMMARY
-          grep -E "error:|Build FAILED" /tmp/build.log | head -40 >> $GITHUB_STEP_SUMMARY || true
-          echo "---" >> $GITHUB_STEP_SUMMARY
-          tail -60 /tmp/build.log >> $GITHUB_STEP_SUMMARY || echo "(no build log)" >> $GITHUB_STEP_SUMMARY
-          echo '```' >> $GITHUB_STEP_SUMMARY
-
-      - name: Fail if build failed
-        if: steps.build.outcome == 'failure'
-        run: exit 1
+          mkdir -p out && tail -150 /tmp/build.log > out/build.txt || true
+          export GIT_DIR="$GITHUB_WORKSPACE/.git" GIT_WORK_TREE="$GITHUB_WORKSPACE/out" GIT_INDEX_FILE="$RUNNER_TEMP/indice"
+          export GIT_AUTHOR_NAME="github-actions[bot]" GIT_COMMITTER_NAME="github-actions[bot]"
+          export GIT_AUTHOR_EMAIL="github-actions[bot]@users.noreply.github.com" GIT_COMMITTER_EMAIL="github-actions[bot]@users.noreply.github.com"
+          cd out && git add -A .
+          git push --force origin "$(git commit-tree "$(git write-tree)" -m "Schermate di $GITHUB_SHA"):refs/heads/ios-anteprime"

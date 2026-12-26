@@ -28,3 +28,7 @@ __pycache__/
 # Dati generati (stanno nel branch "data")
 docs/data/
 data/cache/
+
+# App iPhone: generato da XcodeGen
+ios/Aperto/Info.plist
+ios/build/

@@ -89,7 +89,7 @@ const favButton = l => `<button class="fav-btn" data-id="${esc(l.id)}" aria-labe
 
 /* ── Avvio ── */
 document.addEventListener('DOMContentLoaded', () => {
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => {});
+  if ('serviceWorker' in navigator && !nativeApp) navigator.serviceWorker.register('./sw.js').catch(() => {});
 
   const deepLink = location.hash.startsWith('#locale=');
   $('onboarding').classList.toggle('hidden', !!localStorage.getItem('mlObSeen') || deepLink);
@@ -153,7 +153,16 @@ async function start() {
   }
 }
 
+/* L'app per iPhone (ios/) apre queste stesse pagine e aggiunge window.apertoApp */
+const nativeApp = window.apertoApp || null;
+const SITE = 'https://francescadilallo.github.io/App-Milan-Restaurant/';
+
 /* ── Dove siamo ── */
+function askGeo() {
+  if (nativeApp) showToast(t('allowGeoApp'), t('settings'), nativeApp.openSettings);
+  else showToast(t('allowGeo'));
+}
+
 function locate() {
   const denied = () => { geoState = 'denied'; decideHere(); };
   if (!navigator.geolocation) return denied();
@@ -173,6 +182,7 @@ let _locatedAt = 0;
 function comeBack() {
   invalidate();
   renderCurrent();
+  if (nativeApp && geoState === 'denied') return locate(); // magari l'ha appena attivata nelle Impostazioni
   if (geoState !== 'granted' || Date.now() - _locatedAt < 2 * 60000) return;
   _locatedAt = Date.now();
   navigator.geolocation.getCurrentPosition(pos => {
@@ -523,7 +533,7 @@ function renderVicino() {
     banner.innerHTML = `${esc(t(here.notice, { city: I18N.city(here.city.name) }))} <button class="retry-geo-btn">${t('changeCity')}</button>${here.notice === 'geoDenied' ? ` <button class="retry-geo-btn">${t('retry')}</button>` : ''}`;
     const [change, again] = banner.querySelectorAll('button');
     change.addEventListener('click', () => openTab('scopri'));
-    if (again) again.addEventListener('click', locate);
+    if (again) again.addEventListener('click', nativeApp ? askGeo : locate);
   }
 
   const groups = { open: [], unknown: [], closed: [] };
@@ -660,7 +670,7 @@ function renderCities() {
     mine.innerHTML = `${ICONS.dir}${esc(t('myPosition'))}`;
     mine.addEventListener('click', () => {
       if (geoState === 'granted') { decideHere(true); openTab('vicino'); }
-      else { if (geoState === 'denied') showToast(t('allowGeo')); locate(); }
+      else { if (geoState === 'denied') askGeo(); locate(); }
     });
     list.appendChild(mine);
   }
@@ -755,9 +765,10 @@ function renderZona() {
 /* ── Condividi, avvisi, scorrimento ── */
 async function shareLocale(l) {
   const text = [`${l.name} — ${I18N.city(l.city)}`, l.address].filter(Boolean).join('\n');
+  const url = (nativeApp ? SITE : location.href.split('#')[0]) + placeHash(l);
   try {
-    if (navigator.share) await navigator.share({ title: l.name, text, url: location.href });
-    else { await navigator.clipboard.writeText(`${text}\n${location.href}`); showToast(t('copied')); }
+    if (navigator.share) await navigator.share({ title: l.name, text, url });
+    else { await navigator.clipboard.writeText(`${text}\n${url}`); showToast(t('copied')); }
   } catch (e) {
     if (e.name !== 'AbortError') showToast(t('shareFail'));
   }
@@ -903,18 +914,15 @@ function drawDetailMap() {
 /* ── Mappa ── */
 /* Sfondo vettoriale di OpenFreeMap (gratuito, senza chiave), ricolorato con i toni dell'app.
    La libreria si scarica solo alla prima mappa; se non parte (telefoni vecchi, rete assente) resta la mappa classica. */
-const GL = [
-  ['https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js', 'sha256-vpYzxNhw4m+zfxz+XFp3GBZnEUAD6hYgeseFDY2ordE='],
-  ['https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.1.1/leaflet-maplibre-gl.js', 'sha256-x8Cjg/A4b5PItlhNceMiluJQYYh88VyVu1gRLRfbYFg='],
-];
+const GL = ['lib/maplibre-gl.js', 'lib/leaflet-maplibre-gl.js']; // versioni 4.7.1 e 0.1.1
 const PALETTE = {
   light: { ground: '#f2f3f6', urban: '#edeff3', green: '#d8ead9', water: '#bdd7f1', building: '#e5e8ee', road: '#ffffff', edge: '#dfe3ea', path: '#e6e9ef', text: '#5f687b', waterText: '#4f7db0' },
   dark: { ground: '#12151d', urban: '#151923', green: '#172a22', water: '#1a3350', building: '#1b202b', road: '#2d3445', edge: '#12151d', path: '#20263a', text: '#8a94aa', waterText: '#6f97c4' },
 };
 let _mainTiles = false, _gl = null, _style = null;
-const loadScript = ([src, integrity]) => new Promise((ok, no) => {
+const loadScript = src => new Promise((ok, no) => {
   const s = document.createElement('script');
-  Object.assign(s, { src, integrity, crossOrigin: 'anonymous', onload: ok, onerror: no });
+  Object.assign(s, { src, onload: ok, onerror: no });
   document.head.appendChild(s);
 });
 
@@ -1000,7 +1008,7 @@ function showUserMarker() {
 function initMainMap() {
   $('map-locate-btn').addEventListener('click', () => {
     if (geoState === 'granted') { if (mainMap) mainMap.setView([me.lat, me.lon], Math.max(mainMap.getZoom(), 16)); }
-    else { if (geoState === 'denied') showToast(t('allowGeo')); locate(); }
+    else { if (geoState === 'denied') askGeo(); locate(); }
   });
   if (!window.L) { $('main-map').innerHTML = message(t('mapOffline')); return; }
   mainMap = L.map('main-map', { zoomControl: false, minZoom: 5 }).setView([42.5, 12.5], 6);

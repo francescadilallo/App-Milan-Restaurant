@@ -3,9 +3,11 @@
 Bar, ristoranti e pasticcerie **aperti adesso, vicino a te**, in tutta Italia, con link diretto a Instagram, sito e
 indicazioni. In italiano e in inglese; il titolo segue la città in cui ti trovi ("Aperto a Bologna.").
 
-Il repository contiene due versioni:
+Il repository contiene:
 - **Web app** (`docs/`), pubblicata con GitHub Pages: è quella aggiornata.
-- **App iOS** in SwiftUI (`MilanoLocali/`), che copre solo Milano e usa ancora `locali.json`.
+- **App per iPhone** (`ios/`): le stesse pagine del sito dentro un'app nativa. Vedi [App per iPhone](#app-per-iphone).
+
+`MilanoLocali/` è la prima versione in SwiftUI, solo Milano: non viene più compilata, ma `locali.json` contiene ancora i locali curati a mano.
 
 ## Web app
 
@@ -48,7 +50,26 @@ Mappa: [OpenFreeMap](https://openfreemap.org) © OpenMapTiles, senza chiave; se 
 Foto di città e quartieri: [Wikimedia Commons](https://commons.wikimedia.org).
 Confini dei comuni: ISTAT, elaborati da [openpolis](https://github.com/openpolis/geojson-italy).
 
-# App iOS
+## App per iPhone
+
+`ios/` contiene un guscio in Swift senza librerie esterne: le pagine di `docs/` vengono copiate nell'app, i dati si scaricano dal sito.
+
+| File | Contenuto |
+|---|---|
+| `ios/project.yml` | progetto; il file di Xcode si genera con `cd ios && xcodegen generate` |
+| `ios/Aperto/WebViewController.swift` | mostra le pagine; i link esterni si aprono nelle loro app |
+| `ios/Aperto/SiteFiles.swift` | pagine incluse e copia dei dati per l'uso senza rete |
+| `ios/Aperto/Bridge.swift`, `bridge.js` | posizione, condivisione, vibrazione, barra di stato |
+| `ios/prova.sh` | prova l'app nel simulatore e fotografa le schermate |
+
+Non serve un Mac con Xcode: il workflow *App iPhone* la compila su GitHub e salva schermate e registro nel branch `ios-anteprime`.
+Le modifiche a `docs/` arrivano sull'app solo con una nuova versione; i dati dei locali invece sono sempre quelli del sito.
+
+Dopo aver cambiato una foto in `docs/zones.js` va rilanciato `python3 scripts/build_credits.py`, che aggiorna autori e licenze in `docs/crediti.html`.
+
+---
+
+# Prima versione iOS (non più aggiornata)
 
 ## Setup Xcode
 

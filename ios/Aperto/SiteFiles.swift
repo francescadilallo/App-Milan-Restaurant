@@ -1,0 +1,88 @@
+import UniformTypeIdentifiers
+import WebKit
+
+/// Risponde agli indirizzi aperto://app/…: le pagine vengono dall'app, i dati dei locali dal sito,
+/// con una copia sul telefono per quando manca la rete.
+final class SiteFiles: NSObject, WKURLSchemeHandler {
+    static let scheme = "aperto"
+    static let home = URL(string: "aperto://app/index.html")!
+    static let site = URL(string: "https://francescadilallo.github.io/App-Milan-Restaurant/")!
+
+    private static let maxTiles = 200
+    private let web = Bundle.main.bundleURL.appendingPathComponent("web", isDirectory: true)
+    private let cache = FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask)[0].appendingPathComponent("dati", isDirectory: true)
+    private var running: [ObjectIdentifier: Task<Void, Never>] = [:]
+
+    func webView(_ webView: WKWebView, start task: WKURLSchemeTask) {
+        let id = ObjectIdentifier(task)
+        running[id] = Task { @MainActor [weak self] in
+            guard let self, let url = task.request.url else { return }
+            let result: Result<Data, Error>
+            do { result = .success(try await self.contents(of: url)) } catch { result = .failure(error) }
+            // dopo stop non si può più rispondere, altrimenti WebKit chiude l'app
+            guard self.running.removeValue(forKey: id) != nil else { return }
+            switch result {
+            case .success(let data):
+                let type = UTType(filenameExtension: url.pathExtension)?.preferredMIMEType ?? "application/octet-stream"
+                let isText = type.hasPrefix("text/") || type.hasSuffix("javascript") || type.hasSuffix("json")
+                let headers = ["Content-Type": isText ? "\(type); charset=utf-8" : type, "Content-Length": String(data.count), "Cache-Control": "no-store"]
+                task.didReceive(HTTPURLResponse(url: url, statusCode: 200, httpVersion: "HTTP/1.1", headerFields: headers)!)
+                task.didReceive(data)
+                task.didFinish()
+            case .failure(let error):
+                task.didFailWithError(error)
+            }
+        }
+    }
+
+    func webView(_ webView: WKWebView, stop task: WKURLSchemeTask) {
+        running.removeValue(forKey: ObjectIdentifier(task))?.cancel()
+    }
+
+    private func contents(of url: URL) async throws -> Data {
+        let path = String(url.path.dropFirst())
+        guard !path.contains("..") else { throw URLError(.badURL) }
+        if path.hasPrefix("data/") { return try await placeData(path, query: url.query) }
+        return try Data(contentsOf: web.appendingPathComponent(path))
+    }
+
+    /// I riquadri hanno la data nell'indirizzo ("?v="): se la copia ha la stessa data è già quella giusta.
+    private func placeData(_ path: String, query: String?) async throws -> Data {
+        let name = (path as NSString).lastPathComponent, isTile = path.hasPrefix("data/t/")
+        let version = (query ?? "").filter { $0.isNumber || $0 == "-" }
+        let file = cache.appendingPathComponent(isTile ? "\(name)@\(version)" : name)
+        if isTile, let copy = try? Data(contentsOf: file) { return copy }
+
+        let old = isTile ? copies(of: name).first : file
+        let oldData = old.flatMap { try? Data(contentsOf: $0) }
+        var components = URLComponents(url: Self.site.appendingPathComponent(path), resolvingAgainstBaseURL: false)!
+        components.query = query
+        let request = URLRequest(url: components.url!, cachePolicy: .reloadRevalidatingCacheData, timeoutInterval: oldData == nil ? 25 : 6)
+        do {
+            let (data, response) = try await URLSession.shared.data(for: request)
+            guard (response as? HTTPURLResponse)?.statusCode == 200 else { throw URLError(.badServerResponse) }
+            save(data, to: file, replacing: isTile ? copies(of: name) : [])
+            return data
+        } catch {
+            if let oldData { return oldData }
+            throw error
+        }
+    }
+
+    private func copies(of name: String) -> [URL] {
+        let all = (try? FileManager.default.contentsOfDirectory(at: cache, includingPropertiesForKeys: nil)) ?? []
+        return all.filter { $0.lastPathComponent.hasPrefix("\(name)@") }
+    }
+
+    private func save(_ data: Data, to file: URL, replacing old: [URL]) {
+        let manager = FileManager.default
+        try? manager.createDirectory(at: cache, withIntermediateDirectories: true)
+        old.forEach { try? manager.removeItem(at: $0) }
+        try? data.write(to: file, options: .atomic)
+        let key = URLResourceKey.creationDateKey
+        let tiles = ((try? manager.contentsOfDirectory(at: cache, includingPropertiesForKeys: [key])) ?? []).filter { $0.lastPathComponent.contains("@") }
+        guard tiles.count > Self.maxTiles else { return }
+        let date = { (url: URL) in (try? url.resourceValues(forKeys: [key]).creationDate) ?? .distantPast }
+        tiles.sorted { date($0) < date($1) }.prefix(tiles.count - Self.maxTiles).forEach { try? manager.removeItem(at: $0) }
+    }
+}

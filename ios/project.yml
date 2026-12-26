@@ -1,0 +1,46 @@
+# Progetto dell'app per iPhone. Il file .xcodeproj si genera con: cd ios && xcodegen generate
+name: Aperto
+options:
+  bundleIdPrefix: com.francescadilallo
+  deploymentTarget:
+    iOS: "17.0"
+  developmentLanguage: it
+
+targets:
+  Aperto:
+    type: application
+    platform: iOS
+    sources: [Aperto]
+    info:
+      path: Aperto/Info.plist
+      properties:
+        CFBundleDisplayName: Aperto
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleLocalizations: [it, en]
+        LSApplicationCategoryType: public.app-category.food-and-drink
+        ITSAppUsesNonExemptEncryption: false
+        NSLocationWhenInUseUsageDescription: Serve a trovare i locali aperti vicino a te e a calcolare le distanze.
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+          UIImageName: LaunchMark
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.francescadilallo.aperto
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_USER_SCRIPT_SANDBOXING: false
+    postBuildScripts:
+      # le pagine sono le stesse del sito; i dati si scaricano quando servono
+      - name: Copia le pagine web
+        basedOnDependencyAnalysis: false
+        script: |
+          mkdir -p "$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/web"
+          rsync -a --delete --exclude data --exclude sw.js --exclude manifest.json --exclude anteprima.jpg --exclude 'icon-*.png' \
+            "$SRCROOT/../docs/" "$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/web/"

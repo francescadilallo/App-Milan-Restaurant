@@ -1,0 +1,14 @@
+/* Pagine di solo testo: privacy e crediti */
+:root { color-scheme: light dark; --bg: #fff; --fg: #101523; --mute: #5d6474; --line: #e8ebf1; --link: #1b2a6b; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0d0e11; --fg: #f3f5fa; --mute: #a0a7b8; --line: #232836; --link: #b3bffa; } }
+body { max-width: 640px; margin: 0 auto; padding: calc(28px + env(safe-area-inset-top)) 22px 60px; background: var(--bg); color: var(--fg); font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; overflow-wrap: anywhere; }
+h1 { margin: 26px 0 6px; font-size: 34px; line-height: 1.1; letter-spacing: -1.1px; }
+h2 { margin: 34px 0 8px; font-size: 21px; letter-spacing: -.3px; }
+a { color: var(--link); text-underline-offset: 3px; }
+.home { display: inline-block; padding: 10px 0; font-weight: 600; }
+.mute { color: var(--mute); }
+ul { padding-left: 20px; }
+li { margin: 7px 0; }
+.photos { padding: 0; list-style: none; font-size: 15px; }
+.photos li { margin: 0; padding: 9px 0; border-bottom: 1px solid var(--line); }
+hr { margin: 48px 0 0; border: 0; border-top: 1px solid var(--line); }
