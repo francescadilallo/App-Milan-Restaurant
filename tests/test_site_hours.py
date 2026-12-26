@@ -26,6 +26,7 @@ class Text(unittest.TestCase):
                   "Lunedì dalle 18:00 da martedì a sabato 12:00-14:00 domenica chiuso", "Lun-Ven 9:00-18:00 sab e dom chiuso", "Venerdì 21:00-24:00 musica dal vivo",
                   "Via Roma: lun-dom 12:00-15:00. Prenota ora il tuo tavolo nella nostra seconda sede di via Verdi, aperta: lun-dom 19:00-23:00"):
             self.assertIsNone(read(t), t)
+        self.assertIsNone(read("tutti i giorni / all days 12.30 - 14.30 lunedì chiusi a pranzo", "Lun-Dom 12-24"))
     def test_pages_must_agree(self):
         a, b = "Tutti i giorni 12:00-15:00", "Tutti i giorni 19:00-23:00"
         self.assertIsNone(read(a, b)); self.assertEqual(read(a, a, "Aperti a pranzo"), [LP] * 7)

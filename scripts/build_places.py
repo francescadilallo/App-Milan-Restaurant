@@ -621,6 +621,10 @@ def owned_sites(places):
     return out
 
 
+# scrivono "tutti i giorni 7-20" e d'inverno sono chiusi: dal sito non si capisce
+SEASONAL = re.compile(r"\b(bagn[oi]|lido|beach|stabilimento|spiaggia)\b")
+
+
 def site_matches(p):
     """Il nome del locale si ritrova nell'indirizzo del sito."""
     u = urllib.parse.urlsplit(p["websiteURL"])
@@ -636,7 +640,8 @@ def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS)
     """Completa Instagram e orari dai siti; restituisce {sito: {"i": profili, "h": orari}} da conservare."""
     previous = {u: v if isinstance(v, dict) else {"i": v} for u, v in previous.items()}
     owned = owned_sites(places)
-    no_hours = {p["websiteURL"] for p in places if not p.get("hours") and p["websiteURL"] in owned and site_matches(p)}
+    no_hours = {p["websiteURL"] for p in places if not p.get("hours") and p["websiteURL"] in owned
+                and site_matches(p) and not SEASONAL.search(norm(p["name"]))}
     todo = [p for p in places if p["websiteURL"] and (not p["instagramHandle"] or p["websiteURL"] in no_hours)]
     urls = sorted({p["websiteURL"] for p in todo})
     # quanto è urgente: 0 = può dare gli orari e non si sono cercati, 1 = mai visto, 2 = da ricontrollare, None = non ora
@@ -671,7 +676,7 @@ def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS)
         site, host = found.get(p["websiteURL"], {}), host_of(p["websiteURL"])
         if not p["instagramHandle"]:
             p["instagramHandle"] = choose_instagram(site.get("i") or [], p["name"], host, len(names[host]) > 2)
-        if not p.get("hours") and site.get("h") and p["websiteURL"] in no_hours and site_matches(p):
+        if not p.get("hours") and site.get("h") and p["websiteURL"] in no_hours and site_matches(p) and not SEASONAL.search(norm(p["name"])):
             p["hours"], p["hoursFrom"] = site["h"], "site"
             p.pop("hoursText", None)
     return found

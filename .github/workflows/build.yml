@@ -17,7 +17,7 @@ permissions:
 jobs:
   build:
     name: Simulatore
-    runs-on: macos-26
+    runs-on: macos-26  # se GitHub non ha Mac liberi annulla dopo 15 minuti: basta rilanciare
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4

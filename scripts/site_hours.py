@@ -38,6 +38,7 @@ _NOT_VENUE = re.compile(r"consegn|deliver|domicilio|segreteri|uffic|office|assis
 _SEASON = re.compile(r"\b(?:gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre|january|february|march|april|june|july|august"
                      r"|september|october|november|december|estate|estiv[oiae]|invern[oiae]|invernal[ei]|autunno|primavera|stagion\w*|summer|winter|season\w*|temporane\w*|natal\w*|pasqua\w*|ferie|covid)\b")
 _MEAL = re.compile(r"\b(?:pranz[oi]|cena|sera|serale|mattin[ao]|pomeriggio|lunch|dinner|evening)\b")
+_PARTLY = re.compile(r"(?:chius|closed).{0,20}" + _MEAL.pattern)  # "lunedì chiusi a pranzo"
 _TITLE = re.compile(r"orari[o]? (?:di |d'\s?)?apertura|opening (?:hours|times)|siamo aperti|aperti\b")
 _AFTER = re.compile(r"appuntament|su prenotazione|su richiesta|by appointment|on request|variare|variazion|consegn|deliver")
 
@@ -233,7 +234,9 @@ def from_text(page):
         try:
             hours = _read_block(b)
         except Incomplete as e:
-            if not elsewhere:
+            if not elsewhere and _PARTLY.search(text[start:end + 25]):
+                doubt = True
+            elif not elsewhere:
                 partial.append(e)
             continue
         except ValueError:

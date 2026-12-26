@@ -85,13 +85,14 @@ class InstagramFromSites(unittest.TestCase):
     def test_hours_from_site(self):
         """Un sito visto solo per Instagram si rivisita; valgono solo i siti propri, e gli orari di OSM hanno la precedenza."""
         h = ["12:00-15:00"] * 7
-        ps = [place("Marchesi", "https://marchesi.it", "m"), place("Luini", "https://luini.it", "l"), place("Bar Rossi", "https://centrocommerciale.it", "r")]
+        ps = [place("Marchesi", "https://marchesi.it", "m"), place("Luini", "https://luini.it", "l"), place("Bar Rossi", "https://centrocommerciale.it", "r"),
+              place("Bagno Classe", "https://bagnoclasse.it", "b")]
         ps[1]["hours"] = ["08:00-20:00"] * 7
         ps[0]["hoursText"] = "?"
         week = next(w for w in range(8) if not due("https://marchesi.it", w))
         kept = add_from_sites(ps, {"https://marchesi.it": ["m"]}, lambda u: (["m"], h), week)
         self.assertEqual((ps[0]["hours"], ps[0]["hoursFrom"], "hoursText" in ps[0]), (h, "site", False))
-        self.assertEqual(ps[1]["hours"][0], "08:00-20:00"); self.assertNotIn("hours", ps[2])
+        self.assertEqual(ps[1]["hours"][0], "08:00-20:00"); self.assertNotIn("hours", ps[2]); self.assertNotIn("hours", ps[3])
         self.assertEqual(kept["https://marchesi.it"], {"i": ["m"], "h": h})
         add_from_sites(ps[:1], kept, lambda u: self.fail("già visto"), week)
     def test_small_towns_do_not_wait(self):
