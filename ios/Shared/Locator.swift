@@ -13,6 +13,8 @@ final class Locator: NSObject, CLLocationManagerDelegate {
         manager.desiredAccuracy = isWidget ? kCLLocationAccuracyHundredMeters : kCLLocationAccuracyNearestTenMeters
     }
 
+    var isDenied: Bool { [.denied, .restricted].contains(manager.authorizationStatus) }
+
     func find(_ done: @escaping (CLLocation?) -> Void) {
         waiting.append(done)
         ask()

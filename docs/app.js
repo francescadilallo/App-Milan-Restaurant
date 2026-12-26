@@ -14,6 +14,7 @@ const PAGE = 20;                      // locali mostrati per sezione
 /* ── Stato ── */
 let dataState = 'loading';            // 'loading' | 'ready' | 'error'
 let geoState = 'pending';             // 'pending' | 'granted' | 'denied'
+let geoBlocked = false;               // manca il permesso, non solo il segnale
 let me = null;                        // posizione dell'utente
 let here = null;                      // punto da cui si cerca: {lat, lon, source: 'gps'|'city', city, km, notice}
 let filterZona = null, filterOpenNow = false, searchQuery = '';
@@ -164,7 +165,7 @@ function askGeo() {
 }
 
 function locate() {
-  const denied = () => { geoState = 'denied'; decideHere(); };
+  const denied = e => { geoState = 'denied'; geoBlocked = !e || e.code === 1; decideHere(); };
   if (!navigator.geolocation) return denied();
   geoState = 'pending';
   renderCurrent();
@@ -533,7 +534,7 @@ function renderVicino() {
     banner.innerHTML = `${esc(t(here.notice, { city: I18N.city(here.city.name) }))} <button class="retry-geo-btn">${t('changeCity')}</button>${here.notice === 'geoDenied' ? ` <button class="retry-geo-btn">${t('retry')}</button>` : ''}`;
     const [change, again] = banner.querySelectorAll('button');
     change.addEventListener('click', () => openTab('scopri'));
-    if (again) again.addEventListener('click', nativeApp ? askGeo : locate);
+    if (again) again.addEventListener('click', nativeApp && geoBlocked ? askGeo : locate);
   }
 
   const groups = { open: [], unknown: [], closed: [] };
@@ -670,7 +671,7 @@ function renderCities() {
     mine.innerHTML = `${ICONS.dir}${esc(t('myPosition'))}`;
     mine.addEventListener('click', () => {
       if (geoState === 'granted') { decideHere(true); openTab('vicino'); }
-      else { if (geoState === 'denied') askGeo(); locate(); }
+      else { if (geoState === 'denied' && geoBlocked) askGeo(); locate(); }
     });
     list.appendChild(mine);
   }
@@ -1009,7 +1010,7 @@ function showUserMarker() {
 function initMainMap() {
   $('map-locate-btn').addEventListener('click', () => {
     if (geoState === 'granted') { if (mainMap) mainMap.setView([me.lat, me.lon], Math.max(mainMap.getZoom(), 16)); }
-    else { if (geoState === 'denied') askGeo(); locate(); }
+    else { if (geoState === 'denied' && geoBlocked) askGeo(); locate(); }
   });
   if (!window.L) { $('main-map').innerHTML = message(t('mapOffline')); return; }
   mainMap = L.map('main-map', { zoomControl: false, minZoom: 5 }).setView([42.5, 12.5], 6);

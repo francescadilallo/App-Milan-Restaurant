@@ -129,6 +129,11 @@ try {
   check('centro piccolo: Campobasso', (await js(`here.city.name`)) === 'Campobasso' && await js(`nearby().length`) > 100, await js(`here.city.name`));
   console.log(`  (a Campobasso ${await js(`nearby().filter(x => isOpen(x.l)).length`)} aperti, ${await js(`nearby().filter(x => x.l.hours).length`)} con orari)`);
 
+  // posizione che manca: le impostazioni si nominano solo se manca il permesso
+  const refuse = code => js(`navigator.geolocation.getCurrentPosition = (ok, no) => no({ code: ${code} }); $('toast').textContent = ''; locate(); openTab('scopri'); [...document.querySelectorAll('.btn')].find(b => b.textContent.includes(t('myPosition'))).click(); $('toast').textContent + '|' + here.notice`);
+  const [noSignal, noPermission] = [await refuse(2), await refuse(1)];
+  check('posizione non disponibile', noSignal === '|geoDenied' && /^.+\|geoDenied$/.test(noPermission), [noSignal, noPermission]);
+
   if (await until(`navigator.serviceWorker?.controller`, 8000)) {
     await send('Network.emulateNetworkConditions', { offline: true, latency: 0, downloadThroughput: 0, uploadThroughput: 0 });
     await send('Page.navigate', { url: URL_ });

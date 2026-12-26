@@ -15,8 +15,8 @@ final class Bridge: NSObject, WKScriptMessageHandlerWithReply {
         }
         switch type {
         case "location":
-            locator.find { location in
-                guard let location else { return replyHandler(nil, "posizione non disponibile") }
+            locator.find { [locator] location in
+                guard let location else { return replyHandler(nil, locator.isDenied ? "permesso negato" : "posizione non disponibile") }
                 replyHandler(["latitude": location.coordinate.latitude, "longitude": location.coordinate.longitude,
                               "accuracy": location.horizontalAccuracy], nil)
             }

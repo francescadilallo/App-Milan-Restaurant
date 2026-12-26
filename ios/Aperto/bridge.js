@@ -6,7 +6,7 @@
   window.apertoApp = { openSettings: () => tell({ type: 'settings' }) };
   Object.defineProperty(navigator, 'geolocation', { configurable: true, value: {
     getCurrentPosition(ok, fail) {
-      send({ type: 'location' }).then(coords => ok({ coords, timestamp: Date.now() }), e => { if (fail) fail({ code: 1, message: String(e) }); });
+      send({ type: 'location' }).then(coords => ok({ coords, timestamp: Date.now() }), e => { if (fail) fail({ code: String(e).includes('permesso negato') ? 1 : 2, message: String(e) }); });
     },
   } });
   Object.defineProperty(navigator, 'share', { configurable: true, value: ({ text, url }) => send({ type: 'share', text, url }) });
