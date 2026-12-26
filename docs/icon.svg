@@ -1,5 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" fill="#1b2a6b"/>
-  <text x="236" y="362" font-family="-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="300" font-weight="700" text-anchor="middle" fill="#fff">A</text>
-  <circle cx="374" cy="338" r="24" fill="#fff"/>
+  <!-- la "A." di Aperto., con la porta che si apre -->
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c419f"/><stop offset="1" stop-color="#16215a"/></linearGradient></defs><rect width="512" height="512" fill="url(#g)"/>
+  <path fill="#fff" fill-rule="evenodd" d="M98 412V232a124 124 0 0 1 248 0v180h-58V304H156v108zM156 250v-18a66 66 0 0 1 132 0v18z"/>
+  <path fill="#93a5f4" d="M156 304l78 28v116l-78-36z"/>
+  <circle cx="394" cy="377" r="35" fill="#fff"/>
 </svg>

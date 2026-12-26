@@ -321,6 +321,7 @@ svg { display: block; flex-shrink: 0; }
 /* ── Benvenuto ── */
 .onboarding-screen { position: absolute; inset: 0; z-index: 999; display: flex; flex-direction: column; padding: calc(32px + var(--safe-t)) 24px calc(24px + var(--safe-b)); background: var(--brand); color: #fff; overflow-y: auto; }
 .onboarding-screen .btn { background: #fff; color: #0d0e11; }
+.ob-mark { width: 92px; height: 94px; }
 .ob-tagline { margin: auto 0 24px; padding-top: 32px; font-size: 38px; line-height: 1.08; font-weight: 700; letter-spacing: -1.3px; }
 .ob-list { margin-bottom: 32px; list-style: none; font-size: 17px; }
 .ob-list li { display: flex; align-items: center; gap: 14px; padding: 8px 0; }
