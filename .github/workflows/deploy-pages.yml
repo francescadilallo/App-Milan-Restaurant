@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'docs/**'
+      - .github/workflows/deploy-pages.yml
   workflow_dispatch:
 
 permissions:
@@ -22,7 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.riprova.outputs.page_url }}
 
     steps:
       - name: Checkout
@@ -51,4 +52,15 @@ jobs:
 
       - name: Deploy to GitHub Pages
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      # a volte GitHub non trova subito il pacchetto appena caricato
+      - name: Aspetta
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 90
+
+      - name: Riprova
+        id: riprova
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
