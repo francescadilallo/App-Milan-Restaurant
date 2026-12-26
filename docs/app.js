@@ -864,6 +864,7 @@ function renderDetail() {
       <summary>${t('weekHours')}</summary>
       ${Hours.DAYS[I18N.lang].map((d, i) => row(d, l.hours[i], i === today ? 'today' : '')).join('')}
       ${l.holidayHours ? row(t('holidays'), l.holidayHours === 'off' ? null : l.holidayHours) : ''}
+      ${l.hoursFrom === 'site' ? `<p class="schedule-note">${t('hoursFromSite')}</p>` : ''}
     </details>` : l.hoursText ? `<p class="card hours-text">${esc(t('hoursAs', { t: l.hoursText }))}</p>` : '';
 
   const ext = href => `href="${esc(href)}" target="_blank" rel="noopener noreferrer"`;

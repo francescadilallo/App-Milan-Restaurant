@@ -13,7 +13,8 @@ Questi file non stanno in main: il workflow li conserva nel branch "data", senza
 
 I locali curati a mano (MilanoLocali/Resources/locali.json, solo Milano) arricchiscono la scheda SOLO se
 il locale si ritrova in OpenStreetMap; gli altri finiscono in data/cache/curati-da-verificare.json.
-Se manca Instagram lo si cerca nel sito del locale: siti nuovi subito, gli altri a rotazione in 8 settimane.
+Se mancano Instagram o gli orari si cercano nel sito del locale (gli orari con site_hours.py): prima i siti
+mai visti, poi quelli in cui non si sono ancora cercati gli orari, infine gli altri a rotazione in 8 settimane.
 
 Uso:
   pip install osmium duckdb                         # una volta sola
@@ -42,12 +43,14 @@ from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+import site_hours
+
 ROOT = Path(__file__).resolve().parent.parent
 CURATED = ROOT / "MilanoLocali/Resources/locali.json"
 OUT = ROOT / "docs/data"
 CACHE = ROOT / "data/cache"  # non versionata
 REPORT = CACHE / "curati-da-verificare.json"  # locali di locali.json non ritrovati
-SITES = CACHE / "instagram.json"
+SITES = CACHE / "instagram.json"  # {sito: {"i": profili, "h": orari o null}}; una lista = visto solo per Instagram
 COMUNI = CACHE / "comuni.geojson"
 COMUNI_URL = "https://raw.githubusercontent.com/openpolis/geojson-italy/master/geojson/limits_IT_municipalities.geojson"
 GEOFABRIK = "https://download.geofabrik.de/europe/italy/%s-latest.osm.pbf"
@@ -568,15 +571,60 @@ class SafeRedirect(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
-def fetch_instagram(url):
-    """Profili trovati nel sito, oppure None se il sito non risponde."""
+def fetch_page(url):
+    """(indirizzo finale, pagina)"""
+    check_public(url)
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; aperto-web-app/3.0)"})
+    with urllib.request.build_opener(SafeRedirect).open(req, timeout=12) as r:
+        return r.geturl(), r.read(3_000_000).decode("utf-8", "ignore")
+
+
+def is_shallow(url):
+    """La home del sito (o quella di una lingua), non la pagina di una sede."""
+    return len([x for x in urllib.parse.urlsplit(url).path.split("/") if x]) <= 1
+
+
+def visit_site(url):
+    """(profili Instagram, orari o None) trovati nel sito, oppure None se il sito non risponde."""
     try:
-        check_public(url)
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; aperto-web-app/3.0)"})
-        with urllib.request.build_opener(SafeRedirect).open(req, timeout=12) as r:
-            return extract_instagram(r.read(3_000_000).decode("utf-8", "ignore"))
+        final, page = fetch_page(url)
+        pages = [page]
+        # dalla pagina di una sede "contatti" porta agli uffici della catena
+        link = site_hours.hours_link(page, final) if is_shallow(final) else None
+        if link:
+            try:
+                pages.append(fetch_page(link)[1])
+            except Exception:
+                pass  # basta la prima pagina
+        return extract_instagram(page), site_hours.site_hours(pages, parse_hours)
     except Exception:
         return None
+
+
+def owned_sites(places):
+    """I siti che appartengono a un solo locale: gli orari di catene, hotel e centri commerciali non valgono per la singola insegna."""
+    by_url, by_host = defaultdict(list), defaultdict(list)
+    for p in places:
+        if p["websiteURL"]:
+            by_url[p["websiteURL"]].append(p)
+            by_host[host_of(p["websiteURL"])].append(p)
+
+    def one_spot(group):
+        a = group[0]
+        return all(distance_m(a["latitude"], a["longitude"], b["latitude"], b["longitude"]) < 400 for b in group)
+
+    out = set()
+    for url, group in by_url.items():
+        host = host_of(url)
+        if one_spot(group) and not PORTALS.search(host) and (not is_shallow(url) or one_spot(by_host[host])):
+            out.add(url)
+    return out
+
+
+def site_matches(p):
+    """Il nome del locale si ritrova nell'indirizzo del sito."""
+    u = urllib.parse.urlsplit(p["websiteURL"])
+    return resembles(host_of(p["websiteURL"]).rsplit(".", 1)[0], p["name"]) or (not is_shallow(p["websiteURL"]) and resembles(u.path, p["name"]))
 
 
 def due(url, week):
@@ -584,24 +632,43 @@ def due(url, week):
     return zlib.crc32(url.encode()) % WEEKS == week % WEEKS
 
 
-def add_from_sites(places, previous, fetch=fetch_instagram, week=0, limit=MAX_VISITS):
-    """Completa instagramHandle dai siti; restituisce {sito: profili} da conservare ([] = visto, nessuno)."""
-    todo = [p for p in places if p["websiteURL"] and not p["instagramHandle"]]
+def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS):
+    """Completa Instagram e orari dai siti; restituisce {sito: {"i": profili, "h": orari}} da conservare."""
+    previous = {u: v if isinstance(v, dict) else {"i": v} for u, v in previous.items()}
+    owned = owned_sites(places)
+    no_hours = {p["websiteURL"] for p in places if not p.get("hours") and p["websiteURL"] in owned and site_matches(p)}
+    todo = [p for p in places if p["websiteURL"] and (not p["instagramHandle"] or p["websiteURL"] in no_hours)]
     urls = sorted({p["websiteURL"] for p in todo})
-    # prima i siti mai visti; quelli che non ci stanno aspettano la prossima esecuzione
-    visit = sorted((u for u in urls if u not in previous or due(u, week)), key=lambda u: (u in previous, zlib.crc32(u.encode())))[:limit]
-    print(f"siti: {len(urls)} · mai visti {sum(u not in previous for u in urls)} · da visitare ora {len(visit)}", flush=True)
+    # quanto è urgente: mai visto, visto senza cercare gli orari, da ricontrollare; None = non ora
+    def turn(u):
+        return 0 if u not in previous else 1 if u in no_hours and "h" not in previous[u] else 2 if due(u, week) else None
+    visit = sorted((u for u in urls if turn(u) is not None), key=lambda u: (turn(u), zlib.crc32(u.encode())))
+    count = [sum(turn(u) == n for u in visit) for n in range(3)]
+    visit = visit[:limit]
+    print(f"siti: {len(urls)} · mai visti {count[0]} · senza aver cercato gli orari {count[1]} · da ricontrollare {count[2]}"
+          f" · da visitare ora {len(visit)}", flush=True)
     with ThreadPoolExecutor(64) as pool:
         results = dict(zip(visit, pool.map(fetch, visit)))
-    # sito non visitato o momentaneamente irraggiungibile: vale quanto trovato la volta prima
-    found = {u: previous.get(u, []) if results.get(u) is None else results[u] for u in urls}
+    found = {}
+    for u in urls:
+        old, new = previous.get(u), results.get(u)
+        if new is not None:
+            found[u] = {"i": new[0], "h": new[1]}
+        elif u in results:  # momentaneamente irraggiungibile: vale quanto trovato la volta prima
+            found[u] = {"i": [], "h": None, **(old or {})}
+        elif old is not None:
+            found[u] = old
     names = defaultdict(set)
     for p in places:
         names[host_of(p["websiteURL"])].add(norm(p["name"]))
     for p in todo:
-        host = host_of(p["websiteURL"])
-        p["instagramHandle"] = choose_instagram(found[p["websiteURL"]] or [], p["name"], host, len(names[host]) > 2)
-    return {u: v for u, v in found.items() if u in previous or u in results}
+        site, host = found.get(p["websiteURL"], {}), host_of(p["websiteURL"])
+        if not p["instagramHandle"]:
+            p["instagramHandle"] = choose_instagram(site.get("i") or [], p["name"], host, len(names[host]) > 2)
+        if not p.get("hours") and site.get("h") and p["websiteURL"] in no_hours and site_matches(p):
+            p["hours"], p["hoursFrom"] = site["h"], "site"
+            p.pop("hoursText", None)
+    return found
 
 
 def share_between_branches(places):
@@ -840,9 +907,10 @@ def main():
     if args.no_sites:
         sites = add_from_sites(places, previous, lambda url: None, week)
     else:
-        sites = add_from_sites(places, previous, fetch_instagram, week)
+        sites = add_from_sites(places, previous, visit_site, week)
         SITES.write_text(json.dumps(sites, ensure_ascii=False, indent=0, sort_keys=True) + "\n")
     from_sites = sum(1 for p in places if p["instagramHandle"]) - before
+    hours_from_sites = sum(1 for p in places if p.get("hoursFrom"))
     from_branches = share_between_branches(places)
     places.sort(key=lambda p: p["id"])
     assert len({p["id"] for p in places}) == len(places), "ID duplicati"
@@ -851,7 +919,7 @@ def main():
     n = lambda f: sum(1 for p in places if f(p))
     print(f"{len(places)} locali in {len(cities)} comuni, {len(tiles)} riquadri (il più grande {max(map(len, tiles.values()))})\n"
           f"fuori dai confini: {lost}, scartati {dropped}\n"
-          f"{n(lambda p: p.get('hours'))} con orari · {n(lambda p: p.get('hoursText'))} orari solo testo · "
+          f"{n(lambda p: p.get('hours'))} con orari ({hours_from_sites} dai siti) · {n(lambda p: p.get('hoursText'))} orari solo testo · "
           f"{n(lambda p: p.get('websiteURL'))} con sito · {n(lambda p: p.get('phone'))} con telefono\n"
           f"{n(lambda p: p.get('facebook'))} con Facebook · {n(lambda p: not any(p.get(k) for k in ('facebook', 'instagramHandle', 'websiteURL', 'phone')))} senza contatti\n"
           f"Instagram: {before} dalle fonti + {from_sites} dai siti + {from_branches} da altre sedi\n"

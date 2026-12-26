@@ -229,6 +229,7 @@ svg { display: block; flex-shrink: 0; }
 .schedule-row { display: flex; justify-content: space-between; gap: 16px; padding: 6px 0; font-size: 15px; color: var(--mute); }
 .schedule-row.today { color: var(--fg); font-weight: 600; }
 .schedule-row:last-child { padding-bottom: 16px; }
+.schedule-note { margin: 0; padding: 10px 0 14px; font-size: 13px; color: var(--mute); }
 .hours-text { padding: 14px 16px; font-size: 15px; color: var(--mute); overflow-wrap: anywhere; }
 .detail-desc { padding: 8px 4px 0; line-height: 1.5; }
 .detail-tags { padding: 8px 4px 0; font-size: 14px; color: var(--mute); }

@@ -14,9 +14,10 @@ Il repository contiene:
 ```bash
 pip install osmium duckdb                                       # serve solo per scaricare i dati
 python3 scripts/build_places.py                                 # scarica i dati in docs/data (serve la prima volta)
-python3 scripts/build_places.py --no-sites                      # come sopra, senza cercare Instagram nei siti
+python3 scripts/build_places.py --no-sites                      # come sopra, senza visitare i siti dei locali
 python3 -m http.server 8080 --bind 127.0.0.1 --directory docs   # poi apri http://localhost:8080
 python3 tests/test_build_places.py                              # test importazione dati
+python3 tests/test_site_hours.py                               # test orari letti dai siti
 node --test tests/*.test.js                                     # test orari, testi e quartieri
 ```
 
@@ -30,11 +31,13 @@ Su Mac, se Python non trova i certificati: `SSL_CERT_FILE=/etc/ssl/cert.pem pyth
 | `docs/sw.js` | uso senza rete |
 | `docs/i18n.js` | testi in italiano e inglese |
 | `docs/hours.js` | calcolo di aperto/chiuso, festività e patroni, prossima apertura |
-| `scripts/build_places.py` | unisce i dati di OpenStreetMap e Overture Maps e cerca i profili Instagram nei siti dei locali |
+| `scripts/build_places.py` | unisce i dati di OpenStreetMap e Overture Maps e cerca nei loro siti Instagram e orari |
+| `scripts/site_hours.py` | legge gli orari dal sito di un locale; nel dubbio non restituisce nulla |
 
 **I dati non stanno in `main`.** Il workflow *Aggiorna locali* li rigenera il lunedì e il giovedì e li salva nel branch `data`,
 che contiene sempre un solo commit; *Deploy GitHub Pages* li unisce a `docs/` al momento della pubblicazione.
-A ogni esecuzione cerca Instagram in al massimo 25.000 siti (`MAX_VISITS`): i siti nuovi si completano in più volte.
+A ogni esecuzione cerca Instagram e orari in al massimo 25.000 siti (`MAX_VISITS`): i siti nuovi si completano in più volte.
+Gli orari trovati così hanno `hoursFrom: "site"`; valgono solo se il sito è di quel locale e quelli di OpenStreetMap mancano.
 GitHub esegue i workflow programmati solo dal branch predefinito, che quindi deve essere `main`.
 
 - `docs/data/index.json`: i comuni con almeno un locale e l'elenco dei riquadri.

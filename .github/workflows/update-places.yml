@@ -4,10 +4,10 @@ name: Aggiorna locali
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 4 * * 1,4'  # lunedì e giovedì alle 04:00 UTC
+    - cron: '0 4 * * 1,3,5'  # lunedì, mercoledì e venerdì alle 04:00 UTC
   push:
     branches: [main]
-    paths: ['scripts/build_places.py', 'MilanoLocali/Resources/locali.json']
+    paths: ['scripts/build_places.py', 'scripts/site_hours.py', 'MilanoLocali/Resources/locali.json']
 
 concurrency:
   group: update-places
@@ -26,8 +26,8 @@ jobs:
         with:
           ref: main
       - name: Test
-        run: python3 tests/test_build_places.py && node --test tests/*.test.js
-      - name: Riprendi i profili Instagram già trovati
+        run: python3 tests/test_build_places.py && python3 tests/test_site_hours.py && node --test tests/*.test.js
+      - name: Riprendi i profili Instagram e gli orari già trovati nei siti
         run: |
           mkdir -p data/cache
           if git fetch --depth 1 origin data; then
