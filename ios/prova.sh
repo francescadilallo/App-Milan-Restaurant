@@ -41,9 +41,8 @@ scena() {
 foto() { xcrun simctl io "$udid" screenshot --type=jpeg "$out/$1.jpg" >/dev/null 2>&1; }
 
 scena 0-benvenuto it 2 'return "benvenuto";'
-scena 0-permesso it 3 "document.getElementById('ob-start').click(); return 'permesso';"
 xcrun simctl privacy "$udid" grant location $id
-scena 1-vicino it 2 "$wait_data
+scena 1-vicino it 2 "if (!localStorage.mlObSeen) document.getElementById('ob-start').click(); $wait_data
   const l = Store.all().find(x => x.instagramHandle);
   const before = history.length; showDetail(l); const deep = location.hash; history.back(); await pause(1);
   return JSON.stringify({ ready, fonte: here.source, citta: here.city.name, aperti: document.getElementById('vicino-subtitle').textContent, lingua: I18N.lang,
@@ -62,12 +61,14 @@ SIMCTL_CHILD_APERTO_WIDGET=1 scena 8-widget it 2 ""
 
 # un locale toccato nel widget apre la sua scheda
 link=$(grep -ao 'apertoapp://[^ ]*' "$log" | tail -1)
-scena 9-dal-widget it 1 "$wait_data return 'pronta';"
-xcrun simctl openurl "$udid" "$link"; sleep 4; foto 9-dal-widget
-echo "aperto $link" | tee -a "$log"
+SIMCTL_CHILD_APERTO_LINK="$link" scena 9-dal-widget it 1 "$wait_data await until(() => isActive('detail'), 10); await pause(4); return 'dal widget: ' + currentDetail.name;"
+
+# per ultima: la finestra del permesso resta sopra a tutto
+xcrun simctl terminate "$udid" $id; xcrun simctl privacy "$udid" reset location $id
+scena 10-permesso it 4 "locate(); return 'permesso';"
 
 xcrun simctl listapps "$udid" | grep -a "aperto" | tee -a "$log"
-for atteso in '"ready":true,"fonte":"gps","citta":"Milano"' '"gl":true' '"senzaRete":true' 'widget aperti='; do
+for atteso in '"ready":true,"fonte":"gps","citta":"Milano"' '"gl":true' '"senzaRete":true' 'widget aperti=' 'dal widget: '; do
   grep -qaF "$atteso" "$log" || { echo "PROVA FALLITA: $atteso" | tee -a "$log"; exit 1; }
 done
 echo "PROVE SUPERATE" | tee -a "$log"

@@ -9,6 +9,9 @@ enum Automation {
     static var offline: Bool { environment["APERTO_OFFLINE"] != nil }
     static var date: Date? { environment["APERTO_DATE"].flatMap { ISO8601DateFormatter().date(from: $0) } }
 
+    /// APERTO_LINK: come se si toccasse quel locale nel widget.
+    static var link: URL? { environment["APERTO_LINK"].flatMap { URL(string: $0) } }
+
     /// APERTO_DATE: la pagina crede che sia quel momento.
     static var clock: WKUserScript? {
         date.map { WKUserScript(source: """

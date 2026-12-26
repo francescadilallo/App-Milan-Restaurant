@@ -26,12 +26,19 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         window.makeKeyAndVisible()
         self.window = window
         open(options.urlContexts)
+        #if DEBUG
+        open(Automation.link)
+        #endif
     }
 
     func scene(_ scene: UIScene, openURLContexts contexts: Set<UIOpenURLContext>) { open(contexts) }
 
     private func open(_ contexts: Set<UIOpenURLContext>) {
-        if let place = contexts.first.flatMap({ PlaceLink.fragment($0.url) }) { web.open(place: place) }
+        open(contexts.first?.url)
+    }
+
+    private func open(_ url: URL?) {
+        if let place = url.flatMap(PlaceLink.fragment) { web.open(place: place) }
     }
 
     /// Chi ha appena dato il permesso per la posizione trova il widget già aggiornato.
