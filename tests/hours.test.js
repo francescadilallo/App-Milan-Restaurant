@@ -25,6 +25,8 @@ test('fasce contigue a mezzanotte e 24 ore', () => {
 test('festività', () => {
   const xmas = at('2026-12-25T13:00+01:00');
   assert.equal(getStatus(lunchDinner, xmas).state, 'holiday');
+  assert.equal(getStatus(lunchDinner, xmas).usually, true); assert.equal(getStatus(lunchDinner, at('2026-12-25T17:00+01:00')).usually, false);
+  assert.equal(statusLabel(getStatus(lunchDinner, xmas), 'en'), 'Holiday · usually open at this time');
   assert.equal(getStatus({ ...lunchDinner, holidayHours: 'off' }, xmas).state, 'closed');
   assert.equal(getStatus({ ...lunchDinner, holidayHours: '12:00-16:00' }, xmas).closesAt, '16:00');
   assert.ok(isHoliday({ y: 2026, m: 4, d: 6 })); assert.ok(isHoliday({ y: 2027, m: 3, d: 29 }));

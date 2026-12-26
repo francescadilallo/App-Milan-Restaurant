@@ -10,10 +10,16 @@
   });
 
   /* Data e minuti correnti a Milano, qualunque sia il fuso del telefono */
+  let _minute = null, _now = null; // si chiede per migliaia di locali di fila: basta calcolarla una volta al minuto
   function romeNow(date) {
-    const p = {};
-    romeFmt.formatToParts(date || new Date()).forEach(x => { p[x.type] = Number(x.value); });
-    return { y: p.year, m: p.month, d: p.day, min: p.hour * 60 + p.minute };
+    const time = date || new Date(), minute = Math.floor(time.getTime() / 60000);
+    if (minute !== _minute) {
+      const p = {};
+      romeFmt.formatToParts(time).forEach(x => { p[x.type] = Number(x.value); });
+      _minute = minute;
+      _now = { y: p.year, m: p.month, d: p.day, min: p.hour * 60 + p.minute };
+    }
+    return _now;
   }
 
   function shift(now, n) {
@@ -62,6 +68,7 @@
   };
 
   /* state: 'open' | 'closed' | 'holiday' | 'unknown'
+     usually: festivo senza orari dichiarati, ma in un giorno normale adesso sarebbe aperto
      closesAt/closesIn se aperto; opensAt/opensInDays se chiuso; allDay se 24 ore */
   function getStatus(place, date) {
     if (!Array.isArray(place.hours)) return { state: 'unknown' };
@@ -79,7 +86,7 @@
       const closesIn = end - now.min;
       return closesIn >= DAY ? { state: 'open', allDay: true } : { state: 'open', closesAt: hhmm(end), closesIn };
     }
-    if (days[1].r === null) return { state: 'holiday' };
+    if (days[1].r === null) return { state: 'holiday', usually: parseRanges(place.hours[weekday(now)]).some(([a, b]) => a <= now.min && now.min < b) };
     const next = spans.find(([a]) => a > now.min);
     if (!next) return { state: 'closed' };
     const opensInDays = Math.floor(next[0] / DAY);
@@ -95,10 +102,10 @@
   const TEXT = {
     it: { allDay: 'Aperto 24 ore', soon: n => `Chiude tra ${n} min`, open: h => `Aperto · chiude alle ${h}`, closed: 'Chiuso',
       today: h => `apre alle ${h}`, tomorrow: h => `apre domani alle ${h}`, day: (d, h) => `apre ${d.slice(0, 3).toLowerCase()} alle ${h}`,
-      holiday: 'Festivo · verifica orari', unknown: 'Orari non disponibili', left: x => `Aperto ancora ${x}` },
+      holiday: 'Festivo · verifica orari', usually: 'Festivo · di solito aperto a quest’ora', unknown: 'Orari non disponibili', left: x => `Aperto ancora ${x}` },
     en: { allDay: 'Open 24 hours', soon: n => `Closes in ${n} min`, open: h => `Open · closes at ${h}`, closed: 'Closed',
       today: h => `opens at ${h}`, tomorrow: h => `opens tomorrow at ${h}`, day: (d, h) => `opens ${d.slice(0, 3)} at ${h}`,
-      holiday: 'Holiday · check hours', unknown: 'Hours not available', left: x => `Open for another ${x}` },
+      holiday: 'Holiday · check hours', usually: 'Holiday · usually open at this time', unknown: 'Hours not available', left: x => `Open for another ${x}` },
   };
 
   function statusLabel(s, lang) {
@@ -109,7 +116,7 @@
       const when = s.opensInDays === 0 ? T.today(s.opensAt) : s.opensInDays === 1 ? T.tomorrow(s.opensAt) : T.day((DAYS[lang] || DAYS.it)[s.opensDay], s.opensAt);
       return `${T.closed} · ${when}`;
     }
-    return s.state === 'holiday' ? T.holiday : T.unknown;
+    return s.state === 'holiday' ? (s.usually ? T.usually : T.holiday) : T.unknown;
   }
 
   /* Per chi è aperto: quanto resta, a parole */

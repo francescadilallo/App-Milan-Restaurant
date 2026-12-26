@@ -327,7 +327,7 @@ let favOnly = null; // la mappa aperta da Preferiti mostra solo questi
 /* Tutti i locali caricati che passano i filtri */
 function filtered() {
   if (_version === _filteredVersion) return _filtered;
-  const words = plain(searchQuery).split(/\s+/).filter(Boolean);
+  const words = searchQuery.split(/\s+/).map(plain).filter(w => w.trim()); // "d'oro" resta una parola sola
   _filteredVersion = _version;
   if (favOnly) return (_filtered = favOnly.filter(l => favorites.has(l.id)));
   _filtered = Store.all().filter(l =>
@@ -543,6 +543,9 @@ function renderVicino() {
     groups[s === 'holiday' ? 'unknown' : s].push(x);
   });
   const close = x => filterZona || x.d <= NEAR_KM;
+  // nei festivi, prima chi è a due passi e di solito a quest'ora è aperto
+  const likely = x => close(x) && !!statusOf(x.l).usually;
+  if (groups.unknown.some(likely)) groups.unknown = [...groups.unknown.filter(likely), ...groups.unknown.filter(x => !likely(x))];
   const near = groups.open.filter(close), toCheck = groups.unknown.filter(close).length;
   const where = filterZona ? t(filterZona === OTHER_ZONE ? 'whereOther' : 'whereZone', { z: filterZona }) : t(here.source === 'gps' ? 'whereMe' : 'whereCity');
   subtitle.textContent = near.length ? count('nearOpen', near.length, { where }) : toCheck ? count('nearCheck', toCheck, { where }) : t('nearNone', { where });
@@ -1151,8 +1154,18 @@ function refreshFavorites(items) {
 const savedPlaces = () => [...favorites.values()].filter(Boolean);
 const favFilter = { city: null, cat: null, open: false };
 
+/* La copia salvata invecchia: alla prima apertura si riscaricano gli orari dei preferiti, anche delle altre città */
+let _favsFresh = false;
+function freshenFavorites() {
+  if (_favsFresh || !Store.index) return;
+  _favsFresh = true;
+  const keys = [...new Set(savedPlaces().filter(l => !Store.get(l.id)).map(l => Store.keyOf(l.latitude, l.longitude)))].slice(0, 20);
+  if (keys.length) Promise.allSettled(keys.map(Store.loadTile)).then(() => { invalidate(); if (isActive('preferiti')) renderCurrent(); });
+}
+
 let _legacyAsked = false;
 function renderFav() {
+  freshenFavorites();
   const list = $('fav-list'), empty = $('fav-empty'), bars = $('fav-bars'), scroll = list.scrollTop;
   if (!_legacyAsked && Store.index && [...favorites.values()].includes(null)) {
     _legacyAsked = true;

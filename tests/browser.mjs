@@ -129,6 +129,20 @@ try {
   check('centro piccolo: Campobasso', (await js(`here.city.name`)) === 'Campobasso' && await js(`nearby().length`) > 100, await js(`here.city.name`));
   console.log(`  (a Campobasso ${await js(`nearby().filter(x => isOpen(x.l)).length`)} aperti, ${await js(`nearby().filter(x => x.l.hours).length`)} con orari)`);
 
+  // la tastiera dell'iPhone scrive l'apostrofo curvo
+  const cities = await js(`['L\u2019Aquila', "l'aquila", 'laquila'].map(x => Store.searchCities(x, 1)[0]?.name)`);
+  check('ricerca con apostrofo: città', cities.every(c => c === "L'Aquila"), cities);
+  const [curly, straight] = await js(`(() => { const l = Store.all().find(x => /\\w'\\w{3}/.test(x.name)); return [l.name.replaceAll("'", '\u2019'), l.name].map(q => { setQuery(q); invalidate(); return filtered().length; }); })()`);
+  await js(`setQuery(''); filtersChanged()`);
+  check('ricerca con apostrofo: locali', curly > 0 && curly === straight, [curly, straight]);
+
+  // un preferito di un'altra città salvato tempo fa: gli orari si aggiornano da soli
+  await js(`(async () => { await Store.loadWithin(41.9, 12.49, 0.5); })()`);
+  const old = await js(`(() => { const l = Store.all().find(x => x.city === 'Roma' && x.hours); localStorage.apFav = JSON.stringify({ [l.id]: { ...l, hours: null, _search: undefined } }); return l.id; })()`);
+  await send('Page.navigate', { url: URL_ + '?preferiti' });
+  await until(ready, 40000); await tab('preferiti');
+  check('preferiti aggiornati', await until(`!!favorites.get('${old}').hours`, 15000));
+
   // posizione che manca: le impostazioni si nominano solo se manca il permesso
   const refuse = code => js(`navigator.geolocation.getCurrentPosition = (ok, no) => no({ code: ${code} }); $('toast').textContent = ''; locate(); openTab('scopri'); [...document.querySelectorAll('.btn')].find(b => b.textContent.includes(t('myPosition'))).click(); $('toast').textContent + '|' + here.notice`);
   const [noSignal, noPermission] = [await refuse(2), await refuse(1)];

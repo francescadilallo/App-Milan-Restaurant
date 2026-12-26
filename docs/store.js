@@ -6,7 +6,8 @@ const Store = (() => {
   const places = new Map();  // id -> locale
   let onAdd = () => {};
 
-  const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  // la tastiera dell'iPhone scrive ’ e non ': per la ricerca apostrofi e trattini valgono uno spazio
+  const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/['’‘`´\-–\s]+/g, ' ');
 
   function distKm(lat1, lon1, lat2, lon2) {
     const rad = Math.PI / 180;
@@ -23,7 +24,7 @@ const Store = (() => {
 
   async function loadIndex() {
     const data = await getJson('./data/index.json', { cache: 'no-cache' });
-    data.cities = data.cities.map(([name, prov, lat, lon, n]) => ({ name, prov, lat, lon, n, key: plain(name) }));
+    data.cities = data.cities.map(([name, prov, lat, lon, n]) => ({ name, prov, lat, lon, n, key: plain(name), tight: plain(name).replace(/ /g, '') }));
     data.regions = data.regions.map(([name, ids]) => ({ name, cities: ids.map(i => data.cities[i]) }));
     index = data;
   }
@@ -74,12 +75,12 @@ const Store = (() => {
 
   /* Comuni che iniziano con il testo, poi quelli che lo contengono; i più grandi prima (l'indice è già ordinato) */
   function searchCities(text, max) {
-    const q = plain(text.trim());
+    const q = plain(text).trim(), joined = q.replace(/ /g, ''); // "laquila"
     if (!q) return [];
     const starts = [], has = [];
     for (const c of index.cities) {
-      if (c.key.startsWith(q)) starts.push(c);
-      else if (c.key.includes(` ${q}`) || c.key.includes(`'${q}`)) has.push(c);
+      if (c.key.startsWith(q) || c.tight.startsWith(joined)) starts.push(c);
+      else if (c.key.includes(` ${q}`)) has.push(c);
     }
     return starts.concat(has).slice(0, max);
   }
