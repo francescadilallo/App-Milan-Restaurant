@@ -171,6 +171,8 @@ document.addEventListener('DOMContentLoaded', () => {
   bindLook();
   bindTabs();
   bindSearch();
+  $('fav-map').addEventListener('click', showFavMap);
+  $('fav-near').addEventListener('click', () => openTab('vicino'));
   $('city-btn').addEventListener('click', () => openTab('scopri'));
   $('filter-overlay').addEventListener('click', closeDrawer);
   $('filters-clear').addEventListener('click', clearFilters);
@@ -237,8 +239,14 @@ function decideHere(force) {
   setHere({ lat: city.lat, lon: city.lon, source: 'city', city, notice: geoState === 'denied' ? 'geoDenied' : 'geoAbroad' });
 }
 
+const cityId = c => `${c.name}|${c.prov}`;
+function recentCities() {
+  try { return JSON.parse(localStorage.getItem('apRecent')) || []; } catch { return []; }
+}
+
 function chooseCity(city) {
-  localStorage.setItem('apCity', `${city.name}|${city.prov}`);
+  localStorage.setItem('apCity', cityId(city));
+  localStorage.setItem('apRecent', JSON.stringify([cityId(city), ...recentCities().filter(x => x !== cityId(city))].slice(0, 6)));
   setHere({ lat: city.lat, lon: city.lon, source: 'city', city });
   openTab('vicino');
   $('vicino-scroll').scrollTop = 0;
@@ -318,6 +326,7 @@ function invalidate() { _version++; mapDirty = true; }
 function resetShown() { _shown.open = _shown.unknown = _shown.closed = PAGE; }
 
 function filtersChanged() {
+  favOnly = null;
   localStorage.setItem('apFilters', JSON.stringify({ cats: [...filterCats], has: [...filterHas], tags: [...filterTags], open: filterOpenNow }));
   resetShown();
   invalidate();
@@ -333,11 +342,14 @@ function searchText(l) {
   return l._search;
 }
 
+let favOnly = null; // la mappa aperta da Preferiti mostra solo questi
+
 /* Tutti i locali caricati che passano i filtri */
 function filtered() {
   if (_version === _filteredVersion) return _filtered;
   const words = plain(searchQuery).split(/\s+/).filter(Boolean);
   _filteredVersion = _version;
+  if (favOnly) return (_filtered = favOnly.filter(l => favorites.has(l.id)));
   _filtered = Store.all().filter(l =>
     (!filterZona || l.zona === filterZona) &&
     (!filterCats.size || filterCats.has(l.categoria)) &&
@@ -388,6 +400,7 @@ function addChip(parent, cls, onClick, data = {}) {
 
 /* La stessa barra sta sopra l'elenco e sopra la mappa */
 function buildFilterBar(bar) {
+  if (bar.id === 'map-bar') addChip(bar, 'fav-chip active', () => { favOnly = null; mapDirty = true; filtersChanged(); });
   addChip(bar, 'all-chip', () => openPanel('filters-drawer'));
   addChip(bar, 'me-chip', () => decideHere(true));
   addChip(bar, 'zone-chip', () => { if (filterZona) { filterZona = null; filtersChanged(); } else openZones(); });
@@ -421,6 +434,9 @@ function syncChips() {
   document.querySelectorAll('.all-chip').forEach(b => {
     b.innerHTML = `${ICONS.filter}${esc(t('filters'))}${n ? `<b>${n}</b>` : ''}`;
   });
+  const favChip = document.querySelector('.fav-chip');
+  favChip.hidden = !favOnly;
+  favChip.textContent = `${t('tabFav')} ✕`;
   document.querySelectorAll('.me-chip').forEach(b => {
     b.innerHTML = `${ICONS.dir}${esc(t('backToMe'))}`;
     b.hidden = b.parentElement.id === 'map-bar' || !(here && here.source === 'city' && geoState === 'granted' && !here.notice);
@@ -635,12 +651,25 @@ function cityRow(c, d) {
 }
 
 const _openRegions = new Set();
+let _homeRegion = null;
+
 function renderCities() {
   const list = $('city-list'), scroll = list.scrollTop, text = $('city-input').value.trim();
   if (!Store.index) { if (dataState === 'error') notReady(list); else list.innerHTML = message(t('loading')); return; }
+  const railScroll = {};
+  list.querySelectorAll('.rail').forEach(x => { railScroll[x.dataset.rail] = x.scrollLeft; });
   list.innerHTML = '';
   const title = key => { const h = document.createElement('h2'); h.className = 'group-title'; h.textContent = t(key); list.appendChild(h); };
-  const grid = () => { const g = document.createElement('div'); g.className = 'zone-grid'; list.appendChild(g); return g; };
+  const rail = (key, cards) => {
+    if (!cards.length) return;
+    title(key);
+    const el = document.createElement('div');
+    el.className = 'rail';
+    el.dataset.rail = key;
+    el.append(...cards);
+    list.appendChild(el);
+    el.scrollLeft = railScroll[key] || 0;
+  };
 
   if (text) {
     const english = I18N.cityByEn(text).map(n => Store.city(n)).filter(Boolean); // "Rome", "Florence"
@@ -650,38 +679,63 @@ function renderCities() {
     return;
   }
 
-  const mine = document.createElement('button');
-  mine.className = 'btn solid';
-  mine.innerHTML = `${ICONS.dir}${esc(t('myPosition'))}`;
-  mine.addEventListener('click', () => {
-    if (geoState === 'granted') { decideHere(true); openTab('vicino'); }
-    else { if (geoState === 'denied') showToast(t('allowGeo')); locate(); }
-  });
-  list.appendChild(mine);
-
-  if (here && dataState === 'ready') {
-    if (inMilano()) {
-      title('districts');
-      const g = grid(), by = {};
-      filtered().forEach(l => { if (l.zona) (by[l.zona] = by[l.zona] || []).push(l); });
-      Object.entries(by).map(([zona, items]) => ({ zona, items, d: zona === 'Altre zone' ? Infinity : Math.min(...items.map(distOf)) }))
-        .sort((a, b) => a.d - b.d || b.items.length - a.items.length).forEach(({ zona, items }) => {
-          const open = items.filter(isOpen).length;
-          g.appendChild(photoCard(photos[zona], I18N.zoneName(zona),
-            `<span class="zone-count${open ? ' open' : ''}">${count('open', open)}</span><span class="zone-count">${count('places', items.length)}</span>`, () => showZona(zona)));
-        });
-    }
-    title('around');
-    Store.nearestCities(here.lat, here.lon, 7).filter(x => x.c !== here.city).slice(0, 5).forEach(({ c, d }) => list.appendChild(cityRow(c, d)));
+  if (here) {
+    const open = Store.all().filter(l => l.city === here.city.name && l.prov === here.city.prov && isOpen(l)).length;
+    const card = document.createElement('button');
+    card.className = 'here-card';
+    card.innerHTML = `<span>${esc(t(here.source === 'gps' ? 'youAreHere' : 'lookingAt'))}</span><b>${esc(I18N.city(here.city.name))}</b>
+      <span>${metaLine([count('places', here.city.n), open && count('openNowN', open)])}</span>`;
+    card.addEventListener('click', () => openTab('vicino'));
+    list.appendChild(card);
   }
-  title('bigCities');
-  const g = grid();
-  BIG_CITIES.forEach(([name, prov]) => {
-    const c = Store.city(name, prov);
-    if (c) g.appendChild(photoCard(photos[`città:${name}`], I18N.city(name), `<span class="zone-count">${count('places', c.n)}</span>`, () => chooseCity(c)));
-  });
+  if (!here || here.source !== 'gps') {
+    const mine = document.createElement('button');
+    mine.className = 'btn';
+    mine.innerHTML = `${ICONS.dir}${esc(t('myPosition'))}`;
+    mine.addEventListener('click', () => {
+      if (geoState === 'granted') { decideHere(true); openTab('vicino'); }
+      else { if (geoState === 'denied') showToast(t('allowGeo')); locate(); }
+    });
+    list.appendChild(mine);
+  }
+
+  // città già viste e città dei preferiti
+  const favs = {};
+  savedPlaces().forEach(l => { const id = `${l.city}|${l.prov}`; favs[id] = (favs[id] || 0) + 1; });
+  const yours = [...new Set([...recentCities(), ...Object.keys(favs).sort((a, b) => favs[b] - favs[a])])]
+    .filter(id => !here || id !== cityId(here.city)).map(id => [id, Store.city(...id.split('|'))]).filter(x => x[1]).slice(0, 10);
+  rail('yourCities', yours.map(([id, c]) => {
+    const b = document.createElement('button');
+    b.className = 'cat-chip your-city';
+    b.innerHTML = `${esc(I18N.city(c.name))}${favs[id] ? `<span>${heart(true)}${favs[id]}</span>` : ''}`;
+    b.addEventListener('click', () => chooseCity(c));
+    return b;
+  }));
+
+  if (here && dataState === 'ready' && inMilano()) {
+    const by = {};
+    Store.all().forEach(l => { if (l.zona) (by[l.zona] = by[l.zona] || []).push(l); });
+    rail('districts', Object.entries(by).map(([zona, items]) => ({ zona, items, d: zona === 'Altre zone' ? Infinity : Math.min(...items.map(distOf)) }))
+      .sort((a, b) => a.d - b.d || b.items.length - a.items.length).map(({ zona, items }) => {
+        const open = items.filter(isOpen).length;
+        return photoCard(photos[zona], I18N.zoneName(zona),
+          `<span class="zone-count${open ? ' open' : ''}">${open ? count('open', open) : count('places', items.length)}</span>`, () => showZona(zona));
+      }));
+  }
+  if (here) {
+    // non i paesi più vicini in assoluto, ma quelli dove vale la pena andare: tanti locali e poca strada
+    const around = Store.nearestCities(here.lat, here.lon, 400).filter(x => x.c !== here.city && x.d <= 60)
+      .sort((a, b) => b.c.n / (b.d + 8) - a.c.n / (a.d + 8)).slice(0, 5);
+    if (around.length) title('around');
+    around.sort((a, b) => a.d - b.d).forEach(({ c, d }) => list.appendChild(cityRow(c, d)));
+  }
+  rail('bigCities', BIG_CITIES.map(([name, prov]) => Store.city(name, prov)).filter(c => c && !(here && c === here.city))
+    .map(c => photoCard(photos[`città:${c.name}`], I18N.city(c.name), `<span class="zone-count">${count('places', c.n)}</span>`, () => chooseCity(c))));
+
   title('capitals');
-  Store.index.regions.forEach(r => {
+  const home = here && Store.index.regions.find(r => r.cities.some(c => c.prov === here.city.prov));
+  if (home && home.name !== _homeRegion) { _homeRegion = home.name; _openRegions.add(home.name); }
+  [...Store.index.regions].sort((a, b) => (b === home) - (a === home)).forEach(r => {
     const d = document.createElement('details');
     d.className = 'region';
     d.innerHTML = `<summary>${esc(I18N.region(r.name))}</summary>`;
@@ -726,12 +780,18 @@ async function shareLocale(l) {
 }
 
 let _toastTimer = null;
-function showToast(msg) {
+function showToast(msg, action, onAction) {
   const el = $('toast');
   el.textContent = msg;
+  if (action) {
+    const b = document.createElement('button');
+    b.textContent = action;
+    b.addEventListener('click', () => { el.classList.remove('show'); onAction(); });
+    el.appendChild(b);
+  }
   el.classList.add('show');
   clearTimeout(_toastTimer);
-  _toastTimer = setTimeout(() => el.classList.remove('show'), 2500);
+  _toastTimer = setTimeout(() => el.classList.remove('show'), action ? 5000 : 2500);
 }
 
 const SCROLLERS = { vicino: 'vicino-scroll', scopri: 'city-list', zona: 'zona-list', preferiti: 'fav-list' };
@@ -932,7 +992,7 @@ const PIN_ZOOM = 13, LABEL_ZOOM = 16, MAX_BUBBLES = 45, MAX_DOTS = 130;
 
 /* Locali filtrati nella parte di mappa che si vede */
 function inView() {
-  if (!mainMap || mainMap.getZoom() < PIN_ZOOM) return [];
+  if (!mainMap || (mainMap.getZoom() < PIN_ZOOM && !favOnly)) return [];
   const b = mainMap.getBounds();
   return filtered().filter(l => b.contains([l.latitude, l.longitude]));
 }
@@ -949,6 +1009,7 @@ async function refreshMap() {
   if (!mainMap || !mapDirty || !Store.index) return;
   mapDirty = false;
   const b = mainMap.getBounds(), hint = $('map-hint');
+  if (favOnly) return drawPins();
   if (mainMap.getZoom() < PIN_ZOOM) {
     hint.textContent = t('mapZoom');
     const taken = [], wanted = new Map(), size = mainMap.getSize();
@@ -996,7 +1057,7 @@ function drawPins() {
     x.label = name;
   });
   const put = (x, html, z) => wanted.set(`${x.l.id}|${html}`, {
-    at: [x.l.latitude, x.l.longitude], icon: pinIcon(html), options: { title: x.l.name, zIndexOffset: z }, onClick: () => showMapSheet(x.l),
+    at: [x.l.latitude, x.l.longitude], icon: pinIcon(html), options: { title: x.l.name, zIndexOffset: z }, onClick: () => mainMap.getZoom() < PIN_ZOOM ? mainMap.setView([x.l.latitude, x.l.longitude], 14) : showMapSheet(x.l),
   });
   dots.forEach(x => put(x, `<div class="dot ${statusOf(x.l).state}"></div>`, 0));
   bubbles.forEach(x => put(x, bubbleHtml(x.l, x.r < 0 ? 'selected' : '', x.label), x.r < 0 ? 2000 : x.r === 0 ? 900 : 500));
@@ -1052,20 +1113,92 @@ function refreshFavorites(items) {
   if (changed) { saveFavorites(); updateFavBadge(); }
 }
 
+const savedPlaces = () => [...favorites.values()].filter(Boolean);
+const favFilter = { city: null, cat: null, open: false };
+
 let _legacyAsked = false;
 function renderFav() {
-  const list = $('fav-list'), empty = $('fav-empty');
+  const list = $('fav-list'), empty = $('fav-empty'), bars = $('fav-bars'), scroll = list.scrollTop;
   if (!_legacyAsked && Store.index && [...favorites.values()].includes(null)) {
     _legacyAsked = true;
     Store.loadWithin(45.4642, 9.19, 10).then(renderCurrent).catch(() => { _legacyAsked = false; });
   }
-  const saved = [...favorites.values()].filter(Boolean);
+  const saved = savedPlaces();
   empty.classList.toggle('hidden', saved.length > 0);
   list.style.display = saved.length ? '' : 'none';
+  $('fav-map').hidden = !saved.length || !here;
+  $('fav-count').textContent = saved.length ? count('places', saved.length) : '';
   list.innerHTML = '';
+  const keep = [...bars.children].map(x => x.scrollLeft);
+  bars.innerHTML = '';
   if (!saved.length) return;
   if (!here) { list.innerHTML = message(t('locating')); return; }
-  appendItems(list, byOpenThenDistance(saved), 'preferiti');
+
+  // città dalla più vicina; ogni filtro mostra solo le voci che hanno almeno un locale
+  const cities = new Map();
+  saved.map(l => ({ l, d: distOf(l) })).sort((a, b) => a.d - b.d).forEach(({ l }) => {
+    const id = `${l.city}|${l.prov}`;
+    if (!cities.has(id)) cities.set(id, []);
+    cities.get(id).push(l);
+  });
+  if (!cities.has(favFilter.city)) favFilter.city = null;
+  const inCity = favFilter.city ? cities.get(favFilter.city) : saved;
+  const cats = CATEGORIES.filter(c => inCity.some(l => l.categoria === c));
+  if (!cats.includes(favFilter.cat)) favFilter.cat = null;
+
+  const bar = () => { const el = document.createElement('div'); el.className = 'cat-scroll'; bars.appendChild(el); return el; };
+  const chip = (el, label, on, onClick) => {
+    const b = addChip(el, '', () => { onClick(); list.scrollTop = 0; renderFav(); });
+    b.innerHTML = label;
+    setPressed(b, on);
+  };
+  if (cities.size > 1) {
+    const el = bar();
+    chip(el, esc(t('allCities')), !favFilter.city, () => { favFilter.city = null; });
+    cities.forEach((items, id) => chip(el, `${esc(I18N.city(items[0].city))} <small>${items.length}</small>`, favFilter.city === id,
+      () => { favFilter.city = favFilter.city === id ? null : id; }));
+  }
+  if (saved.length > 1) {
+    const el = bar();
+    chip(el, esc(t('openNow')), favFilter.open, () => { favFilter.open = !favFilter.open; });
+    if (cats.length > 1) cats.forEach(c => chip(el, esc(I18N.cat(c)), favFilter.cat === c, () => { favFilter.cat = favFilter.cat === c ? null : c; }));
+  }
+  [...bars.children].forEach((x, i) => { // la voce scelta resta visibile
+    x.scrollLeft = keep[i] || 0;
+    const on = [...x.children].filter(b => b.classList.contains('active')).pop();
+    if (on && on.offsetLeft + on.offsetWidth > x.scrollLeft + x.clientWidth) x.scrollLeft = on.offsetLeft + on.offsetWidth - x.clientWidth + 16;
+  });
+
+  const shown = shownFavorites();
+  if (!shown.length) list.innerHTML = message(t(favFilter.open ? 'noOpen' : 'noResults'));
+  cities.forEach((all, id) => {
+    const items = shown.filter(l => `${l.city}|${l.prov}` === id);
+    if (!items.length) return;
+    if (cities.size > 1 && !favFilter.city) {
+      const h = document.createElement('h2');
+      h.className = 'group-title';
+      h.textContent = I18N.city(items[0].city);
+      list.appendChild(h);
+    }
+    appendItems(list, byOpenThenDistance(items), 'preferiti');
+  });
+  list.scrollTop = scroll;
+}
+
+const shownFavorites = () => savedPlaces().filter(l => (!favFilter.city || `${l.city}|${l.prov}` === favFilter.city)
+  && (!favFilter.cat || l.categoria === favFilter.cat) && (!favFilter.open || isOpen(l)));
+
+function showFavMap() {
+  const items = shownFavorites();
+  if (!mainMap) return openTab('mappa');
+  if (!items.length) return;
+  showScreen('mappa');
+  favOnly = items;
+  deselect();
+  invalidate();
+  syncChips();
+  mainMap.fitBounds(L.latLngBounds(items.map(l => [l.latitude, l.longitude])), { paddingTopLeft: [40, 150], paddingBottomRight: [40, 150], maxZoom: 16, animate: false });
+  renderCurrent();
 }
 
 function syncFavButtons(id) {
@@ -1080,11 +1213,14 @@ function syncFavButtons(id) {
 function updateFavBadge() { $('fav-badge').textContent = [...favorites.values()].filter(Boolean).length || ''; }
 
 function toggleFav(l) {
-  if (!favorites.delete(l.id)) favorites.set(l.id, l);
+  const removed = favorites.delete(l.id);
+  if (!removed) favorites.set(l.id, l);
   saveFavorites();
   syncFavButtons(l.id);
   updateFavBadge();
-  if (isActive('preferiti')) renderFav();
+  if (!isActive('preferiti')) return;
+  renderFav();
+  if (removed) showToast(t('favRemoved'), t('undo'), () => { if (!favorites.has(l.id)) toggleFav(l); });
 }
 
 /* ── Navigazione ── */
@@ -1093,6 +1229,7 @@ function bindTabs() {
 }
 
 function openTab(name) {
+  if (favOnly) { favOnly = null; invalidate(); syncChips(); }
   if (isActive('detail')) clearHash();
   showScreen(name);
   renderCurrent();
