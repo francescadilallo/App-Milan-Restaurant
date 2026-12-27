@@ -6,6 +6,8 @@ out=$(cd "$1" && pwd)
 app=$(cd "$(dirname "$0")" && pwd)/build/Build/Products/Debug-iphonesimulator/Aperto.app
 id=com.francescadilallo.aperto
 log="$out/registro.txt"
+# a volte un comando del simulatore non finisce mai: dopo 5 minuti si passa oltre
+xcrun() { perl -e 'alarm 300; exec @ARGV' /usr/bin/xcrun "$@"; }
 
 phone=$(xcrun simctl list devices available -j | python3 -c "
 import json, sys
@@ -29,7 +31,7 @@ const ready = await until(() => dataState === "ready" && here.km >= 8, 60);'
 # scena <nome> <lingua> <secondi> <script>: apre l'app, esegue lo script e fotografa
 quando="2026-12-18T17:30:00Z" # un venerdì normale, 18:30 in Italia
 scena() {
-  echo "== $1" | tee -a "$log"
+  echo "== $1 ($(date +%H:%M:%S))" | tee -a "$log"
   xcrun simctl terminate "$udid" $id 2>/dev/null
   xcrun simctl location "$udid" set 45.4655,9.189 2>&1 | tee -a "$log"
   SIMCTL_CHILD_APERTO_DATE="$quando" SIMCTL_CHILD_APERTO_JS="$4" xcrun simctl launch --console-pty "$udid" $id -AppleLanguages "($2)" -AppleLocale "$2_IT" > /tmp/scena.txt 2>&1 &
@@ -65,7 +67,8 @@ scena 4-dettaglio it 2 "$wait_data showDetail(Store.all().find(x => x.id === 'ma
 scena 5-condividi it 3 "$wait_data shareLocale(Store.all().find(x => x.id === 'marchesi-duomo')); return 'condividi';"
 scena 6-scuro-inglese en 2 "localStorage.mlTheme = 'dark'; applyLook(); applyTexts(); $wait_data const lingua = I18N.lang; showZona('Milano', 'Navigli'); await pause(4); localStorage.removeItem('mlTheme'); return lingua;"
 # testo ingrandito nelle impostazioni dell'iPhone
-xcrun simctl ui "$udid" content_size accessibility-extra-large
+xcrun simctl ui "$udid" content_size accessibility-extra-large || echo "testo non ingrandito" | tee -a "$log"
+sleep 3
 scena 6b-testo-grande it 2 "$wait_data return JSON.stringify({ testo: getComputedStyle(document.documentElement).getPropertyValue('--text'), esceDiLato: document.documentElement.scrollWidth > innerWidth });"
 xcrun simctl ui "$udid" content_size large
 export SIMCTL_CHILD_APERTO_OFFLINE=1

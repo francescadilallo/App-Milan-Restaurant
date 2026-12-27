@@ -32,6 +32,7 @@ jobs:
             -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build 2>&1 \
             | tee /tmp/build.log | grep -E "error:|warning:|BUILD" | tee -a ../out/registro.txt
       - name: Prova nel simulatore
+        timeout-minutes: 40  # se si blocca, le schermate già fatte si salvano lo stesso
         run: ios/prova.sh out
       - name: Salva il risultato
         if: always()
