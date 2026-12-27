@@ -38,6 +38,8 @@ Su Mac, se Python non trova i certificati: `SSL_CERT_FILE=/etc/ssl/cert.pem pyth
 **I dati non stanno in `main`.** Il workflow *Aggiorna locali* li rigenera il lunedì, il mercoledì e il venerdì e li salva nel branch `data`,
 che contiene sempre un solo commit; *Deploy GitHub Pages* li unisce a `docs/` al momento della pubblicazione.
 A ogni esecuzione cerca Instagram e orari in al massimo 40.000 siti (`MAX_VISITS`): i siti nuovi si completano in più volte.
+Toglie anche i siti che non sono più del locale: domini spenti, pagine sparite, domini in vendita o finiti a casinò online.
+Se si migliora `site_hours.py`, aumentare `READER` in `build_places.py`: i siti senza orari verranno riletti.
 Gli orari trovati così hanno `hoursFrom: "site"`; valgono solo se il sito è di quel locale e quelli di OpenStreetMap mancano.
 GitHub esegue i workflow programmati solo dal branch predefinito, che quindi deve essere `main`.
 

@@ -66,14 +66,14 @@ class InstagramFromSites(unittest.TestCase):
         kept = add_from_sites(ps, {"https://m.it": ["marchesi1824"], "https://l.it": ["luini"]},
                               lambda u: None if "m.it" in u else ([], None), next(w for w in range(8) if due("https://l.it", w)))
         self.assertEqual([p["instagramHandle"] for p in ps], ["marchesi1824", None])
-        self.assertEqual(kept, {"https://m.it": {"i": ["marchesi1824"]}, "https://l.it": {"i": [], "h": None}})
+        self.assertEqual(kept, {"https://m.it": {"i": ["marchesi1824"], "v": b.READER, "h": None}, "https://l.it": {"i": [], "h": None, "v": b.READER}})
     def test_rotation(self):
         urls = [f"https://s{i}.it" for i in range(200)]
         turns = [sum(due(u, w) for w in range(8)) for u in urls]
         self.assertEqual(set(turns), {1})
         seen = []
         week = next(w for w in range(8) if not due("https://old.it", w))
-        add_from_sites([place("Old", "https://old.it"), place("New", "https://new.it")], {"https://old.it": {"i": [], "h": None}},
+        add_from_sites([place("Old", "https://old.it"), place("New", "https://new.it")], {"https://old.it": {"i": [], "h": None, "v": b.READER}},
                        lambda u: seen.append(u) or ([], None), week)
         self.assertEqual(seen, ["https://new.it"])
     def test_visit_limit(self):
@@ -93,7 +93,7 @@ class InstagramFromSites(unittest.TestCase):
         kept = add_from_sites(ps, {"https://marchesi.it": ["m"]}, lambda u: (["m"], h), week)
         self.assertEqual((ps[0]["hours"], ps[0]["hoursFrom"], "hoursText" in ps[0]), (h, "site", False))
         self.assertEqual(ps[1]["hours"][0], "08:00-20:00"); self.assertNotIn("hours", ps[2]); self.assertNotIn("hours", ps[3])
-        self.assertEqual(kept["https://marchesi.it"], {"i": ["m"], "h": h})
+        self.assertEqual(kept["https://marchesi.it"], {"i": ["m"], "h": h, "v": b.READER})
         add_from_sites(ps[:1], kept, lambda u: self.fail("già visto"), week)
     def test_small_towns_do_not_wait(self):
         """Prima gli orari, poi Instagram; il paese con 4 siti si completa mentre la città da 400 avanza."""
@@ -103,6 +103,31 @@ class InstagramFromSites(unittest.TestCase):
         add_from_sites(ps, {}, lambda u: seen.append(u) or ([], None), limit=60)
         self.assertEqual(len(seen), 60); self.assertNotIn("https://nomediverso.it", seen)
         self.assertEqual(sum(u >= "https://numero400" for u in seen), 4)
+    def test_new_reader_reads_again(self):
+        seen, sites = [], {"https://rossi.it": {"i": [], "h": None}, "https://verdi.it": {"i": [], "h": ["12:00-15:00"] * 7}}
+        ps = [place("Rossi", "https://rossi.it", "r"), place("Verdi", "https://verdi.it", "v")]
+        add_from_sites(ps, sites, lambda u: seen.append(u) or ([], None), limit=1)
+        self.assertEqual(seen, ["https://rossi.it"]) # prima chi non ha orari
+    def test_hijacked(self):
+        page = lambda title, body: f"<title>{title}</title><body>{body}</body>"
+        bets = "casino slot roulette jackpot poker " * 5
+        self.assertTrue(b.is_hijacked("http://www.aromaosteria.it", "http://www.aromaosteria.it/", page("Mafia Casino Italia: Bonus", bets)))
+        self.assertTrue(b.is_hijacked("http://a.it", "https://www.afternic.com/a.it", page("", "x" * 900)))
+        self.assertTrue(b.is_hijacked("http://a.it", "http://a.it/", "<script>window.onload=function(){window.location.href=\"/lander\"}</script>"))
+        self.assertTrue(b.is_hijacked("http://a.it", "http://a.it/", page("a.it", "Questo sito web è in vendita!")))
+        self.assertFalse(b.is_hijacked("https://officinamilano.eu", "https://officinamilano.eu/", page("Cocktail Bar - Officina Milano", bets)))  # spam nascosto
+        self.assertFalse(b.is_hijacked("https://ristorantecasino.it", "https://ristorantecasino.it/", page("Casinò di Sanremo, ristorante", bets)))
+        self.assertFalse(b.is_hijacked("https://luini.it", "https://luini.it/", page("Panzerotti", "Serata poker e slot machine. " + "menu " * 90)))
+    def test_lost_sites(self):
+        ps = [{**place("A", "https://a.it", "a_ig"), "hours": ["12:00-15:00"] * 7, "hoursFrom": "site"}, {**place("B", "https://www.b.it"), "hours": ["12:00-15:00"] * 7},
+              place("C", "https://c.it/sede?x=1"), place("D", "https://d.it"), place("E", None)]
+        self.assertEqual(b.drop_lost_sites(ps, {"https://a.it": {"x": b.GONE}, "https://c.it/sede?x=1": {"x": b.HOME}, "https://d.it": {"i": []}}, {"www.b.it"}), (2, 1))
+        self.assertEqual([p["websiteURL"] for p in ps], [None, None, "https://c.it/", "https://d.it", None])
+        self.assertEqual((ps[0]["instagramHandle"], "hours" in ps[0], "hoursFrom" in ps[0], "hours" in ps[1]), ("a_ig", False, False, True))
+    def test_dead_hosts(self):
+        asked = []
+        self.assertEqual(b.dead_hosts({"vivo.it", "morto.it", "lento.it"}, lambda h: asked.append(h) or h == "vivo.it" or (h == "lento.it" and asked.count(h) > 1)), {"morto.it"})
+        self.assertEqual(b.dead_hosts({f"s{i}.it" for i in range(200)}, lambda h: False), set())  # è la rete che non va
     def test_chain_site_is_nobodys(self):
         ps = [place("Roadhouse", "https://roadhouse.it"), place("Roadhouse", "https://roadhouse.it"), place("Luini", "https://luini.it")]
         ps[1]["latitude"] += 1

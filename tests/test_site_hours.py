@@ -20,6 +20,20 @@ class Text(unittest.TestCase):
         self.same("tutti i giorni 11:00-20:00 domenica e festivi 11:00-15:00", *["11:00-20:00"] * 6, "11:00-15:00")
     def test_english(self):
         self.same("Monday - Saturday 7:00 am - 12:00 am, Sunday closed", *["07:00-24:00"] * 6, None)
+    def test_hours_before_closed_day(self):
+        self.same("Orari: 12:00-15:00 / 19:00-23:00, chiuso il martedì", f"{LP},{DP}", None, *[f"{LP},{DP}"] * 5)
+        self.same("Dalle 12:00 alle 15:00, domenica chiuso <p>Venite a trovarci, vi aspettiamo in centro</p> Lun-Ven 12:00-15:00 Sab 19:00-23:00 Dom chiuso", *[LP] * 5, DP, None)
+        self.assertIsNone(read("Il sabato solo la sera dalle 19:00 alle 23:00. Chiuso la domenica"))
+    def test_closed_then_range(self):
+        self.same("Chiuso il lunedì mar-dom 12:00-15:00 mar-dom 19:00-23:00", None, *[f"{LP},{DP}"] * 6)
+    def test_german(self):
+        self.same("Öffnungszeiten: Montag - Samstag: 12.00 - 15.00 und 19.00 bis 23.00 Uhr, Sonntag: Ruhetag", *[f"{LP},{DP}"] * 6, None)
+    def test_menu_words(self):
+        self.same("Home La cucina Eventi privati Il menu Galleria Foto Contatti Tutti i giorni 12:00-15:00", *[LP] * 7)
+        self.assertIsNone(read("Orari della cucina: tutti i giorni 12:00-15:00"))
+    def test_shut(self):
+        for t in ("Siamo chiusi per la stagione invernale!", "Riapriremo a marzo", "Permanently closed", "Il locale è temporaneamente chiuso"):
+            self.assertIsNone(read(t + " <p>Vi aspettiamo in riva al lago con le nostre specialità</p> Aperti tutti i giorni 12:00-15:00"), t)
     def test_doubts(self):
         for t in ("Orari uffici: lun-ven 9:00-13:00, sab 9:00-12:00", "Tutti i giorni 00:00-23:59", "Tutti i giorni 00:00-24:00", "Orari di consegna: tutti i giorni 19:00-22:00", "Orario estivo: tutti i giorni 9:00-24:00",
                   "Tutti i giorni 12:00-15:00 19:00-23:00, chiuso domenica sera", "Lunedì chiuso, da lunedì a venerdì 12:00-24:00, sab-dom 10:00-24:00",

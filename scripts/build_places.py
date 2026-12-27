@@ -620,10 +620,49 @@ def is_shallow(url):
     return len([x for x in urllib.parse.urlsplit(url).path.split("/") if x]) <= 1
 
 
+READER = 2  # aumentarlo quando site_hours impara qualcosa: i siti senza orari si rileggono
+GONE, HOME = "sparito", "solo la home"
+_GAMBLING = re.compile(r"\b(casinos?|slots?|betting|jackpot|roulette|blackjack|free spins|giri gratis|scommesse|bookmakers?|poker|judi|gacor|sportsbook)\b")
+_FOR_SALE = re.compile(r"domain (?:is|may be) for sale|buy this domain|sito web e in vendita|dominio (?:e )?in vendita|acquista questo dominio|domain has expired|\bdomain name for sale\b")
+_MARKET = re.compile(r"(^|\.)(expireddomains|afternic|hugedomains|sedo|sedoparking|dan|bodis|parkingcrew)\.com$")
+
+
+def is_hijacked(url, final, page):
+    """Il dominio non è più del locale: è in vendita, oppure l'ha preso un sito di scommesse."""
+    if _MARKET.search(host_of(final)):
+        return True
+    text = site_hours.plain(page)
+    if len(text) < 300 and (_FOR_SALE.search(text) or re.search(r"sedoparking|location\.href\s*=\s*[\"']/lander", page) or _FOR_SALE.search(page[:20_000].lower())):
+        return True
+    title = norm((re.search(r"<title[^<>]*>([^<]*)", page, re.I) or ["", ""])[1])
+    site = re.sub(r"[^a-z0-9]", "", host_of(url).rsplit(".", 1)[0])
+    if any(len(w) > 3 and w in site for w in title.split()):
+        return False  # si presenta ancora con il suo nome (magari con spam nascosto, o si chiama proprio "Casinò")
+    words = _GAMBLING.findall(text)
+    return len(words) >= 8 and len(set(words)) >= (2 if _GAMBLING.search(title) else 4)
+
+
+def is_missing(error):
+    return getattr(error, "code", None) in (404, 410)
+
+
 def visit_site(url):
-    """(profili Instagram, orari o None) trovati nel sito, oppure None se il sito non risponde."""
+    """(profili Instagram, orari o None) trovati nel sito; None se non risponde; GONE se non c'è più; HOME se resta solo la pagina iniziale."""
     try:
         final, page = fetch_page(url)
+    except Exception as e:
+        if not is_missing(e):
+            return None
+        home = urllib.parse.urljoin(url, "/")
+        if home.rstrip("/") == url.rstrip("/"):
+            return GONE
+        try:
+            return GONE if is_hijacked(home, *fetch_page(home)) else HOME
+        except Exception as e:
+            return GONE if is_missing(e) else None
+    try:
+        if is_hijacked(url, final, page):
+            return GONE
         pages = [page]
         # dalla pagina di una sede "contatti" porta agli uffici della catena
         link = site_hours.hours_link(page, final) if is_shallow(final) else None
@@ -635,6 +674,49 @@ def visit_site(url):
         return extract_instagram(page), site_hours.site_hours(pages, parse_hours)
     except Exception:
         return None
+
+
+def resolve(host):
+    """False solo se il dominio non esiste; nel dubbio (rete lenta, server in errore) True."""
+    try:
+        socket.getaddrinfo(host, 443)
+    except socket.gaierror as e:
+        return e.errno not in (socket.EAI_NONAME, getattr(socket, "EAI_NODATA", socket.EAI_NONAME))
+    except (OSError, UnicodeError):
+        pass
+    return True
+
+
+def dead_hosts(hosts, alive=resolve):
+    """I domini che non esistono più, chiesti due volte."""
+    hosts = sorted(hosts)
+    dead = hosts
+    for _ in range(2):
+        with ThreadPoolExecutor(64) as pool:
+            dead = [h for h, ok in zip(dead, pool.map(alive, dead)) if not ok]
+    if len(dead) > len(hosts) * .4 and len(hosts) > 100:
+        print(f"domini: {len(dead)} su {len(hosts)} non trovati, troppi: non mi fido", flush=True)
+        return set()
+    return set(dead)
+
+
+def drop_lost_sites(places, sites, dead):
+    """Toglie i siti che non sono più del locale; gli orari letti lì non valgono più. I profili Instagram restano."""
+    gone = home = 0
+    for p in places:
+        url = p["websiteURL"]
+        if not url:
+            continue
+        state = sites.get(url, {}).get("x")
+        if state == GONE or urllib.parse.urlsplit(url).hostname in dead:
+            p["websiteURL"] = None
+            if p.pop("hoursFrom", None):
+                del p["hours"]
+            gone += 1
+        elif state == HOME:
+            p["websiteURL"] = urllib.parse.urljoin(url, "/")
+            home += 1
+    return gone, home
 
 
 def owned_sites(places):
@@ -673,16 +755,19 @@ def due(url, week):
 
 
 def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS):
-    """Completa Instagram e orari dai siti; restituisce {sito: {"i": profili, "h": orari}} da conservare."""
+    """Completa Instagram e orari dai siti; restituisce da conservare
+    {sito: {"i": profili, "h": orari, "v": versione che li ha letti, "x": GONE o HOME se la pagina non c'è più}}."""
     previous = {u: v if isinstance(v, dict) else {"i": v} for u, v in previous.items()}
     owned = owned_sites(places)
     no_hours = {p["websiteURL"] for p in places if not p.get("hours") and p["websiteURL"] in owned
                 and site_matches(p) and not SEASONAL.search(norm(p["name"]))}
-    todo = [p for p in places if p["websiteURL"] and (not p["instagramHandle"] or p["websiteURL"] in no_hours)]
+    todo = [p for p in places if p["websiteURL"] and not PORTALS.search(host_of(p["websiteURL"]))]  # anche solo per sapere se c'è ancora
     urls = sorted({p["websiteURL"] for p in todo})
     # quanto è urgente: 0 = può dare gli orari e non si sono cercati, 1 = mai visto, 2 = da ricontrollare, None = non ora
     def turn(u):
-        return 0 if u in no_hours and "h" not in previous.get(u, {}) else 1 if u not in previous else 2 if due(u, week) else None
+        seen = previous.get(u)
+        old = seen is None or seen.get("v") != READER
+        return 0 if u in no_hours and old and not (seen or {}).get("h") else 1 if old else 2 if due(u, week) else None
     # a giro tra i comuni: i centri piccoli si completano prima, ma anche le città grandi avanzano a ogni esecuzione
     lines = defaultdict(list)
     town = {p["websiteURL"]: p.get("c") for p in todo}
@@ -699,10 +784,12 @@ def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS)
     found = {}
     for u in urls:
         old, new = previous.get(u), results.get(u)
-        if new is not None:
-            found[u] = {"i": new[0], "h": new[1]}
+        if new in (GONE, HOME):
+            found[u] = {"i": (old or {}).get("i", []), "h": None, "v": READER, "x": new}
+        elif new is not None:
+            found[u] = {"i": new[0], "h": new[1], "v": READER}
         elif u in results:  # momentaneamente irraggiungibile: vale quanto trovato la volta prima
-            found[u] = {"i": [], "h": None, **(old or {})}
+            found[u] = {"i": [], "h": None, **(old or {}), "v": READER}
         elif old is not None:
             found[u] = old
     names = defaultdict(set)
@@ -961,6 +1048,10 @@ def main():
     from_sites = sum(1 for p in places if p["instagramHandle"]) - before
     hours_from_sites = sum(1 for p in places if p.get("hoursFrom"))
     from_branches = share_between_branches(places)
+    hosts = {urllib.parse.urlsplit(p["websiteURL"]).hostname for p in places if p["websiteURL"]} - {None}
+    dead = set() if args.no_sites else dead_hosts(hosts)
+    gone, home = drop_lost_sites(places, sites, dead)
+    print(f"domini spenti: {len(dead)} su {len(hosts)} · siti tolti: {gone} schede · riportati alla pagina iniziale: {home}", flush=True)
     places.sort(key=lambda p: p["id"])
     assert len({p["id"] for p in places}) == len(places), "ID duplicati"
     cities, tiles = write(places, comuni, updated)
