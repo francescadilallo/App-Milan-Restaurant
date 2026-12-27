@@ -73,7 +73,7 @@ Confini dei comuni: ISTAT, elaborati da [openpolis](https://github.com/openpolis
 Non serve un Mac con Xcode: il workflow *App iPhone* la compila su GitHub e salva schermate e registro nel branch `ios-anteprime`.
 Le modifiche a `docs/` arrivano sull'app solo con una nuova versione; i dati dei locali invece sono sempre quelli del sito.
 
-Per aggiungere o correggere a mano un profilo Instagram: `scripts/profili.json`, con l'id del locale.
+Per aggiungere o correggere a mano un profilo Instagram: `scripts/profili.json`, con l'id del locale o, per le catene, con il nome.
 
 ### Pubblicare
 

@@ -33,10 +33,20 @@ class Hours(unittest.TestCase):
 
 class Links(unittest.TestCase):
     def test_hand_checked_profiles(self):
-        places = [{"id": "a", "instagramHandle": None}, {"id": "b", "instagramHandle": "vecchio"}, {"id": "c", "instagramHandle": "c"}]
-        gone = b.apply_profiles(places, {"a": {"instagram": "nuovo"}, "b": {"instagram": "https://www.instagram.com/giusto/"}, "z": {"instagram": "z"}})
-        self.assertEqual([p["instagramHandle"] for p in places], ["nuovo", "giusto", "c"])
+        places = [{"id": "a", "name": "A", "instagramHandle": None}, {"id": "b", "name": "B", "instagramHandle": "vecchio"},
+                  {"id": "c", "name": "Grom", "instagramHandle": "grom_mio"}, {"id": "d", "name": "GROM", "instagramHandle": None},
+                  {"id": "e", "name": "Gromo", "instagramHandle": None}]
+        gone = b.apply_profiles(places, {"places": {"a": {"instagram": "nuovo"}, "b": {"instagram": "https://www.instagram.com/giusto/"}, "z": {"instagram": "z"}},
+                                         "chains": {"grom": "gromgelato"}})
+        self.assertEqual([p["instagramHandle"] for p in places], ["nuovo", "giusto", "grom_mio", "gromgelato", None])
         self.assertEqual(gone, ["z"])
+
+    def test_profiles_file(self):
+        import json
+        profiles = json.loads(b.PROFILES.read_text())
+        for name, handle in [(None, x["instagram"]) for x in profiles["places"].values()] + list(profiles["chains"].items()):
+            self.assertEqual(clean_instagram(handle), handle)
+            self.assertTrue(name is None or b.norm(name) == name, name)
 
     def test_url(self):
         self.assertEqual(clean_url("jadecafe.it"), "https://jadecafe.it")

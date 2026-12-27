@@ -49,7 +49,7 @@ import site_hours
 
 ROOT = Path(__file__).resolve().parent.parent
 CURATED = ROOT / "MilanoLocali/Resources/locali.json"
-PROFILES = ROOT / "scripts/profili.json"  # {id: {"name", "instagram"}}: profili controllati a mano, valgono più delle fonti
+PROFILES = ROOT / "scripts/profili.json"  # profili controllati a mano: "places" per id, valgono più delle fonti; "chains" per nome (come lo scrive norm)
 OUT = ROOT / "docs/data"
 CACHE = ROOT / "data/cache"  # non versionata
 REPORT = CACHE / "curati-da-verificare.json"  # locali di locali.json non ritrovati
@@ -353,12 +353,15 @@ def merge_curated(places, curated):
 
 
 def apply_profiles(places, profiles):
-    """Mette i profili Instagram controllati a mano; restituisce gli id che non ci sono più."""
+    """Mette i profili Instagram controllati a mano: singoli locali, poi le insegne riconoscibili dal nome che ne sono senza.
+    Restituisce gli id che non ci sono più."""
     by_id = {p["id"]: p for p in places}
-    for key, profile in profiles.items():
+    for key, profile in profiles["places"].items():
         if key in by_id:
             by_id[key]["instagramHandle"] = clean_instagram(profile["instagram"])
-    return [key for key in profiles if key not in by_id]
+    for p in places:
+        p["instagramHandle"] = p["instagramHandle"] or profiles["chains"].get(norm(p["name"]))
+    return [key for key in profiles["places"] if key not in by_id]
 
 
 # --- Overture Maps ---

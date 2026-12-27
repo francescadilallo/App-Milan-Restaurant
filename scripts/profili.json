@@ -1,3 +1,230 @@
 {
-  "osm-n5471678323": {"name": "Terrazza Aperol", "instagram": "terrazzaaperolmilano"}
+  "places": {
+    "osm-n5471678323": {
+      "name": "Terrazza Aperol",
+      "instagram": "terrazzaaperolmilano"
+    },
+    "trattoria-macello": {
+      "name": "Trattoria del Nuovo Macello",
+      "instagram": "trattoriadelnuovomacello"
+    },
+    "porta-romana-trattoria-madonnina": {
+      "name": "Trattoria Madonnina",
+      "instagram": "trattoriamadonnina"
+    },
+    "trattoria-milanese": {
+      "name": "Trattoria Milanese",
+      "instagram": "trattoriamilanese1933"
+    },
+    "osm-n5675868247": {
+      "name": "Botinero",
+      "instagram": "botinero_milano"
+    },
+    "osm-n13924395901": {
+      "name": "Langosteria - Ally’s Bar",
+      "instagram": "langosteria"
+    },
+    "ov-8955254dc66c4ab1": {
+      "name": "Langosteria Fish Bar",
+      "instagram": "langosteria"
+    },
+    "osm-n5939675793": {
+      "name": "Cafezal Navigli",
+      "instagram": "cafezal.milano"
+    },
+    "ov-4ef869b4c56248db": {
+      "name": "Cafezal Brunch & Specialty Coffee - Porta Venezia",
+      "instagram": "cafezal.milano"
+    },
+    "osm-n3505706082": {
+      "name": "Café GinRosa",
+      "instagram": "ginrosa_milano"
+    },
+    "osm-n3007564267": {
+      "name": "Ciacco",
+      "instagram": "ciaccolab"
+    },
+    "osm-n2407323814": {
+      "name": "Cocciuto",
+      "instagram": "cocciuto_official"
+    },
+    "ov-4a7d372736ee464d": {
+      "name": "Dabass",
+      "instagram": "dabassmilano"
+    },
+    "osm-n4237832291": {
+      "name": "Deus Café",
+      "instagram": "deuscafe_milano"
+    },
+    "osm-n7184933885": {
+      "name": "El Porteño Darsena",
+      "instagram": "elporteno_official"
+    },
+    "osm-n2297227014": {
+      "name": "Ernst Knam",
+      "instagram": "ernstknam"
+    },
+    "ov-abfa280d10974037": {
+      "name": "IYO Kaiseki",
+      "instagram": "iyo.kaiseki"
+    },
+    "osm-n13251505370": {
+      "name": "Il Marchese",
+      "instagram": "ilmarchesemilano"
+    },
+    "osm-n4580232240": {
+      "name": "Il Massimo del gelato",
+      "instagram": "massimodelgelato"
+    },
+    "osm-n659603806": {
+      "name": "La Gelateria della Musica",
+      "instagram": "lagelateriadellamusica"
+    },
+    "osm-n5457216108": {
+      "name": "Mare culturale urbano food hub Cascina Merlata",
+      "instagram": "maremilano"
+    },
+    "ov-fe110e0e0f314d38": {
+      "name": "Marghe",
+      "instagram": "marghe_pizza"
+    },
+    "osm-n6539942456": {
+      "name": "Olo Olo Ravioleria",
+      "instagram": "olooloravioleria"
+    },
+    "osm-n9623974406": {
+      "name": "Orsonero",
+      "instagram": "orsonerocoffee"
+    },
+    "ov-fdc166512b9e4963": {
+      "name": "Pave",
+      "instagram": "pavemilano"
+    },
+    "osm-n5690450190": {
+      "name": "Pavè - Birra",
+      "instagram": "pavemilano"
+    },
+    "osm-n6759779227": {
+      "name": "Pavé Milano",
+      "instagram": "pavemilano"
+    },
+    "osm-n3077144454": {
+      "name": "Peck",
+      "instagram": "peck_milano"
+    },
+    "ov-d564fc109a4a47be": {
+      "name": "Peck Milano",
+      "instagram": "peck_milano"
+    },
+    "osm-n5628767621": {
+      "name": "Radio Rooftop Bar",
+      "instagram": "radiorooftopmilan"
+    },
+    "osm-n13234134772": {
+      "name": "Seta",
+      "instagram": "mo_milan"
+    },
+    "ov-6e1e5e342bfc41ab": {
+      "name": "Mandarin Garden",
+      "instagram": "mo_milan"
+    },
+    "osm-n11281495582": {
+      "name": "Silvano",
+      "instagram": "silvano_viniecibi"
+    },
+    "osm-n2312510063": {
+      "name": "el Brellìn ristorante",
+      "instagram": "elbrellin"
+    },
+    "ov-094fb9dd36404d3c": {
+      "name": "THE BOTANICAL CLUB - PASTRENGO",
+      "instagram": "thebotanicalclub"
+    },
+    "osm-n5757421053": {
+      "name": "Tipografia Alimentare",
+      "instagram": "tipografiaalimentare"
+    },
+    "osm-n7027043785": {
+      "name": "UGO",
+      "instagram": "ugococktailbar"
+    },
+    "ov-a00230292f724571": {
+      "name": "Temakinho Milano Navigli",
+      "instagram": "temakinho"
+    },
+    "osm-n5300438327": {
+      "name": "Gelateria San Carlo",
+      "instagram": "pasticceriasancarlo"
+    },
+    "osm-n1855779404": {
+      "name": "Pasticceria Bastianello",
+      "instagram": "bastianello_milano"
+    },
+    "ov-643db7efde5f4d2a": {
+      "name": "Winelivery Bar & Enoteca Milano Darsena",
+      "instagram": "winelivery"
+    },
+    "ov-5022bbf24afb43d4": {
+      "name": "Winelivery Bar&Enoteca Citylife",
+      "instagram": "winelivery"
+    }
+  },
+  "chains": {
+    "mcdonald s": "mcdonaldsitalia",
+    "kfc": "kfc_italia",
+    "burger king": "burgerking_it",
+    "burger king italia": "burgerking_it",
+    "starbucks": "starbucksitalia",
+    "rossopomodoro": "rossopomodoro_italia",
+    "old wild west": "oldwildwest",
+    "grom": "gromgelato",
+    "sushiko": "sushikoitalia",
+    "i love poke": "ilovepoke.official",
+    "befed": "befed_official",
+    "panino giusto": "panino_giusto",
+    "il panino giusto": "panino_giusto",
+    "doppio malto": "doppiomalto_people",
+    "roadhouse restaurant": "roadhouse_restaurant",
+    "roadhouse grill": "roadhouse_restaurant",
+    "roadhouse": "roadhouse_restaurant",
+    "caffe vergnano 1882": "caffevergnano1882",
+    "yogorino": "yogorino.official",
+    "kebhouze": "kebhouze",
+    "dispensa emilia": "dispensaemilia",
+    "flower burger": "flower_burger",
+    "yoyogurt": "yoyogurt.italia",
+    "fratelli la bufala": "fratellilabufalaofficial",
+    "sushi daily": "sushidailyitalia",
+    "poke house": "pokehouse_official",
+    "calavera restaurant": "calavera_restaurant",
+    "venchi": "venchi1878",
+    "venchi cioccolato e gelato": "venchi1878",
+    "miscusi": "miscusi.family",
+    "signorvino": "signorvino",
+    "pizzium": "pizzium",
+    "cioccolatitaliani": "cioccolatitaliani",
+    "america graffiti": "america_graffiti",
+    "12oz coffee joint": "12oz.streetcoffee",
+    "gelateria la romana": "gelaterialaromana",
+    "alice pizza": "alicepizzaitalia",
+    "100 montaditos": "100montaditos",
+    "eataly": "eataly",
+    "wagamama": "wagamama_it",
+    "rom antica": "romantica_lapizzaallaromana",
+    "burgez": "instaburgez",
+    "trapizzino": "trapizzino",
+    "temakinho": "temakinho",
+    "gino sorbillo": "sorbillo",
+    "wiener haus": "wienerhausofficial",
+    "bomaki": "bomakiuramakeria",
+    "capatoast": "capatoast",
+    "ham holy burger": "hamholyburger",
+    "california bakery": "californiabakery",
+    "panini durini": "paninidurini",
+    "god save the food": "godsavethefood",
+    "spontini": "spontini_pizza",
+    "pizzeria spontini": "spontini_pizza",
+    "davide longoni": "panificiodavidelongoni",
+    "panificio davide longoni": "panificiodavidelongoni"
+  }
 }
