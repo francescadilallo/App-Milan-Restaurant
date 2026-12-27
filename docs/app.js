@@ -187,7 +187,7 @@ document.addEventListener('DOMContentLoaded', () => {
   $('city-btn').addEventListener('click', () => openTab('scopri'));
   $('filter-overlay').addEventListener('click', closeDrawer);
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && document.querySelector('.drawer:not(.hidden)')) closeDrawer(); });
-  $('filters-clear').addEventListener('click', clearFilters);
+  $('filters-clear').addEventListener('click', () => { if (canClear()) clearFilters(); else closeDrawer(); });
   $('filters-show').addEventListener('click', closeDrawer);
   bindHistory();
   document.addEventListener('visibilitychange', () => { if (!document.hidden) comeBack(); });
@@ -531,8 +531,11 @@ function syncChips() {
   each('[data-cat]', b => I18N.cat(b.dataset.cat), b => filterCats.has(b.dataset.cat));
   each('[data-has]', b => ({ facebook: 'Facebook' })[b.dataset.has] || t(b.dataset.has), b => filterHas.has(b.dataset.has));
   each('[data-service]', b => capital(I18N.tag(b.dataset.service)), b => filterTags.has(b.dataset.service));
+  $('filters-clear').textContent = t(canClear() ? 'clearAll' : 'close'); // senza filtri non c'è niente da azzerare
   if (here && dataState === 'ready') $('filters-show').textContent = count('showN', isActive('mappa') ? inView().length : nearby().length);
 }
+
+const canClear = () => !!(activeFilters() || filterZona || searchQuery);
 
 function clearFilters() {
   filterZona = null; filterOpenNow = false;
@@ -664,7 +667,7 @@ function renderVicino() {
   if (_early) list.insertAdjacentHTML('beforeend', message(t('loading')));
   if (!groups.open.length && !groups.opening.length && !groups.unknown.length && !groups.closed.length) {
     list.insertAdjacentHTML('beforeend', message(filterOpenNow ? tw('noOpen') : t('noResults')));
-    if (activeFilters() || filterZona || searchQuery) list.appendChild(moreButton(t('clearFilters'), clearFilters));
+    if (canClear()) list.appendChild(moreButton(t('clearFilters'), clearFilters));
   }
   $('vicino-scroll').scrollTop = scroll;
   const newDeck = list.querySelector('.deck');

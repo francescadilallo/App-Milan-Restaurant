@@ -83,6 +83,9 @@ try {
   check('filtro per tipo', await js(`filtered().length > 0 && filtered().length < ${all} && filtered().every(l => l.categoria === 'Pizza')`));
   await js(`clearFilters()`);
   check('filtri azzerati', await js(`filtered().length`) === all);
+  const foot = await js(`(() => { const b = $('filters-clear'), shut = () => $('filters-drawer').classList.contains('hidden'), out = []; openPanel('filters-drawer'); out.push(b.textContent === t('close'));
+    document.querySelector('#filters-drawer [data-cat]').click(); out.push(b.textContent === t('clearAll')); b.click(); out.push(!activeFilters() && !shut() && b.textContent === t('close')); b.click(); out.push(shut()); return out; })()`);
+  check('senza filtri "Azzera" diventa "Chiudi"', foot.every(Boolean), foot);
   await js(`{ const i = document.getElementById('search-input'); i.value = 'marchesi'; i.dispatchEvent(new Event('input', { bubbles: true })); }`);
   check('ricerca', await until(`filtered().length > 0 && filtered().length < 30`, 5000));
   await js(`clearFilters()`); await sleep(400);
