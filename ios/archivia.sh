@@ -18,6 +18,8 @@ done
 [ ! -e "$app/web/data" ] || manca "contiene i dati dei locali"
 for plist in "$app/Info.plist" "$app/PlugIns/Widget.appex/Info.plist"; do
   [ "$(plutil -extract CFBundleVersion raw "$plist")" = "${1:-1}" ] || manca "numero di build in $plist"
+  # con l'iPad Apple pretende anche l'orientamento orizzontale e rifiuta il caricamento
+  [ "$(plutil -extract UIDeviceFamily json -o - "$plist")" = "[1]" ] || manca "non è solo per iPhone: $plist"
 done
 # le funzioni per le prove automatiche non devono finire nello store
 if grep -qa "APERTO_JS" "$app/Aperto"; then manca "codice di prova"; fi
