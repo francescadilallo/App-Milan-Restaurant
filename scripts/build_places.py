@@ -50,6 +50,7 @@ import site_hours
 ROOT = Path(__file__).resolve().parent.parent
 CURATED = ROOT / "MilanoLocali/Resources/locali.json"
 PROFILES = ROOT / "scripts/profili.json"  # profili controllati a mano: "places" per id, valgono più delle fonti; "chains" per nome (come lo scrive norm)
+FOURSQUARE = ROOT / "scripts/foursquare.json"  # {id: profilo}: da Foursquare OS Places (Apache 2.0), solo dove manca
 OUT = ROOT / "docs/data"
 CACHE = ROOT / "data/cache"  # non versionata
 REPORT = CACHE / "curati-da-verificare.json"  # locali di locali.json non ritrovati
@@ -410,6 +411,20 @@ def nice_case(s):
                     else re.sub(r"(^|['.(\-/])([^\W\d_])", lambda m: m[1] + m[2].upper(), w) for i, w in enumerate(words))
 
 
+MAIL = set("""gmail googlemail libero hotmail yahoo ymail virgilio alice tiscali live outlook icloud me msn tin fastwebnet pec legalmail
+    arubapec email mail inwind iol aruba gmx teletu vodafone tim katamail interfree supereva poste""".split())
+GUESSED = set()  # siti ricavati dalle email: si mostrano solo se rispondono
+
+
+def site_from_email(email, name):
+    """info@trattoriarossi.it: il sito probabile, se il dominio somiglia al nome del locale."""
+    host = (email or "").rsplit("@", 1)[-1].strip().lower()
+    if not re.fullmatch(r"(?:[a-z0-9-]+\.)+[a-z]{2,}", host) or MAIL & set(host.split(".")[:-1]) or not resembles(host.rsplit(".", 1)[0], name):
+        return None
+    GUESSED.add(f"https://{host}/")
+    return f"https://{host}/"
+
+
 def from_overture(row):
     name = LEGAL.sub("", " ".join((row["name"] or "").split())).strip(" -,")
     tags = overture_tags(row["cat"])
@@ -419,6 +434,9 @@ def from_overture(row):
     fb = next(filter(None, (clean_facebook(u) for u in links if "facebook.com/" in u.lower())), None)
     site = next((u for u in map(clean_url, row["websites"] or []) if u and not PORTALS.search(host_of(u))
                  and "instagram.com" not in host_of(u)), None)
+    site = site or site_from_email((row.get("emails") or [None])[0], name)
+    if re.match(r"poste italiane|ufficio postale", norm(name)):
+        return None
     if not name or not tags or row["confidence"] < (0.6 if row["meta"] else 0.75) or not (phone or ig or fb or site):
         return None
     if not row["meta"] and not (ig or fb or site or FOOD.search(norm(name))):
@@ -443,7 +461,7 @@ def read_overture(folder):
         db.execute("install httpfs; load httpfs; set s3_region='us-west-2'")
         db.execute(f"""copy (
             select id, names.primary as name, confidence, taxonomy.primary as cat, addresses[1].freeform as address,
-                   websites, socials, phones, len(list_filter(sources, lambda s: s.dataset = 'meta')) > 0 as meta,
+                   websites, socials, phones, emails, len(list_filter(sources, lambda s: s.dataset = 'meta')) > 0 as meta,
                    bbox.xmin as lon, bbox.ymin as lat
             from read_parquet('s3://overturemaps-us-west-2/release/{release}/theme=places/type=place/*')
             where bbox.xmin between 6.5 and 18.6 and bbox.ymin between 35.4 and 47.2
@@ -574,9 +592,9 @@ def host_of(url):
 
 def extract_instagram(page):
     """Profili Instagram linkati in una pagina (anche dentro JSON con le barre "\\/")."""
-    page = html.unescape(page).replace("\\/", "/")
+    page = re.sub(r"%3f", "?", re.sub(r"%2f", "/", html.unescape(page).replace("\\/", "/"), flags=re.I), flags=re.I)
     found = {}
-    for h in re.findall(r"(?<![\w.-])(?:www\.|m\.)?instagram\.com/([A-Za-z0-9_.]{2,30})(?![\w.%-])", page):
+    for h in re.findall(r"(?<![\w.-])(?:www\.|m\.)?instagram\.com/@?([A-Za-z0-9_.]{2,30})(?![\w.%-])", page):
         h = h.rstrip(".")
         if h.lower() not in NOT_PROFILES:
             found.setdefault(h.lower(), h)
@@ -647,7 +665,7 @@ def is_shallow(url):
 
 
 START = time.monotonic()
-READER = 2  # aumentarlo quando site_hours impara qualcosa: i siti senza orari si rileggono
+READER = 3  # aumentarlo quando la lettura dei siti impara qualcosa: si rileggono tutti, un po' per volta
 GONE, HOME, LATER = "sparito", "solo la home", "un'altra volta"
 _GAMBLING = re.compile(r"\b(casinos?|slots?|betting|jackpot|roulette|blackjack|free spins|giri gratis|scommesse|bookmakers?|poker|judi|gacor|sportsbook)\b")
 _FOR_SALE = re.compile(r"domain (?:is|may be) for sale|buy this domain|sito web e in vendita|dominio (?:e )?in vendita|acquista questo dominio|domain has expired|\bdomain name for sale\b")
@@ -698,9 +716,30 @@ def visit_site(url):
                 pages.append(fetch_page(link)[1])
             except Exception:
                 pass  # basta la prima pagina
-        return extract_instagram(page), site_hours.site_hours(pages, parse_hours)
+        handles = next(filter(None, map(extract_instagram, pages)), [])
+        if not handles and not is_shallow(final):
+            try:
+                handles = extract_instagram(fetch_page(urllib.parse.urljoin(final, "/"))[1])
+            except Exception:
+                pass
+        return handles, site_hours.site_hours(pages, parse_hours)
     except Exception:
         return None
+
+
+def visit_guess(url):
+    """Come visit_site, più l'indirizzo che risponde. Un sito ricavato da un'email può non esserci, o essere ancora vuoto."""
+    host = host_of(url)
+    for u in (f"https://{host}/", f"https://www.{host}/", f"http://{host}/"):
+        try:
+            final, page = fetch_page(u)
+        except Exception:
+            continue
+        if is_hijacked(u, final, page) or (len(site_hours.plain(page)) < 250 and not extract_instagram(page)):
+            return GONE
+        found = visit_site(u)
+        return (*found, u) if isinstance(found, tuple) else found
+    return None
 
 
 def notice(text):
@@ -787,9 +826,10 @@ def due(url, week):
     return zlib.crc32(url.encode()) % WEEKS == week % WEEKS
 
 
-def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS):
+def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS, guess=visit_guess):
     """Completa Instagram e orari dai siti; restituisce da conservare
-    {sito: {"i": profili, "h": orari, "v": versione che li ha letti, "x": GONE o HOME se la pagina non c'è più}}."""
+    {sito: {"i": profili, "h": orari, "v": versione che li ha letti, "x": GONE o HOME se la pagina non c'è più,
+    "u": indirizzo che risponde, per i siti ricavati dalle email}}."""
     previous = {u: v if isinstance(v, dict) else {"i": v} for u, v in previous.items()}
     owned = owned_sites(places)
     no_hours = {p["websiteURL"] for p in places if not p.get("hours") and p["websiteURL"] in owned
@@ -814,7 +854,7 @@ def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS)
           f" · da visitare ora {len(visit)}", flush=True)
     end = time.monotonic() + VISIT_MINUTES * 60
     with ThreadPoolExecutor(48) as pool:
-        results = dict(zip(visit, pool.map(lambda u: fetch(u) if time.monotonic() < end else LATER, visit)))
+        results = dict(zip(visit, pool.map(lambda u: (guess if u in GUESSED else fetch)(u) if time.monotonic() < end else LATER, visit)))
     results = {u: r for u, r in results.items() if r != LATER}
     notice(f"siti letti {len(results)}, da fare ancora {sum(count[:2]) - len(results)}")
     found = {}
@@ -823,7 +863,7 @@ def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS)
         if new in (GONE, HOME):
             found[u] = {"i": (old or {}).get("i", []), "h": None, "v": READER, "x": new}
         elif new is not None:
-            found[u] = {"i": new[0], "h": new[1], "v": READER}
+            found[u] = {"i": new[0], "h": new[1], "v": READER, **({"u": new[2]} if len(new) > 2 else {})}
         elif u in results:  # momentaneamente irraggiungibile: vale quanto trovato la volta prima
             found[u] = {"i": [], "h": None, **(old or {}), "v": READER}
         elif old is not None:
@@ -838,6 +878,9 @@ def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS)
         if not p.get("hours") and site.get("h") and not site_hours.round_the_clock(site["h"]) and p["websiteURL"] in no_hours and site_matches(p) and not SEASONAL.search(norm(p["name"])):
             p["hours"], p["hoursFrom"] = site["h"], "site"
             p.pop("hoursText", None)
+    for p in places:
+        if p["websiteURL"] in GUESSED:
+            p["websiteURL"] = found.get(p["websiteURL"], {}).get("u")
     return found
 
 
@@ -1080,7 +1123,7 @@ def main():
     before = sum(1 for p in places if p["instagramHandle"])
     week = datetime.date.today().toordinal() // 7
     if args.no_sites:
-        sites = add_from_sites(places, previous, lambda url: None, week)
+        sites = add_from_sites(places, previous, lambda url: None, week, guess=lambda url: None)
     else:
         sites = add_from_sites(places, previous, visit_site, week)
         SITES.write_text(json.dumps(sites, ensure_ascii=False, indent=0, sort_keys=True) + "\n")
@@ -1095,6 +1138,9 @@ def main():
     # per ultimi: non devono passare alle altre sedi
     for key in apply_profiles(places, json.loads(PROFILES.read_text())):
         notice(f"profili.json: {key} non c'è più")
+    known = json.loads(FOURSQUARE.read_text())
+    for p in places:
+        p["instagramHandle"] = p["instagramHandle"] or known.get(p["id"])
     places.sort(key=lambda p: p["id"])
     assert len({p["id"] for p in places}) == len(places), "ID duplicati"
     cities, tiles = write(places, comuni, updated)

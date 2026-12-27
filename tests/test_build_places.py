@@ -78,6 +78,17 @@ class InstagramFromSites(unittest.TestCase):
         self.assertIsNone(choose_instagram(["ristorantemilano"], "Ristorante Milano Rossi", "rossi.it", False))
         self.assertIsNone(choose_instagram(["damario_milano", "damario_roma"], "Da Mario", "damario.it", False))
         self.assertIsNone(choose_instagram(["visit.asti", "webstudio"], "Da Mario", "damario.it", False))
+    def test_encoded_links(self):
+        self.assertEqual(extract_instagram('<a href="/url?q=https%3A%2F%2Fwww.instagram.com%2Ftrattoria.x%3Figsh%3D1"><a href="https://www.instagram.com/@pizza.y/">'), ["pizza.y", "trattoria.x"])
+    def test_site_from_email(self):
+        self.assertEqual(b.site_from_email("info@pasticceriavernuccio.it", "Pasticceria Vernuccio"), "https://pasticceriavernuccio.it/")
+        for email in ("info@alice.it", "x@pec.it", "info@gceventsrl.com", "", None):
+            self.assertIsNone(b.site_from_email(email, "Alice Pizza"))
+        ps = [place("Pasticceria Vernuccio", "https://pasticceriavernuccio.it/"), place("Gibi", "https://gibi.it/")]
+        b.GUESSED.add("https://gibi.it/")
+        kept = add_from_sites(ps, {}, None, 0, guess=lambda u: (["vernuccio"], None, "http://pasticceriavernuccio.it/") if "vern" in u else None)
+        self.assertEqual([(p["websiteURL"], p["instagramHandle"]) for p in ps], [("http://pasticceriavernuccio.it/", "vernuccio"), (None, None)])
+        self.assertEqual(kept["https://pasticceriavernuccio.it/"]["u"], "http://pasticceriavernuccio.it/")
     def test_picks_among_several(self):
         self.assertEqual(choose_instagram(["bar.brera", "cocacola", "suitebrera"], "Bar Brera", "barbrera.com", False), "bar.brera")
         self.assertEqual(choose_instagram(["panarello1885", "panarello_usa"], "Panarello", "panarello.com", True), "panarello1885")
