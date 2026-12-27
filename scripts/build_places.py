@@ -29,7 +29,9 @@ import html
 import ipaddress
 import json
 import math
+import os
 import re
+import resource
 import shutil
 import socket
 import sys
@@ -59,7 +61,8 @@ AMENITIES = {"restaurant", "bar", "cafe", "pub", "fast_food", "food_court", "ice
 SHOPS = {"pastry", "bakery", "confectionery"}
 MIN_PLACES = 130_000  # sotto questa soglia i dati sono incompleti: non pubblicare
 WEEKS = 8  # ogni sito già visto si ricontrolla dopo tante settimane
-MAX_VISITS = 40_000  # siti per esecuzione: 25.000 richiedono 22 minuti in tutto, con 100.000 GitHub ha spento la macchina
+MAX_VISITS = 20_000  # siti per esecuzione: 25.000 vanno bene, con 40.000 e 100.000 GitHub ha spento la macchina
+VISIT_MINUTES = 15   # e comunque non oltre questo tempo: i siti rimasti toccano alla volta dopo
 
 DAYS = ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"]
 _DAY = r"(?:Mo|Tu|We|Th|Fr|Sa|Su|PH)"
@@ -620,8 +623,9 @@ def is_shallow(url):
     return len([x for x in urllib.parse.urlsplit(url).path.split("/") if x]) <= 1
 
 
+START = time.monotonic()
 READER = 2  # aumentarlo quando site_hours impara qualcosa: i siti senza orari si rileggono
-GONE, HOME = "sparito", "solo la home"
+GONE, HOME, LATER = "sparito", "solo la home", "un'altra volta"
 _GAMBLING = re.compile(r"\b(casinos?|slots?|betting|jackpot|roulette|blackjack|free spins|giri gratis|scommesse|bookmakers?|poker|judi|gacor|sportsbook)\b")
 _FOR_SALE = re.compile(r"domain (?:is|may be) for sale|buy this domain|sito web e in vendita|dominio (?:e )?in vendita|acquista questo dominio|domain has expired|\bdomain name for sale\b")
 _MARKET = re.compile(r"(^|\.)(expireddomains|afternic|hugedomains|sedo|sedoparking|dan|bodis|parkingcrew)\.com$")
@@ -674,6 +678,12 @@ def visit_site(url):
         return extract_instagram(page), site_hours.site_hours(pages, parse_hours)
     except Exception:
         return None
+
+
+def notice(text):
+    """Una riga nel resoconto di GitHub (si legge anche se la macchina si ferma dopo), con la memoria usata."""
+    peak = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss // 1024
+    print(f"{'::notice::' if os.environ.get('GITHUB_ACTIONS') else ''}{text} · memoria {peak} MB · minuto {(time.monotonic() - START) / 60:.0f}", flush=True)
 
 
 def resolve(host):
@@ -779,8 +789,11 @@ def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS)
     visit = visit[:limit]
     print(f"siti: {len(urls)} · orari da cercare {count[0]} · mai visti {count[1]} · da ricontrollare {count[2]}"
           f" · da visitare ora {len(visit)}", flush=True)
-    with ThreadPoolExecutor(64) as pool:
-        results = dict(zip(visit, pool.map(fetch, visit)))
+    end = time.monotonic() + VISIT_MINUTES * 60
+    with ThreadPoolExecutor(48) as pool:
+        results = dict(zip(visit, pool.map(lambda u: fetch(u) if time.monotonic() < end else LATER, visit)))
+    results = {u: r for u, r in results.items() if r != LATER}
+    notice(f"siti letti {len(results)}, da fare ancora {sum(count[:2]) - len(results)}")
     found = {}
     for u in urls:
         old, new = previous.get(u), results.get(u)
@@ -1029,6 +1042,7 @@ def main():
     filled, added = merge_overture(osm, read_overture(folder))
     if added < 150_000:
         sys.exit(f"Solo {added} locali aggiunti da Overture: dati non aggiornati.")
+    notice("dati scaricati")
     print(f"Overture: {filled} schede completate, {added} locali aggiunti", flush=True)
     osm, twins = merge_twins(osm)
     print(f"doppioni uniti: {twins}", flush=True)
@@ -1051,6 +1065,7 @@ def main():
     hosts = {urllib.parse.urlsplit(p["websiteURL"]).hostname for p in places if p["websiteURL"]} - {None}
     dead = set() if args.no_sites else dead_hosts(hosts)
     gone, home = drop_lost_sites(places, sites, dead)
+    notice(f"domini spenti: {len(dead)} su {len(hosts)}, siti tolti da {gone} schede")
     print(f"domini spenti: {len(dead)} su {len(hosts)} · siti tolti: {gone} schede · riportati alla pagina iniziale: {home}", flush=True)
     places.sort(key=lambda p: p["id"])
     assert len({p["id"] for p in places}) == len(places), "ID duplicati"

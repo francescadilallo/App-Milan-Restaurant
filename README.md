@@ -35,9 +35,9 @@ Su Mac, se Python non trova i certificati: `SSL_CERT_FILE=/etc/ssl/cert.pem pyth
 | `scripts/build_places.py` | unisce i dati di OpenStreetMap e Overture Maps, toglie i doppioni e cerca nei loro siti Instagram e orari |
 | `scripts/site_hours.py` | legge gli orari dal sito di un locale; nel dubbio non restituisce nulla |
 
-**I dati non stanno in `main`.** Il workflow *Aggiorna locali* li rigenera il lunedì, il mercoledì e il venerdì e li salva nel branch `data`,
+**I dati non stanno in `main`.** Il workflow *Aggiorna locali* li rigenera ogni giorno e li salva nel branch `data`,
 che contiene sempre un solo commit; *Deploy GitHub Pages* li unisce a `docs/` al momento della pubblicazione.
-A ogni esecuzione cerca Instagram e orari in al massimo 40.000 siti (`MAX_VISITS`): i siti nuovi si completano in più volte.
+A ogni esecuzione cerca Instagram e orari in al massimo 20.000 siti (`MAX_VISITS`): i siti nuovi si completano in più volte.
 Toglie anche i siti che non sono più del locale: domini spenti, pagine sparite, domini in vendita o finiti a casinò online.
 Se si migliora `site_hours.py`, aumentare `READER` in `build_places.py`: i siti senza orari verranno riletti.
 Gli orari trovati così hanno `hoursFrom: "site"`; valgono solo se il sito è di quel locale e quelli di OpenStreetMap mancano.
