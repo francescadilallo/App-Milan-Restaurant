@@ -27,7 +27,7 @@
 [data-color="rosso"] { --brand: #b3202c; }
 
 html, body { height: 100%; overflow: hidden; overscroll-behavior: none; background: var(--bg); color: var(--fg); }
-body { font: 400 16px/1.4 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: 100%; }
+body { font: 400 16px/1.4 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: none; } /* non 100%: su iPhone una percentuale annulla lo zoom sulle scritte */
 button, input { font: inherit; color: inherit; background: none; border: 0; border-radius: 0; }
 button, summary { cursor: pointer; }
 button, a, summary { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }

@@ -69,7 +69,7 @@ scena 6-scuro-inglese en 2 "localStorage.mlTheme = 'dark'; applyLook(); applyTex
 # testo ingrandito nelle impostazioni dell'iPhone
 xcrun simctl ui "$udid" content_size accessibility-extra-large || echo "testo non ingrandito" | tee -a "$log"
 sleep 3
-scena 6b-testo-grande it 2 "$wait_data return JSON.stringify({ testo: getComputedStyle(document.documentElement).getPropertyValue('--text'), esceDiLato: document.documentElement.scrollWidth > innerWidth });"
+scena 6b-testo-grande it 2 "$wait_data const root = document.documentElement, p = document.createElement('p'); p.innerHTML = '<span>Aperto adesso</span><i style=display:inline-block;width:100px></i>'; document.querySelector('.scroll').append(p); const quota = () => p.children[0].getBoundingClientRect().width / p.children[1].getBoundingClientRect().width, ora = quota(), testo = getComputedStyle(root).getPropertyValue('--text'); root.style.setProperty('--text', 1); const prima = quota(); root.style.setProperty('--text', testo); p.remove(); return JSON.stringify({ testo, esceDiLato: root.scrollWidth > innerWidth, scritteIngrandite: Math.abs(ora / prima - 1) < .05 });"
 xcrun simctl ui "$udid" content_size large
 export SIMCTL_CHILD_APERTO_OFFLINE=1
 scena 7-senza-rete it 1 "$wait_data return JSON.stringify({ senzaRete: ready, locali: Store.all().length });"
@@ -87,7 +87,7 @@ xcrun simctl terminate "$udid" $id; xcrun simctl privacy "$udid" reset location 
 scena 10-permesso it 4 "locate(); return 'permesso';"
 
 xcrun simctl listapps "$udid" | grep -a "aperto" | tee -a "$log"
-for atteso in '"ready":true,"fonte":"gps","citta":"Milano"' '"gl":true' '"senzaRete":true' '"testo":"1.35","esceDiLato":false' 'Stasera alle 20:30.' 'widget aperti=' 'dal widget: '; do
+for atteso in '"ready":true,"fonte":"gps","citta":"Milano"' '"gl":true' '"senzaRete":true' '"testo":"1.35","esceDiLato":false,"scritteIngrandite":true' 'Stasera alle 20:30.' 'widget aperti=' 'dal widget: '; do
   grep -qaF "$atteso" "$log" || { echo "PROVA FALLITA: $atteso" | tee -a "$log"; exit 1; }
 done
 # app e widget devono contare gli stessi locali; pochi di scarto: il widget esclude chi chiude entro 15 minuti
