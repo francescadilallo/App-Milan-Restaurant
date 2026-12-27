@@ -50,8 +50,13 @@ const Store = (() => {
 
   const keyOf = (lat, lon) => `${Math.floor(lat * 10)}_${Math.floor(lon * 10)}`;
 
+  /* Chi si aggancia a uno scaricamento già partito, se quello cade ne prova uno nuovo: "Riprova" non eredita l'errore di prima */
   function loadTile(key) {
     if (!index.tiles[key]) return Promise.resolve();
+    return tiles.has(key) ? tiles.get(key).catch(() => fetchTile(key)) : fetchTile(key);
+  }
+
+  function fetchTile(key) {
     if (!tiles.has(key)) {
       const add = items => {
         items.forEach(l => {

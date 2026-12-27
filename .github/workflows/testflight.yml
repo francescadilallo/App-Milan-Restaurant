@@ -31,9 +31,11 @@ jobs:
           done
       - uses: actions/checkout@v4
       - name: Compila
+        timeout-minutes: 30
         run: |
           brew install xcodegen >/dev/null
-          ios/archivia.sh "$GITHUB_RUN_NUMBER"
+          set -o pipefail
+          ios/archivia.sh "$GITHUB_RUN_NUMBER" 2>&1 | tee /tmp/uscita.log || { grep -E "error:|NON VALIDO" /tmp/uscita.log | head -5 | sed 's/^/::error::/'; exit 1; }
       - name: Firma e carica
         env:
           APPLE_KEY: ${{ secrets.APPLE_KEY }}
@@ -48,5 +50,9 @@ jobs:
           plutil -insert signingStyle -string automatic "$options"
           plutil -insert teamID -string "$APPLE_TEAM_ID" "$options"
           plutil -insert manageAppVersionAndBuildNumber -bool NO "$options"
+          set -o pipefail
+          # gli errori di Apple si leggono anche senza entrare nel registro (i segreti li copre GitHub, gli indirizzi email li togliamo qui)
           xcodebuild -exportArchive -archivePath ios/build/Aperto.xcarchive -exportOptionsPlist "$options" -exportPath "$RUNNER_TEMP/uscita" \
-            -allowProvisioningUpdates -authenticationKeyPath "$key" -authenticationKeyID "$APPLE_KEY_ID" -authenticationKeyIssuerID "$APPLE_ISSUER_ID"
+            -allowProvisioningUpdates -authenticationKeyPath "$key" -authenticationKeyID "$APPLE_KEY_ID" -authenticationKeyIssuerID "$APPLE_ISSUER_ID" 2>&1 \
+            | tee /tmp/carica.log || { grep -iE "error" /tmp/carica.log | sed -E 's/[^ ]+@[^ ]+/(email)/g; s/^/::error::/' | awk '!visto[$0]++' | head -8; exit 1; }
+          echo "::notice::Build $GITHUB_RUN_NUMBER caricata"

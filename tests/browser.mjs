@@ -168,10 +168,10 @@ try {
   check('centro piccolo: Campobasso', (await js(`here.city.name`)) === 'Campobasso' && await js(`nearby().length`) > 100, await js(`here.city.name`));
   console.log(`  (a Campobasso ${await js(`nearby().filter(x => isOpen(x.l)).length`)} aperti, ${await js(`nearby().filter(x => x.l.hours).length`)} con orari)`);
 
-  // rete lenta: gli aperti compaiono mentre il resto si scarica; se cade a metà si può riprovare
-  const slowly = (city, breaks) => js(`(() => { window.realFetch = window.realFetch || fetch; window.fetch = async (u, o) => { const r = await realFetch(u, o); if (!String(u).includes('data/t/')) return r;
+  // rete lenta: gli aperti compaiono mentre il resto si scarica; se cade a metà (i riquadri in momenti diversi) si può riprovare
+  const slowly = (city, breaks) => js(`(() => { window.realFetch = window.realFetch || fetch; let nth = 0; window.fetch = async (u, o) => { const wait = 2500 + (${breaks} ? 700 * nth++ : 0); const r = await realFetch(u, o); if (!String(u).includes('data/t/')) return r;
       const text = await r.text(), at = text.indexOf('}', text.length * .9), enc = new TextEncoder();
-      return new Response(new ReadableStream({ async start(c) { c.enqueue(enc.encode(text.slice(0, at))); await new Promise(r => setTimeout(r, 2500)); if (${breaks}) return c.error(new Error('caduta')); c.enqueue(enc.encode(text.slice(at))); c.close(); } })); };
+      return new Response(new ReadableStream({ async start(c) { c.enqueue(enc.encode(text.slice(0, at))); await new Promise(r => setTimeout(r, wait)); if (${breaks}) return c.error(new Error('caduta')); c.enqueue(enc.encode(text.slice(at))); c.close(); } })); };
     chooseCity(Store.city('${city}')); })()`);
   if (await js(`!!Store.index.hoursFirst`)) {
     await slowly('Torino', false);
@@ -181,7 +181,7 @@ try {
     await slowly('Genova', true);
     check('rete che cade a metà', await until(`dataState === 'error' && !_early && document.querySelector('#vicino-list .load-more-btn')`, 8000));
     await js(`window.fetch = realFetch; document.querySelector('#vicino-list .load-more-btn').click()`);
-    check('riprova e carica', await until(`dataState === 'ready' && here.km >= 8 && nearby().length > 100`, 15000));
+    check('riprova e carica', await until(`dataState === 'ready' && here.km >= 8 && nearby().length > 100`, 15000), await js(`[dataState, here.km, _early, nearby().length]`));
     await js(`decideHere(true)`); await until(`${ready} && here.km >= 8`, 20000);
   }
 

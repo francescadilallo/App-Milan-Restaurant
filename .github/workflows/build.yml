@@ -22,6 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Costruisci
+        timeout-minutes: 25  # di solito meno di 10: il 27/12/2026 si è bloccata per un'ora
         run: |
           mkdir -p out
           xcodebuild -version | tee out/registro.txt
