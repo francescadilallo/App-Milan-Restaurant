@@ -7,7 +7,7 @@ on:
     - cron: '0 4 * * *'  # ogni giorno alle 04:00 UTC
   push:
     branches: [main]
-    paths: ['scripts/build_places.py', 'scripts/site_hours.py', 'MilanoLocali/Resources/locali.json']
+    paths: ['scripts/build_places.py', 'scripts/site_hours.py', 'scripts/profili.json', 'MilanoLocali/Resources/locali.json']
 
 concurrency:
   group: update-places

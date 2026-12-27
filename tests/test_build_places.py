@@ -32,6 +32,12 @@ class Hours(unittest.TestCase):
             self.assertIsNone(parse_hours(raw), raw)
 
 class Links(unittest.TestCase):
+    def test_hand_checked_profiles(self):
+        places = [{"id": "a", "instagramHandle": None}, {"id": "b", "instagramHandle": "vecchio"}, {"id": "c", "instagramHandle": "c"}]
+        gone = b.apply_profiles(places, {"a": {"instagram": "nuovo"}, "b": {"instagram": "https://www.instagram.com/giusto/"}, "z": {"instagram": "z"}})
+        self.assertEqual([p["instagramHandle"] for p in places], ["nuovo", "giusto", "c"])
+        self.assertEqual(gone, ["z"])
+
     def test_url(self):
         self.assertEqual(clean_url("jadecafe.it"), "https://jadecafe.it")
         for bad in ("javascript:alert(1)", 'https://x.it/"onclick=1', "data:text/html,x", ""):
