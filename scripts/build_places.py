@@ -596,12 +596,22 @@ def resembles(handle, text):
     return len(rest) >= 3 and len(h) >= 4 and len(joined) >= 4 and joined not in COMMON and (h in joined or joined in h)
 
 
+def closeness(handle, name):
+    """Quanto un profilo somiglia al nome: identico, o quante parole distintive contiene."""
+    h, words = re.sub(r"[^a-z0-9]", "", handle.lower()), norm(name).split()
+    joined = "".join(words)
+    return 100 if h == joined else sum(len(w) >= 4 and w not in COMMON and w in h for w in words) + (len(joined) >= 5 and joined in h)
+
+
 def choose_instagram(handles, name, host, shared_host):
-    """Un solo profilo, e che somigli al nome o al dominio; altrimenti è un caso dubbio."""
-    if len(handles) != 1 or ABROAD.search(handles[0]):
+    """Il profilo che somiglia al nome o, se è l'unico, al dominio; altrimenti è un caso dubbio."""
+    handles = [h for h in handles if not ABROAD.search(h)]
+    # accanto al suo il sito può linkare l'agenzia web, uno sponsor, un'altra sede: vale solo se uno somiglia più degli altri
+    alike = sorted((h for h in handles if resembles(h, name)), key=lambda h: -closeness(h, name))
+    if alike:
+        return alike[0] if len(alike) == 1 or closeness(alike[0], name) > closeness(alike[1], name) else None
+    if len(handles) != 1:
         return None
-    if resembles(handles[0], name):
-        return handles[0]
     # portali, hotel e centri commerciali ospitano più locali: lì il dominio non basta
     domain = host.rsplit(".", 1)[0].replace(".", " ")
     return handles[0] if not shared_host and not PORTALS.search(host) and resembles(handles[0], domain) else None

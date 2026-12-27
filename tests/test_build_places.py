@@ -76,7 +76,12 @@ class InstagramFromSites(unittest.TestCase):
         self.assertIsNone(choose_instagram(["starbucksuk"], "Starbucks", "starbucks.it", False))
         self.assertIsNone(choose_instagram(["webstudio"], "Da Mario", "damario.it", False))
         self.assertIsNone(choose_instagram(["ristorantemilano"], "Ristorante Milano Rossi", "rossi.it", False))
-        self.assertIsNone(choose_instagram(["damario", "damario_roma"], "Da Mario", "damario.it", False))
+        self.assertIsNone(choose_instagram(["damario_milano", "damario_roma"], "Da Mario", "damario.it", False))
+        self.assertIsNone(choose_instagram(["visit.asti", "webstudio"], "Da Mario", "damario.it", False))
+    def test_picks_among_several(self):
+        self.assertEqual(choose_instagram(["bar.brera", "cocacola", "suitebrera"], "Bar Brera", "barbrera.com", False), "bar.brera")
+        self.assertEqual(choose_instagram(["panarello1885", "panarello_usa"], "Panarello", "panarello.com", True), "panarello1885")
+        self.assertEqual(choose_instagram(["doppiomalto_people", "doppiomalto_rende"], "Doppio Malto Rende", "doppiomalto.com", True), "doppiomalto_rende")
     def test_unreachable_keeps_previous(self):
         ps = [place("Marchesi", "https://m.it"), place("Luini", "https://l.it")]
         kept = add_from_sites(ps, {"https://m.it": ["marchesi1824"], "https://l.it": ["luini"]},
