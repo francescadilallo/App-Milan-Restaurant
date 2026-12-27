@@ -83,6 +83,8 @@ try {
   check('filtro per tipo', await js(`filtered().length > 0 && filtered().length < ${all} && filtered().every(l => l.categoria === 'Pizza')`));
   await js(`clearFilters()`);
   check('filtri azzerati', await js(`filtered().length`) === all);
+  const find = await js(`(() => { const row = f => { showDetail(nearby().find(x => f(x.l)).l, false); return document.querySelector('#detail-body .info-row'); }, no = row(l => !l.instagramHandle), href = no.href, text = no.textContent; const yes = row(l => l.instagramHandle).href; openTab('vicino', true); return [href.includes('google.com/search') && href.includes('instagram') && text.includes(t('findProfile')), yes.includes('instagram.com/')]; })()`);
+  check('senza Instagram si può cercare il profilo', find.every(Boolean), find);
   const foot = await js(`(() => { const b = $('filters-clear'), shut = () => $('filters-drawer').classList.contains('hidden'), out = []; openPanel('filters-drawer'); out.push(b.textContent === t('close'));
     document.querySelector('#filters-drawer [data-cat]').click(); out.push(b.textContent === t('clearAll')); b.click(); out.push(!activeFilters() && !shut() && b.textContent === t('close')); b.click(); out.push(shut()); return out; })()`);
   check('senza filtri "Azzera" diventa "Chiudi"', foot.every(Boolean), foot);

@@ -43,6 +43,8 @@ const igUrl = h => `https://www.instagram.com/${encodeURIComponent(h)}/`;
 const fbUrl = p => `https://www.facebook.com/${encodeURIComponent(p)}`;
 const dirUrl = l => `https://www.google.com/maps/dir/?api=1&destination=${l.latitude},${l.longitude}`;
 const googleUrl = l => `https://www.google.com/search?q=${encodeURIComponent([l.name, l.address, l.city].filter(Boolean).join(', '))}`;
+// il profilo che non conosciamo: lo si cerca per nome, senza inventarlo
+const igSearchUrl = l => `https://www.google.com/search?q=${encodeURIComponent(`${l.name} ${l.city} instagram`)}`;
 const siteName = u => u.replace(/^https?:\/\/(www\.)?/i, '').replace(/[/?#].*$/, '');
 const metaLine = parts => esc(parts.filter(Boolean).join(' · '));
 const message = text => `<p class="list-message">${esc(text)}</p>`;
@@ -992,7 +994,7 @@ function renderDetail() {
     [ext(dirUrl(l)), ICONS.dir, t('directions')],
   ].filter(Boolean);
   const rows = [
-    l.instagramHandle && info(ext(igUrl(l.instagramHandle)), t('instagram'), `@${l.instagramHandle}`),
+    l.instagramHandle ? info(ext(igUrl(l.instagramHandle)), t('instagram'), `@${l.instagramHandle}`) : info(ext(igSearchUrl(l)), t('instagram'), t('findProfile')),
     site && info(ext(site), t('site'), siteName(site)),
     l.phone && info(`href="tel:${esc(l.phone)}"`, t('phone'), l.phone),
     info(ext(dirUrl(l)), t('address'), [l.address, l.city].filter(Boolean).join(', ')),
