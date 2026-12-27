@@ -60,6 +60,7 @@ scena 2-mappa it 3 "$wait_data openTab('mappa'); const gl = await until(() => ma
   return JSON.stringify({ gl, pin: document.querySelectorAll('.pin').length, riserva: document.querySelectorAll('.leaflet-tile').length });"
 scena 3-quartieri it 2 "$wait_data openTab('scopri'); await pause(6);
   return JSON.stringify({ foto: [...document.querySelectorAll('#city-list img')].filter(i => i.naturalWidth).length });"
+scena 3b-quando it 2 "$wait_data document.querySelector('#cat-bar .when-chip').click(); await pause(1); document.querySelector('[data-when=cena]').click(); await pause(2); return document.getElementById('clock').textContent + ' ' + document.getElementById('vicino-subtitle').textContent;"
 scena 4-dettaglio it 2 "$wait_data showDetail(Store.all().find(x => x.id === 'marchesi-duomo')); await pause(5); return currentDetail.name;"
 scena 5-condividi it 3 "$wait_data shareLocale(Store.all().find(x => x.id === 'marchesi-duomo')); return 'condividi';"
 scena 6-scuro-inglese en 2 "localStorage.mlTheme = 'dark'; applyLook(); applyTexts(); $wait_data const lingua = I18N.lang; showZona('Milano', 'Navigli'); await pause(4); localStorage.removeItem('mlTheme'); return lingua;"

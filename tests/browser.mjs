@@ -109,6 +109,9 @@ try {
   check('link a Instagram', await js(`!!document.querySelector('#detail-body a[href^="https://www.instagram.com/"]')`));
   check('i link esterni sono sicuri', await js(`[...document.querySelectorAll('#detail-body a[target=_blank]')].filter(a => !a.closest('.leaflet-control')).every(a => /^https?:/.test(a.href) && a.rel.includes('noopener'))`));
   await layout('Scheda'); await shot('scheda');
+  const bare = await js(`(() => { const l = Store.all().find(x => !x.instagramHandle && !x.facebook && !x.websiteURL && !x.phone && !x.hours && x.id.startsWith('osm-')), was = currentDetail;
+    const texts = [...makeLocaleItem(l).querySelectorAll('.quick-link')].map(a => a.textContent.trim()); showDetail(l, false); const osm = document.querySelector('.osm-edit').textContent; showDetail(was, false); return [texts.join(), osm]; })()`);
+  check('senza contatti si cerca su Google', bare[0] === 'Indicazioni,Cerca' && bare[1].startsWith('Conosci'), bare);
   await js(`{ const l = { ...currentDetail, hoursFrom: 'site' }; currentDetail = l; renderDetail(); }`);
   check('fonte degli orari dichiarata', await js(`document.querySelector('.schedule-note')?.textContent.includes('sito del locale')`));
   await js(`document.getElementById('detail-fav').click()`);

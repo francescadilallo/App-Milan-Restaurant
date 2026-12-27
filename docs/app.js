@@ -42,6 +42,7 @@ const safeUrl = u => /^https?:\/\//i.test(u || '') ? u : '';
 const igUrl = h => `https://www.instagram.com/${encodeURIComponent(h)}/`;
 const fbUrl = p => `https://www.facebook.com/${encodeURIComponent(p)}`;
 const dirUrl = l => `https://www.google.com/maps/dir/?api=1&destination=${l.latitude},${l.longitude}`;
+const googleUrl = l => `https://www.google.com/search?q=${encodeURIComponent([l.name, l.address, l.city].filter(Boolean).join(', '))}`;
 const siteName = u => u.replace(/^https?:\/\/(www\.)?/i, '').replace(/[/?#].*$/, '');
 const metaLine = parts => esc(parts.filter(Boolean).join(' · '));
 const message = text => `<p class="list-message">${esc(text)}</p>`;
@@ -532,6 +533,7 @@ function quickLinks(l) {
     ${l.facebook && !(l.instagramHandle && safeUrl(l.websiteURL)) ? link(fbUrl(l.facebook), ICONS.fb, 'Facebook') : ''}
     ${l.phone && web < 2 ? `<a class="quick-link" href="tel:${esc(l.phone)}" aria-label="${t('call')}: ${esc(l.name)}">${ICONS.tel}${t('call')}</a>` : ''}
     ${link(dirUrl(l), ICONS.dir, t('directions'))}
+    ${!web && !l.phone ? link(googleUrl(l), ICONS.search, t('google')) : ''}
   </div>`;
 }
 
@@ -956,7 +958,7 @@ function renderDetail() {
     l.instagramHandle && [ext(igUrl(l.instagramHandle)), ICONS.ig, t('instagram')],
     site && [ext(site), ICONS.web, t('site')],
     l.facebook && [ext(fbUrl(l.facebook)), ICONS.fb, 'Facebook'],
-    !l.instagramHandle && !site && !l.facebook && [ext(`https://www.google.com/search?q=${query}`), ICONS.search, t('google')],
+    !l.instagramHandle && !site && !l.facebook && [ext(googleUrl(l)), ICONS.search, t('google')],
     l.phone && [`href="tel:${esc(l.phone)}"`, ICONS.tel, t('call')],
     [ext(dirUrl(l)), ICONS.dir, t('directions')],
   ].filter(Boolean);
@@ -979,7 +981,7 @@ function renderDetail() {
       <a class="btn" ${ext(`https://maps.apple.com/?q=${encodeURIComponent(l.name)}&ll=${l.latitude},${l.longitude}`)}>Apple Maps</a>
       <a class="btn" ${ext(`https://www.google.com/maps/search/?api=1&query=${query}`)}>Google Maps</a>
     </div>
-    ${/^osm-[nwr]\d+$/.test(l.id) ? `<a class="osm-edit" ${ext(`https://www.openstreetmap.org/${{ n: 'node', w: 'way', r: 'relation' }[l.id[4]]}/${l.id.slice(5)}`)}>${t('osmFix')}</a>` : ''}`;
+    ${/^osm-[nwr]\d+$/.test(l.id) ? `<a class="osm-edit" ${ext(`https://www.openstreetmap.org/${{ n: 'node', w: 'way', r: 'relation' }[l.id[4]]}/${l.id.slice(5)}`)}>${t(l.hours || l.hoursText ? 'osmFix' : 'osmAdd')}</a>` : ''}`;
 }
 
 function drawDetailMap() {
