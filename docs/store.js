@@ -3,6 +3,7 @@
 const Store = (() => {
   let index = null;
   const tiles = new Map();   // chiave -> Promise
+  const starts = new Map();  // chiave -> Promise: arrivati i locali con gli orari, che nel file vengono prima
   const places = new Map();  // id -> locale
   let onAdd = () => {};
 
@@ -30,12 +31,29 @@ const Store = (() => {
     index = data;
   }
 
+  /* Un locale per riga: la prima parte si usa appena arriva, il resto alla fine */
+  async function readTile(url, add, started) {
+    const r = await fetch(url);
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    if (!index.hoursFirst || !r.body || !r.body.getReader) return add(await r.json());
+    const reader = r.body.getReader(), decoder = new TextDecoder(), rows = text => JSON.parse(`[${text.trim().replace(/,$/, '')}]`);
+    let text = '', line = 2, split = 0; // la prima riga è "["
+    for (;;) {
+      const { done, value } = await reader.read();
+      text += done ? decoder.decode() : decoder.decode(value, { stream: true });
+      for (let end; !split && (end = text.indexOf('\n', line)) > 0; line = end + 1) if (!text.slice(line, end).includes('"hours":[')) split = line;
+      if (split && started) { add(rows(text.slice(2, split))); started(); started = null; }
+      if (done) break;
+    }
+    add(rows(text.slice(split || 2, text.lastIndexOf(']'))));
+  }
+
   const keyOf = (lat, lon) => `${Math.floor(lat * 10)}_${Math.floor(lon * 10)}`;
 
   function loadTile(key) {
     if (!index.tiles[key]) return Promise.resolve();
     if (!tiles.has(key)) {
-      tiles.set(key, getJson(`./data/t/${key}.json?v=${index.build || index.updated}`).then(items => {
+      const add = items => {
         items.forEach(l => {
           const city = index.byId.get(l.c);
           if (!city) return; // copia vecchia di un comune che non c'è più
@@ -49,7 +67,11 @@ const Store = (() => {
           places.set(l.id, l);
         });
         onAdd(items.filter(l => l.city));
-      }).catch(e => { tiles.delete(key); throw e; }));
+      };
+      let started;
+      starts.set(key, new Promise(r => { started = r; }));
+      tiles.set(key, readTile(`./data/t/${key}.json?v=${index.build || index.updated}`, add, started)
+        .catch(e => { tiles.delete(key); throw e; }).finally(started));
     }
     return tiles.get(key);
   }
@@ -66,6 +88,8 @@ const Store = (() => {
     return out;
   }
   const loadWithin = (lat, lon, km) => Promise.all(keysWithin(lat, lon, km).map(loadTile));
+
+  const startWithin = (lat, lon, km) => Promise.all(keysWithin(lat, lon, km).map(k => starts.get(k)));
 
   function keysInBounds(south, west, north, east) {
     const out = [];
@@ -91,7 +115,7 @@ const Store = (() => {
     .sort((a, b) => a.d - b.d).slice(0, max);
 
   return {
-    plain, distKm, keyOf, loadIndex, loadTile, loadWithin, keysWithin, keysInBounds, searchCities, nearestCities,
+    plain, distKm, keyOf, loadIndex, loadTile, loadWithin, startWithin, keysWithin, keysInBounds, searchCities, nearestCities,
     city: (name, prov) => index.cities.find(c => c.name === name && (!prov || c.prov === prov)),
     get: id => places.get(id),
     all: () => [...places.values()],

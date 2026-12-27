@@ -216,5 +216,24 @@ class Overture(unittest.TestCase):
         self.assertIsNone(b.clean_facebook("https://evil.example/x"))
 
 
+class Files(unittest.TestCase):
+    def test_hours_come_first(self):
+        import json, tempfile
+        from types import SimpleNamespace
+        ps = [{"id": f"p{i}", "name": f"P{i}", "address": a, "latitude": 45.4612345, "longitude": 9.1912345, "c": 1, **({"hours": ["12:00-15:00"] * 7} if h else {})}
+              for i, (a, h) in enumerate([("Via Z", False), ("Via A", False), ("Via M", True)])]
+        old = b.OUT
+        try:
+            with tempfile.TemporaryDirectory() as t:
+                b.OUT = Path(t) / "data"
+                b.write(ps, SimpleNamespace(items={1: ("Milano", "MI")}, regions={"Lombardia": [1]}), "2026-12-27")
+                rows = (b.OUT / "t" / "454_91.json").read_text().splitlines()
+                self.assertEqual([rows[0], rows[-1]], ["[", "]"])  # una riga per locale: ci conta store.js
+                self.assertEqual([x["id"] for x in json.loads("".join(rows))], ["p2", "p1", "p0"])
+                self.assertIn('"hours":[', rows[1]); self.assertIn('"latitude":45.46123,', rows[1])
+                self.assertEqual(json.loads((b.OUT / "index.json").read_text())["hoursFirst"], 1)
+        finally:
+            b.OUT = old
+
 if __name__ == "__main__":
     unittest.main()

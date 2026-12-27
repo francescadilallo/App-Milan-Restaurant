@@ -168,6 +168,23 @@ try {
   check('centro piccolo: Campobasso', (await js(`here.city.name`)) === 'Campobasso' && await js(`nearby().length`) > 100, await js(`here.city.name`));
   console.log(`  (a Campobasso ${await js(`nearby().filter(x => isOpen(x.l)).length`)} aperti, ${await js(`nearby().filter(x => x.l.hours).length`)} con orari)`);
 
+  // rete lenta: gli aperti compaiono mentre il resto si scarica; se cade a metà si può riprovare
+  const slowly = (city, breaks) => js(`(() => { window.realFetch = window.realFetch || fetch; window.fetch = async (u, o) => { const r = await realFetch(u, o); if (!String(u).includes('data/t/')) return r;
+      const text = await r.text(), at = text.indexOf('}', text.length * .9), enc = new TextEncoder();
+      return new Response(new ReadableStream({ async start(c) { c.enqueue(enc.encode(text.slice(0, at))); await new Promise(r => setTimeout(r, 2500)); if (${breaks}) return c.error(new Error('caduta')); c.enqueue(enc.encode(text.slice(at))); c.close(); } })); };
+    chooseCity(Store.city('${city}')); })()`);
+  if (await js(`!!Store.index.hoursFirst`)) {
+    await slowly('Torino', false);
+    const early = await until(`_early && document.querySelectorAll('.locale-item').length > 0`, 2300), n = await js(`document.getElementById('vicino-subtitle').textContent`), some = await js(`Store.all().length`);
+    check('rete lenta: prima gli aperti', early && await until(`!_early && here.km >= 3`, 8000) && await js(`Store.all().length`) > some && n === await js(`document.getElementById('vicino-subtitle').textContent`), [early, n]);
+    check('nessun locale perso', await js(`Store.all().filter(l => l.tile === Store.keyOf(here.lat, here.lon)).length === Store.index.tiles[Store.keyOf(here.lat, here.lon)]`));
+    await slowly('Genova', true);
+    check('rete che cade a metà', await until(`dataState === 'error' && !_early && document.querySelector('#vicino-list .load-more-btn')`, 8000));
+    await js(`window.fetch = realFetch; document.querySelector('#vicino-list .load-more-btn').click()`);
+    check('riprova e carica', await until(`dataState === 'ready' && here.km >= 8 && nearby().length > 100`, 15000));
+    await js(`decideHere(true)`); await until(`${ready} && here.km >= 8`, 20000);
+  }
+
   // la tastiera dell'iPhone scrive l'apostrofo curvo
   const cities = await js(`['L\u2019Aquila', "l'aquila", 'laquila'].map(x => Store.searchCities(x, 1)[0]?.name)`);
   check('ricerca con apostrofo: città', cities.every(c => c === "L'Aquila"), cities);

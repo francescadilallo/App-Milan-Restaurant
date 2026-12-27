@@ -294,6 +294,7 @@ function chooseCity(city) {
 async function setHere(next) {
   const token = ++_hereToken;
   here = { ...next, km: 0 };
+  _early = false;
   filterZona = null;
   setQuery('');
   dataState = 'loading';
@@ -304,11 +305,16 @@ async function setHere(next) {
   if (mainMap && !favOnly) mainMap.setView([here.lat, here.lon], 15, { animate: false });
   renderCurrent();
   for (const km of RINGS) {
-    try { await Store.loadWithin(here.lat, here.lon, km); } catch {
-      if (token === _hereToken && !here.km) { dataState = 'error'; renderCurrent(); }
+    try {
+      const all = Store.loadWithin(here.lat, here.lon, km);
+      if (!here.km) await showEarly(all, token, km);
+      await all;
+    } catch {
+      if (token === _hereToken && (!here.km || _early)) { _early = false; here.km = 0; dataState = 'error'; renderCurrent(); }
       return;
     }
     if (token !== _hereToken) return; // nel frattempo si è cambiata città
+    _early = false;
     here.km = km;
     dataState = 'ready';
     if (here.source === 'gps') { here.city = cityAround() || here.city; syncChips(); }
@@ -318,6 +324,24 @@ async function setHere(next) {
     if (km >= 8 && found >= ENOUGH) break;
   }
 }
+
+/* Con poca rete il resto dei locali tarda: intanto si mostrano gli aperti, che arrivano per primi */
+async function showEarly(all, token, km) {
+  let complete = false;
+  const end = all.then(() => { complete = true; }, () => { complete = true; });
+  await Promise.race([end, Store.startWithin(here.lat, here.lon, km)]);
+  await Promise.race([end, new Promise(r => setTimeout(r, 120))]);
+  if (complete || token !== _hereToken) return;
+  here.km = km;
+  dataState = 'ready';
+  invalidate();
+  if (nearby().some(x => x.d <= NEAR_KM && isOpen(x.l))) {
+    if (here.source === 'gps') { here.city = cityAround() || here.city; syncChips(); }
+    _early = true;
+    renderCurrent();
+  } else { dataState = 'loading'; here.km = 0; }
+}
+let _early = false;                   // mancano ancora i locali senza orari
 
 /* Il comune del locale più vicino: più preciso della distanza dal centro dei comuni */
 function cityAround() {
@@ -637,6 +661,7 @@ function renderVicino() {
   section(list, 'opening', groups.opening, '');
   section(list, 'unknown', groups.unknown, tw(festivo ? 'noteHoliday' : 'noteUnknown'));
   section(list, 'closed', groups.closed, '');
+  if (_early) list.insertAdjacentHTML('beforeend', message(t('loading')));
   if (!groups.open.length && !groups.opening.length && !groups.unknown.length && !groups.closed.length) {
     list.insertAdjacentHTML('beforeend', message(filterOpenNow ? tw('noOpen') : t('noResults')));
     if (activeFilters() || filterZona || searchQuery) list.appendChild(moreButton(t('clearFilters'), clearFilters));

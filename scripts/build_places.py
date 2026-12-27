@@ -1010,9 +1010,11 @@ def write(places, comuni, updated):
     shutil.rmtree(tmp, ignore_errors=True)
     (tmp / "t").mkdir(parents=True)
     for key, items in tiles.items():
-        rows = [dump({k: v for k, v in p.items() if v not in (None, "", [])}) for p in items]
+        # prima chi ha gli orari: l'app mostra gli aperti mentre il resto si scarica. Per via, il file si comprime meglio
+        items.sort(key=lambda p: (not p.get("hours"), p.get("address") or "", p["id"]))
+        rows = [dump({k: round(v, 5) if k in ("latitude", "longitude") else v for k, v in p.items() if v not in (None, "", [])}) for p in items]
         (tmp / "t" / f"{key}.json").write_text("[\n" + ",\n".join(rows) + "\n]\n")
-    (tmp / "index.json").write_text(dump({"updated": updated, "build": int(time.time()), "cities": cities,
+    (tmp / "index.json").write_text(dump({"updated": updated, "build": int(time.time()), "hoursFirst": 1, "cities": cities,
                                           "regions": [[r, sorted(renum[c] for c in cs if c in renum)] for r, cs in sorted(comuni.regions.items())],
                                           "tiles": {k: len(v) for k, v in sorted(tiles.items())}}) + "\n")
     shutil.rmtree(OUT, ignore_errors=True)
