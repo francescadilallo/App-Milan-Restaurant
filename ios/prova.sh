@@ -66,10 +66,10 @@ scena 3b-quando it 2 "$wait_data document.querySelector('#cat-bar .when-chip').c
 scena 4-dettaglio it 2 "$wait_data showDetail(Store.all().find(x => x.id === 'marchesi-duomo')); await pause(5); return currentDetail.name;"
 scena 5-condividi it 3 "$wait_data shareLocale(Store.all().find(x => x.id === 'marchesi-duomo')); return 'condividi';"
 scena 6-scuro-inglese en 2 "localStorage.mlTheme = 'dark'; applyLook(); applyTexts(); $wait_data const lingua = I18N.lang; showZona('Milano', 'Navigli'); await pause(4); localStorage.removeItem('mlTheme'); return lingua;"
-# testo ingrandito nelle impostazioni dell'iPhone
+# testo ingrandito nelle impostazioni dell'iPhone: si misura una scritta vera, che deve crescere
 xcrun simctl ui "$udid" content_size accessibility-extra-large || echo "testo non ingrandito" | tee -a "$log"
 sleep 3
-scena 6b-testo-grande it 2 "$wait_data const root = document.documentElement, p = document.createElement('p'); p.innerHTML = '<span>Aperto adesso</span><i style=display:inline-block;width:100px></i>'; document.querySelector('.scroll').append(p); const quota = () => p.children[0].getBoundingClientRect().width / p.children[1].getBoundingClientRect().width, ora = quota(), testo = getComputedStyle(root).getPropertyValue('--text'); root.style.setProperty('--text', 1); const prima = quota(); root.style.setProperty('--text', testo); p.remove(); return JSON.stringify({ testo, esceDiLato: root.scrollWidth > innerWidth, scritteIngrandite: Math.abs(ora / prima - 1) < .05 });"
+scena 6b-testo-grande it 2 "$wait_data const root = document.documentElement, scritta = document.createRange(); scritta.selectNodeContents(document.querySelector('.logo')); const larga = () => scritta.getBoundingClientRect().width, ora = larga(), testo = getComputedStyle(root).getPropertyValue('--text'); root.style.setProperty('--text', 1); const prima = larga(); root.style.setProperty('--text', testo); return JSON.stringify({ testo, esceDiLato: root.scrollWidth > innerWidth, scritteIngrandite: ora / prima > 1.25 });"
 xcrun simctl ui "$udid" content_size large
 export SIMCTL_CHILD_APERTO_OFFLINE=1
 scena 7-senza-rete it 1 "$wait_data return JSON.stringify({ senzaRete: ready, locali: Store.all().length });"
