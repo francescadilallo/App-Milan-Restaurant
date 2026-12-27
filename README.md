@@ -26,7 +26,7 @@ Su Mac, se Python non trova i certificati: `SSL_CERT_FILE=/etc/ssl/cert.pem pyth
 
 | File | Contenuto |
 |---|---|
-| `docs/app.js` | schermate, filtri, mappa, preferiti |
+| `docs/app.js` | schermate, filtri, scelta del momento ("Quando"), mappa, preferiti |
 | `docs/store.js` | carica solo i dati intorno al punto in cui si cerca |
 | `docs/zones.js` | quartieri di 12 grandi città: centro, foto e descrizione nelle due lingue |
 | `docs/sw.js` | uso senza rete |

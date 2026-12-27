@@ -26,6 +26,7 @@ Limiti di Apple: nome e sottotitolo 30 caratteri, parole chiave 100, testo promo
 Apri l'app e vedi quanti posti sono aperti intorno a te in questo momento, quanto sono lontani e fra quanto chiudono. Da ogni scheda apri con un tocco Instagram, Facebook, il sito, il telefono o le indicazioni.
 
 • Oltre 400.000 locali in tutta Italia, dalle grandi città ai paesi
+• Non solo adesso: scegli stasera, domani a pranzo o sabato a cena e vedi chi sarà aperto
 • Mappa con ricerca e filtri: bar, pizza, osterie, gelaterie, pasticcerie, cocktail bar e altro
 • I quartieri di Milano, Roma, Napoli, Torino e altre otto grandi città
 • Widget: quanti sono aperti vicino a te, senza aprire l'app
@@ -53,6 +54,7 @@ Hungry in Italy and not sure who's still open? Aperto. tells you straight away.
 Open the app to see how many places are open around you right now, how far they are and when they close. From each place, one tap opens Instagram, Facebook, the website, the phone or directions.
 
 • Over 400,000 places across Italy, from big cities to small towns
+• Not just now: pick tonight, tomorrow at lunch or Saturday dinner and see who will be open
 • Map with search and filters: bars, pizza, trattorias, gelato, pastry shops, cocktail bars and more
 • The neighbourhoods of Milan, Rome, Naples, Turin and eight more cities
 • Widget: how many places are open near you, without opening the app

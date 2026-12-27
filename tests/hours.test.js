@@ -47,3 +47,11 @@ test('testi in inglese', () => {
   assert.equal(timeLeft(getStatus(p, at('2026-11-09T12:30+01:00')), 'en'), 'Open for another 5 h 30 min');
   assert.equal(timeLeft(getStatus(p, at('2026-11-09T17:30+01:00')), 'it'), 'Chiude tra 30 min');
 });
+test('un momento scelto', () => {
+  const sat = { y: 2026, m: 11, d: 14, min: 20 * 60 + 30 };
+  assert.equal(statusLabel(getStatus(lunchDinner, sat), 'it', true), 'Aperto fino alle 23:00');
+  assert.equal(timeLeft(getStatus(lunchDinner, { ...sat, min: 22 * 60 + 40 }), 'en', true), 'Open until 23:00');
+  assert.equal(getStatus(lunchDinner, { ...sat, min: 18 * 60 + 15 }).opensIn, 45);
+  // "domani" sarebbe il giorno dopo quello scelto: si dice quale
+  assert.equal(statusLabel(getStatus(lunchDinner, { ...sat, min: 23 * 60 + 30 }), 'it', true), 'Chiuso · apre dom alle 12:00');
+});

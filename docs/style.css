@@ -58,7 +58,7 @@ svg { display: block; flex-shrink: 0; }
 .cat-scroll { display: flex; gap: 8px; padding: 12px var(--pad); overflow-x: auto; scrollbar-width: none; flex-shrink: 0; }
 .cat-scroll::-webkit-scrollbar { display: none; }
 .cat-chip { flex-shrink: 0; height: 44px; padding: 0 16px; border-radius: 22px; background: var(--fill); font-size: 15px; font-weight: 500; white-space: nowrap; }
-.me-chip, .all-chip { display: inline-flex; align-items: center; gap: 7px; }
+.me-chip, .all-chip, .when-chip { display: inline-flex; align-items: center; gap: 7px; }
 .all-chip b { min-width: 20px; height: 20px; padding: 0 6px; border-radius: 10px; background: var(--accent); color: var(--on-accent); font-size: 12px; line-height: 20px; font-weight: 700; }
 .cat-chip.active { background: var(--accent); color: var(--on-accent); font-weight: 600; box-shadow: none; }
 
@@ -283,7 +283,6 @@ svg { display: block; flex-shrink: 0; }
 
 /* ── Preferiti ── */
 #fav-bars .cat-scroll { padding-block: 8px 0; }
-#fav-bars .cat-chip small { font-size: 13px; opacity: .7; }
 #fav-list { padding-top: 10px; }
 #fav-list .group-title { padding: 18px 0 0; font-size: 24px; letter-spacing: -.6px; }
 #fav-list .group-title:first-child { padding-top: 6px; }
@@ -310,7 +309,10 @@ svg { display: block; flex-shrink: 0; }
 .data-credit { padding-top: 14px; font-size: 13px; color: var(--mute); text-align: center; }
 
 .drawer-note { margin: -8px 4px 18px; font-size: 13px; color: var(--mute); }
-#filters-drawer { padding-bottom: 0; }
+#filters-drawer, #when-drawer { padding-bottom: 0; }
+.cat-chip small { font-size: 13px; opacity: .7; }
+.when-time { display: flex; align-items: center; justify-content: space-between; min-height: 52px; margin-bottom: 20px; padding: 0 8px 0 16px; border-radius: 26px; background: var(--fill); font-size: 15px; font-weight: 500; }
+.when-time input { min-width: 96px; height: 44px; font-size: 16px; font-weight: 600; text-align: right; }
 .drawer-foot { position: sticky; bottom: 0; margin: 0 calc(-1 * var(--pad)); padding: 12px var(--pad) calc(16px + var(--safe-b)); background: var(--bg); border-top: 1px solid var(--line); }
 .drawer-foot .btn:first-child { width: auto; padding-inline: 24px; }
 

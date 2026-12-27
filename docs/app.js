@@ -23,7 +23,7 @@ let openView = localStorage.getItem('mlOpenView') === 'lista' ? 'lista' : 'carte
 let currentZona = null, currentDetail = null; // currentZona: {city, name}
 let detailMap = null, mainMap = null, mainMarkers = new Map(), mapSelected = null, userMarker = null, mapDirty = true;
 let _searchTimer = null, _mapTimer = null, _hereToken = 0;
-const _shown = { open: PAGE, unknown: PAGE, closed: PAGE };
+const _shown = { open: PAGE, opening: PAGE, unknown: PAGE, closed: PAGE };
 const _scrollPos = {};
 let _version = 0, _filtered = null, _filteredVersion = -1;
 let _statusCache = new Map(), _statusMinute = -1;
@@ -58,11 +58,77 @@ function statusOf(l) {
   const minute = Math.floor(Date.now() / 60000);
   if (minute !== _statusMinute) { _statusMinute = minute; _statusCache = new Map(); }
   let s = _statusCache.get(l.id);
-  if (!s) { s = Hours.getStatus(l); _statusCache.set(l.id, s); }
+  if (!s) { s = Hours.getStatus(l, plan || undefined); _statusCache.set(l.id, s); }
   return s;
 }
 const isOpen = l => statusOf(l).state === 'open';
-const statusLabel = l => Hours.statusLabel(statusOf(l), I18N.lang);
+const statusLabel = l => Hours.statusLabel(statusOf(l), I18N.lang, !!plan);
+
+/* ── Quando: adesso, oppure un giorno e un'ora scelti ── */
+let plan = null;                      // {y, m, d, min} in ora italiana; null = adesso
+const SLOTS = { colazione: 510, pranzo: 780, aperitivo: 1110, cena: 1230, dopocena: 1380 };
+const tw = key => t(plan ? `${key}Then` : key); // lo stesso testo, per adesso o per il momento scelto
+const clockTime = min => `${String(Math.floor(min / 60)).padStart(2, '0')}:${String(min % 60).padStart(2, '0')}`;
+const dayAt = n => ({ ...Hours.shift(Hours.romeNow(), n) });
+const sameDay = (a, b) => a.y === b.y && a.m === b.m && a.d === b.d;
+const planDay = () => [0, 1, 2, 3, 4, 5, 6].find(n => sameDay(dayAt(n), plan));
+const dayName = n => n === 0 ? t('today') : n === 1 ? t('tomorrow') : Hours.DAYS[I18N.lang][Hours.weekday(dayAt(n))];
+const planDayName = () => planDay() === 0 && plan.min >= 1080 ? t('tonight') : dayName(planDay());
+const planLabel = () => t('atTime', { d: planDayName(), h: clockTime(plan.min) });
+
+function setPlan(day, min) {
+  if (day === 0 && min <= Hours.romeNow().min) day = 1; // a quell'ora oggi è già passato
+  plan = day == null ? null : { ...dayAt(day), min };
+  planChanged();
+}
+function planChanged() {
+  _statusMinute = -1;
+  $('vicino-scroll').scrollTop = 0;
+  resetShown();
+  invalidate();
+  syncChips();
+  renderCurrent();
+  if (mapSelected) showMapSheet(mapSelected);
+  syncWhen();
+}
+/* Il momento scelto è arrivato: si torna ad "adesso" */
+function dropOldPlan() {
+  if (plan && (planDay() === undefined || (planDay() === 0 && plan.min <= Hours.romeNow().min))) { plan = null; planChanged(); }
+}
+
+function chooseDay(n) {
+  const now = Hours.romeNow().min, min = plan ? plan.min : SLOTS.cena;
+  if (n > 0 || min > now) return setPlan(n, min);
+  const next = Object.values(SLOTS).find(x => x > now);
+  if (next) setPlan(0, next); else setPlan(null);
+}
+
+function syncWhen() {
+  const day = plan ? planDay() : null, days = $('when-days'), slots = $('when-slots'), focus = document.activeElement && document.activeElement.dataset.when;
+  days.innerHTML = slots.innerHTML = '';
+  const chip = (box, id, html, on, onClick) => {
+    const b = addChip(box, '', onClick, { when: id });
+    b.innerHTML = html;
+    setPressed(b, on);
+    if (focus === id) b.focus({ preventScroll: true }); // chi usa la tastiera non perde il segno
+  };
+  for (let n = 0; n < 7; n++) chip(days, `d${n}`, `${esc(dayName(n))}${n > 1 ? ` <small>${dayAt(n).d}</small>` : ''}`, day === n, () => chooseDay(n));
+  Object.entries(SLOTS).forEach(([name, min]) => chip(slots, name, `${esc(t(name))} <small>${clockTime(min)}</small>`, !!plan && plan.min === min, () => setPlan(day || 0, min)));
+  if (document.activeElement !== $('when-time')) $('when-time').value = plan ? clockTime(plan.min) : '';
+  setPressed($('when-now'), !plan);
+  const open = here && dataState === 'ready' ? (isActive('mappa') ? inView() : nearby().filter(x => filterZona || x.d <= NEAR_KM).map(x => x.l)).filter(isOpen).length : 0;
+  $('when-show').textContent = open ? count('whenShow', open) : t('whenShowNone');
+}
+
+function bindWhen() {
+  $('when-time').addEventListener('change', () => {
+    const [h, m] = $('when-time').value.split(':').map(Number);
+    if (Number.isFinite(h) && Number.isFinite(m)) setPlan(plan ? planDay() : 0, h * 60 + m);
+  });
+  $('when-time').addEventListener('blur', syncWhen);
+  $('when-now').addEventListener('click', () => { setPlan(null); closeDrawer(); });
+  $('when-show').addEventListener('click', closeDrawer);
+}
 const RANK = { open: 0, unknown: 1, holiday: 1, closed: 2 };
 const byOpenThenDistance = list => list
   .map(l => ({ l, r: RANK[statusOf(l).state], d: distOf(l) }))
@@ -83,6 +149,7 @@ const ICONS = {
   search: icon('<circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/>'),
   pin: icon('<path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>'),
   filter: icon('<path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.5"/><circle cx="8" cy="17" r="2.5"/>'),
+  clock: icon('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'),
   look: icon('<circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/>'),
 };
 const heart = on => `<svg width="20" height="20" viewBox="0 0 24 24" fill="${on ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`;
@@ -113,6 +180,7 @@ document.addEventListener('DOMContentLoaded', () => {
   bindLook();
   bindTabs();
   bindSearch();
+  bindWhen();
   $('fav-map').addEventListener('click', () => showFavMap());
   $('fav-near').addEventListener('click', () => openTab('vicino'));
   $('city-btn').addEventListener('click', () => openTab('scopri'));
@@ -135,7 +203,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if ($('onboarding').classList.contains('hidden')) locate();
 
   // Aggiorna aperto/chiuso ogni minuto, senza disturbare chi sta scorrendo
-  setInterval(() => { invalidate(); renderCurrent(); }, 60000);
+  setInterval(() => { dropOldPlan(); invalidate(); renderCurrent(); }, 60000);
 });
 
 async function start() {
@@ -181,6 +249,7 @@ function locate() {
 /* Si riapre l'app dopo un po': orari aggiornati e, se ci si è spostati, locali del posto nuovo */
 let _locatedAt = 0;
 function comeBack() {
+  dropOldPlan();
   invalidate();
   renderCurrent();
   if (nativeApp && geoState === 'denied') return locate(); // magari l'ha appena attivata nelle Impostazioni
@@ -303,7 +372,7 @@ function renderCurrent() {
 
 /* ── Filtri ── */
 function invalidate() { _version++; mapDirty = true; }
-function resetShown() { _shown.open = _shown.unknown = _shown.closed = PAGE; }
+function resetShown() { _shown.open = _shown.opening = _shown.unknown = _shown.closed = PAGE; }
 
 function filtersChanged() {
   favOnly = null;
@@ -384,6 +453,7 @@ function addChip(parent, cls, onClick, data = {}) {
 function buildFilterBar(bar) {
   if (bar.id === 'map-bar') addChip(bar, 'fav-chip active', () => { favOnly = null; mapDirty = true; filtersChanged(); });
   addChip(bar, 'all-chip', () => openPanel('filters-drawer'));
+  addChip(bar, 'when-chip', () => { syncWhen(); openPanel('when-drawer'); });
   addChip(bar, 'me-chip', () => decideHere(true));
   addChip(bar, 'zone-chip', () => { if (filterZona) setZone(null); else openZones(); });
   addChip(bar, 'open-now-chip', toggleOpen);
@@ -418,6 +488,10 @@ function syncChips() {
   document.querySelectorAll('.all-chip').forEach(b => {
     b.innerHTML = `${ICONS.filter}${esc(t('filters'))}${n ? `<b>${n}</b>` : ''}`;
   });
+  document.querySelectorAll('.when-chip').forEach(b => {
+    b.innerHTML = `${ICONS.clock}${esc(plan ? `${planDayName()} ${clockTime(plan.min)}` : t('when'))}`;
+    setPressed(b, !!plan);
+  });
   const favChip = document.querySelector('.fav-chip');
   favChip.hidden = !favOnly;
   favChip.textContent = `${t('tabFav')} ✕`;
@@ -427,7 +501,7 @@ function syncChips() {
   });
   each('.zone-chip', () => filterZona ? `${I18N.zoneName(filterZona)} ✕` : t('zone'), () => !!filterZona);
   document.querySelectorAll('.zone-chip').forEach(b => { b.hidden = !zonesHere(); });
-  each('.open-now-chip', () => t('openNow'), () => filterOpenNow);
+  each('.open-now-chip', () => tw('openNow'), () => filterOpenNow);
   each('[data-cat]', b => I18N.cat(b.dataset.cat), b => filterCats.has(b.dataset.cat));
   each('[data-has]', b => ({ facebook: 'Facebook' })[b.dataset.has] || t(b.dataset.has), b => filterHas.has(b.dataset.has));
   each('[data-service]', b => capital(I18N.tag(b.dataset.service)), b => filterTags.has(b.dataset.service));
@@ -472,7 +546,7 @@ function makeLocaleItem(l) {
     <button class="locale-open">
       <span class="locale-name">${esc(l.name)}</span>
       <span class="locale-meta">${metaLine([formatDist(distOf(l)), I18N.cat(l.categoria), PRICE[l.priceRange || 0], l.address, cityUnlessHere(l)])}</span>
-      ${open ? `<span class="time-left">${esc(Hours.timeLeft(s, I18N.lang))}</span>${timeBar(s)}` : badgeHtml(l)}
+      ${open ? `<span class="time-left">${esc(Hours.timeLeft(s, I18N.lang, !!plan))}</span>${timeBar(s)}` : badgeHtml(l)}
     </button>
     ${favButton(l)}
     ${quickLinks(l)}`;
@@ -517,7 +591,7 @@ const openIn = (city, shown = city) => t(I18N.lang === 'it' && /^a/i.test(city) 
 
 function renderHead() {
   const { min } = Hours.romeNow(), h = Math.floor(min / 60), m = min % 60, mm = String(m).padStart(2, '0');
-  $('clock').textContent = h === 0 ? t(m ? 'clock0m' : 'clock0', { m: I18N.lang === 'en' ? mm : m }) : h === 1 ? t('clock1', { m: mm }) : t('clock', { h, m: mm });
+  $('clock').textContent = plan ? `${planLabel()}.` : h === 0 ? t(m ? 'clock0m' : 'clock0', { m: I18N.lang === 'en' ? mm : m }) : h === 1 ? t('clock1', { m: mm }) : t('clock', { h, m: mm });
   $('city-btn').innerHTML = here ? `<span>${esc(openIn(I18N.city(here.city.name), '\u0001')).replace('\u0001', `<u>${esc(I18N.city(here.city.name))}</u>`)}.</span>` : '<span>Aperto.</span>';
   $('city-btn').setAttribute('aria-label', here ? `${openIn(I18N.city(here.city.name))}. ${t('changeCity')}` : t('changeCity'));
 }
@@ -537,12 +611,12 @@ function renderVicino() {
     if (again) again.addEventListener('click', nativeApp && geoBlocked ? askGeo : locate);
   }
 
-  const groups = { open: [], unknown: [], closed: [] };
-  nearby().forEach(x => {
-    const s = statusOf(x.l).state;
-    groups[s === 'holiday' ? 'unknown' : s].push(x);
-  });
   const close = x => filterZona || x.d <= NEAR_KM;
+  const groups = { open: [], opening: [], unknown: [], closed: [] };
+  nearby().forEach(x => {
+    const { state, opensIn } = statusOf(x.l);
+    groups[state === 'holiday' ? 'unknown' : state === 'closed' && opensIn <= 60 && close(x) ? 'opening' : state].push(x);
+  });
   // nei festivi, prima chi è a due passi e di solito a quest'ora è aperto
   const likely = x => close(x) && !!statusOf(x.l).usually;
   if (groups.unknown.some(likely)) groups.unknown = [...groups.unknown.filter(likely), ...groups.unknown.filter(x => !likely(x))];
@@ -557,10 +631,11 @@ function renderVicino() {
   const few = !filterZona && near.length < 3, openList = filterOpenNow || searchQuery ? groups.open : few ? groups.open.filter(x => x.d <= FEW_KM) : near;
   const festivo = groups.unknown.some(x => statusOf(x.l).state === 'holiday');
   section(list, 'open', openList, few && openList.length ? t('fewOpen') : '');
-  section(list, 'unknown', groups.unknown, t(festivo ? 'noteHoliday' : 'noteUnknown'));
+  section(list, 'opening', groups.opening, '');
+  section(list, 'unknown', groups.unknown, tw(festivo ? 'noteHoliday' : 'noteUnknown'));
   section(list, 'closed', groups.closed, '');
-  if (!groups.open.length && !groups.unknown.length && !groups.closed.length) {
-    list.insertAdjacentHTML('beforeend', message(t(filterOpenNow ? 'noOpen' : 'noResults')));
+  if (!groups.open.length && !groups.opening.length && !groups.unknown.length && !groups.closed.length) {
+    list.insertAdjacentHTML('beforeend', message(filterOpenNow ? tw('noOpen') : t('noResults')));
     if (activeFilters() || filterZona || searchQuery) list.appendChild(moreButton(t('clearFilters'), clearFilters));
   }
   $('vicino-scroll').scrollTop = scroll;
@@ -578,12 +653,12 @@ function cityFromSearch() {
   return exact || (text.length > 3 && c.n >= 300 && c.key.startsWith(text)) ? c : null;
 }
 
-const SECTION = { open: 'secOpen', unknown: 'secUnknown', closed: 'secClosed' };
+const SECTION = { open: 'secOpen', opening: 'secOpening', unknown: 'secUnknown', closed: 'secClosed' };
 function section(list, key, items, note) {
   if (!items.length) return;
   const head = document.createElement('div');
   head.className = `section-head ${key}`;
-  head.innerHTML = `<h2>${t(SECTION[key])} <span>${items.length.toLocaleString(I18N.lang)}</span></h2>${note ? `<p>${esc(note)}</p>` : ''}`;
+  head.innerHTML = `<h2>${key === 'open' || key === 'closed' ? tw(SECTION[key]) : t(SECTION[key])} <span>${items.length.toLocaleString(I18N.lang)}</span></h2>${note ? `<p>${esc(note)}</p>` : ''}`;
   list.appendChild(head);
   let target = list;
   if (key === 'open' && !searchQuery) { // quando si cerca, l'elenco è più veloce da leggere
@@ -664,7 +739,7 @@ function renderCities() {
     const card = document.createElement('button');
     card.className = 'here-card';
     card.innerHTML = `<span>${esc(t(here.source === 'gps' ? 'youAreHere' : 'lookingAt'))}</span><b>${esc(I18N.city(here.city.name))}</b>
-      <span>${metaLine([count('places', here.city.n), open && count('openNowN', open)])}</span>`;
+      <span>${metaLine([count('places', here.city.n), open && count(plan ? 'open' : 'openNowN', open)])}</span>`;
     card.addEventListener('click', () => openTab('vicino'));
     list.appendChild(card);
   }
@@ -747,7 +822,7 @@ function renderZona() {
   $('zona-title').textContent = I18N.zoneName(name);
   if (!here) { list.innerHTML = message(t('loading')); return; }
   const items = byOpenThenDistance(Store.all().filter(l => inZone(l, city, name))), open = items.filter(isOpen).length;
-  $('zona-count').textContent = [I18N.city(city), items.length && count('places', items.length), open && count('openNowN', open)].filter(Boolean).join(' · ');
+  $('zona-count').textContent = [I18N.city(city), items.length && count('places', items.length), open && count(plan ? 'open' : 'openNowN', open)].filter(Boolean).join(' · ');
   list.innerHTML = `${at && at[2] ? `<img class="zona-photo" src="${esc(photoUrl(at[2]))}" alt="" />` : ''}
     <p class="zona-desc">${esc(at ? at[I18N.lang === 'en' ? 4 : 3] : t('otherZones', { city: I18N.city(city) }))}</p>
     <div class="btn-row"><button class="btn solid">${ICONS.search}${t('searchHere')}</button>${at && mainMap ? `<button class="btn">${ICONS.pin}${t('tabMap')}</button>` : ''}</div>
@@ -853,13 +928,13 @@ function heroHtml(l) {
   return `<div id="detail-hero" class="detail-hero${s.state === 'open' ? '' : ' off'}">
       <h1 class="detail-name">${esc(l.name)}</h1>
       <p class="detail-sub">${metaLine([I18N.cat(l.categoria), zoneOf(l) || I18N.city(l.city || ''), PRICE[l.priceRange || 0], distLabel(l)])}</p>
-      <p class="detail-status">${esc(statusLabel(l))}</p>
+      <p class="detail-status">${esc(plan ? `${planLabel()}: ${statusLabel(l)}` : statusLabel(l))}</p>
       ${s.state === 'open' ? timeBar(s) : ''}
     </div>`;
 }
 
 function renderDetail() {
-  const l = currentDetail, today = Hours.weekday(Hours.romeNow());
+  const l = currentDetail, today = Hours.weekday(plan || Hours.romeNow());
   const row = (day, hours, cls = '') => `
     <div class="schedule-row ${cls}"><span>${day}</span>
     <span>${hours ? esc(hours.replaceAll(',', ' · ').replaceAll('-', '–')) : t('closed')}</span></div>`;
@@ -1208,7 +1283,7 @@ function renderFav() {
   }
   if (saved.length > 1) {
     const el = bar();
-    chip(el, esc(t('openNow')), favFilter.open, () => { favFilter.open = !favFilter.open; });
+    chip(el, esc(tw('openNow')), favFilter.open, () => { favFilter.open = !favFilter.open; });
     if (cats.length > 1) cats.forEach(c => chip(el, esc(I18N.cat(c)), favFilter.cat === c, () => { favFilter.cat = favFilter.cat === c ? null : c; }));
   }
   [...bars.children].forEach((x, i) => { // la voce scelta resta visibile
@@ -1218,7 +1293,7 @@ function renderFav() {
   });
 
   const shown = shownFavorites();
-  if (!shown.length) list.innerHTML = message(t(favFilter.open ? 'noOpen' : 'noResults'));
+  if (!shown.length) list.innerHTML = message(favFilter.open ? tw('noOpen') : t('noResults'));
   cities.forEach((all, id) => {
     const items = shown.filter(l => `${l.city}|${l.prov}` === id);
     if (!items.length) return;

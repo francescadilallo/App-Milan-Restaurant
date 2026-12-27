@@ -85,7 +85,24 @@ try {
   check('filtri azzerati', await js(`filtered().length`) === all);
   await js(`{ const i = document.getElementById('search-input'); i.value = 'marchesi'; i.dispatchEvent(new Event('input', { bubbles: true })); }`);
   check('ricerca', await until(`filtered().length > 0 && filtered().length < 30`, 5000));
-  await js(`setQuery(''); document.getElementById('search-input').value = ''`); await sleep(400);
+  await js(`clearFilters()`); await sleep(400);
+
+  // "Quando": sono le 18:30 di venerdì
+  check('aprono entro un\u2019ora', await js(`!!document.querySelector('.section-head.opening') && nearby().filter(x => x.d <= NEAR_KM && statusOf(x.l).opensIn <= 60).length > 5`));
+  const openNow = await js(`nearby().filter(x => isOpen(x.l)).length`);
+  await js(`document.querySelector('#cat-bar .when-chip').click(); document.querySelector('[data-when=cena]').click()`);
+  const tonight = await js(`[$('clock').textContent, nearby().filter(x => isOpen(x.l)).length, document.querySelector('.time-left').textContent]`);
+  check('stasera a cena', tonight[0] === 'Stasera alle 20:30.' && tonight[1] !== openNow && tonight[2].startsWith('Aperto'), tonight);
+  await sleep(200); await shot('quando');
+  const small = await js(`[...document.querySelectorAll('#when-drawer button, #when-drawer input')].filter(b => b.getBoundingClientRect().height < 40).length + (document.documentElement.scrollWidth > innerWidth)`);
+  check('pannello Quando: impaginazione', small === 0, small);
+  await js(`document.querySelector('[data-when=pranzo]').click()`); // oggi è già passato
+  check('un\u2019ora passata diventa domani', await js(`$('clock').textContent`) === 'Domani alle 13:00.');
+  await js(`document.querySelector('[data-when=d2]').click(); $('when-time').value = '21:15'; $('when-time').dispatchEvent(new Event('change'))`);
+  check('giorno e ora a scelta', await js(`$('clock').textContent`) === 'Domenica alle 21:15.', await js(`$('clock').textContent`));
+  await js(`closeDrawer()`); await sleep(200); await layout('Vicino, un altro giorno'); await shot('quando-elenco');
+  await js(`$('when-now').click()`);
+  check('si torna ad adesso', await js(`!plan && nearby().filter(x => isOpen(x.l)).length`) === openNow);
 
   await js(`showDetail(nearby().find(x => isOpen(x.l) && x.l.instagramHandle).l)`); await sleep(900);
   check('scheda del locale', await active('detail') && await js(`!!document.querySelector('.detail-name').textContent.trim()`));
@@ -121,7 +138,17 @@ try {
   check('versione scura', dark); await shot('scuro');
   await js(`I18N.lang = 'en'; applyTexts(); renderCurrent()`); await sleep(300);
   check('inglese', /open/i.test(await js(`document.getElementById('vicino-subtitle').textContent`)) && !(await js(`document.body.innerText`)).includes('undefined'));
-  await size(320, 568); await sleep(400); await layout('Schermo piccolo'); await size(390);
+  await size(320, 568); await sleep(400); await layout('Schermo piccolo');
+  await js(`openTab('vicino'); $('vicino-scroll').scrollTop = 0; setPlan(1, 780); document.querySelector('#cat-bar .when-chip').click()`); await sleep(300);
+  check('Quando su schermo piccolo', await js(`(() => { const d = $('when-drawer').getBoundingClientRect(), b = $('when-show').getBoundingClientRect(); return d.top > 0 && b.bottom <= innerHeight && $('when-drawer').scrollWidth <= innerWidth; })()`)); await shot('quando-scuro');
+  // alle 23:40 del 31 dicembre
+  const nye = await js(`(() => { const real = Hours.romeNow, out = []; Hours.romeNow = () => ({ y: 2026, m: 12, d: 31, min: 1420 });
+    setPlan(0, 1230); out.push(planLabel(), plan.y, nearby().every(x => statusOf(x.l).state !== 'closed' || x.l.holidayHours));
+    chooseDay(0); out.push(plan); setPlan(0, 1430); out.push(planLabel());
+    Hours.romeNow = () => ({ y: 2026, m: 12, d: 31, min: 1431 }); dropOldPlan(); out.push(plan);
+    Hours.romeNow = real; setPlan(null); closeDrawer(); return out; })()`);
+  check('Quando a Capodanno', JSON.stringify(nye) === JSON.stringify(['Tomorrow at 20:30', 2027, true, null, 'Tonight at 23:50', null]), nye);
+  await size(390);
 
   await at(41.5603, 14.6627);
   await send('Page.navigate', { url: URL_ + '?campobasso' });

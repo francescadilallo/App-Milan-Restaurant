@@ -33,7 +33,7 @@
     })();
   </script>
   <link rel="stylesheet" href="lib/leaflet.css" />
-  <link rel="stylesheet" href="style.css?v=44" />
+  <link rel="stylesheet" href="style.css?v=45" />
 </head>
 <body>
   <div id="app">
@@ -145,6 +145,20 @@
       </div>
     </div>
 
+    <!-- QUANDO -->
+    <div id="when-drawer" class="drawer hidden" role="dialog" aria-modal="true" aria-labelledby="when-drawer-title" tabindex="-1">
+      <p class="drawer-title" id="when-drawer-title" data-t="whenTitle"></p>
+      <p class="drawer-label" data-t="whenDay"></p>
+      <div class="drawer-options" id="when-days"></div>
+      <p class="drawer-label" data-t="whenTime"></p>
+      <div class="drawer-options" id="when-slots"></div>
+      <label class="when-time"><span data-t="whenOther"></span><input type="time" id="when-time" /></label>
+      <div class="btn-row drawer-foot">
+        <button class="btn" id="when-now" data-t="whenNow"></button>
+        <button class="btn solid" id="when-show"></button>
+      </div>
+    </div>
+
     <!-- ASPETTO -->
     <div id="look-drawer" class="drawer hidden" role="dialog" aria-modal="true" aria-labelledby="look-drawer-title" tabindex="-1">
       <p class="drawer-title" id="look-drawer-title" data-t="look"></p>
@@ -157,10 +171,10 @@
   </div>
 
   <script src="lib/leaflet.js"></script>
-  <script src="hours.js?v=44"></script>
-  <script src="i18n.js?v=44"></script>
-  <script src="zones.js?v=44"></script>
-  <script src="store.js?v=44"></script>
-  <script src="app.js?v=44"></script>
+  <script src="hours.js?v=45"></script>
+  <script src="i18n.js?v=45"></script>
+  <script src="zones.js?v=45"></script>
+  <script src="store.js?v=45"></script>
+  <script src="app.js?v=45"></script>
 </body>
 </html>
