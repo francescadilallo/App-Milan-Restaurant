@@ -64,6 +64,10 @@ scena 3b-quando it 2 "$wait_data document.querySelector('#cat-bar .when-chip').c
 scena 4-dettaglio it 2 "$wait_data showDetail(Store.all().find(x => x.id === 'marchesi-duomo')); await pause(5); return currentDetail.name;"
 scena 5-condividi it 3 "$wait_data shareLocale(Store.all().find(x => x.id === 'marchesi-duomo')); return 'condividi';"
 scena 6-scuro-inglese en 2 "localStorage.mlTheme = 'dark'; applyLook(); applyTexts(); $wait_data const lingua = I18N.lang; showZona('Milano', 'Navigli'); await pause(4); localStorage.removeItem('mlTheme'); return lingua;"
+# testo ingrandito nelle impostazioni dell'iPhone
+xcrun simctl ui "$udid" content_size accessibility-extra-large
+scena 6b-testo-grande it 2 "$wait_data return JSON.stringify({ testo: getComputedStyle(document.documentElement).getPropertyValue('--text'), esceDiLato: document.documentElement.scrollWidth > innerWidth });"
+xcrun simctl ui "$udid" content_size large
 export SIMCTL_CHILD_APERTO_OFFLINE=1
 scena 7-senza-rete it 1 "$wait_data return JSON.stringify({ senzaRete: ready, locali: Store.all().length });"
 unset SIMCTL_CHILD_APERTO_OFFLINE
@@ -80,7 +84,7 @@ xcrun simctl terminate "$udid" $id; xcrun simctl privacy "$udid" reset location 
 scena 10-permesso it 4 "locate(); return 'permesso';"
 
 xcrun simctl listapps "$udid" | grep -a "aperto" | tee -a "$log"
-for atteso in '"ready":true,"fonte":"gps","citta":"Milano"' '"gl":true' '"senzaRete":true' 'widget aperti=' 'dal widget: '; do
+for atteso in '"ready":true,"fonte":"gps","citta":"Milano"' '"gl":true' '"senzaRete":true' '"testo":"1.35","esceDiLato":false' 'Stasera alle 20:30.' 'widget aperti=' 'dal widget: '; do
   grep -qaF "$atteso" "$log" || { echo "PROVA FALLITA: $atteso" | tee -a "$log"; exit 1; }
 done
 # app e widget devono contare gli stessi locali; pochi di scarto: il widget esclude chi chiude entro 15 minuti

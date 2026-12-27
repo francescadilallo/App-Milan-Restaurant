@@ -144,6 +144,7 @@ try {
   await size(320, 568); await sleep(400); await layout('Schermo piccolo');
   await js(`openTab('vicino'); $('vicino-scroll').scrollTop = 0; setPlan(1, 780); document.querySelector('#cat-bar .when-chip').click()`); await sleep(300);
   check('Quando su schermo piccolo', await js(`(() => { const d = $('when-drawer').getBoundingClientRect(), b = $('when-show').getBoundingClientRect(); return d.top > 0 && b.bottom <= innerHeight && $('when-drawer').scrollWidth <= innerWidth; })()`)); await shot('quando-scuro');
+  check('dietro al pannello non si arriva', await js(`document.querySelector('#screen-vicino').inert && document.querySelector('.tab-bar').inert`));
   // alle 23:40 del 31 dicembre
   const nye = await js(`(() => { const real = Hours.romeNow, out = []; Hours.romeNow = () => ({ y: 2026, m: 12, d: 31, min: 1420 });
     setPlan(0, 1230); out.push(planLabel(), plan.y, nearby().every(x => statusOf(x.l).state !== 'closed' || x.l.holidayHours));
@@ -151,6 +152,14 @@ try {
     Hours.romeNow = () => ({ y: 2026, m: 12, d: 31, min: 1431 }); dropOldPlan(); out.push(plan);
     Hours.romeNow = real; setPlan(null); closeDrawer(); return out; })()`);
   check('Quando a Capodanno', JSON.stringify(nye) === JSON.stringify(['Tomorrow at 20:30', 2027, true, null, 'Tonight at 23:50', null]), nye);
+  check('chiuso il pannello si torna a usare tutto', await js(`!document.querySelector('[inert]')`));
+  // testo ingrandito dall'iPhone
+  await size(375, 667); await js(`document.documentElement.style.setProperty('--text', 1.35)`); await sleep(300);
+  await layout('Testo grande'); await shot('testo-grande');
+  await js(`showDetail(nearby().find(x => isOpen(x.l) && x.l.phone).l, false)`); await sleep(300); await layout('Testo grande, scheda'); await shot('testo-grande-scheda');
+  await js(`openTab('vicino', true); syncWhen(); openPanel('when-drawer')`); await sleep(200);
+  check('Testo grande, Quando', await js(`(() => { const b = $('when-show').getBoundingClientRect(); return b.bottom <= innerHeight + 1 && b.right <= innerWidth && $('when-drawer').getBoundingClientRect().top >= 0; })()`)); await shot('testo-grande-quando');
+  await js(`closeDrawer(); document.documentElement.style.removeProperty('--text')`);
   await size(390);
 
   await at(41.5603, 14.6627);

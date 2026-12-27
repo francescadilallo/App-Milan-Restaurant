@@ -250,6 +250,7 @@ function locate() {
 /* Si riapre l'app dopo un po': orari aggiornati e, se ci si è spostati, locali del posto nuovo */
 let _locatedAt = 0;
 function comeBack() {
+  applyTextSize();
   dropOldPlan();
   invalidate();
   renderCurrent();
@@ -1403,10 +1404,13 @@ function openZones() {
 }
 
 let _focusBefore = null;
+// con un pannello aperto, quel che c'è dietro non si raggiunge né con VoiceOver né con la tastiera
+const setBehind = off => document.querySelectorAll('.screen, .tab-bar').forEach(x => { x.inert = off; });
 function openPanel(id) {
   syncChips();
   $('filter-overlay').classList.remove('hidden');
   $(id).classList.remove('hidden');
+  setBehind(true);
   _focusBefore = document.activeElement;
   $(id).scrollTop = 0;
   $(id).focus({ preventScroll: true });
@@ -1415,6 +1419,7 @@ function openPanel(id) {
 function closeDrawer() {
   $('filter-overlay').classList.add('hidden');
   document.querySelectorAll('.drawer').forEach(d => d.classList.add('hidden'));
+  setBehind(false);
   if (_focusBefore) _focusBefore.focus({ preventScroll: true });
   _focusBefore = null;
 }
@@ -1436,6 +1441,17 @@ function applyLook() {
   document.querySelector('meta[name=theme-color]').content = root.dataset.theme === 'dark' ? '#0d0e11' : '#ffffff';
   // all'estero, o con il telefono in un'altra lingua, meglio l'inglese
   I18N.lang = root.lang = lang === 'auto' ? (/^it\b/i.test(navigator.language || '') ? 'it' : 'en') : lang;
+}
+
+/* La dimensione del testo scelta sull'iPhone (17 px è quella normale); altrove non cambia nulla */
+function applyTextSize() {
+  if (!navigator.maxTouchPoints || !CSS.supports('font', '-apple-system-body')) return;
+  const probe = document.createElement('span');
+  probe.style.cssText = 'font: -apple-system-body; position: absolute; visibility: hidden';
+  document.body.appendChild(probe);
+  const ratio = parseFloat(getComputedStyle(probe).fontSize) / 17;
+  probe.remove();
+  document.documentElement.style.setProperty('--text', Math.min(1.35, Math.max(1, ratio)).toFixed(2));
 }
 
 function showDataDate() {
@@ -1466,5 +1482,6 @@ function bindLook() {
   $('look-done').addEventListener('click', closeDrawer);
   darkDevice.addEventListener('change', update); // con "Automatico" segue il dispositivo
   applyLook();
+  applyTextSize();
   applyTexts();
 }

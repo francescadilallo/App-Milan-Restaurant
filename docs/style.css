@@ -42,6 +42,9 @@ svg { display: block; flex-shrink: 0; }
 .screen.active { visibility: visible; }
 .scroll { flex: 1; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; padding: 4px var(--pad) calc(var(--tab-h) + var(--safe-b) + 24px); }
 
+/* Testo ingrandito nelle impostazioni dell'iPhone: --text lo calcola applyTextSize in app.js */
+.nav-bar, .scroll, #fav-bars, .map-sheet, .drawer, .onboarding-screen { zoom: var(--text, 1); }
+
 /* ── Testata ── */
 .nav-bar { display: flex; align-items: center; gap: 10px; min-height: 68px; padding: 12px var(--pad) 4px; flex-shrink: 0; }
 .nav-title { flex: 1; min-width: 0; }
@@ -204,7 +207,7 @@ svg { display: block; flex-shrink: 0; }
 
 .here-card { display: flex; flex-direction: column; gap: 2px; width: 100%; margin-bottom: 10px; padding: 20px 22px; border-radius: 30px; background: var(--brand); color: #fff; font-size: 15px; text-align: left; }
 .here-card b { font-size: 34px; line-height: 1.1; font-weight: 600; letter-spacing: -1.2px; overflow-wrap: anywhere; }
-.here-card span:first-child { color: rgb(255 255 255 / .72); }
+.here-card span:first-child { color: rgb(255 255 255 / .85); }
 .rail { display: flex; gap: 10px; margin: 0 calc(-1 * var(--pad)); padding: 0 var(--pad); overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; }
 .rail::-webkit-scrollbar { display: none; }
 .rail .zone-card { flex: 0 0 156px; }
@@ -310,7 +313,8 @@ svg { display: block; flex-shrink: 0; }
 
 .drawer-note { margin: -8px 4px 18px; font-size: 13px; color: var(--mute); }
 #filters-drawer, #when-drawer { padding-bottom: 0; }
-.cat-chip small { font-size: 13px; opacity: .7; }
+.cat-chip small { font-size: 13px; opacity: .75; }
+.cat-chip.active small { opacity: .9; }
 .when-time { display: flex; align-items: center; justify-content: space-between; min-height: 52px; margin-bottom: 20px; padding: 0 8px 0 16px; border-radius: 26px; background: var(--fill); font-size: 15px; font-weight: 500; }
 .when-time input { min-width: 96px; height: 44px; font-size: 16px; font-weight: 600; text-align: right; }
 .drawer-foot { position: sticky; bottom: 0; margin: 0 calc(-1 * var(--pad)); padding: 12px var(--pad) calc(16px + var(--safe-b)); background: var(--bg); border-top: 1px solid var(--line); }
