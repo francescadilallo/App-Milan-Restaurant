@@ -3,7 +3,7 @@ const I18N = (() => {
   const it = {
     tagline: 'I locali vicino a te, con Instagram a un tocco.',
     ob1: 'Bar, ristoranti e pasticcerie in tutta Italia', ob2: 'Chi è aperto ora, quando lo sappiamo', ob3: 'Guarda il locale su Instagram prima di andarci',
-    obStart: 'Trova i locali vicino a me', obNote: 'La posizione serve solo a calcolare le distanze: non viene salvata.',
+    obStart: 'Trova i locali vicino a me', obNote: 'La posizione serve a trovare i locali vicini e resta sul tuo telefono.',
     openIn: 'Aperto a {city}', openInA: 'Aperto ad {city}', changeCity: 'Cambia città',
     clock: 'Sono le {h}:{m}.', clock1: "È l'1:{m}.", clock0: 'È mezzanotte.', clock0m: 'È mezzanotte e {m}.',
     looking: 'Vediamo chi è aperto intorno a te.', nearNone: 'Nessun orario confermato {where}.',
@@ -53,7 +53,7 @@ const I18N = (() => {
   const en = {
     tagline: 'Places near you, with Instagram one tap away.',
     ob1: 'Bars, restaurants and pastry shops across Italy', ob2: "Who's open now, when we know it", ob3: 'See a place on Instagram before you go',
-    obStart: 'Find places near me', obNote: 'Your location is only used to work out distances. It is never saved.',
+    obStart: 'Find places near me', obNote: 'Your location is used to find places nearby and stays on your phone.',
     openIn: 'Open in {city}', openInA: 'Open in {city}', changeCity: 'Change city',
     clock: "It's {h}:{m}.", clock1: "It's 1:{m}.", clock0: "It's midnight.", clock0m: "It's 0:{m}.",
     looking: "Let's see who's open around you.", nearNone: 'No confirmed opening hours {where}.',

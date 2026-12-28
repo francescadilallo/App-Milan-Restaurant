@@ -38,7 +38,7 @@ Niente classifiche e niente recensioni da leggere: vedi le foto e lo stile di un
 • Le zone già viste si consultano anche senza rete
 • Italiano e inglese, tema chiaro e scuro
 
-Nessun account, nessuna pubblicità. La posizione si usa solo sul telefono per calcolare le distanze.
+Nessun account, nessuna pubblicità. La posizione serve a trovare i locali vicini e resta sul telefono.
 
 Instagram e orari non ci sono per tutti: le informazioni sono più complete nelle grandi città e aumentano con gli aggiornamenti. Gli orari vengono da OpenStreetMap o dal sito del locale. Quando mancano, o è un giorno festivo, l'app lo dice chiaramente: meglio una telefonata in più che una serranda abbassata.
 
@@ -70,7 +70,7 @@ No rankings and no reviews to read: see a place's photos and style straight from
 • Areas you've already viewed also work offline
 • English and Italian, light and dark
 
-No account, no ads. Your location is only used on your phone to work out distances.
+No account, no ads. Your location is used to find places nearby and stays on your phone.
 
 Instagram and opening hours are not available for every place: information is more complete in the big cities and grows with updates. Hours come from OpenStreetMap or the venue's own website. When they're missing, or it's a public holiday, the app says so clearly.
 
