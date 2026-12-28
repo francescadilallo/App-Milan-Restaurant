@@ -1,3 +1,6 @@
+"Chiedi ad ${applicationName} dove andare" = "Chiedi ad ${applicationName} dove andare";
+"Dove vado con ${applicationName}" = "Dove vado con ${applicationName}";
+"Locali vicini con ${applicationName}" = "Locali vicini con ${applicationName}";
 "Cosa c'è di aperto con ${applicationName}" = "Cosa c'è di aperto con ${applicationName}";
 "Chi è aperto con ${applicationName}" = "Chi è aperto con ${applicationName}";
 "Locali aperti con ${applicationName}" = "Locali aperti con ${applicationName}";

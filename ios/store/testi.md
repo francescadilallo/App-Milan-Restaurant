@@ -32,7 +32,7 @@ Niente classifiche e niente recensioni da leggere: vedi le foto e lo stile di un
 • Mappa con ricerca e filtri: bar, pizza, osterie, gelaterie, pasticcerie, cocktail bar e altro
 • I quartieri di Milano, Roma, Napoli, Torino e altre otto grandi città
 • Widget: quanti sono aperti vicino a te, senza aprire l'app
-• Siri: chiedi "Cosa c'è di aperto con Aperto"
+• Siri: chiedi "Chiedi ad Aperto dove andare"
 • I preferiti si trovano anche dalla ricerca dell'iPhone
 • Preferiti divisi per città
 • Le zone già viste si consultano anche senza rete
@@ -64,7 +64,7 @@ No rankings and no reviews to read: see a place's photos and style straight from
 • Map with search and filters: bars, pizza, trattorias, gelato, pastry shops, cocktail bars and more
 • The neighbourhoods of Milan, Rome, Naples, Turin and eight more cities
 • Widget: how many places are open near you, without opening the app
-• Siri: ask "What's open with Aperto"
+• Siri: ask "Ask Aperto where to go"
 • Find your favourites from iPhone search
 • Favourites grouped by city
 • Areas you've already viewed also work offline
@@ -81,7 +81,7 @@ Data © OpenStreetMap contributors, Overture Maps Foundation and Foursquare. Ape
 Aperto. finds bars and restaurants near you anywhere in Italy, links to their social profiles and shows which are open right now when hours are known. No login is needed.
 If you are outside Italy the app shows Milan; tap the city name to choose another one, or simulate a location such as 45.4655, 9.189.
 Native features you can try:
-- Siri and Shortcuts (App Intents): say "What's open with Aperto", or run "Open near me" in the Shortcuts app; it answers without opening the app (allow location in the app first)
+- Siri and Shortcuts (App Intents): say "Ask Aperto where to go", or run "Open near me" in the Shortcuts app; it answers without opening the app (allow location in the app first)
 - Home Screen and Lock Screen widgets (WidgetKit) that calculate open places on device
 - Favourites in iPhone search (Core Spotlight): tap the heart on a place, then search its name from the Home Screen
 - Home Screen quick actions: touch and hold the app icon

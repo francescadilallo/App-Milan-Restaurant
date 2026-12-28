@@ -16,7 +16,11 @@ struct OpenNearbyIntent: AppIntent {
 
 struct AppShortcuts: AppShortcutsProvider {
     static var appShortcuts: [AppShortcut] {
+        // "aperto" è anche una parola comune: le prime frasi non somigliano a una ricerca di Siri
         AppShortcut(intent: OpenNearbyIntent(), phrases: [
+            "Chiedi ad \(.applicationName) dove andare",
+            "Dove vado con \(.applicationName)",
+            "Locali vicini con \(.applicationName)",
             "Cosa c'è di aperto con \(.applicationName)",
             "Chi è aperto con \(.applicationName)",
             "Locali aperti con \(.applicationName)",
