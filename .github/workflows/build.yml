@@ -18,7 +18,7 @@ jobs:
   build:
     name: Simulatore
     runs-on: macos-26-intel  # i Mac arm64 (macos-26) il 26/12/2026 erano esauriti e GitHub annullava la prova
-    timeout-minutes: 70
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - name: Costruisci
@@ -33,7 +33,7 @@ jobs:
             -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build 2>&1 \
             | tee /tmp/build.log | grep -E "error:|warning:|BUILD" | tee -a ../out/registro.txt
       - name: Prova nel simulatore
-        timeout-minutes: 40  # se si blocca, le schermate già fatte si salvano lo stesso
+        timeout-minutes: 60  # se si blocca, le schermate già fatte si salvano lo stesso
         run: ios/prova.sh out
       - name: Salva il risultato
         if: always()

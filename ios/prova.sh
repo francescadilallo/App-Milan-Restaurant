@@ -28,6 +28,10 @@ wait_data='const until = async (f, s) => { for (let i = 0; i < s * 10; i++) { tr
 const pause = s => new Promise(r => setTimeout(r, s * 1000));
 const ready = await until(() => dataState === "ready" && here.km >= 8, 60), secondi = Math.round(performance.now() / 100) / 10;'
 
+# le strade arrivano a pezzi: la foto si fa quando ci sono tutte
+mappa_pronta='await until(() => [...mapLayers].every(l => l.getMaplibreMap()?.areTilesLoaded()), 40); await pause(8);'
+# per lo store: il locale aperto più vicino che ha Instagram, sito e telefono
+scheda='showDetail(nearby().map(x => x.l).find(l => isOpen(l) && l.instagramHandle && l.websiteURL && l.phone)); await pause(5);'
 # scena <nome> <lingua> <secondi> <script>: apre l'app, esegue lo script e fotografa
 quando="2026-12-18T17:30:00Z" # un venerdì normale, 18:30 in Italia
 scena() {
@@ -58,12 +62,13 @@ con_posizione 1-vicino it 2 "if (!localStorage.mlObSeen) document.getElementById
   const before = history.length; showDetail(l); const deep = location.hash; history.back(); await pause(1);
   return JSON.stringify({ ready, fonte: here.source, citta: here.city.name, aperti: document.getElementById('vicino-subtitle').textContent, lingua: I18N.lang,
     native: !!nativeApp, cronologia: history.length > before && deep.startsWith('#locale=') && isActive('vicino'), benvenuto: localStorage.mlObSeen, secondi });"
-scena 2-mappa it 3 "$wait_data openTab('mappa'); const gl = await until(() => mapLayers.size > 0, 40); await pause(6);
+scena 2-mappa it 3 "$wait_data openTab('mappa'); const gl = await until(() => mapLayers.size > 0, 40); $mappa_pronta
   return JSON.stringify({ gl, pin: document.querySelectorAll('.pin').length, riserva: document.querySelectorAll('.leaflet-tile').length });"
 scena 3-quartieri it 2 "$wait_data openTab('scopri'); await pause(6);
   return JSON.stringify({ foto: [...document.querySelectorAll('#city-list img')].filter(i => i.naturalWidth).length });"
 scena 3b-quando it 2 "$wait_data document.querySelector('#cat-bar .when-chip').click(); await pause(1); document.querySelector('[data-when=cena]').click(); await pause(2); return document.getElementById('clock').textContent + ' ' + document.getElementById('vicino-subtitle').textContent;"
 scena 4-dettaglio it 2 "$wait_data showDetail(Store.all().find(x => x.id === 'marchesi-duomo')); await pause(5); return currentDetail.name;"
+scena 4b-aperto it 2 "$wait_data $scheda return currentDetail.name;"
 scena 5-condividi it 3 "$wait_data shareLocale(Store.all().find(x => x.id === 'marchesi-duomo')); return 'condividi';"
 scena 6-scuro-inglese en 2 "localStorage.mlTheme = 'dark'; applyLook(); applyTexts(); $wait_data const lingua = I18N.lang; showZona('Milano', 'Navigli'); await pause(4); localStorage.removeItem('mlTheme'); return lingua;"
 # testo ingrandito nelle impostazioni dell'iPhone: si misura una scritta vera, che deve crescere
@@ -81,6 +86,15 @@ unset SIMCTL_CHILD_APERTO_WIDGET
 # un locale toccato nel widget apre la sua scheda
 link=$(grep -ao 'apertoapp://[^ ]*' "$log" | tail -1)
 SIMCTL_CHILD_APERTO_LINK="$link" scena 9-dal-widget it 1 "$wait_data await until(() => isActive('detail'), 10); await pause(4); return 'dal widget: ' + currentDetail.name;"
+
+# le stesse schermate in inglese, per lo store
+con_posizione en-1-vicino en 2 "$wait_data return 'inglese ' + I18N.lang;"
+scena en-2-mappa en 3 "$wait_data openTab('mappa'); await until(() => mapLayers.size > 0, 40); $mappa_pronta return 'mappa';"
+scena en-3b-quando en 2 "$wait_data document.querySelector('#cat-bar .when-chip').click(); await pause(1); document.querySelector('[data-when=cena]').click(); await pause(2); return 'quando';"
+scena en-4b-aperto en 2 "$wait_data $scheda return currentDetail.name;"
+export SIMCTL_CHILD_APERTO_WIDGET=1
+con_posizione en-8-widget en 2 ""
+unset SIMCTL_CHILD_APERTO_WIDGET
 
 # per ultima: la finestra del permesso resta sopra a tutto
 xcrun simctl terminate "$udid" $id; xcrun simctl privacy "$udid" reset location $id
