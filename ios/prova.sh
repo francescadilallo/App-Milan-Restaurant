@@ -62,6 +62,8 @@ con_posizione 1-vicino it 2 "if (!localStorage.mlObSeen) document.getElementById
   const before = history.length; showDetail(l); const deep = location.hash; history.back(); await pause(1);
   return JSON.stringify({ ready, fonte: here.source, citta: here.city.name, aperti: document.getElementById('vicino-subtitle').textContent, lingua: I18N.lang,
     native: !!nativeApp, cronologia: history.length > before && deep.startsWith('#locale=') && isActive('vicino'), benvenuto: localStorage.mlObSeen, secondi });"
+# riaperta: i locali dell'ultima volta si vedono subito
+scena 1b-riaperta it 1 "$wait_data return JSON.stringify({ riaperta: ready, fonte: here.source, secondi });"
 scena 2-mappa it 3 "$wait_data openTab('mappa'); const gl = await until(() => mapLayers.size > 0, 40); $mappa_pronta
   return JSON.stringify({ gl, pin: document.querySelectorAll('.pin').length, riserva: document.querySelectorAll('.leaflet-tile').length });"
 scena 3-quartieri it 2 "$wait_data openTab('scopri'); await pause(6);
@@ -101,7 +103,7 @@ xcrun simctl terminate "$udid" $id; xcrun simctl privacy "$udid" reset location 
 scena 10-permesso it 4 "locate(); return 'permesso';"
 
 xcrun simctl listapps "$udid" | grep -a "aperto" | tee -a "$log"
-for atteso in '"ready":true,"fonte":"gps","citta":"Milano"' '"gl":true' '"senzaRete":true' '"testo":"1.35","esceDiLato":false,"scritteIngrandite":true' 'Stasera alle 20:30.' 'widget aperti=' 'widget di notte: ' 'dal widget: '; do
+for atteso in '"ready":true,"fonte":"gps","citta":"Milano"' '"riaperta":true,"fonte":"gps"' '"gl":true' '"senzaRete":true' '"testo":"1.35","esceDiLato":false,"scritteIngrandite":true' 'Stasera alle 20:30.' 'widget aperti=' 'widget di notte: ' 'dal widget: '; do
   grep -qaF "$atteso" "$log" || { echo "PROVA FALLITA: $atteso" | tee -a "$log"; exit 1; }
 done
 # app e widget devono contare gli stessi locali; pochi di scarto: il widget esclude chi chiude entro 15 minuti

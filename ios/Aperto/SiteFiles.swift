@@ -9,6 +9,7 @@ final class SiteFiles: NSObject, WKURLSchemeHandler {
     static let site = Nearby.site
 
     private static let maxTiles = 200
+    private static let freshFor: TimeInterval = 7 * 24 * 3600
     private let web = Bundle.main.bundleURL.appendingPathComponent("web", isDirectory: true)
     private let cache = FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask)[0].appendingPathComponent("dati", isDirectory: true)
     private var running: [ObjectIdentifier: Task<Void, Never>] = [:]
@@ -68,6 +69,8 @@ final class SiteFiles: NSObject, WKURLSchemeHandler {
             return data
         }
         guard let oldData else { return try await download.value }
+        // una copia recente si usa subito: quella nuova si salva intanto e vale dalla prossima apertura
+        if let old, let saved = try? old.resourceValues(forKeys: [.contentModificationDateKey]).contentModificationDate, -saved.timeIntervalSinceNow < Self.freshFor { return oldData }
         return await Self.quickest(download, or: oldData)
     }
 

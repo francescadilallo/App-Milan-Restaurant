@@ -202,8 +202,8 @@ document.addEventListener('DOMContentLoaded', () => {
   Store.onAdd = refreshFavorites;
   initMainMap();
   updateFavBadge();
+  if ($('onboarding').classList.contains('hidden')) { recallSpot(); locate(); }
   start();
-  if ($('onboarding').classList.contains('hidden')) locate();
 
   // Aggiorna aperto/chiuso ogni minuto, senza disturbare chi sta scorrendo
   setInterval(() => { dropOldPlan(); invalidate(); renderCurrent(); }, 60000);
@@ -235,31 +235,60 @@ function askGeo() {
   else showToast(t('allowGeo'));
 }
 
+/* L'ultima posizione (a 100 metri circa, solo sul telefono): all'apertura si parte da lì, senza aspettare quella vera */
+let oldSpot = '';                     // '', 'updating' o 'stale' finché si mostrano i locali dell'ultima volta
+function recallSpot() {
+  const [lat, lon] = (localStorage.getItem('apSpot') || '').split(',').map(Number);
+  if (!lat || !lon) return;
+  me = { lat, lon };
+  geoState = 'granted';
+  oldSpot = 'updating';
+}
+function setMe({ latitude, longitude }) {
+  me = { lat: latitude, lon: longitude };
+  localStorage.setItem('apSpot', `${latitude.toFixed(3)},${longitude.toFixed(3)}`);
+  oldSpot = '';
+  showUserMarker();
+}
+
 function locate() {
-  const denied = e => { geoState = 'denied'; geoBlocked = !e || e.code === 1; decideHere(); };
+  const denied = e => {
+    const blocked = !e || e.code === 1;
+    if (oldSpot && !blocked) { oldSpot = 'stale'; return renderCurrent(); } // meglio i locali dell'ultima volta che un'altra città
+    if (blocked) localStorage.removeItem('apSpot');
+    oldSpot = '';
+    geoState = 'denied';
+    geoBlocked = blocked;
+    decideHere();
+  };
   if (!navigator.geolocation) return denied();
-  geoState = 'pending';
+  if (oldSpot) oldSpot = 'updating'; else geoState = 'pending';
   renderCurrent();
   // prima quella approssimativa, che arriva subito; quella precisa può metterci 10 secondi e corregge dopo
   navigator.geolocation.getCurrentPosition(pos => {
-    me = { lat: pos.coords.latitude, lon: pos.coords.longitude };
+    const recalled = !!oldSpot;
+    setMe(pos.coords);
     geoState = 'granted';
     _locatedAt = Date.now();
-    showUserMarker();
-    decideHere();
-    if (!(pos.coords.accuracy <= 30)) refinePosition();
+    if (recalled && here) followMe(); else decideHere();
+    if (!(pos.coords.accuracy <= 30) || pos.coords.age > 20) refinePosition();
   }, denied, { enableHighAccuracy: false, timeout: 10000, maximumAge: 120000 });
+}
+
+/* La posizione è cambiata: si ricaricano i locali solo se serve */
+function followMe() {
+  // chi sta cercando, o guarda un'altra città, non va interrotto
+  if (!here || here.source !== 'gps' || searchQuery || filterZona || isActive('mappa')) return renderCurrent();
+  const moved = distOf({ latitude: me.lat, longitude: me.lon });
+  if (moved > 0.2) return decideHere();
+  if (moved > 0.02) { Object.assign(here, me); invalidate(); } // stessi locali, distanze giuste
+  renderCurrent();
 }
 
 function refinePosition() {
   navigator.geolocation.getCurrentPosition(pos => {
-    me = { lat: pos.coords.latitude, lon: pos.coords.longitude };
-    showUserMarker();
-    // chi sta cercando, o guarda un'altra città, non va interrotto
-    if (!here || here.source !== 'gps' || searchQuery || filterZona || isActive('mappa')) return;
-    const moved = distOf({ latitude: me.lat, longitude: me.lon });
-    if (moved > 0.2) decideHere();
-    else if (moved > 0.02) { Object.assign(here, me); invalidate(); renderCurrent(); } // stessi locali, distanze giuste
+    setMe(pos.coords);
+    followMe();
   }, () => {}, { enableHighAccuracy: true, timeout: 10000, maximumAge: 5000 });
 }
 
@@ -651,6 +680,12 @@ function renderVicino() {
     const [change, again] = banner.querySelectorAll('button');
     change.addEventListener('click', () => openTab('scopri'));
     if (again) again.addEventListener('click', nativeApp && geoBlocked ? askGeo : locate);
+  }
+
+  if (!here.notice && here.source === 'gps' && oldSpot) {
+    banner.classList.remove('hidden');
+    banner.innerHTML = oldSpot === 'stale' ? `${esc(t('spotStale'))} <button class="retry-geo-btn">${t('retry')}</button>` : esc(t('spotUpdating'));
+    if (oldSpot === 'stale') banner.querySelector('button').addEventListener('click', locate);
   }
 
   const close = x => filterZona || x.d <= NEAR_KM;

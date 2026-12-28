@@ -225,6 +225,30 @@ try {
   check('posizione subito, precisa dopo', early && near && await until(`${ready} && here.lat === 45.4755 && nearby().length > 50`, 20000), [early, near]);
   await js(`navigator.geolocation.getCurrentPosition = _vera`);
 
+  // riapertura: si parte dall'ultima posizione, senza aspettare quella nuova
+  const reopen = async spot => {
+    const { identifier } = (await send('Page.addScriptToEvaluateOnNewDocument', { source: `navigator.geolocation.getCurrentPosition = (ok, no, o) => { if (!o.enableHighAccuracy) { window._ok = (latitude, longitude) => ok({ coords: { latitude, longitude, accuracy: 10 } }); window._no = code => no({ code }); } };` })).result;
+    await js(`localStorage.apSpot = '${spot}'`);
+    await send('Page.navigate', { url: 'about:blank' });
+    await send('Page.navigate', { url: URL_ });
+    await send('Page.removeScriptToEvaluateOnNewDocument', { identifier });
+  };
+  const banner = `(document.getElementById('geo-banner').checkVisibility() ? document.getElementById('geo-banner').textContent : '')`;
+  await reopen('45.466,9.189');
+  const recalled = await until(`${ready} && here.source === 'gps' && here.km >= 8 && nearby().length > 50 && /Aggiorno|Updating/.test(${banner})`, 20000);
+  await js(`_ok(45.4664, 9.189)`);
+  check('riapertura: subito i locali dell’ultima volta', recalled && await js(`here.lat === 45.4664 && ${banner} === ''`), await js(`${banner} + here?.lat`));
+  await reopen('45.466,9.189');
+  await until(`${ready} && here.km >= 8`, 20000);
+  await js(`_ok(41.5603, 14.6627)`);
+  check('riapertura in un’altra città', await until(`${ready} && here.city.name === 'Campobasso' && nearby().length > 20 && localStorage.apSpot === '41.560,14.663'`, 20000));
+  await reopen('45.466,9.189');
+  await until(`${ready} && here.km >= 8`, 20000);
+  await js(`_no(2)`);
+  const kept = await js(`here.source === 'gps' && /non trovata|not found/.test(${banner})`);
+  await js(`_no(1)`);
+  check('riapertura senza posizione', kept && await js(`here.source === 'city' && !localStorage.apSpot`), kept);
+
   // posizione che manca: le impostazioni si nominano solo se manca il permesso
   const refuse = code => js(`navigator.geolocation.getCurrentPosition = (ok, no) => no({ code: ${code} }); $('toast').textContent = ''; locate(); openTab('scopri'); [...document.querySelectorAll('.btn')].find(b => b.textContent.includes(t('myPosition'))).click(); $('toast').textContent + '|' + here.notice`);
   const [noSignal, noPermission] = [await refuse(2), await refuse(1)];

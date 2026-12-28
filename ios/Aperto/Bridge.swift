@@ -8,6 +8,11 @@ final class Bridge: NSObject, WKScriptMessageHandlerWithReply {
     private let quick = Locator(.quick), precise = Locator(.precise)
     private let tap = UIImpactFeedbackGenerator(style: .light)
 
+    override init() {
+        super.init()
+        quick.warmUp() // mentre la pagina si apre, l'iPhone cerca già
+    }
+
     func userContentController(_ controller: WKUserContentController, didReceive message: WKScriptMessage,
                                replyHandler: @escaping (Any?, String?) -> Void) {
         guard message.frameInfo.isMainFrame, let body = message.body as? [String: Any], let type = body["type"] as? String else {
@@ -19,7 +24,7 @@ final class Bridge: NSObject, WKScriptMessageHandlerWithReply {
             locator.find { [locator] location in
                 guard let location else { return replyHandler(nil, locator.isDenied ? "permesso negato" : "posizione non disponibile") }
                 replyHandler(["latitude": location.coordinate.latitude, "longitude": location.coordinate.longitude,
-                              "accuracy": location.horizontalAccuracy], nil)
+                              "accuracy": location.horizontalAccuracy, "age": max(0, -location.timestamp.timeIntervalSinceNow)], nil)
             }
         case "share":
             share(body)

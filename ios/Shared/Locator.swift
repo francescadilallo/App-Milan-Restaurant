@@ -26,6 +26,11 @@ final class Locator: NSObject, CLLocationManagerDelegate {
         ask()
     }
 
+    /// Comincia prima che serva, solo se il permesso c'è già.
+    func warmUp() {
+        if [.authorizedWhenInUse, .authorizedAlways].contains(manager.authorizationStatus) { find { _ in } }
+    }
+
     private func ask() {
         guard !waiting.isEmpty else { return }
         // un widget non può chiedere il permesso: vale quello dato all'app
@@ -39,7 +44,8 @@ final class Locator: NSObject, CLLocationManagerDelegate {
 
     /// requestLocation() aspetta la precisione piena, anche 10 secondi: qui si prende la prima posizione che basta.
     private func start() {
-        if let known = manager.location, isEnough(known) { return finish(known) }
+        // l'ultima che l'iPhone conosce: la pagina poi la corregge con quella precisa
+        if let known = manager.location, isEnough(known, maxAge: mode == .quick ? 600 : 10) { return finish(known) }
         guard !searching else { return }
         searching = true
         best = nil
@@ -47,7 +53,7 @@ final class Locator: NSObject, CLLocationManagerDelegate {
         let current = search
         manager.startUpdatingLocation()
         // dopo un po' va bene la migliore arrivata; alla fine si smette comunque
-        after(mode == .quick ? 2 : 8, current) { [weak self] in if let best = self?.best { self?.finish(best) } }
+        after(mode == .quick ? 1 : 8, current) { [weak self] in if let best = self?.best { self?.finish(best) } }
         after(10, current) { [weak self] in self?.finish(self?.best ?? (self?.mode == .quick ? self?.manager.location : nil)) }
     }
 
@@ -57,9 +63,9 @@ final class Locator: NSObject, CLLocationManagerDelegate {
         }
     }
 
-    private func isEnough(_ location: CLLocation) -> Bool {
+    private func isEnough(_ location: CLLocation, maxAge: Double? = nil) -> Bool {
         let age = -location.timestamp.timeIntervalSinceNow
-        return location.horizontalAccuracy >= 0 && (mode == .quick ? location.horizontalAccuracy <= 200 && age < 120 : location.horizontalAccuracy <= 30 && age < 10)
+        return location.horizontalAccuracy >= 0 && location.horizontalAccuracy <= (mode == .quick ? 500 : 30) && age < (maxAge ?? (mode == .quick ? 120 : 10))
     }
 
     private func finish(_ location: CLLocation?) {
