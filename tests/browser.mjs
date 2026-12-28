@@ -204,6 +204,12 @@ try {
   await until(ready, 40000); await tab('preferiti');
   check('preferiti aggiornati', await until(`!!favorites.get('${old}').hours`, 15000));
 
+  // senza aperti certi a due passi il titolo resta utile: chi apre tra poco, il primo aperto, quanti posti ci sono
+  const titles = await js(`(() => { const real = statusOf, list = nearby(), title = f => { statusOf = l => f(list.find(x => x.l === l)?.d ?? 99); renderVicino(); return $('vicino-subtitle').textContent; };
+    const no = { state: 'unknown' }, out = [title(() => no), title(d => d > NEAR_KM ? { state: 'open', closesIn: 90 } : no), title(d => d < 0.3 ? { state: 'closed', opensIn: 20 } : no)];
+    statusOf = real; renderVicino(); return out; })()`);
+  check('titolo senza aperti vicini', /^[\d.]+ posti (intorno a te|in centro)\.$/.test(titles[0]) && /^Il primo aperto sicuro è a 1,\d km\.$/.test(titles[1]) && /apr\S+ entro un’ora/.test(titles[2]), titles);
+
   // la posizione precisa può tardare: i locali si vedono già con quella approssimativa, poi si correggono le distanze
   await js(`{ window._vera = navigator.geolocation.getCurrentPosition; here = null; const dai = (lat, longitude, accuracy) => ({ coords: { latitude: lat, longitude, accuracy } });
     navigator.geolocation.getCurrentPosition = (ok, no, o) => o.enableHighAccuracy ? (window._precisa = lat => ok(dai(lat, 9.189, 10))) : ok(dai(45.4655, 9.189, 150)); locate(); }`);

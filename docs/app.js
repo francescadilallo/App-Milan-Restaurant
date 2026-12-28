@@ -663,7 +663,10 @@ function renderVicino() {
   if (groups.unknown.some(likely)) groups.unknown = [...groups.unknown.filter(likely), ...groups.unknown.filter(x => !likely(x))];
   const near = groups.open.filter(close), toCheck = groups.unknown.filter(close).length;
   const where = filterZona ? t(filterZona === OTHER_ZONE ? 'whereOther' : 'whereZone', { z: filterZona }) : t(here.source === 'gps' ? 'whereMe' : 'whereCity');
-  subtitle.textContent = near.length ? count('nearOpen', near.length, { where }) : toCheck ? count('nearCheck', toCheck, { where }) : t('nearNone', { where });
+  // nessun aperto certo a due passi: si dice la cosa più utile; "orari da verificare" lo spiega già l'elenco
+  const first = groups.open.find(x => x.d <= FEW_KM);
+  subtitle.textContent = near.length ? count('nearOpen', near.length, { where }) : groups.opening.length ? count('nearOpening', groups.opening.length, { where })
+    : first ? t('nearFirst', { d: formatDist(first.d) }) : toCheck ? count('nearAll', toCheck, { where }) : t('nearNone', { where });
 
   list.innerHTML = '';
   // Gli aperti lontani non devono coprire quelli dietro l'angolo senza orari
