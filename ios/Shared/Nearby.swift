@@ -189,9 +189,11 @@ enum PlaceLink {
 
     /// La parte dopo # che l'app web capisce; nil se il link non è valido.
     static func fragment(_ url: URL) -> String? {
-        let place = url.lastPathComponent
-        guard url.scheme == "apertoapp", url.host == "locale",
-              place.range(of: #"^[A-Za-z0-9_-]+@-?\d+_-?\d+$"#, options: .regularExpression) != nil else { return nil }
+        url.scheme == "apertoapp" && url.host == "locale" ? fragment(place: url.lastPathComponent) : nil
+    }
+
+    static func fragment(place: String) -> String? {
+        guard place.range(of: #"^[A-Za-z0-9_-]+@-?\d+_-?\d+$"#, options: .regularExpression) != nil else { return nil }
         return "locale=" + place.replacingOccurrences(of: "@", with: "%40")
     }
 }

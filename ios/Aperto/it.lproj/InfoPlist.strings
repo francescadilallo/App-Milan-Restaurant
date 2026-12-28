@@ -1,1 +1,4 @@
 "NSLocationWhenInUseUsageDescription" = "Serve a trovare i locali aperti vicino a te e a calcolare le distanze.";
+"SHORTCUT_NEAR" = "Vicino a me";
+"SHORTCUT_MAP" = "Mappa";
+"SHORTCUT_FAVORITES" = "Preferiti";

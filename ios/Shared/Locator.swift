@@ -21,6 +21,8 @@ final class Locator: NSObject, CLLocationManagerDelegate {
 
     var isDenied: Bool { [.denied, .restricted].contains(manager.authorizationStatus) }
 
+    var isAllowed: Bool { [.authorizedWhenInUse, .authorizedAlways].contains(manager.authorizationStatus) }
+
     func find(_ done: @escaping (CLLocation?) -> Void) {
         waiting.append(done)
         ask()
@@ -28,7 +30,7 @@ final class Locator: NSObject, CLLocationManagerDelegate {
 
     /// Comincia prima che serva, solo se il permesso c'è già.
     func warmUp() {
-        if [.authorizedWhenInUse, .authorizedAlways].contains(manager.authorizationStatus) { find { _ in } }
+        if isAllowed { find { _ in } }
     }
 
     private func ask() {

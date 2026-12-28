@@ -3,7 +3,7 @@
   const send = message => window.webkit.messageHandlers.aperto.postMessage(message);
   const tell = message => { send(message).catch(() => {}); };
 
-  window.apertoApp = { openSettings: () => tell({ type: 'settings' }) };
+  window.apertoApp = { openSettings: () => tell({ type: 'settings' }), saveFavorites: places => tell({ type: 'favorites', places }) };
   Object.defineProperty(navigator, 'geolocation', { configurable: true, value: {
     getCurrentPosition(ok, fail, options) {
       send({ type: 'location', precise: !!(options && options.enableHighAccuracy) }).then(coords => ok({ coords, timestamp: Date.now() }), e => { if (fail) fail({ code: String(e).includes('permesso negato') ? 1 : 2, message: String(e) }); });

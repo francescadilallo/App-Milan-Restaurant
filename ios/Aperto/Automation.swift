@@ -12,6 +12,9 @@ enum Automation {
     /// APERTO_LINK: come se si toccasse quel locale nel widget.
     static var link: URL? { environment["APERTO_LINK"].flatMap { URL(string: $0) } }
 
+    /// APERTO_SCORCIATOIA: come se si toccasse quella voce tenendo premuta l'icona.
+    static var shortcut: String? { environment["APERTO_SCORCIATOIA"] }
+
     /// APERTO_DATE: la pagina crede che sia quel momento.
     static var clock: WKUserScript? {
         date.map { WKUserScript(source: """
@@ -38,7 +41,29 @@ enum Automation {
 
     /// APERTO_WIDGET: al posto dell'app mostra i widget con dati veri.
     static var widgetPreview: UIViewController? {
-        environment["APERTO_WIDGET"] == nil ? nil : UIHostingController(rootView: WidgetPreview())
+        if environment["APERTO_SIRI"] != nil { return UIHostingController(rootView: SiriPreview()) }
+        return environment["APERTO_WIDGET"] == nil ? nil : UIHostingController(rootView: WidgetPreview())
+    }
+}
+
+/// APERTO_SIRI: la risposta di Siri, a voce e in figura.
+private struct SiriPreview: View {
+    @State private var state: NearbyState?
+
+    var body: some View {
+        VStack(spacing: 24) {
+            if let state {
+                Text(NearbyAnswer.text(state)).font(.title3)
+                NearbySnippet(state: state).clipShape(.rect(cornerRadius: 26))
+            }
+        }
+        .padding(20)
+        .task {
+            let answer = await NearbyAnswer.now()
+            state = answer
+            let run = (try? await OpenNearbyIntent().perform()) != nil
+            Automation.report("siri: \(NearbyAnswer.text(answer)) comando=\(run) frasi=\(AppShortcuts.appShortcuts.count)")
+        }
     }
 }
 

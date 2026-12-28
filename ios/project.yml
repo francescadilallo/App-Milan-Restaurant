@@ -57,6 +57,16 @@ targets:
         CFBundleURLTypes:
           - CFBundleURLName: com.francescadilallo.aperto
             CFBundleURLSchemes: [apertoapp]
+        UIApplicationShortcutItems: # tenendo premuta l'icona; i titoli sono in InfoPlist.strings
+          - UIApplicationShortcutItemType: vicino
+            UIApplicationShortcutItemTitle: SHORTCUT_NEAR
+            UIApplicationShortcutItemIconSymbolName: location
+          - UIApplicationShortcutItemType: mappa
+            UIApplicationShortcutItemTitle: SHORTCUT_MAP
+            UIApplicationShortcutItemIconSymbolName: map
+          - UIApplicationShortcutItemType: preferiti
+            UIApplicationShortcutItemTitle: SHORTCUT_FAVORITES
+            UIApplicationShortcutItemIconSymbolName: heart
         UILaunchScreen:
           UIColorName: LaunchBackground
           UIImageName: LaunchMark

@@ -202,6 +202,7 @@ document.addEventListener('DOMContentLoaded', () => {
   Store.onAdd = refreshFavorites;
   initMainMap();
   updateFavBadge();
+  tellFavorites();
   if ($('onboarding').classList.contains('hidden')) { recallSpot(); locate(); }
   start();
 
@@ -1299,6 +1300,19 @@ function saveFavorites() {
   favorites.forEach((l, id) => { copy[id] = l && Object.fromEntries(Object.entries(l).filter(([k]) => k[0] !== '_')); });
   localStorage.setItem('apFav', JSON.stringify(copy));
   localStorage.removeItem('mlFav');
+  tellFavorites();
+}
+
+/* L'app per iPhone li mette nella ricerca del telefono */
+function tellFavorites() {
+  nativeApp?.saveFavorites?.(savedPlaces().slice(0, 500).map(l => ({ place: `${l.id}@${l.tile || Store.keyOf(l.latitude, l.longitude)}`, name: l.name, detail: [I18N.cat(l.categoria), l.address, l.city].filter(Boolean).join(' · ') })));
+}
+
+/* Le scorciatoie dell'icona dell'iPhone */
+function openShortcut(name) {
+  if (document.querySelector('.drawer:not(.hidden)')) closeDrawer();
+  if (name === 'vicino' && here && here.source === 'city' && geoState === 'granted') decideHere(true);
+  openTab(name);
 }
 
 function refreshFavorites(items) {

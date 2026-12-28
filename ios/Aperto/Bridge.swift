@@ -23,9 +23,13 @@ final class Bridge: NSObject, WKScriptMessageHandlerWithReply {
             let locator = body["precise"] as? Bool == true ? precise : quick
             locator.find { [locator] location in
                 guard let location else { return replyHandler(nil, locator.isDenied ? "permesso negato" : "posizione non disponibile") }
+                LastSpot.save(location.coordinate)
                 replyHandler(["latitude": location.coordinate.latitude, "longitude": location.coordinate.longitude,
                               "accuracy": location.horizontalAccuracy, "age": max(0, -location.timestamp.timeIntervalSinceNow)], nil)
             }
+        case "favorites":
+            Spotlight.save((body["places"] as? [[String: Any]] ?? []).compactMap(Spotlight.Favorite.init))
+            replyHandler(nil, nil)
         case "share":
             share(body)
             replyHandler(nil, nil)

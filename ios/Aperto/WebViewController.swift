@@ -9,7 +9,7 @@ final class WebViewController: UIViewController {
     private var webView: WKWebView!
     private var lightStatusBar = true
     private var ready = false
-    private var pendingPlace: String?
+    private var pendingPlace: String?, pendingTab: String?
 
     override var preferredStatusBarStyle: UIStatusBarStyle { lightStatusBar ? .lightContent : .darkContent }
 
@@ -63,6 +63,13 @@ final class WebViewController: UIViewController {
         webView.callAsyncJavaScript("location.hash = place", arguments: ["place": "#" + fragment], in: nil, in: .page, completionHandler: nil)
     }
 
+    /// Una scorciatoia dell'icona: "vicino", "mappa" o "preferiti".
+    func open(tab: String) {
+        guard isViewLoaded, ready else { pendingTab = tab; return }
+        presentedViewController?.dismiss(animated: false)
+        webView.callAsyncJavaScript("openShortcut(tab)", arguments: ["tab": tab], in: nil, in: .page, completionHandler: nil)
+    }
+
     private func openOutside(_ url: URL) {
         if url.scheme == SiteFiles.scheme { // privacy e crediti
             guard let page = URL(string: url.lastPathComponent, relativeTo: SiteFiles.site) else { return }
@@ -91,6 +98,7 @@ extension WebViewController: WKNavigationDelegate, WKUIDelegate {
         view.backgroundColor = .systemBackground
         ready = true
         if let place = pendingPlace { pendingPlace = nil; open(place: place) }
+        if let tab = pendingTab { pendingTab = nil; open(tab: tab) }
         #if DEBUG
         Automation.run(in: webView)
         #endif

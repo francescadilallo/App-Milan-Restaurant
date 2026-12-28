@@ -225,6 +225,14 @@ try {
   check('posizione subito, precisa dopo', early && near && await until(`${ready} && here.lat === 45.4755 && nearby().length > 50`, 20000), [early, near]);
   await js(`navigator.geolocation.getCurrentPosition = _vera`);
 
+  // app per iPhone: scorciatoie dell'icona e preferiti nella ricerca del telefono
+  const shortcuts = await js(`(() => { const out = ['mappa', 'preferiti', 'vicino'].map(x => { openShortcut(x); return activeScreen(); });
+    here = { ...here, source: 'city', notice: undefined }; openShortcut('vicino'); return [...out, here.source].join(); })()`);
+  check('scorciatoie dell’icona', shortcuts === 'mappa,preferiti,vicino,gps', shortcuts);
+  await until(`${ready} && here.km >= 8`, 20000);
+  const rows = await js(`savedPlaces().map(l => l.id + '@' + (l.tile || Store.keyOf(l.latitude, l.longitude)))`);
+  check('preferiti per la ricerca', rows.length > 0 && rows.every(x => /^[A-Za-z0-9_-]+@-?\d+_-?\d+$/.test(x)), rows);
+
   // riapertura: si parte dall'ultima posizione, senza aspettare quella nuova
   const reopen = async spot => {
     const { identifier } = (await send('Page.addScriptToEvaluateOnNewDocument', { source: `navigator.geolocation.getCurrentPosition = (ok, no, o) => { if (!o.enableHighAccuracy) { window._ok = (latitude, longitude) => ok({ coords: { latitude, longitude, accuracy: 10 } }); window._no = code => no({ code }); } };` })).result;
