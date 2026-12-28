@@ -95,6 +95,34 @@ class InstagramFromSites(unittest.TestCase):
         self.assertEqual(choose_instagram(["bar.brera", "cocacola", "suitebrera"], "Bar Brera", "barbrera.com", False), "bar.brera")
         self.assertEqual(choose_instagram(["panarello1885", "panarello_usa"], "Panarello", "panarello.com", True), "panarello1885")
         self.assertEqual(choose_instagram(["doppiomalto_people", "doppiomalto_rende"], "Doppio Malto Rende", "doppiomalto.com", True), "doppiomalto_rende")
+    def test_town_and_domain_decide(self):
+        pick = lambda hs, name, host, shared=False, town="": choose_instagram(hs, name, host, shared, town)
+        self.assertEqual(pick(["mikaku_fano", "mikaku_rimini"], "Mikaku Sushi", "mikaku.it", True, "Rimini"), "mikaku_rimini")
+        self.assertIsNone(pick(["mikaku_fano", "mikaku_rimini"], "Mikaku Sushi", "mikaku.it", False, "Pesaro"))
+        self.assertEqual(pick(["colottibros", "pasticceriacolotti"], "Colotti Pastry", "pasticceriacolotti.com"), "pasticceriacolotti")
+        self.assertEqual(pick(["mec.palermo"], "MEC Restaurant", "mecrestaurant.it", False, "Palermo"), "mec.palermo")
+        self.assertEqual(pick(["81ristorante"], "Ristorante 81", "ristorante81.it"), "81ristorante")
+        self.assertIsNone(pick(["webstudio"], "Ristorante 81", "ristorante81.it"))
+    def test_guess_needs_the_phone(self):
+        page = '<title>Koffea</title><a href="/contatti/">Contatti</a>' + "caffe " * 80
+        self.assertTrue(b.shows_phone("Tel. +39 091 / 54.52-70", "+39091545270"))
+        self.assertFalse(b.shows_phone("id 1091545270", "+39091545270"))
+        self.assertFalse(b.shows_phone("tutto qui", None))
+        ps = [{**place(n, s), "id": n, "phone": "+39091545270", "categoria": "Bar", "c": 1} for n, s in (("Koffea", None), ("Altro Nome", None), ("Sito Suo", "https://s.it"))]
+        def fetch(u):
+            if "koffea" not in u:
+                raise OSError
+            return u, page + ("tel 091 545270" if "contatti" in u else "")
+        seen = []
+        find = lambda p, hosts: seen.append(p["id"]) or b.find_site(p, hosts, fetch)
+        known = b.guess_sites(ps, {"sparito": ""}, {1: "Palermo"}, find, lambda h: True)
+        self.assertEqual(known, {"Koffea": "https://koffea.it/", "Altro Nome": ""})
+        self.assertEqual([p["websiteURL"] for p in ps], ["https://koffea.it/", None, "https://s.it"])
+        seen.clear()
+        ps[0]["websiteURL"] = None
+        b.guess_sites(ps, known, {1: "Palermo"}, find, lambda h: True)
+        self.assertEqual((seen, ps[0]["websiteURL"]), ([], "https://koffea.it/"))
+        self.assertEqual(b.likely_hosts({"name": "Bar Milano"}, "Milano"), [])
     def test_unreachable_keeps_previous(self):
         ps = [place("Marchesi", "https://m.it"), place("Luini", "https://l.it")]
         kept = add_from_sites(ps, {"https://m.it": ["marchesi1824"], "https://l.it": ["luini"]},

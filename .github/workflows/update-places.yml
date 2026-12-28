@@ -4,7 +4,7 @@ name: Aggiorna locali
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 4,16 * * *'  # ogni giorno alle 04:00 e alle 16:00 UTC
+    - cron: '0 4,10,16,22 * * *'  # ogni sei ore (UTC)
   push:
     branches: [main]
     paths: ['scripts/build_places.py', 'scripts/site_hours.py', 'scripts/profili.json', 'MilanoLocali/Resources/locali.json']
@@ -32,6 +32,7 @@ jobs:
           mkdir -p data/cache
           if git fetch --depth 1 origin data; then
             git show FETCH_HEAD:cache/instagram.json > data/cache/instagram.json
+            git show FETCH_HEAD:cache/siti-indovinati.json > data/cache/siti-indovinati.json || rm -f data/cache/siti-indovinati.json
           fi
       - name: Scarica i locali
         run: |
@@ -43,7 +44,7 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/dati/cache"
           cp -R docs/data "$RUNNER_TEMP/dati/site"
-          cp data/cache/instagram.json data/cache/curati-da-verificare.json "$RUNNER_TEMP/dati/cache/"
+          cp data/cache/instagram.json data/cache/siti-indovinati.json data/cache/curati-da-verificare.json "$RUNNER_TEMP/dati/cache/"
           # un solo commit, sempre sostituito: la storia dei dati non serve e peserebbe troppo
           export GIT_WORK_TREE="$RUNNER_TEMP/dati" GIT_INDEX_FILE="$RUNNER_TEMP/indice"
           export GIT_DIR="$GITHUB_WORKSPACE/.git"

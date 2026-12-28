@@ -15,6 +15,7 @@ I locali curati a mano (MilanoLocali/Resources/locali.json, solo Milano) arricch
 il locale si ritrova in OpenStreetMap; gli altri finiscono in data/cache/curati-da-verificare.json.
 Se mancano Instagram o gli orari si cercano nel sito del locale (gli orari con site_hours.py): prima quelli
 che possono dare gli orari, poi gli altri mai visti, infine tutti a rotazione in 8 settimane.
+Di chi non ha un sito si provano i domini più probabili: valgono solo se riportano il suo numero di telefono.
 
 Uso:
   pip install osmium duckdb                         # una volta sola
@@ -55,6 +56,7 @@ OUT = ROOT / "docs/data"
 CACHE = ROOT / "data/cache"  # non versionata
 REPORT = CACHE / "curati-da-verificare.json"  # locali di locali.json non ritrovati
 SITES = CACHE / "instagram.json"  # {sito: {"i": profili, "h": orari o null}}; una lista = visto solo per Instagram
+GUESSES = CACHE / "siti-indovinati.json"  # {id: sito, o "" se si è cercato senza trovarlo}
 COMUNI = CACHE / "comuni.geojson"
 COMUNI_URL = "https://raw.githubusercontent.com/openpolis/geojson-italy/master/geojson/limits_IT_municipalities.geojson"
 GEOFABRIK = "https://download.geofabrik.de/europe/italy/%s-latest.osm.pbf"
@@ -63,9 +65,10 @@ AMENITIES = {"restaurant", "bar", "cafe", "pub", "fast_food", "food_court", "ice
 SHOPS = {"pastry", "bakery", "confectionery"}
 MIN_PLACES = 130_000  # sotto questa soglia i dati sono incompleti: non pubblicare
 WEEKS = 8  # ogni sito già visto si ricontrolla dopo tante settimane
-BIG_TOWNS = 20  # le città con più locali: i loro siti si leggono per primi
+BIG_TOWNS = 60  # le città con più locali: i loro siti si leggono per primi
 MAX_VISITS = 20_000  # siti per esecuzione: 25.000 vanno bene, con 40.000 e 100.000 GitHub ha spento la macchina
 VISIT_MINUTES = 15   # e comunque non oltre questo tempo: i siti rimasti toccano alla volta dopo
+GUESS_MINUTES = 12   # per cercare il sito di chi non ce l'ha
 
 DAYS = ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"]
 _DAY = r"(?:Mo|Tu|We|Th|Fr|Sa|Su|PH)"
@@ -622,13 +625,30 @@ def closeness(handle, name):
     return 100 if h == joined else sum(len(w) >= 4 and w not in COMMON and w in h for w in words) + (len(joined) >= 5 and joined in h)
 
 
-def choose_instagram(handles, name, host, shared_host):
+def core(text, town):
+    """Quel che resta di un nome senza le parole comuni e la città: "Ristorante 81 Fondi" -> "81"."""
+    return "".join(w for w in norm(text).split() if w not in COMMON and w not in norm(town).split())
+
+
+def choose_instagram(handles, name, host, shared_host, town=""):
     """Il profilo che somiglia al nome o, se è l'unico, al dominio; altrimenti è un caso dubbio."""
+    flat = lambda s: re.sub(r"[^a-z0-9]", "", norm(s))
     handles = [h for h in handles if not ABROAD.search(h)]
     # accanto al suo il sito può linkare l'agenzia web, uno sponsor, un'altra sede: vale solo se uno somiglia più degli altri
     alike = sorted((h for h in handles if resembles(h, name)), key=lambda h: -closeness(h, name))
     if alike:
-        return alike[0] if len(alike) == 1 or closeness(alike[0], name) > closeness(alike[1], name) else None
+        if len(alike) == 1 or closeness(alike[0], name) > closeness(alike[1], name):
+            return alike[0]
+        # più sedi, o due profili dello stesso locale: decide la città, poi l'indirizzo del sito
+        here = [h for h in alike if len(flat(town)) >= 4 and flat(town) in flat(h) and flat(town) not in flat(name)]
+        same = [h for h in alike if not shared_host and flat(h) == flat(host.rsplit(".", 1)[0])]
+        return here[0] if len(here) == 1 else same[0] if len(same) == 1 and not here else None
+    # nomi corti: "MEC Restaurant" è mec.palermo, "Ristorante 81" è 81ristorante
+    short = core(name, town)
+    if len(short) >= (2 if short.isdigit() else 3) and not shared_host and not PORTALS.search(host):
+        same = [h for h in handles if core(re.sub(r"(\d+)", r" \1 ", h), town) == short]
+        if len(same) == 1:
+            return same[0]
     if len(handles) != 1:
         return None
     # portali, hotel e centri commerciali ospitano più locali: lì il dominio non basta
@@ -652,12 +672,23 @@ class SafeRedirect(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
-def fetch_page(url):
+def read_all(r, limit=3_000_000, seconds=25):
+    """La pagina, ma senza aspettare all'infinito chi la manda a gocce (o una radio che non finisce mai)."""
+    parts, size, end = [], 0, time.monotonic() + seconds
+    while size < limit and (part := r.read1(min(65_536, limit - size))):
+        parts.append(part)
+        size += len(part)
+        if time.monotonic() > end:
+            raise TimeoutError("pagina troppo lenta")
+    return b"".join(parts)
+
+
+def fetch_page(url, timeout=12):
     """(indirizzo finale, pagina)"""
     check_public(url)
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; aperto-web-app/3.0)"})
-    with urllib.request.build_opener(SafeRedirect).open(req, timeout=12) as r:
-        return r.geturl(), r.read(3_000_000).decode("utf-8", "ignore")
+    with urllib.request.build_opener(SafeRedirect).open(req, timeout=timeout) as r:
+        return r.geturl(), read_all(r).decode("utf-8", "ignore")
 
 
 def is_shallow(url):
@@ -827,7 +858,7 @@ def due(url, week):
     return zlib.crc32(url.encode()) % WEEKS == week % WEEKS
 
 
-def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS, guess=visit_guess):
+def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS, guess=visit_guess, towns={}):
     """Completa Instagram e orari dai siti; restituisce da conservare
     {sito: {"i": profili, "h": orari, "v": versione che li ha letti, "x": GONE o HOME se la pagina non c'è più,
     "u": indirizzo che risponde, per i siti ricavati dalle email}}."""
@@ -876,7 +907,7 @@ def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS,
     for p in todo:
         site, host = found.get(p["websiteURL"], {}), host_of(p["websiteURL"])
         if not p["instagramHandle"]:
-            p["instagramHandle"] = choose_instagram(site.get("i") or [], p["name"], host, len(names[host]) > 2)
+            p["instagramHandle"] = choose_instagram(site.get("i") or [], p["name"], host, len(names[host]) > 2, towns.get(p.get("c"), ""))
         if not p.get("hours") and site.get("h") and not site_hours.round_the_clock(site["h"]) and p["websiteURL"] in no_hours and site_matches(p) and not SEASONAL.search(norm(p["name"])):
             p["hours"], p["hoursFrom"] = site["h"], "site"
             p.pop("hoursText", None)
@@ -884,6 +915,85 @@ def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS,
         if p["websiteURL"] in GUESSED:
             p["websiteURL"] = found.get(p["websiteURL"], {}).get("u")
     return found
+
+
+def likely_hosts(p, town):
+    """I domini che un locale senza sito potrebbe avere, dal nome e dalla pagina Facebook."""
+    name = norm(p["name"])
+    joined, near = name.replace(" ", ""), norm(town).replace(" ", "")
+    if len(joined) < 5 or not any(len(w) >= 4 and w not in COMMON for w in name.split()):
+        return []
+    out = [joined + ".it", joined + ".com"]
+    if near and near not in joined:
+        out.append(joined + near + ".it")
+    kind = norm(p.get("categoria") or "")
+    if kind in ("ristorante", "pizzeria", "pasticceria", "bar") and kind not in joined:
+        out.append(kind + joined + ".it")
+    page = re.sub(r"[^a-z0-9]", "", (p.get("facebook") or "").lower())
+    if len(page) >= 5 and not page.isdigit():
+        out += [page + ".it", page + ".com"]
+    return [h for h in dict.fromkeys(out) if len(h) <= 60]
+
+
+def shows_phone(page, phone):
+    """Nella pagina c'è proprio questo numero, comunque sia scritto."""
+    digits = re.sub(r"\D", "", re.sub(r"^(\+|00)39", "", phone or ""))
+    if len(digits) < 8:
+        return False
+    gap = r"(?:[\s./()\-]|&nbsp;|%20)*"
+    return re.search(r"(?<!\d)(?:(?:\+|00)?39" + gap + ")?" + gap.join(digits) + r"(?!\d)", page) is not None
+
+
+def find_site(p, hosts, fetch=lambda u: fetch_page(u, 6)):
+    """Il sito del locale tra i domini probabili: vale solo se riporta il suo numero di telefono."""
+    for host in hosts:
+        for u in (f"https://{host}/", f"https://www.{host}/", f"http://{host}/"):
+            try:
+                final, page = fetch(u)
+            except Exception as e:
+                if isinstance(e, TimeoutError) or isinstance(getattr(e, "reason", None), TimeoutError):
+                    break  # non risponde: inutile riprovare con un altro indirizzo
+                continue
+            if PORTALS.search(host_of(final)) or is_hijacked(u, final, page):
+                break
+            if shows_phone(page, p["phone"]):
+                return u
+            link = re.search(r"""href=["']([^"'#]*contatt[^"'#]*)["']""", page, re.I)
+            try:
+                if link and shows_phone(fetch(urllib.parse.urljoin(final, html.unescape(link[1])))[1], p["phone"]):
+                    return u
+            except Exception:
+                pass
+            break
+    return ""
+
+
+def guess_sites(places, known, towns, find=find_site, alive=resolve, minutes=GUESS_MINUTES, batch=2000):
+    """Cerca il sito di chi ha solo il telefono, un po' per volta e dalle città più grandi; restituisce known aggiornato."""
+    ids = {p["id"] for p in places}
+    known = {i: u for i, u in known.items() if i in ids}
+    size = Counter(p.get("c") for p in places)
+    todo = [p for p in places if not p["websiteURL"] and p.get("phone") and p["id"] not in known]
+    todo.sort(key=lambda p: (-size[p.get("c")], zlib.crc32(p["id"].encode())))
+    end, tried = time.monotonic() + minutes * 60, 0
+    with ThreadPoolExecutor(48) as pool:
+        for start in range(0, len(todo), batch):
+            if time.monotonic() >= end:
+                break
+            group = todo[start:start + batch]
+            hosts = {p["id"]: likely_hosts(p, towns.get(p.get("c"), "")) for p in group}
+            every = sorted({h for hs in hosts.values() for h in hs})
+            live = {h for h, ok in zip(every, pool.map(alive, every)) if ok}
+            look = lambda p: find(p, [h for h in hosts[p["id"]] if h in live]) if time.monotonic() < end else None
+            for p, url in zip(group, pool.map(look, group)):
+                if url is not None:
+                    known[p["id"]] = url
+                    tried += 1
+    for p in places:
+        if not p["websiteURL"]:
+            p["websiteURL"] = known.get(p["id"]) or None
+    notice(f"siti cercati dal nome: {tried} locali, da fare {len(todo) - tried}, trovati finora {sum(map(bool, known.values()))}")
+    return known
 
 
 def share_between_branches(places):
@@ -1122,12 +1232,15 @@ def main():
     missing = merge_curated(milano, json.loads(CURATED.read_text()))
     CACHE.mkdir(parents=True, exist_ok=True)
     previous = json.loads(SITES.read_text()) if SITES.exists() else {}
+    towns = {c: item[0] for c, item in (comuni.items.items() if isinstance(comuni.items, dict) else enumerate(comuni.items))}
+    guesses = guess_sites(places, json.loads(GUESSES.read_text()) if GUESSES.exists() else {}, towns, minutes=0 if args.no_sites else GUESS_MINUTES)
+    GUESSES.write_text(json.dumps(guesses, ensure_ascii=False, indent=0, sort_keys=True) + "\n")
     before = sum(1 for p in places if p["instagramHandle"])
     week = datetime.date.today().toordinal() // 7
     if args.no_sites:
-        sites = add_from_sites(places, previous, lambda url: None, week, guess=lambda url: None)
+        sites = add_from_sites(places, previous, lambda url: None, week, guess=lambda url: None, towns=towns)
     else:
-        sites = add_from_sites(places, previous, visit_site, week)
+        sites = add_from_sites(places, previous, visit_site, week, towns=towns)
         SITES.write_text(json.dumps(sites, ensure_ascii=False, indent=0, sort_keys=True) + "\n")
     from_sites = sum(1 for p in places if p["instagramHandle"]) - before
     hours_from_sites = sum(1 for p in places if p.get("hoursFrom"))
