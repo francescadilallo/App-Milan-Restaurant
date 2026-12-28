@@ -6,6 +6,7 @@ struct OpenPlace: Identifiable {
     let name: String
     let km: Double
     let until: String? // nil = aperto 24 ore
+    var opens: String? = nil // se adesso è chiuso: quando apre
     let link: URL
 
     var distance: String {
@@ -17,7 +18,8 @@ struct OpenPlace: Identifiable {
 /// Quello che il widget mostra in un certo momento.
 enum NearbyState {
     case open(count: Int, places: [OpenPlace])
-    case toCheck(count: Int) // nessun aperto confermato: quanti posti ci sono qui vicino
+    case opening(places: [OpenPlace]) // nessun aperto confermato: i primi che aprono, entro 12 ore
+    case toCheck(count: Int) // non si sa neanche quello: quanti posti ci sono qui vicino
     case noLocation
     case offline
 }
@@ -51,19 +53,35 @@ struct Nearby {
             const places = [\(places.map(\.json).joined(separator: ","))];
             globalThis.openAt = ms => { const d = new Date(ms); return places.map(p => {
               const s = Hours.getStatus(p, d);
+              if (s.state === 'closed' && s.opensIn <= 720) return `+${s.opensIn} ${s.opensAt}`;
               return s.state !== 'open' ? '' : s.allDay ? '24' : s.closesIn >= 15 ? s.closesAt : ''; }); };
             """)
         self.context = context
     }
 
-    func state(at date: Date) -> NearbyState {
+    func state(at date: Date, onlyClosed: Bool = false) -> NearbyState {
         let result = context.objectForKeyedSubscript("openAt")?.call(withArguments: [date.timeIntervalSince1970 * 1000])?.toArray() as? [String]
         guard let result, result.count == places.count else { return .offline } // non deve sembrare "tutto chiuso"
-        let open = zip(places, result).filter { !$0.1.isEmpty }
-        if open.isEmpty { return .toCheck(count: total) }
+        let known = zip(places, result).filter { !$0.1.isEmpty }
+        let open = onlyClosed ? [] : known.filter { !$0.1.hasPrefix("+") } // onlyClosed: per le prove
+        if open.isEmpty {
+            let next = opening(known)
+            return next.isEmpty ? .toCheck(count: total) : .opening(places: next)
+        }
         return .open(count: open.filter { $0.0.km <= Self.nearKm }.count, places: open.prefix(4).map { place, until in
             OpenPlace(id: place.id, name: place.name, km: place.km, until: until == "24" ? nil : until, link: PlaceLink.url(id: place.id, tile: place.tile))
         })
+    }
+
+    /// Chi apre per primo ("+249 06:30"), a due passi se c'è; a pari orario il più vicino.
+    private func opening(_ closed: [(Place, String)]) -> [OpenPlace] {
+        let near = closed.filter { $0.0.km <= Self.nearKm }
+        return (near.isEmpty ? closed : near).compactMap { place, text -> (Int, OpenPlace)? in
+            let parts = text.dropFirst().split(separator: " ")
+            guard parts.count == 2, let wait = Int(parts[0]) else { return nil }
+            return (wait, OpenPlace(id: place.id, name: place.name, km: place.km, until: nil, opens: String(parts[1]), link: PlaceLink.url(id: place.id, tile: place.tile)))
+        }
+        .sorted { ($0.0, $0.1.km) < ($1.0, $1.1.km) }.prefix(4).map(\.1)
     }
 
     private static var hoursFile: URL? {

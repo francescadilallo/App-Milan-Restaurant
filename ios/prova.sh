@@ -87,7 +87,7 @@ xcrun simctl terminate "$udid" $id; xcrun simctl privacy "$udid" reset location 
 scena 10-permesso it 4 "locate(); return 'permesso';"
 
 xcrun simctl listapps "$udid" | grep -a "aperto" | tee -a "$log"
-for atteso in '"ready":true,"fonte":"gps","citta":"Milano"' '"gl":true' '"senzaRete":true' '"testo":"1.35","esceDiLato":false,"scritteIngrandite":true' 'Stasera alle 20:30.' 'widget aperti=' 'dal widget: '; do
+for atteso in '"ready":true,"fonte":"gps","citta":"Milano"' '"gl":true' '"senzaRete":true' '"testo":"1.35","esceDiLato":false,"scritteIngrandite":true' 'Stasera alle 20:30.' 'widget aperti=' 'widget di notte: ' 'dal widget: '; do
   grep -qaF "$atteso" "$log" || { echo "PROVA FALLITA: $atteso" | tee -a "$log"; exit 1; }
 done
 # app e widget devono contare gli stessi locali; pochi di scarto: il widget esclude chi chiude entro 15 minuti

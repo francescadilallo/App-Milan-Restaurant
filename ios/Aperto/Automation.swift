@@ -44,6 +44,7 @@ enum Automation {
 
 private struct WidgetPreview: View {
     @State private var state: NearbyState?
+    @State private var night: NearbyState = .toCheck(count: 237)
     private let locator = Locator(.quick)
 
     var body: some View {
@@ -52,7 +53,11 @@ private struct WidgetPreview: View {
                 SmallView(state: state).padding(16).frame(width: 170, height: 170).background(WidgetBackground()).clipShape(.rect(cornerRadius: 26))
                 MediumView(state: state).padding(16).frame(width: 364, height: 170).background(WidgetBackground()).clipShape(.rect(cornerRadius: 26))
                 LockView(state: state).font(.system(size: 14)).foregroundStyle(.white).frame(width: 172, height: 76)
-                SmallView(state: .toCheck(count: 237)).padding(16).frame(width: 170, height: 170).background(WidgetBackground()).clipShape(.rect(cornerRadius: 26))
+                HStack(spacing: 24) {
+                    SmallView(state: night).padding(16).frame(width: 170, height: 170).background(WidgetBackground()).clipShape(.rect(cornerRadius: 26))
+                    SmallView(state: .toCheck(count: 237)).padding(16).frame(width: 170, height: 170).background(WidgetBackground()).clipShape(.rect(cornerRadius: 26))
+                }
+                MediumView(state: night).padding(16).frame(width: 364, height: 170).background(WidgetBackground()).clipShape(.rect(cornerRadius: 26))
             }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
@@ -65,6 +70,9 @@ private struct WidgetPreview: View {
                 let loaded = Date.now, now = Automation.date ?? .now
                 let states = (0..<6).map { nearby.state(at: now.addingTimeInterval(Double($0) * 900)) }
                 state = states[0]
+                // di notte, senza chi è aperto: devono restare i primi che aprono
+                night = nearby.state(at: now, onlyClosed: true)
+                if case .opening(let next) = night, let first = next.first { print("APERTO_POSIZIONE widget di notte: \(first.name) \(first.opens ?? "")") }
                 guard case .open(let count, let places) = states[0] else { return }
                 Automation.report("widget aperti=\(count) primo=\(places.first?.name ?? "-") link=\(places.first?.link.absoluteString ?? "-") dati=\(loaded.timeIntervalSince(start))s calcolo=\(Date.now.timeIntervalSince(loaded))s memoria=+\(memory() - before)MB")
             } catch { Automation.report("widget errore \(error)") }
