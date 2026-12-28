@@ -26,10 +26,8 @@ enum Spotlight {
         let before = working
         working = Task {
             await before?.value
-            let index = CSSearchableIndex.default()
             do {
-                try await index.deleteSearchableItems(withDomainIdentifiers: [domain])
-                if !favorites.isEmpty { try await index.indexSearchableItems(favorites.map(item)) }
+                try await replace(with: favorites)
                 #if DEBUG
                 print("APERTO_POSIZIONE preferiti nella ricerca=\(favorites.count) primo=\(favorites.first?.place ?? "-")")
                 #endif
@@ -38,6 +36,21 @@ enum Spotlight {
                 #if DEBUG
                 print("APERTO_POSIZIONE ricerca errore \(error)")
                 #endif
+            }
+        }
+    }
+
+    /// Il servizio di sistema a volte non risponde subito: si riprova una volta.
+    private static func replace(with favorites: [Favorite]) async throws {
+        let index = CSSearchableIndex.default()
+        for last in [false, true] {
+            do {
+                try await index.deleteSearchableItems(withDomainIdentifiers: [domain])
+                if !favorites.isEmpty { try await index.indexSearchableItems(favorites.map(item)) }
+                return
+            } catch {
+                if last { throw error }
+                try await Task.sleep(nanoseconds: 2_000_000_000)
             }
         }
     }

@@ -28,9 +28,10 @@ jobs:
           xcodebuild -version | tee out/registro.txt
           brew install xcodegen >/dev/null
           cd ios && xcodegen generate
+          # firmata "in locale": senza firma il simulatore rifiuta la ricerca dell'iPhone (CSIndexErrorDomain -1003)
           set -o pipefail
           xcodebuild -project Aperto.xcodeproj -scheme Aperto -configuration Debug -sdk iphonesimulator \
-            -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build 2>&1 \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGN_IDENTITY=- CODE_SIGN_STYLE=Manual build 2>&1 \
             | tee /tmp/build.log | grep -E "error:|warning:|BUILD" | tee -a ../out/registro.txt
       - name: Prova nel simulatore
         timeout-minutes: 60  # se si blocca, le schermate già fatte si salvano lo stesso
