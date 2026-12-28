@@ -969,12 +969,15 @@ def find_site(p, hosts, fetch=lambda u: fetch_page(u, 6)):
 
 
 def guess_sites(places, known, towns, find=find_site, alive=resolve, minutes=GUESS_MINUTES, batch=2000):
-    """Cerca il sito di chi ha solo il telefono, un po' per volta e dalle città più grandi; restituisce known aggiornato."""
+    """Cerca il sito di chi ha solo il telefono, un po' per volta in tutte le città; restituisce known aggiornato."""
     ids = {p["id"] for p in places}
     known = {i: u for i, u in known.items() if i in ids}
-    size = Counter(p.get("c") for p in places)
     todo = [p for p in places if not p["websiteURL"] and p.get("phone") and p["id"] not in known]
-    todo.sort(key=lambda p: (-size[p.get("c")], zlib.crc32(p["id"].encode())))
+    lines = defaultdict(list)
+    for p in sorted(todo, key=lambda p: zlib.crc32(p["id"].encode())):
+        lines[p.get("c")].append(p)
+    rank = {p["id"]: (len(line) < 100, (i + 1) / len(line)) for line in lines.values() for i, p in enumerate(line)}
+    todo.sort(key=lambda p: rank[p["id"]])  # un pezzetto di ogni città per volta, i paesi alla fine
     end, tried = time.monotonic() + minutes * 60, 0
     with ThreadPoolExecutor(48) as pool:
         for start in range(0, len(todo), batch):

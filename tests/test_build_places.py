@@ -123,6 +123,12 @@ class InstagramFromSites(unittest.TestCase):
         b.guess_sites(ps, known, {1: "Palermo"}, find, lambda h: True)
         self.assertEqual((seen, ps[0]["websiteURL"]), ([], "https://koffea.it/"))
         self.assertEqual(b.likely_hosts({"name": "Bar Milano"}, "Milano"), [])
+    def test_guess_visits_every_town(self):
+        ps = [{**place(f"Locale {c} {i}", None), "id": f"{c}-{i}", "phone": "+39091545270", "c": c} for c, n in ((1, 400), (2, 200), (3, 50)) for i in range(n)]
+        order = []
+        b.guess_sites(ps, {}, {}, lambda p, hosts: order.append(p["c"]) or "", lambda h: False, batch=1)
+        self.assertEqual((len(order), set(order[600:])), (650, {3}))
+        self.assertTrue(90 <= order[:300].count(2) <= 110)
     def test_unreachable_keeps_previous(self):
         ps = [place("Marchesi", "https://m.it"), place("Luini", "https://l.it")]
         kept = add_from_sites(ps, {"https://m.it": ["marchesi1824"], "https://l.it": ["luini"]},
