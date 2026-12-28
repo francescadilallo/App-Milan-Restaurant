@@ -5,7 +5,7 @@ import WebKit
 final class Bridge: NSObject, WKScriptMessageHandlerWithReply {
     weak var presenter: UIViewController?
     var onStatusBar: (Bool) -> Void = { _ in }
-    private let locator = Locator()
+    private let quick = Locator(.quick), precise = Locator(.precise)
     private let tap = UIImpactFeedbackGenerator(style: .light)
 
     func userContentController(_ controller: WKUserContentController, didReceive message: WKScriptMessage,
@@ -15,6 +15,7 @@ final class Bridge: NSObject, WKScriptMessageHandlerWithReply {
         }
         switch type {
         case "location":
+            let locator = body["precise"] as? Bool == true ? precise : quick
             locator.find { [locator] location in
                 guard let location else { return replyHandler(nil, locator.isDenied ? "permesso negato" : "posizione non disponibile") }
                 replyHandler(["latitude": location.coordinate.latitude, "longitude": location.coordinate.longitude,

@@ -57,8 +57,8 @@ final class SiteFiles: NSObject, WKURLSchemeHandler {
         let oldData = old.flatMap { try? Data(contentsOf: $0) }
         var components = URLComponents(url: Self.site.appendingPathComponent(path), resolvingAgainstBaseURL: false)!
         components.query = query
-        let request = URLRequest(url: components.url!, cachePolicy: .reloadRevalidatingCacheData, timeoutInterval: oldData == nil ? 25 : 6)
-        do {
+        let request = URLRequest(url: components.url!, cachePolicy: .reloadRevalidatingCacheData, timeoutInterval: 25)
+        let download = Task { @MainActor in
             #if DEBUG
             if Automation.offline { throw URLError(.notConnectedToInternet) }
             #endif
@@ -66,9 +66,25 @@ final class SiteFiles: NSObject, WKURLSchemeHandler {
             guard (response as? HTTPURLResponse)?.statusCode == 200 else { throw URLError(.badServerResponse) }
             save(data, to: file, replacing: isTile ? copies(of: name) : [])
             return data
-        } catch {
-            if let oldData { return oldData }
-            throw error
+        }
+        guard let oldData else { return try await download.value }
+        return await Self.quickest(download, or: oldData)
+    }
+
+    /// Con poca rete non si aspetta: dopo 2 secondi vale la copia, e quella nuova si salva per la prossima volta.
+    @MainActor private static func quickest(_ download: Task<Data, Error>, or copy: Data) async -> Data {
+        await withCheckedContinuation { continuation in
+            var answered = false
+            func answer(_ data: Data) {
+                guard !answered else { return }
+                answered = true
+                continuation.resume(returning: data)
+            }
+            Task { @MainActor in answer((try? await download.value) ?? copy) }
+            Task { @MainActor in
+                try? await Task.sleep(nanoseconds: 2_000_000_000)
+                answer(copy)
+            }
         }
     }
 

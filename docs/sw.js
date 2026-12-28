@@ -1,7 +1,7 @@
 /* Prima la rete, poi la copia salvata: l'app resta aggiornata e si apre anche offline o con poco segnale */
 const CACHE = 'aperto-v3';
 const MAX_TILES = 80;   // riquadri di dati conservati: circa 5 città
-const PATIENCE = 4000;  // oltre questi millisecondi, se c'è una copia, si usa quella
+const PATIENCE = 2000;  // oltre questi millisecondi, se c'è una copia, si usa quella
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => {

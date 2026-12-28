@@ -26,7 +26,7 @@ xcrun simctl install "$udid" "$app" || exit 1
 
 wait_data='const until = async (f, s) => { for (let i = 0; i < s * 10; i++) { try { if (f()) return true; } catch {} await new Promise(r => setTimeout(r, 100)); } return false; };
 const pause = s => new Promise(r => setTimeout(r, s * 1000));
-const ready = await until(() => dataState === "ready" && here.km >= 8, 60);'
+const ready = await until(() => dataState === "ready" && here.km >= 8, 60), secondi = Math.round(performance.now() / 100) / 10;'
 
 # scena <nome> <lingua> <secondi> <script>: apre l'app, esegue lo script e fotografa
 quando="2026-12-18T17:30:00Z" # un venerdì normale, 18:30 in Italia
@@ -57,7 +57,7 @@ con_posizione 1-vicino it 2 "if (!localStorage.mlObSeen) document.getElementById
   const l = Store.all().find(x => x.instagramHandle);
   const before = history.length; showDetail(l); const deep = location.hash; history.back(); await pause(1);
   return JSON.stringify({ ready, fonte: here.source, citta: here.city.name, aperti: document.getElementById('vicino-subtitle').textContent, lingua: I18N.lang,
-    native: !!nativeApp, cronologia: history.length > before && deep.startsWith('#locale=') && isActive('vicino'), benvenuto: localStorage.mlObSeen });"
+    native: !!nativeApp, cronologia: history.length > before && deep.startsWith('#locale=') && isActive('vicino'), benvenuto: localStorage.mlObSeen, secondi });"
 scena 2-mappa it 3 "$wait_data openTab('mappa'); const gl = await until(() => mapLayers.size > 0, 40); await pause(6);
   return JSON.stringify({ gl, pin: document.querySelectorAll('.pin').length, riserva: document.querySelectorAll('.leaflet-tile').length });"
 scena 3-quartieri it 2 "$wait_data openTab('scopri'); await pause(6);

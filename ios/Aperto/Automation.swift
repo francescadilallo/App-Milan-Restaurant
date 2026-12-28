@@ -44,7 +44,7 @@ enum Automation {
 
 private struct WidgetPreview: View {
     @State private var state: NearbyState?
-    private let locator = Locator()
+    private let locator = Locator(.quick)
 
     var body: some View {
         VStack(spacing: 24) {

@@ -8,7 +8,7 @@ struct NearbyEntry: TimelineEntry {
 
 @MainActor
 final class NearbyProvider: @preconcurrency TimelineProvider {
-    private let locator = Locator(isWidget: true)
+    private let locator = Locator(.widget)
 
     private static let example = NearbyEntry(date: .now, state: .open(count: 24, places: [("Bar Centrale", 0.12, "23:30"), ("Osteria del Corso", 0.28, "23:00"), ("Gelateria Aurora", 0.41, "00:30")].map {
         OpenPlace(id: $0.0, name: $0.0, km: $0.1, until: $0.2, link: Nearby.site)

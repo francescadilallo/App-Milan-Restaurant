@@ -240,13 +240,27 @@ function locate() {
   if (!navigator.geolocation) return denied();
   geoState = 'pending';
   renderCurrent();
+  // prima quella approssimativa, che arriva subito; quella precisa può metterci 10 secondi e corregge dopo
   navigator.geolocation.getCurrentPosition(pos => {
     me = { lat: pos.coords.latitude, lon: pos.coords.longitude };
     geoState = 'granted';
     _locatedAt = Date.now();
     showUserMarker();
     decideHere();
-  }, denied, { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 });
+    if (!(pos.coords.accuracy <= 30)) refinePosition();
+  }, denied, { enableHighAccuracy: false, timeout: 10000, maximumAge: 120000 });
+}
+
+function refinePosition() {
+  navigator.geolocation.getCurrentPosition(pos => {
+    me = { lat: pos.coords.latitude, lon: pos.coords.longitude };
+    showUserMarker();
+    // chi sta cercando, o guarda un'altra città, non va interrotto
+    if (!here || here.source !== 'gps' || searchQuery || filterZona || isActive('mappa')) return;
+    const moved = distOf({ latitude: me.lat, longitude: me.lon });
+    if (moved > 0.2) decideHere();
+    else if (moved > 0.02) { Object.assign(here, me); invalidate(); renderCurrent(); } // stessi locali, distanze giuste
+  }, () => {}, { enableHighAccuracy: true, timeout: 10000, maximumAge: 5000 });
 }
 
 /* Si riapre l'app dopo un po': orari aggiornati e, se ci si è spostati, locali del posto nuovo */
@@ -259,12 +273,7 @@ function comeBack() {
   if (nativeApp && geoState === 'denied') return locate(); // magari l'ha appena attivata nelle Impostazioni
   if (geoState !== 'granted' || Date.now() - _locatedAt < 2 * 60000) return;
   _locatedAt = Date.now();
-  navigator.geolocation.getCurrentPosition(pos => {
-    me = { lat: pos.coords.latitude, lon: pos.coords.longitude };
-    showUserMarker();
-    // chi sta cercando, o guarda un'altra città, non va interrotto
-    if (here && here.source === 'gps' && !searchQuery && !filterZona && !isActive('mappa') && distOf({ latitude: me.lat, longitude: me.lon }) > 0.2) decideHere();
-  }, () => {}, { enableHighAccuracy: true, timeout: 10000, maximumAge: 5000 });
+  refinePosition();
 }
 
 /* Parte dalla posizione; se manca, o si è all'estero, dall'ultima città scelta (o Milano) */

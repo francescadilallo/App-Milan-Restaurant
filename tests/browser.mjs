@@ -204,6 +204,16 @@ try {
   await until(ready, 40000); await tab('preferiti');
   check('preferiti aggiornati', await until(`!!favorites.get('${old}').hours`, 15000));
 
+  // la posizione precisa può tardare: i locali si vedono già con quella approssimativa, poi si correggono le distanze
+  await js(`{ window._vera = navigator.geolocation.getCurrentPosition; here = null; const dai = (lat, longitude, accuracy) => ({ coords: { latitude: lat, longitude, accuracy } });
+    navigator.geolocation.getCurrentPosition = (ok, no, o) => o.enableHighAccuracy ? (window._precisa = lat => ok(dai(lat, 9.189, 10))) : ok(dai(45.4655, 9.189, 150)); locate(); }`);
+  const early = await until(`${ready} && here.source === 'gps' && here.km >= 8 && nearby().length > 50`, 40000);
+  await js(`_precisa(45.4664)`);
+  const near = await js(`here.lat === 45.4664 && dataState === 'ready'`);
+  await js(`_precisa(45.4755)`);
+  check('posizione subito, precisa dopo', early && near && await until(`${ready} && here.lat === 45.4755 && nearby().length > 50`, 20000), [early, near]);
+  await js(`navigator.geolocation.getCurrentPosition = _vera`);
+
   // posizione che manca: le impostazioni si nominano solo se manca il permesso
   const refuse = code => js(`navigator.geolocation.getCurrentPosition = (ok, no) => no({ code: ${code} }); $('toast').textContent = ''; locate(); openTab('scopri'); [...document.querySelectorAll('.btn')].find(b => b.textContent.includes(t('myPosition'))).click(); $('toast').textContent + '|' + here.notice`);
   const [noSignal, noPermission] = [await refuse(2), await refuse(1)];
