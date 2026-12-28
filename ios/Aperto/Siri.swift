@@ -28,7 +28,7 @@ struct AppShortcuts: AppShortcutsProvider {
 struct NearbySnippet: View {
     let state: NearbyState
     var body: some View {
-        MediumView(state: state).padding(16).frame(height: 170).frame(maxWidth: .infinity).background(WidgetBackground())
+        MediumView(state: state, links: false).padding(16).frame(height: 170).frame(maxWidth: .infinity).background(WidgetBackground())
     }
 }
 
@@ -36,15 +36,39 @@ enum NearbyAnswer {
     @MainActor
     static func now() async -> NearbyState {
         guard let point = await position() else { return .noLocation }
-        guard let nearby = try? await Nearby(around: point) else { return .offline }
-        #if DEBUG
-        return nearby.state(at: Automation.date ?? .now)
-        #else
-        return nearby.state(at: .now)
-        #endif
+        // Siri si arrende dopo pochi secondi: meglio dire "riprova" che farle dare un errore
+        return await withTaskGroup(of: NearbyState.self) { group in
+            group.addTask {
+                guard let nearby = try? await Nearby(around: point, hurry: true) else { return .offline }
+                #if DEBUG
+                return nearby.state(at: Automation.date ?? .now)
+                #else
+                return nearby.state(at: .now)
+                #endif
+            }
+            group.addTask {
+                try? await Task.sleep(for: .seconds(5))
+                return .offline
+            }
+            let first = await group.next() ?? .offline
+            group.cancelAll()
+            return first
+        }
     }
 
-    /// Siri non può aspettare: dopo 4 secondi vale l'ultima posizione trovata dall'app.
+    private static var prepared = false
+
+    /// Mentre l'app è aperta scarica quello che servirà a Siri per rispondere subito.
+    static func prepare(around point: CLLocationCoordinate2D) {
+        guard !prepared else { return }
+        prepared = true
+        Task.detached(priority: .utility) {
+            try? await Task.sleep(for: .seconds(5)) // prima la pagina
+            _ = try? await Nearby(around: point)
+        }
+    }
+
+    /// Dopo un secondo e mezzo vale l'ultima posizione trovata dall'app.
     @MainActor
     private static func position() async -> CLLocationCoordinate2D? {
         let locator = Locator(.quick)
@@ -57,7 +81,7 @@ enum NearbyAnswer {
                 continuation.resume(returning: location)
             }
             locator.find { answer($0) }
-            DispatchQueue.main.asyncAfter(deadline: .now() + 4) { withExtendedLifetime(locator) { answer(nil) } }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) { withExtendedLifetime(locator) { answer(nil) } }
         }
         return found?.coordinate ?? LastSpot.value
     }

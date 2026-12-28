@@ -1106,7 +1106,7 @@ def download(area, folder):
     if not path.exists():
         part = path.with_suffix(".part")
         req = urllib.request.Request(GEOFABRIK % area, headers={"User-Agent": "aperto-web-app/3.0"})
-        for attempt in range(4):
+        for attempt, pause in enumerate((30, 60, 120, 240, 480, 0)):  # il server a volte si ferma per qualche minuto
             try:
                 with urllib.request.urlopen(req, timeout=120) as r, open(part, "wb") as f:
                     shutil.copyfileobj(r, f, 1 << 20)
@@ -1116,8 +1116,8 @@ def download(area, folder):
                 part.rename(path)
                 break
             except Exception as e:
-                print(f"{area}, tentativo {attempt + 1} fallito: {e}", file=sys.stderr)
-                time.sleep(30 * (attempt + 1))
+                notice(f"{area}, tentativo {attempt + 1} fallito: {e}")
+                time.sleep(pause)
         else:
             sys.exit(f"Estratto {area} non disponibile: dati non aggiornati.")
     return path

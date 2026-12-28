@@ -92,6 +92,7 @@ struct SmallView: View {
 
 struct MediumView: View {
     let state: NearbyState
+    var links = true // nel riquadro di Siri si legge soltanto
 
     var body: some View {
         HStack(spacing: 18) {
@@ -99,14 +100,7 @@ struct MediumView: View {
                 Count(state: state).frame(width: 104)
                 VStack(alignment: .leading, spacing: 9) {
                     ForEach(state.places.prefix(3)) { place in
-                        Link(destination: place.link) {
-                            VStack(alignment: .leading, spacing: 1) {
-                                Text(place.name).font(.system(size: 15, weight: .semibold))
-                                Text("\(place.distance) · \(Words.until(place))").font(.system(size: 12.5)).opacity(0.75)
-                            }
-                            .lineLimit(1)
-                            .frame(maxWidth: .infinity, alignment: .leading)
-                        }
+                        if links { Link(destination: place.link) { row(place) } } else { row(place) }
                     }
                 }
                 .frame(maxHeight: .infinity)
@@ -115,6 +109,15 @@ struct MediumView: View {
                 Count(state: state)
             }
         }
+    }
+
+    private func row(_ place: OpenPlace) -> some View {
+        VStack(alignment: .leading, spacing: 1) {
+            Text(place.name).font(.system(size: 15, weight: .semibold))
+            Text("\(place.distance) · \(Words.until(place))").font(.system(size: 12.5)).opacity(0.75)
+        }
+        .lineLimit(1)
+        .frame(maxWidth: .infinity, alignment: .leading)
     }
 }
 

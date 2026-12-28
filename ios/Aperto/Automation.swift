@@ -61,7 +61,9 @@ private struct SiriPreview: View {
         .task {
             let answer = await NearbyAnswer.now()
             state = answer
+            let start = Date.now // la seconda volta i dati ci sono già, come dopo aver aperto l'app
             let run = (try? await OpenNearbyIntent().perform()) != nil
+            print("APERTO_POSIZIONE siri in \(Date.now.timeIntervalSince(start)) secondi")
             Automation.report("siri: \(NearbyAnswer.text(answer)) comando=\(run) frasi=\(AppShortcuts.appShortcuts.count)")
         }
     }

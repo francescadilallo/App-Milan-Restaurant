@@ -35,8 +35,9 @@ struct Nearby {
     private let total: Int // tutti i locali entro nearKm, anche senza orari
     private let context: JSContext
 
-    init(around point: CLLocationCoordinate2D) async throws {
-        let (cities, version) = try await Self.readIndex()
+    /// `hurry`: basta l'elenco scaricato negli ultimi giorni, per rispondere subito.
+    init(around point: CLLocationCoordinate2D, hurry: Bool = false) async throws {
+        let (cities, version) = try await Self.readIndex(hurry: hurry)
         var found: [Place] = [], total = 0
         for tile in Self.tiles(around: point, km: Self.farKm) {
             guard let data = try await Self.tile(tile, version: version) else { continue }
@@ -120,8 +121,17 @@ struct Nearby {
     }
 
     /// I nomi dei comuni (servono per il giorno del patrono) e la versione dei dati.
-    private static func readIndex() async throws -> ([Int: String], String) {
-        guard let data = try await fetch("data/index.json") else { throw URLError(.badServerResponse) }
+    private static func readIndex(hurry: Bool) async throws -> ([Int: String], String) {
+        let copy = FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask)[0].appendingPathComponent("indice.json")
+        let saved = (try? copy.resourceValues(forKeys: [.contentModificationDateKey]))?.contentModificationDate
+        let data: Data
+        if hurry, let saved, saved.timeIntervalSinceNow > -3 * 86400, let kept = try? Data(contentsOf: copy) {
+            data = kept
+        } else {
+            guard let fresh = try await fetch("data/index.json") else { throw URLError(.badServerResponse) }
+            try? fresh.write(to: copy, options: .atomic)
+            data = fresh
+        }
         // "cities":[["Roma","RM",…],["Milano",…  Letto a mano: aprire tutto il JSON costerebbe troppa memoria
         let quote = UInt8(ascii: "\""), bracket = UInt8(ascii: "[")
         guard let start = data.range(of: Data(#""cities":["#.utf8))?.upperBound, let end = data.range(of: Data(#""regions":"#.utf8))?.lowerBound else { throw URLError(.cannotParseResponse) }
