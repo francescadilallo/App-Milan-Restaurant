@@ -71,6 +71,7 @@ scena 3-quartieri it 2 "$wait_data openTab('scopri'); await pause(6);
 scena 3b-quando it 2 "$wait_data document.querySelector('#cat-bar .when-chip').click(); await pause(1); document.querySelector('[data-when=cena]').click(); await pause(2); return document.getElementById('clock').textContent + ' ' + document.getElementById('vicino-subtitle').textContent;"
 scena 4-dettaglio it 2 "$wait_data showDetail(Store.all().find(x => x.id === 'marchesi-duomo')); await pause(5); return currentDetail.name;"
 scena 4b-aperto it 2 "$wait_data $scheda return currentDetail.name;"
+scena 4c-confronto it 1 "$wait_data document.querySelector('#vicino-list .locale-open').click(); await pause(2); document.getElementById('compare-next').click(); await pause(4); const giusto = currentDetail === _rows[1]; history.back(); await pause(1); const elenco = isActive('vicino'); document.querySelector('#vicino-list .locale-open').click(); document.getElementById('compare-next').click(); await pause(4); return 'confronto giusto=' + giusto + ' indietro=' + elenco;"
 scena 5-condividi it 3 "$wait_data shareLocale(Store.all().find(x => x.id === 'marchesi-duomo')); return 'condividi';"
 scena 6-scuro-inglese en 2 "localStorage.mlTheme = 'dark'; applyLook(); applyTexts(); $wait_data const lingua = I18N.lang; showZona('Milano', 'Navigli'); await pause(4); localStorage.removeItem('mlTheme'); return lingua;"
 # testo ingrandito nelle impostazioni dell'iPhone: si misura una scritta vera, che deve crescere
@@ -111,7 +112,7 @@ xcrun simctl terminate "$udid" $id; xcrun simctl privacy "$udid" reset location 
 scena 10-permesso it 4 "locate(); return 'permesso';"
 
 xcrun simctl listapps "$udid" | grep -a "aperto" | tee -a "$log"
-for atteso in '"ready":true,"fonte":"gps","citta":"Milano"' '"riaperta":true,"fonte":"gps"' '"gl":true' '"senzaRete":true' '"testo":"1.35","esceDiLato":false,"scritteIngrandite":true' 'Stasera alle 20:30.' 'widget aperti=' 'widget di notte: ' 'dal widget: ' 'comando rapido: Ci sono ' 'comando rapido: There are ' 'comando=true' 'preferiti nella ricerca=1 primo=marchesi-duomo@' 'scorciatoia preferiti'; do
+for atteso in '"ready":true,"fonte":"gps","citta":"Milano"' '"riaperta":true,"fonte":"gps"' '"gl":true' '"senzaRete":true' '"testo":"1.35","esceDiLato":false,"scritteIngrandite":true' 'Stasera alle 20:30.' 'widget aperti=' 'widget di notte: ' 'dal widget: ' 'comando rapido: Ci sono ' 'comando rapido: There are ' 'comando=true' 'preferiti nella ricerca=1 primo=marchesi-duomo@' 'scorciatoia preferiti' 'confronto giusto=true indietro=true'; do
   grep -qaF "$atteso" "$log" || { echo "PROVA FALLITA: $atteso" | tee -a "$log"; exit 1; }
 done
 # app e widget devono contare gli stessi locali; pochi di scarto: il widget esclude chi chiude entro 15 minuti

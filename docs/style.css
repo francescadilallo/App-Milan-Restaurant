@@ -234,6 +234,24 @@ svg { display: block; flex-shrink: 0; }
 .schedule-row:last-child { padding-bottom: 16px; }
 .schedule-note { margin: 0; padding: 10px 0 14px; font-size: calc(13px * var(--text, 1)); color: var(--mute); }
 .hours-text { padding: 14px 16px; font-size: calc(15px * var(--text, 1)); color: var(--mute); overflow-wrap: anywhere; }
+.info-text.none { font-weight: 400; color: var(--mute); }
+/* Confronto: il locale seguente dell'elenco, sempre nello stesso punto */
+.compare { position: absolute; inset: auto 0 calc(var(--tab-h) + var(--safe-b)); z-index: 640; display: flex; gap: 8px; padding: 8px var(--pad); background: var(--bg); border-top: 1px solid var(--line); }
+.compare > button { min-height: 52px; background: var(--fill); }
+.compare .icon-btn { width: 52px; height: auto; border-radius: 26px; }
+.compare-next { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; padding: 6px 18px 6px 22px; border-radius: 26px; text-align: left; }
+.compare-text { flex: 1; min-width: 0; }
+.compare-text > * { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; line-height: 1.3; }
+.compare-text b { font-size: calc(16px * var(--text, 1)); font-weight: 600; }
+.compare-text small { font-size: calc(13px * var(--text, 1)); color: var(--mute); }
+.compare > button:disabled { color: var(--mute); cursor: default; }
+.compare > button:disabled svg { opacity: .35; }
+#screen-detail:has(.compare:not(.hidden)) #detail-body { padding-bottom: calc(var(--tab-h) + var(--safe-b) + 92px); }
+@media (prefers-reduced-motion: no-preference) {
+  .from-right > * { animation: slide-in .2s ease-out; --from: 36px; }
+  .from-left > * { animation: slide-in .2s ease-out; --from: -36px; }
+}
+@keyframes slide-in { from { transform: translateX(var(--from)); opacity: 0; } }
 .detail-desc { padding: 8px 4px 0; line-height: 1.5; }
 .detail-tags { padding: 8px 4px 0; font-size: calc(14px * var(--text, 1)); color: var(--mute); }
 #detail-map { height: 190px; margin: 18px 0 12px; border-radius: var(--r); overflow: hidden; isolation: isolate; }

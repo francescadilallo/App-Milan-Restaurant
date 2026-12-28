@@ -26,6 +26,7 @@ I locali intorno a te in una lista semplice: guardi Instagram, sito e orari, e s
 Niente classifiche e niente recensioni da leggere: vedi le foto e lo stile di un posto direttamente dal suo profilo, con un tocco, e passi al successivo. Quando conosciamo gli orari, vedi anche chi è aperto in questo momento e fra quanto chiude.
 
 • Instagram, Facebook, sito, telefono e indicazioni sulla scheda di ogni locale, quando ci sono
+• Confronto veloce: dalla scheda di un locale scorri col dito e passi al successivo
 • Un pulsante per vedere solo i locali con Instagram
 • Circa 400.000 locali in tutta Italia, dalle grandi città ai paesi
 • Non solo adesso: scegli stasera, domani a pranzo o sabato a cena e vedi chi risulta aperto
@@ -58,6 +59,7 @@ The places around you in one simple list: check Instagram, website and hours, th
 No rankings and no reviews to read: see a place's photos and style straight from its own profile, in one tap, then move on to the next. When we know the hours, you also see who's open right now and when they close.
 
 • Instagram, Facebook, website, phone and directions on each place's page, when available
+• Quick compare: on a place's page, swipe to move to the next one
 • One button to see only places with Instagram
 • Around 400,000 places across Italy, from big cities to small towns
 • Not just now: pick tonight, tomorrow at lunch or Saturday dinner and see who is listed as open

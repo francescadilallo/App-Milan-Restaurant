@@ -192,6 +192,7 @@ document.addEventListener('DOMContentLoaded', () => {
   $('filters-clear').addEventListener('click', () => { if (canClear()) clearFilters(); else closeDrawer(); });
   $('filters-show').addEventListener('click', closeDrawer);
   bindHistory();
+  bindCompare();
   document.addEventListener('visibilitychange', () => { if (!document.hidden) comeBack(); });
   $('vicino-scroll').addEventListener('scroll', () => {
     const bar = $('cat-bar'), box = $('vicino-scroll');
@@ -434,7 +435,7 @@ function renderCurrent() {
   else if (isActive('zona')) renderZona();
   else if (isActive('preferiti')) renderFav();
   else if (isActive('mappa')) refreshMap();
-  else if (isActive('detail') && currentDetail) $('detail-hero').outerHTML = heroHtml(currentDetail);
+  else if (isActive('detail') && currentDetail) { $('detail-hero').outerHTML = heroHtml(currentDetail); renderCompare(); }
 }
 
 /* ── Filtri ── */
@@ -715,6 +716,7 @@ function renderVicino() {
   section(list, 'opening', groups.opening, '');
   section(list, 'unknown', groups.unknown, tw(festivo ? 'noteHoliday' : 'noteUnknown'));
   section(list, 'closed', groups.closed, '');
+  _rows = [openList, groups.opening, groups.unknown, groups.closed].flat().map(x => x.l);
   if (_early) list.insertAdjacentHTML('beforeend', message(t('loading')));
   if (!groups.open.length && !groups.opening.length && !groups.unknown.length && !groups.closed.length) {
     list.insertAdjacentHTML('beforeend', message(filterOpenNow ? tw('noOpen') : t('noResults')));
@@ -918,6 +920,7 @@ function renderZona() {
   };
   search.addEventListener('click', go('vicino'));
   if (map) map.addEventListener('click', go('mappa'));
+  _rows = items;
   appendItems(list, items.slice(0, _zonaShown));
   if (items.length > _zonaShown) list.appendChild(moreButton(t('more'), () => { _zonaShown += 60; renderZona(); }));
   list.scrollTop = scroll;
@@ -960,8 +963,8 @@ function restoreScroll(screen) { if (SCROLLERS[screen] && _scrollPos[screen] != 
 let _nav = { screen: 'vicino', depth: 0 };
 const placeHash = l => '#locale=' + encodeURIComponent(l.tile ? `${l.id}@${l.tile}` : l.id);
 
-function remember(extra = {}, replace = false) {
-  _nav = { screen: activeScreen(), depth: replace ? 0 : _nav.depth + 1, ...extra };
+function remember(extra = {}, replace = false, depth = replace ? 0 : _nav.depth + 1) {
+  _nav = { screen: activeScreen(), depth, ...extra };
   const url = _nav.place ? extra.hash : location.pathname + location.search;
   try { history[replace ? 'replaceState' : 'pushState'](_nav, '', url); } catch { _nav.depth = 0; /* file:// */ }
 }
@@ -993,6 +996,13 @@ function bindHistory() {
 /* ── Dettaglio ── */
 function showDetail(l, push = true) {
   if (push) saveScroll();
+  if (push || !_compare.includes(l)) startCompare(l);
+  fillDetail(l);
+  if (push || _nav.place !== l.id) remember({ place: l.id, hash: placeHash(l) }, !push);
+  drawDetailMap();
+}
+
+function fillDetail(l) {
   currentDetail = l;
   $('detail-fav').dataset.id = l.id;
   $('detail-fav').onclick = () => toggleFav(l);
@@ -1001,8 +1011,62 @@ function showDetail(l, push = true) {
   renderDetail();
   $('detail-body').scrollTop = 0;
   showScreen('detail');
-  if (push || _nav.place !== l.id) remember({ place: l.id, hash: placeHash(l) }, !push);
-  drawDetailMap();
+  renderCompare();
+}
+
+/* ── Confronto ──
+   Dalla scheda si passa al locale seguente dello stesso elenco, con il dito o con la barra in fondo.
+   Dalla mappa o da un link non c'è un elenco: si va ai più vicini a quel locale. */
+let _rows = [], _compare = [], _mapWait = null; // _rows: l'ultimo elenco mostrato, per intero
+function startCompare(l) {
+  const from = activeScreen();
+  if (SCROLLERS[from] && _rows.includes(l)) { _compare = _rows; return; }
+  const far = x => distKm(l.latitude, l.longitude, x.latitude, x.longitude);
+  const others = (from === 'mappa' ? filtered() : Store.all()).filter(x => x !== l).map(x => [far(x), x]).filter(([d]) => d <= 2);
+  _compare = [l, ...others.sort((a, b) => a[0] - b[0]).slice(0, 40).map(([, x]) => x)];
+}
+
+function renderCompare() {
+  const i = _compare.indexOf(currentDetail), next = _compare[i + 1], button = $('compare-next');
+  $('compare').classList.toggle('hidden', _compare.length < 2);
+  $('compare-prev').disabled = i < 1;
+  button.disabled = !next;
+  button.querySelector('b').textContent = next ? next.name : t('listEnd');
+  button.querySelector('small').textContent = next && here ? [formatDist(distOf(next)), statusLabel(next)].filter(Boolean).join(' · ') : '';
+  if (next) button.setAttribute('aria-label', t('nextPlace', { name: next.name })); else button.removeAttribute('aria-label');
+}
+
+function compareStep(step) {
+  const l = _compare[_compare.indexOf(currentDetail) + step];
+  if (!l) return;
+  if (detailMap) { detailMap.remove(); detailMap = null; }
+  fillDetail(l);
+  remember({ place: l.id, hash: placeHash(l) }, true, _nav.depth); // "indietro" torna all'elenco, non al locale di prima
+  const body = $('detail-body');
+  body.classList.remove('from-right', 'from-left');
+  void body.offsetWidth; // fa ripartire l'animazione
+  body.classList.add(step > 0 ? 'from-right' : 'from-left');
+  clearTimeout(_mapWait); // la mappa si disegna solo se ci si ferma
+  _mapWait = setTimeout(() => { if (isActive('detail') && currentDetail === l) drawDetailMap(); }, 350);
+}
+
+function bindCompare() {
+  $('compare-prev').addEventListener('click', () => compareStep(-1));
+  $('compare-next').addEventListener('click', () => compareStep(1));
+  let start = null;
+  const body = $('detail-body');
+  body.addEventListener('touchstart', e => {
+    const { clientX: x, clientY: y } = e.touches[0];
+    // dai bordi parte il gesto "indietro" dell'iPhone
+    start = e.touches.length === 1 && x > 28 && x < innerWidth - 28 ? { x, y, at: e.timeStamp } : null;
+  }, { passive: true });
+  body.addEventListener('touchcancel', () => { start = null; }, { passive: true });
+  body.addEventListener('touchend', e => {
+    if (!start) return;
+    const dx = e.changedTouches[0].clientX - start.x, dy = e.changedTouches[0].clientY - start.y;
+    if (Math.abs(dx) > 60 && Math.abs(dx) > 2 * Math.abs(dy) && e.timeStamp - start.at < 700) compareStep(dx < 0 ? 1 : -1);
+    start = null;
+  }, { passive: true });
 }
 
 function heroHtml(l) {
@@ -1044,7 +1108,8 @@ function renderDetail() {
   ].filter(Boolean);
   const rows = [
     l.instagramHandle ? info(ext(igUrl(l.instagramHandle)), t('instagram'), `@${l.instagramHandle}`) : info(ext(igSearchUrl(l)), t('instagram'), t('findProfile')),
-    site && info(ext(site), t('site'), siteName(site)),
+    site ? info(ext(site), t('site'), siteName(site)) // la riga c'è sempre: confrontando, ogni cosa resta al suo posto
+      : `<div class="info-row"><span class="info-label">${t('site')}</span><span class="info-text none">${t('missing')}</span></div>`,
     l.phone && info(`href="tel:${esc(l.phone)}"`, t('phone'), l.phone),
     info(ext(dirUrl(l)), t('address'), [l.address, l.city].filter(Boolean).join(', ')),
   ].filter(Boolean);
@@ -1388,6 +1453,7 @@ function renderFav() {
   });
 
   const shown = shownFavorites();
+  _rows = [];
   if (!shown.length) list.innerHTML = message(favFilter.open ? tw('noOpen') : t('noResults'));
   cities.forEach((all, id) => {
     const items = shown.filter(l => `${l.city}|${l.prov}` === id);
@@ -1398,7 +1464,9 @@ function renderFav() {
       h.textContent = I18N.city(items[0].city);
       list.appendChild(h);
     }
-    appendItems(list, byOpenThenDistance(items));
+    const sorted = byOpenThenDistance(items);
+    _rows.push(...sorted);
+    appendItems(list, sorted);
   });
   list.scrollTop = scroll;
 }
@@ -1565,7 +1633,7 @@ function applyTexts() {
 }
 
 function bindLook() {
-  const update = () => { applyLook(); applyTexts(); restyleMaps(); mapDirty = true; renderCurrent(); if (isActive('detail') && currentDetail) { renderDetail(); drawDetailMap(); } };
+  const update = () => { applyLook(); applyTexts(); restyleMaps(); mapDirty = true; renderCurrent(); if (isActive('detail') && currentDetail) { renderDetail(); renderCompare(); drawDetailMap(); } };
   $('look-options').addEventListener('click', e => {
     const b = e.target.closest('[data-look]');
     if (b) { localStorage.setItem(LOOK[b.dataset.look].key, b.dataset.value); update(); }

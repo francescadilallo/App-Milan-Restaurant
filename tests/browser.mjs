@@ -124,6 +124,31 @@ try {
   await js(`history.back()`);
   check('tasto indietro', await until(`isActive('vicino')`, 3000));
 
+  // dalla scheda al locale seguente dell'elenco, con la barra e con il dito
+  const name = () => js(`document.querySelector('.detail-name').textContent`);
+  const swipe = (from, to, y2 = 400) => js(`{ const b = $('detail-body'), touch = (x, y) => new Touch({ identifier: 1, target: b, clientX: x, clientY: y });
+    b.dispatchEvent(new TouchEvent('touchstart', { touches: [touch(${from}, 400)], changedTouches: [touch(${from}, 400)] }));
+    b.dispatchEvent(new TouchEvent('touchend', { touches: [], changedTouches: [touch(${to}, ${y2})] })); }`);
+  await js(`document.querySelector('#vicino-list .locale-open').click()`); await sleep(500);
+  const order = await js(`_rows.slice(0, 3).map(l => l.name)`), one = await name();
+  await js(`$('compare-next').click()`); const two = await name();
+  await swipe(300, 120); const three = await name();
+  check('confronto: si va avanti nello stesso ordine dell\u2019elenco', JSON.stringify([one, two, three]) === JSON.stringify(order), [one, two, three, order]);
+  await swipe(120, 300); check('confronto: si torna al precedente', await name() === two);
+  await swipe(10, 300); await swipe(200, 260, 700); check('confronto: bordo e scorrimento in verticale non contano', await name() === two);
+  await sleep(1200); await layout('Confronto'); await shot('confronto');
+  check('confronto: una sola mappa', await js(`document.querySelectorAll('#detail-map .leaflet-map-pane').length`) === 1);
+  check('confronto: il link è quello del locale mostrato', await js(`location.hash === placeHash(currentDetail)`));
+  await js(`document.querySelector('.icon-btn#compare-prev').click()`);
+  check('confronto: all\u2019inizio non si va indietro', await js(`$('compare-prev').disabled`));
+  await js(`{ const last = _compare[_compare.length - 1]; fillDetail(last); }`);
+  check('confronto: fine elenco', await js(`$('compare-next').disabled && $('compare-next').textContent.trim() === t('listEnd')`));
+  await js(`history.back()`);
+  check('confronto: indietro riporta all\u2019elenco', await until(`isActive('vicino')`, 3000));
+  await js(`{ openTab('mappa'); showDetail(nearby()[5].l); }`);
+  check('confronto dalla mappa: i più vicini', await js(`_compare[0] === currentDetail && _compare.length > 10`));
+  await js(`history.back()`); await until(`isActive('mappa')`, 3000);
+
   await tab('mappa');
   check('segnaposti sulla mappa', await until(`document.querySelectorAll('.pin-box').length > 10`));
   check('sfondo della mappa', await until(`!!document.querySelector('#main-map canvas, #main-map img.leaflet-tile-loaded')`));
