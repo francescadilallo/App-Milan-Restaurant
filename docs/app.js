@@ -492,6 +492,7 @@ function buildFilterBar(bar) {
   addChip(bar, 'all-chip', () => openPanel('filters-drawer'));
   addChip(bar, 'when-chip', () => { syncWhen(); openPanel('when-drawer'); });
   addChip(bar, 'me-chip', () => decideHere(true));
+  addChip(bar, '', () => toggle(filterHas, 'instagram'), { has: 'instagram' });
   addChip(bar, 'zone-chip', () => { if (filterZona) setZone(null); else openZones(); });
   addChip(bar, 'open-now-chip', toggleOpen);
   CATEGORIES.forEach(name => addChip(bar, '', () => toggle(filterCats, name), { cat: name }));

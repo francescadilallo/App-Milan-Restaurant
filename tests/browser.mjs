@@ -204,6 +204,11 @@ try {
   await until(ready, 40000); await tab('preferiti');
   check('preferiti aggiornati', await until(`!!favorites.get('${old}').hours`, 15000));
 
+  // Instagram è a un tocco anche come filtro
+  const [every, only, back] = await js(`(() => { const chip = document.querySelector('#cat-bar [data-has=instagram]'), n = () => nearby().length, a = n();
+    chip.click(); const b = nearby().every(x => x.l.instagramHandle) && chip.getAttribute('aria-pressed') === 'true' ? n() : -1; chip.click(); return [a, b, n()]; })()`);
+  check('filtro Instagram nella barra', only > 0 && only < every && back === every, [every, only, back]);
+
   // senza aperti certi a due passi il titolo resta utile: chi apre tra poco, il primo aperto, quanti posti ci sono
   const titles = await js(`(() => { const real = statusOf, list = nearby(), title = f => { statusOf = l => f(list.find(x => x.l === l)?.d ?? 99); renderVicino(); return $('vicino-subtitle').textContent; };
     const no = { state: 'unknown' }, out = [title(() => no), title(d => d > NEAR_KM ? { state: 'open', closesIn: 90 } : no), title(d => d < 0.3 ? { state: 'closed', opensIn: 20 } : no)];
