@@ -56,3 +56,16 @@ jobs:
             -allowProvisioningUpdates -authenticationKeyPath "$key" -authenticationKeyID "$APPLE_KEY_ID" -authenticationKeyIssuerID "$APPLE_ISSUER_ID" 2>&1 \
             | tee /tmp/carica.log || { grep -iE "error" /tmp/carica.log | sed -E 's/[^ ]+@[^ ]+/(email)/g; s/^/::error::/' | awk '!visto[$0]++' | head -8; exit 1; }
           echo "::notice::Build $GITHUB_RUN_NUMBER caricata"
+          # Siri riconosce i comandi solo di un'app firmata per intero: si guarda una copia identica a quella caricata.
+          # È solo un'informazione: a questo punto la build è già arrivata ad Apple.
+          plutil -replace destination -string export "$options"
+          if xcodebuild -exportArchive -archivePath ios/build/Aperto.xcarchive -exportOptionsPlist "$options" -exportPath "$RUNNER_TEMP/copia" \
+            -allowProvisioningUpdates -authenticationKeyPath "$key" -authenticationKeyID "$APPLE_KEY_ID" -authenticationKeyIssuerID "$APPLE_ISSUER_ID" >/tmp/copia.log 2>&1; then
+            unzip -q "$RUNNER_TEMP"/copia/*.ipa -d "$RUNNER_TEMP/aperta"
+            app="$RUNNER_TEMP/aperta/Payload/Aperto.app"
+            codesign -d --entitlements - --xml "$app" 2>/dev/null > "$RUNNER_TEMP/permessi.plist" || true
+            echo "::notice::Firma: $(plutil -convert json -o - "$RUNNER_TEMP/permessi.plist" | python3 -c 'import json, sys; print(", ".join(sorted(json.load(sys.stdin))))' || echo illeggibile)"
+            echo "::notice::Comandi per Siri: $(cd "$app" && ls Metadata.appintents | tr '\n' ' ') · lingue: $(cd "$app" && ls -d *.lproj/nlu.appintents | tr '\n' ' ')"
+          else
+            echo "::warning::Copia da controllare non riuscita"
+          fi
