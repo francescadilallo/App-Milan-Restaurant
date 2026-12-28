@@ -17,14 +17,16 @@ Limiti di Apple: nome e sottotitolo 30 caratteri, parole chiave 100, testo promo
 **Nome:** Aperto. Locali vicino a te
 **Sottotitolo:** Bar e ristoranti in Italia
 **Parole chiave:** bar,ristoranti,pizzeria,pasticceria,gelateria,orari,mappa,colazione,aperitivo,cena,caffè,aperto ora
-**Testo promozionale:** I locali intorno a te con Instagram a un tocco, e chi è aperto adesso quando lo sappiamo. In tutta Italia, gratis, senza account e senza pubblicità.
+**Testo promozionale:** I locali intorno a te in una lista semplice: guardi Instagram, sito e orari, e scegli dove andare. In tutta Italia, gratis, senza account e senza pubblicità.
 
 **Descrizione**
 
-Vuoi vedere com'è un posto prima di andarci? Con Aperto. trovi i locali vicino a te e apri il loro Instagram con un tocco.
+I locali intorno a te in una lista semplice: guardi Instagram, sito e orari, e scegli dove andare.
 
-Da ogni scheda vai a Instagram, Facebook, sito, telefono o indicazioni, quando ci sono. Se conosciamo gli orari, vedi anche chi è aperto in questo momento e fra quanto chiude.
+Niente classifiche e niente recensioni da leggere: vedi le foto e lo stile di un posto direttamente dal suo profilo, con un tocco, e passi al successivo. Quando conosciamo gli orari, vedi anche chi è aperto in questo momento e fra quanto chiude.
 
+• Instagram, Facebook, sito, telefono e indicazioni sulla scheda di ogni locale, quando ci sono
+• Un pulsante per vedere solo i locali con Instagram
 • Circa 400.000 locali in tutta Italia, dalle grandi città ai paesi
 • Non solo adesso: scegli stasera, domani a pranzo o sabato a cena e vedi chi risulta aperto
 • Mappa con ricerca e filtri: bar, pizza, osterie, gelaterie, pasticcerie, cocktail bar e altro
@@ -45,14 +47,16 @@ Dati © OpenStreetMap contributors, Overture Maps Foundation e Foursquare. Apert
 **Name:** Aperto. Open near you
 **Subtitle:** Bars & restaurants in Italy
 **Keywords:** open now,food,pizza,cafe,gelato,pastry,bakery,wine bar,cocktail,milan,rome,travel,map,hours,nearby
-**Promotional text:** Places around you with Instagram one tap away, and who's open right now when we know it. All over Italy, free, with no account and no ads.
+**Promotional text:** The places around you in one simple list: check Instagram, website and hours, then pick where to go. All over Italy, free, with no account and no ads.
 
 **Description**
 
-Want to see what a place is like before you go? Aperto. finds places near you and opens their Instagram in one tap.
+The places around you in one simple list: check Instagram, website and hours, then pick where to go.
 
-From each place you can go to Instagram, Facebook, the website, the phone or directions, when available. If we know the hours, you also see who's open right now and when they close.
+No rankings and no reviews to read: see a place's photos and style straight from its own profile, in one tap, then move on to the next. When we know the hours, you also see who's open right now and when they close.
 
+• Instagram, Facebook, website, phone and directions on each place's page, when available
+• One button to see only places with Instagram
 • Around 400,000 places across Italy, from big cities to small towns
 • Not just now: pick tonight, tomorrow at lunch or Saturday dinner and see who is listed as open
 • Map with search and filters: bars, pizza, trattorias, gelato, pastry shops, cocktail bars and more
