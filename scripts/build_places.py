@@ -889,7 +889,11 @@ def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS,
     with ThreadPoolExecutor(48) as pool:
         results = dict(zip(visit, pool.map(lambda u: (guess if u in GUESSED else fetch)(u) if time.monotonic() < end else LATER, visit)))
     results = {u: r for u, r in results.items() if r != LATER}
-    notice(f"siti letti {len(results)}, da fare ancora {sum(count[:2]) - len(results)}")
+    left = sum(count[:2]) - len(results)
+    notice(f"siti letti {len(results)}, da fare ancora {left}")
+    if os.environ.get("GITHUB_OUTPUT"):  # il workflow riparte da solo, ma non se la rete non va e non si legge nulla
+        with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+            f.write(f"continua={'si' if left > 0 and len(results) >= 5000 else 'no'}\n")
     found = {}
     for u in urls:
         old, new = previous.get(u), results.get(u)
