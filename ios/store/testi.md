@@ -32,7 +32,7 @@ Niente classifiche e niente recensioni da leggere: vedi le foto e lo stile di un
 • Mappa con ricerca e filtri: bar, pizza, osterie, gelaterie, pasticcerie, cocktail bar e altro
 • I quartieri di Milano, Roma, Napoli, Torino e altre otto grandi città
 • Widget: quanti sono aperti vicino a te, senza aprire l'app
-• Siri: chiedi "Chiedi ad Aperto dove andare"
+• Siri: di' "Chiedi ad Aperto dove andare"
 • I preferiti si trovano anche dalla ricerca dell'iPhone
 • Preferiti divisi per città
 • Le zone già viste si consultano anche senza rete
@@ -64,7 +64,7 @@ No rankings and no reviews to read: see a place's photos and style straight from
 • Map with search and filters: bars, pizza, trattorias, gelato, pastry shops, cocktail bars and more
 • The neighbourhoods of Milan, Rome, Naples, Turin and eight more cities
 • Widget: how many places are open near you, without opening the app
-• Siri: ask "Ask Aperto where to go"
+• Siri: say "Ask Aperto where to go"
 • Find your favourites from iPhone search
 • Favourites grouped by city
 • Areas you've already viewed also work offline
