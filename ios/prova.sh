@@ -96,6 +96,8 @@ con_posizione 11-comando it 2 ""
 con_posizione en-11-comando en 2 ""
 unset SIMCTL_CHILD_APERTO_COMANDO
 scena 12-preferito it 1 "$wait_data favorites.clear(); toggleFav(Store.all().find(x => x.id === 'marchesi-duomo')); await pause(4); return 'preferito ' + favorites.size;"
+# segni e lista per gli amici: si apre il foglio di condivisione dell'iPhone
+scena 14-lista it 2 "$wait_data const due = nearby().slice(0, 2).map(x => x.l); due.forEach(l => { if (!favorites.has(l.id)) toggleFav(l); }); showDetail(due[0]); document.querySelector('[data-mark=want]').click(); await pause(1); const segno = marks.get(due[0].id); openTab('preferiti'); document.getElementById('fav-share').click(); document.querySelectorAll('.pick').forEach((b, i) => { if (i < 2) b.click(); }); const pronta = !document.getElementById('list-send').disabled; document.getElementById('list-send').click(); await pause(3); return 'lista pronta=' + pronta + ' segno=' + segno;"
 SIMCTL_CHILD_APERTO_SCORCIATOIA=preferiti scena 13-scorciatoia it 1 "$wait_data await pause(1); return 'scorciatoia ' + activeScreen();"
 
 # le stesse schermate in inglese, per lo store
@@ -112,7 +114,7 @@ xcrun simctl terminate "$udid" $id; xcrun simctl privacy "$udid" reset location 
 scena 10-permesso it 4 "locate(); return 'permesso';"
 
 xcrun simctl listapps "$udid" | grep -a "aperto" | tee -a "$log"
-for atteso in '"ready":true,"fonte":"gps","citta":"Milano"' '"riaperta":true,"fonte":"gps"' '"gl":true' '"senzaRete":true' '"testo":"1.35","esceDiLato":false,"scritteIngrandite":true' 'Stasera alle 20:30.' 'widget aperti=' 'widget di notte: ' 'dal widget: ' 'comando rapido: Ci sono ' 'comando rapido: There are ' 'comando=true' 'preferiti nella ricerca=1 primo=marchesi-duomo@' 'scorciatoia preferiti' 'confronto giusto=true indietro=true'; do
+for atteso in '"ready":true,"fonte":"gps","citta":"Milano"' '"riaperta":true,"fonte":"gps"' '"gl":true' '"senzaRete":true' '"testo":"1.35","esceDiLato":false,"scritteIngrandite":true' 'Stasera alle 20:30.' 'widget aperti=' 'widget di notte: ' 'dal widget: ' 'comando rapido: Ci sono ' 'comando rapido: There are ' 'comando=true' 'preferiti nella ricerca=1 primo=marchesi-duomo@' 'scorciatoia preferiti' 'confronto giusto=true indietro=true' 'lista pronta=true segno=want'; do
   grep -qaF "$atteso" "$log" || { echo "PROVA FALLITA: $atteso" | tee -a "$log"; exit 1; }
 done
 # app e widget devono contare gli stessi locali; pochi di scarto: il widget esclude chi chiude entro 15 minuti

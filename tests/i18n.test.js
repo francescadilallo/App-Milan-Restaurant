@@ -13,3 +13,12 @@ test('ogni testo richiesto dalla pagina esiste in entrambe le lingue', () => {
     for (const k of new Set(used)) { const v = I18N.t(k); assert.ok(v && v !== k, `${lang}: ${k}`); }
   }
 });
+
+test('nessun testo è definito due volte nella stessa lingua', () => {
+  const block = lang => read('i18n.js').split(`  const ${lang} = {`)[1].split('\n  };')[0];
+  for (const part of ['it', 'en'].map(block)) {
+    const text = part.replace(/'(?:\\.|[^'\\])*'|"(?:\\.|[^"\\])*"|`[^`]*`/g, "''"), keys = [...text.matchAll(/(\w+):/g)].map(m => m[1]);
+    assert.ok(keys.length > 100, String(keys.length));
+    assert.deepStrictEqual(keys.filter((k, i) => keys.indexOf(k) !== i), []);
+  }
+});

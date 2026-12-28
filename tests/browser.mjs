@@ -124,6 +124,44 @@ try {
   await js(`history.back()`);
   check('tasto indietro', await until(`isActive('vicino')`, 3000));
 
+  // visto, da provare, provato
+  await js(`window.open = () => null; addEventListener('click', e => { if (e.target.closest('a')) e.preventDefault(); })`);
+  await js(`document.querySelector('#vicino-list .locale-item a[href*="instagram.com"]').click()`);
+  check('visto dopo aver aperto Instagram', await js(`document.querySelector('#vicino-list .locale-item:has(a[href*="instagram.com"]) .locale-meta').textContent.startsWith('Visto')`));
+  await js(`showDetail(nearby().find(x => !favorites.has(x.l.id) && !x.l.instagramHandle).l)`); await sleep(500);
+  const report = await js(`(() => { const a = [...document.querySelectorAll('.osm-edit')].pop(), u = new URL(a.href); return [a.textContent, u.searchParams.get('title').includes(currentDetail.name), u.searchParams.get('body').includes(placeHash(currentDetail)), /45\\.4655|9\\.189/.test(u.search)]; })()`);
+  check('segnalazione già compilata, senza la posizione', JSON.stringify(report) === JSON.stringify(['Manca Instagram? Segnalacelo', true, true, false]), report);
+  await js(`document.querySelector('[data-mark=want]').click()`);
+  check('da provare: finisce nei preferiti', await js(`favorites.has(currentDetail.id) && marks.get(currentDetail.id) === 'want' && document.querySelector('[data-mark=want]').getAttribute('aria-pressed') === 'true'`));
+  await layout('Scheda con i segni'); await shot('segni');
+  await tab('preferiti'); await sleep(300);
+  await js(`[...document.querySelectorAll('#fav-bars button')].find(b => b.textContent === 'Da provare').click()`);
+  check('preferiti: filtro da provare', await js(`document.querySelectorAll('#fav-list .fav-btn').length`) === 1);
+  await js(`document.querySelector('#fav-list .fav-btn').click()`);
+  check('tolto dai preferiti: via anche il segno', await js(`marks.size`) === 0);
+  await js(`document.querySelector('#toast button').click()`);
+  check('annulla: torna anche il segno', await js(`marks.size === 1 && favorites.size === 2`));
+
+  // una lista per gli amici
+  await js(`favFilter.mark = null; renderFav(); $('fav-share').click()`); await sleep(300);
+  check('lista: ne servono almeno due', await js(`$('list-send').disabled`));
+  await js(`window.shared = null; Object.defineProperty(navigator, 'share', { configurable: true, value: async x => { window.shared = x; } }); document.querySelectorAll('.pick').forEach(b => b.click())`);
+  await shot('lista-scelta');
+  await js(`$('list-send').click()`); await sleep(200);
+  const link = await js(`shared && shared.url`), names = await js(`shared.text`);
+  check('lista: link e nomi', /#lista=.+%40.+%2C.+/.test(link || '') && names.split('\n').length === 3, [link, names]);
+  await js(`location.hash = ${JSON.stringify((link || '#').replace(/^[^#]*/, ''))}`);
+  check('lista: chi la riceve vede i locali', await until(`isActive('zona') && document.querySelectorAll('#zona-list .locale-item').length === 2`, 8000));
+  await layout('Lista ricevuta'); await shot('lista');
+  await js(`document.querySelector('#zona-list .locale-open').click()`); await sleep(400);
+  check('lista: si confrontano solo quei locali', await js(`_compare.length`) === 2);
+  await js(`$('compare-next').click()`); await js(`history.back()`); await sleep(500);
+  check('lista: indietro torna alla lista', await js(`isActive('zona') && document.querySelectorAll('#zona-list .locale-item').length`) === 2);
+  await js(`location.hash = '#lista=<script>,pippo@1'`); await sleep(500);
+  check('lista: un link rovinato si dice, senza errori', await js(`$('toast').textContent`) === await js(`t('notFound')`));
+  await js(`toggleFav([...favorites.values()].find(l => marks.has(l.id)))`);
+  await tab('vicino'); await sleep(300);
+
   // dalla scheda al locale seguente dell'elenco, con la barra e con il dito
   const name = () => js(`document.querySelector('.detail-name').textContent`);
   const swipe = (from, to, y2 = 400) => js(`{ const b = $('detail-body'), touch = (x, y) => new Touch({ identifier: 1, target: b, clientX: x, clientY: y });

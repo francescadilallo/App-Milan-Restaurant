@@ -185,6 +185,7 @@ document.addEventListener('DOMContentLoaded', () => {
   bindSearch();
   bindWhen();
   $('fav-map').addEventListener('click', () => showFavMap());
+  $('fav-share').addEventListener('click', pickList);
   $('fav-near').addEventListener('click', () => openTab('vicino'));
   $('city-btn').addEventListener('click', () => openTab('scopri'));
   $('filter-overlay').addEventListener('click', closeDrawer);
@@ -193,6 +194,7 @@ document.addEventListener('DOMContentLoaded', () => {
   $('filters-show').addEventListener('click', closeDrawer);
   bindHistory();
   bindCompare();
+  bindSeen();
   document.addEventListener('visibilitychange', () => { if (!document.hidden) comeBack(); });
   $('vicino-scroll').addEventListener('scroll', () => {
     const bar = $('cat-bar'), box = $('vicino-scroll');
@@ -412,8 +414,16 @@ async function loadZone(at) {
 }
 
 /* ── Link condivisi: #locale=<id>@<riquadro> ── */
+function hereFrom(l) {
+  if (here) return; // aperto dal link prima di sapere dove si è
+  const city = Store.city(l.city, l.prov);
+  here = { lat: city.lat, lon: city.lon, source: 'city', city, km: 0, notice: 'geoDenied' };
+}
+
 async function openDeepLink() {
-  if (!Store.index || !location.hash.startsWith('#locale=')) return;
+  if (!Store.index) return;
+  if (location.hash.startsWith('#lista=')) return openSharedList();
+  if (!location.hash.startsWith('#locale=')) return;
   let id = '', tile = '';
   try { [id, tile] = decodeURIComponent(location.hash.slice(8)).split('@'); } catch { /* link malformato */ }
   try {
@@ -421,10 +431,7 @@ async function openDeepLink() {
   } catch { /* si avvisa sotto */ }
   const l = Store.get(id);
   if (!l) return showToast(t('notFound'));
-  if (!here) { // aperto dal link prima di sapere dove si è
-    const city = Store.city(l.city, l.prov);
-    here = { lat: city.lat, lon: city.lon, source: 'city', city, km: 0, notice: 'geoDenied' };
-  }
+  hereFrom(l);
   if (!(isActive('detail') && currentDetail === l)) showDetail(l, false);
 }
 
@@ -611,14 +618,16 @@ function quickLinks(l) {
 const cityUnlessHere = l => l.city && l.city !== here.city.name ? I18N.city(l.city) : '';
 const zoneOf = l => l.zona && l.zona !== OTHER_ZONE ? l.zona : '';
 
+const rowMeta = l => metaLine([noteOf(l), formatDist(distOf(l)), I18N.cat(l.categoria), PRICE[l.priceRange || 0], l.address, cityUnlessHere(l)]);
 function makeLocaleItem(l) {
   const div = document.createElement('div'), s = statusOf(l), open = s.state === 'open';
   div.className = 'locale-item';
+  div.place = l;
   if (closingSoon(s)) div.classList.add('soon');
   div.innerHTML = `
     <button class="locale-open">
       <span class="locale-name">${esc(l.name)}</span>
-      <span class="locale-meta">${metaLine([formatDist(distOf(l)), I18N.cat(l.categoria), PRICE[l.priceRange || 0], l.address, cityUnlessHere(l)])}</span>
+      <span class="locale-meta">${rowMeta(l)}</span>
       ${open ? `<span class="time-left">${esc(Hours.timeLeft(s, I18N.lang, !!plan))}</span>${timeBar(s)}` : badgeHtml(l)}
     </button>
     ${favButton(l)}
@@ -902,6 +911,7 @@ function showZona(city, name, push = true) {
 
 /* Tutti i locali del quartiere: i filtri di "Vicino" qui non si vedono, quindi non valgono */
 function renderZona() {
+  if (currentZona.list) return renderList();
   const list = $('zona-list'), scroll = list.scrollTop, { city, name } = currentZona, at = ZONES[city][name];
   $('zona-title').textContent = I18N.zoneName(name);
   if (!here) { list.innerHTML = message(t('loading')); return; }
@@ -927,11 +937,11 @@ function renderZona() {
 }
 
 /* ── Condividi, avvisi, scorrimento ── */
-async function shareLocale(l) {
-  const text = [`${l.name} — ${I18N.city(l.city)}`, l.address].filter(Boolean).join('\n');
-  const url = (nativeApp ? SITE : location.href.split('#')[0]) + placeHash(l);
+const linkTo = hash => (nativeApp ? SITE : location.href.split('#')[0]) + hash;
+const shareLocale = l => share(l.name, [`${l.name} — ${I18N.city(l.city)}`, l.address].filter(Boolean).join('\n'), linkTo(placeHash(l)));
+async function share(title, text, url) {
   try {
-    if (navigator.share) await navigator.share({ title: l.name, text, url });
+    if (navigator.share) await navigator.share({ title, text, url });
     else { await navigator.clipboard.writeText(`${text}\n${url}`); showToast(t('copied')); }
   } catch (e) {
     if (e.name !== 'AbortError') showToast(t('shareFail'));
@@ -965,7 +975,7 @@ const placeHash = l => '#locale=' + encodeURIComponent(l.tile ? `${l.id}@${l.til
 
 function remember(extra = {}, replace = false, depth = replace ? 0 : _nav.depth + 1) {
   _nav = { screen: activeScreen(), depth, ...extra };
-  const url = _nav.place ? extra.hash : location.pathname + location.search;
+  const url = extra.hash || location.pathname + location.search;
   try { history[replace ? 'replaceState' : 'pushState'](_nav, '', url); } catch { _nav.depth = 0; /* file:// */ }
 }
 
@@ -986,12 +996,111 @@ function bindHistory() {
     const { screen, place, zona, fav } = _nav, l = place && Store.get(place);
     if (screen !== 'mappa' || !fav) leaveFavMap();
     if (screen === 'detail') { if (l) showDetail(l, false); return; } // se manca, hashchange lo scarica
-    if (screen === 'zona') showZona(zona.city, zona.name, false);
+    if (screen === 'zona' && zona.list) showList(zona.list, false);
+    else if (screen === 'zona') showZona(zona.city, zona.name, false);
     else if (fav && !favOnly) showFavMap(false);
     else { showScreen(screen); renderCurrent(); }
     requestAnimationFrame(() => restoreScroll(screen));
   });
 }
+
+/* ── Liste da mandare agli amici ──
+   Il link contiene solo i codici dei locali: nessun server le conserva. */
+const LIST_MAX = 10;
+const placeRef = l => `${l.id}@${l.tile || Store.keyOf(l.latitude, l.longitude)}`;
+function pickList() {
+  const chosen = new Set(), box = $('list-options'), send = $('list-send');
+  box.innerHTML = '';
+  const update = () => {
+    send.disabled = chosen.size < 2;
+    send.textContent = chosen.size < 2 ? t('listChoose') : t('listSend', { n: chosen.size });
+    box.querySelectorAll('button').forEach(b => { b.disabled = chosen.size >= LIST_MAX && b.getAttribute('aria-pressed') !== 'true'; });
+  };
+  shownFavorites().map(l => ({ l, d: here ? distOf(l) : 0 })).sort((a, b) => a.d - b.d).forEach(({ l }) => {
+    const b = document.createElement('button');
+    b.className = 'pick';
+    b.setAttribute('aria-pressed', 'false');
+    b.innerHTML = `<span><b>${esc(l.name)}</b><small>${metaLine([I18N.cat(l.categoria), I18N.city(l.city)])}</small></span><i>${icon('<path d="m5 12.5 4.5 4.5L19 7.5"/>')}</i>`;
+    b.addEventListener('click', () => { if (!chosen.delete(l)) chosen.add(l); b.setAttribute('aria-pressed', chosen.has(l)); update(); });
+    box.appendChild(b);
+  });
+  document.querySelector('#list-drawer .drawer-label').textContent = t('listPickHint', { max: LIST_MAX });
+  send.onclick = () => {
+    const items = [...chosen];
+    closeDrawer();
+    share(t('listTitle'), [t('listTitle'), ...items.map(l => `• ${l.name}`)].join('\n'), linkTo('#lista=' + encodeURIComponent(items.map(placeRef).join(','))));
+  };
+  update();
+  openPanel('list-drawer');
+}
+
+async function openSharedList() {
+  let refs = [];
+  try { refs = decodeURIComponent(location.hash.slice(7)).split(','); } catch { /* link malformato */ }
+  refs = refs.filter(r => /^[\w-]+@-?\d+_-?\d+$/.test(r)).slice(0, LIST_MAX);
+  if (isActive('zona') && currentZona && String(currentZona.list) === String(refs)) return;
+  await Promise.allSettled([...new Set(refs.map(r => r.split('@')[1]))].map(Store.loadTile));
+  const first = refs.map(r => Store.get(r.split('@')[0])).find(Boolean);
+  if (!first) return showToast(t('notFound'));
+  hereFrom(first);
+  showList(refs, false);
+}
+
+function showList(list, push = true) {
+  currentZona = { list };
+  $('zona-list').scrollTop = 0;
+  showScreen('zona');
+  if (push || !_nav.zona || String(_nav.zona.list) !== String(list)) remember({ zona: currentZona, hash: '#lista=' + encodeURIComponent(list.join(',')) }, !push);
+  renderZona();
+}
+
+function renderList() {
+  const list = $('zona-list'), scroll = list.scrollTop, items = currentZona.list.map(r => Store.get(r.split('@')[0])).filter(Boolean);
+  $('zona-title').textContent = t('listTitle');
+  $('zona-count').textContent = items.length ? count('places', items.length) : '';
+  list.innerHTML = `<p class="zona-desc">${esc(t('listFrom'))}</p>${items.length ? '' : message(t('notFound'))}`;
+  _rows = items;
+  appendItems(list, items);
+  list.scrollTop = scroll;
+}
+
+/* ── Visto, da provare, provato ──
+   "Visto" si segna da solo aprendo Instagram, sito o Facebook di un locale. Resta tutto sul telefono. */
+const stored = (key, empty) => { try { return JSON.parse(localStorage.getItem(key)) || empty; } catch { return empty; } };
+const seen = new Set(stored('apSeen', [])), marks = new Map(Object.entries(stored('apMarks', {})));
+const noteOf = l => marks.has(l.id) ? t(marks.get(l.id)) : seen.has(l.id) ? t('seen') : '';
+function setMark(id, mark) {
+  if (mark) marks.set(id, mark); else marks.delete(id);
+  localStorage.setItem('apMarks', JSON.stringify(Object.fromEntries(marks)));
+}
+
+function syncMarks() {
+  document.querySelectorAll('#detail-body [data-mark]').forEach(b => setPressed(b, marks.get(currentDetail.id) === b.dataset.mark));
+}
+
+function toggleMark(l, mark) {
+  const on = marks.get(l.id) !== mark;
+  if (on && !favorites.has(l.id)) toggleFav(l); // si ritrova nei Preferiti
+  setMark(l.id, on && mark);
+  syncMarks();
+}
+
+function bindSeen() {
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[target=_blank]');
+    if (!a) return;
+    const row = a.closest('.locale-item'), l = a.closest('#detail-body') ? currentDetail : row ? row.place : a.closest('#map-sheet') ? mapSelected : null;
+    if (!l || ![l.instagramHandle && igUrl(l.instagramHandle), safeUrl(l.websiteURL), l.facebook && fbUrl(l.facebook)].includes(a.getAttribute('href'))) return;
+    seen.delete(l.id);
+    seen.add(l.id);
+    localStorage.setItem('apSeen', JSON.stringify([...seen].slice(-1000)));
+    if (row) row.querySelector('.locale-meta').innerHTML = rowMeta(l);
+  });
+}
+
+/* Le segnalazioni arrivano nella pagina pubblica del progetto: si manda solo il nome del locale, mai la posizione di chi scrive */
+const REPORTS = 'https://github.com/francescadilallo/App-Milan-Restaurant/issues/new';
+const reportUrl = l => `${REPORTS}?title=${encodeURIComponent(t('reportTitle', { name: l.name }))}&body=${encodeURIComponent(t('reportBody', { name: l.name, address: [l.address, l.city].filter(Boolean).join(', '), url: SITE + placeHash(l) }))}`;
 
 /* ── Dettaglio ── */
 function showDetail(l, push = true) {
@@ -1117,6 +1226,7 @@ function renderDetail() {
   $('detail-body').innerHTML = `
     ${heroHtml(l)}
     <div class="actions">${actions.map(([attrs, svg, text]) => `<a class="action" ${attrs}>${svg}${text}</a>`).join('')}</div>
+    <div class="marks">${['want', 'tried'].map(m => `<button class="cat-chip" data-mark="${m}">${t(m)}</button>`).join('')}</div>
     <div class="card">${rows.join('')}</div>
     ${schedule}
     ${l.description ? `<p class="detail-desc">${esc(I18N.desc(l))}</p>` : ''}
@@ -1126,7 +1236,10 @@ function renderDetail() {
       <a class="btn" ${ext(`https://maps.apple.com/?q=${encodeURIComponent(l.name)}&ll=${l.latitude},${l.longitude}`)}>Apple Maps</a>
       <a class="btn" ${ext(`https://www.google.com/maps/search/?api=1&query=${query}`)}>Google Maps</a>
     </div>
-    ${/^osm-[nwr]\d+$/.test(l.id) ? `<a class="osm-edit" ${ext(`https://www.openstreetmap.org/${{ n: 'node', w: 'way', r: 'relation' }[l.id[4]]}/${l.id.slice(5)}`)}>${t(l.hours || l.hoursText ? 'osmFix' : 'osmAdd')}</a>` : ''}`;
+    ${/^osm-[nwr]\d+$/.test(l.id) ? `<a class="osm-edit" ${ext(`https://www.openstreetmap.org/${{ n: 'node', w: 'way', r: 'relation' }[l.id[4]]}/${l.id.slice(5)}`)}>${t(l.hours || l.hoursText ? 'osmFix' : 'osmAdd')}</a>` : ''}
+    <a class="osm-edit" ${ext(reportUrl(l))}>${t(l.instagramHandle ? 'report' : 'reportIg')}</a>`;
+  document.querySelectorAll('#detail-body [data-mark]').forEach(b => b.addEventListener('click', () => toggleMark(l, b.dataset.mark)));
+  syncMarks();
 }
 
 function drawDetailMap() {
@@ -1387,7 +1500,7 @@ function refreshFavorites(items) {
 }
 
 const savedPlaces = () => [...favorites.values()].filter(Boolean);
-const favFilter = { city: null, cat: null, open: false };
+const favFilter = { city: null, cat: null, open: false, mark: null };
 
 /* La copia salvata invecchia: alla prima apertura si riscaricano gli orari dei preferiti, anche delle altre città */
 let _favsFresh = false;
@@ -1410,6 +1523,7 @@ function renderFav() {
   empty.classList.toggle('hidden', saved.length > 0);
   list.style.display = saved.length ? '' : 'none';
   $('fav-map').hidden = !saved.length || !here;
+  $('fav-share').hidden = saved.length < 2;
   $('fav-count').textContent = saved.length ? count('places', saved.length) : '';
   list.innerHTML = '';
   const keep = [...bars.children].map(x => x.scrollLeft);
@@ -1428,6 +1542,8 @@ function renderFav() {
   const inCity = favFilter.city ? cities.get(favFilter.city) : saved;
   const cats = CATEGORIES.filter(c => inCity.some(l => l.categoria === c));
   if (!cats.includes(favFilter.cat)) favFilter.cat = null;
+  const kinds = ['want', 'tried'].filter(m => inCity.some(l => marks.get(l.id) === m));
+  if (!kinds.includes(favFilter.mark)) favFilter.mark = null;
 
   const bar = () => { const el = document.createElement('div'); el.className = 'cat-scroll'; bars.appendChild(el); return el; };
   const chip = (el, label, on, onClick) => {
@@ -1444,6 +1560,7 @@ function renderFav() {
   if (saved.length > 1) {
     const el = bar();
     chip(el, esc(tw('openNow')), favFilter.open, () => { favFilter.open = !favFilter.open; });
+    kinds.forEach(m => chip(el, esc(t(m === 'tried' ? 'triedN' : m)), favFilter.mark === m, () => { favFilter.mark = favFilter.mark === m ? null : m; }));
     if (cats.length > 1) cats.forEach(c => chip(el, esc(I18N.cat(c)), favFilter.cat === c, () => { favFilter.cat = favFilter.cat === c ? null : c; }));
   }
   [...bars.children].forEach((x, i) => { // la voce scelta resta visibile
@@ -1472,7 +1589,8 @@ function renderFav() {
 }
 
 const shownFavorites = () => savedPlaces().filter(l => (!favFilter.city || `${l.city}|${l.prov}` === favFilter.city)
-  && (!favFilter.cat || l.categoria === favFilter.cat) && (!favFilter.open || isOpen(l)));
+  && (!favFilter.cat || l.categoria === favFilter.cat) && (!favFilter.open || isOpen(l))
+  && (!favFilter.mark || marks.get(l.id) === favFilter.mark));
 
 function leaveFavMap() {
   if (favOnly) { favOnly = null; invalidate(); syncChips(); }
@@ -1504,14 +1622,16 @@ function syncFavButtons(id) {
 function updateFavBadge() { $('fav-badge').textContent = [...favorites.values()].filter(Boolean).length || ''; }
 
 function toggleFav(l) {
-  const removed = favorites.delete(l.id);
+  const removed = favorites.delete(l.id), mark = marks.get(l.id);
+  if (removed && mark) setMark(l.id, null);
   if (!removed) favorites.set(l.id, l);
   saveFavorites();
   syncFavButtons(l.id);
   updateFavBadge();
+  if (isActive('detail') && currentDetail) syncMarks();
   if (!isActive('preferiti')) return;
   renderFav();
-  if (removed) showToast(t('favRemoved'), t('undo'), () => { if (!favorites.has(l.id)) toggleFav(l); });
+  if (removed) showToast(t('favRemoved'), t('undo'), () => { if (favorites.has(l.id)) return; if (mark) setMark(l.id, mark); toggleFav(l); });
 }
 
 /* ── Navigazione ── */

@@ -34,6 +34,8 @@ Niente classifiche e niente recensioni da leggere: vedi le foto e lo stile di un
 • I quartieri di Milano, Roma, Napoli, Torino e altre otto grandi città
 • Widget: quanti sono aperti vicino a te, senza aprire l'app
 • Un'azione per l'app Comandi Rapidi: chi è aperto vicino a te, senza aprire l'app
+• Manda agli amici una lista di locali: dove andiamo stasera?
+• Segna i posti da provare e quelli provati; quelli già guardati si segnano da soli
 • I preferiti si trovano anche dalla ricerca dell'iPhone
 • Preferiti divisi per città
 • Le zone già viste si consultano anche senza rete
@@ -60,6 +62,8 @@ No rankings and no reviews to read: see a place's photos and style straight from
 
 • Instagram, Facebook, website, phone and directions on each place's page, when available
 • Quick compare: on a place's page, swipe to move to the next one
+• Send friends a list of places: where shall we go tonight?
+• Mark places to try and places you've tried; the ones you viewed are marked for you
 • One button to see only places with Instagram
 • Around 400,000 places across Italy, from big cities to small towns
 • Not just now: pick tonight, tomorrow at lunch or Saturday dinner and see who is listed as open
