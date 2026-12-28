@@ -26,11 +26,11 @@ _TOKEN = re.compile("|".join((
     r"(?P<weekend>\bweek ?-?end\b)",
     r"(?P<ph>\bfestivi\b|\bfestivo\b|\bpublic holidays\b|\bholidays\b)",
     r"(?P<closed>\bgiorno di (?:chiusura|riposo)\b|\b(?:chiusura|riposo) settimanale\b|\bchius[oiae]\b|\bchiusura\b|\bclosed\b|\briposo\b|\bruhetag\b|\bgeschlossen\b)",
-    r"(?P<unless>\btranne\b|\beccetto\b|\besclus[oiae]\b|\bexcept\b)",
-    rf"(?P<time>(?<![\d.,:/+])(?P<dalle>\bdalle (?:ore )?|\bfrom |\bvon )?(?P<t1>{_T})\s*(?:-|/|\||•|·|>|\balle ore\b|\balle\b|\ball'|\ba\b|\bto\b|\btill\b|\buntil\b|\bbis\b)\s*(?:ore )?(?P<t2>{_T2})(?![.:]?\d))",
+    r"(?P<unless>\btranne\b|\beccetto\b|\besclus[oiae]\b|\bad eccezione\b|\bexcept\b)",
+    rf"(?P<time>(?:(?<![\d.,:/+])|(?<=\d[:.]\d\d/))(?P<dalle>\bdalle (?:ore )?|\bfrom |\bvon )?(?P<t1>{_T})\s*(?:-|/|\||•|·|>|\balle ore\b|\balle\b|\ball'|\ba\b|\bto\b|\btill\b|\buntil\b|\bbis\b)\s*(?:ore )?(?P<t2>{_T2})(?![.:]?\d))",
 )))
 # tra un pezzo e l'altro sono ammesse solo queste parole: qualunque altra chiude il blocco
-_FILLER = re.compile(r"(?:\b(?:dalle|alle|ore|orari|orario|o|a|e|ed|and|il|la|le|i|dal|dai|al|da|di|nei|giorni|giorno|pranzo|cena|pranzi|lunch|dinner|colazione"
+_FILLER = re.compile(r"(?:\b(?:dalle|alle|ore|orari|orario|o|a|e|ed|and|il|la|le|i|dal|dai|al|da|di|del|della|nei|con|giorni|giorno|pranzo|cena|pranzi|lunch|dinner|colazione"
                      r"|breakfast|mattina|mattino|pomeriggio|sera|continuato|apertura|aperto|aperti|aperta|siamo|open|hours|opening|anche|solo|solamente|tutto|oggi|today|only|on|from|the"
                      r"|ristorante|pizzeria|bar|h|hrs|und|von|bis|uhr|offnungszeiten|geoffnet)\b|[\s\-/|:;,.()•·&+>*–])*")
 _NOT_VENUE = re.compile(r"consegn|deliver|domicilio|segreteri|uffic|office|assistenz|servizio clienti|customer|whats ?app|officina|cucin|kitchen|spedizion|shop online"
@@ -41,13 +41,17 @@ _MENU_WORDS = re.compile(r"^(?:cucin|aperitiv|brunch|kitchen|negozio|asporto|tak
 _SEASON = re.compile(r"\b(?:gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre|january|february|march|april|june|july|august"
                      r"|september|october|november|december|estate|estiv[oiae]|invern[oiae]|invernal[ei]|autunno|primavera|stagion\w*|summer|winter|season\w*|temporane\w*|natal\w*|pasqua\w*|ferie|covid|januar|februar|marz|juni|juli|august|oktober|dezember|sommer|winterzeit|saison\w*)\b")
 _MEAL = re.compile(r"\b(?:pranz[oi]|cena|sera|serale|mattin[ao]|pomeriggio|lunch|dinner|evening|mittags?|abends?)\b")
+_ONLY_MEAL = re.compile(r"\(\s*(?:solo|only)\b[^()\d]{0,20}\)")  # "sabato 19-23 (solo a cena), domenica chiuso"
 _PARTLY = re.compile(r"(?:chius|closed).{0,20}" + _MEAL.pattern)  # "lunedì chiusi a pranzo"
 _TITLE = re.compile(r"orari[o]? (?:di |d'\s?)?apertura|opening (?:hours|times)|siamo aperti|aperti\b")
 # orari giusti ma locale chiuso per mesi, o per sempre
 _SHUT = re.compile(r"\b(?:chius[oiae]|closed)\b.{0,12}\b(?:stagion\w*|season|lavori|ristrutturazione|definitivamente|temporaneamente|permanently|temporarily|cessat\w*|cessazione|cessione)\b"
                    r"|\b(?:definitivamente|temporaneamente|permanently|temporarily) (?:chius[oiae]|closed)|\b(?:riapriremo|riapertura prevista|ci rivediamo a|we reopen|we will reopen)\b|\bwinterpause\b")
-_AFTER = re.compile(r"appuntament|su prenotazione|su richiesta|by appointment|on request|variare|variazion|consegn|deliver")
+_AFTER = re.compile(r"appuntament|su prenotazione|su richiesta|by appointment|on request|consegn|deliver")
 
+
+_HOURS_LABEL = re.compile(r"\b(?:orari|orario|offnungszeiten|opening hours)\s*:?\s*$")
+_TITLED = re.compile(r"\b(?:orari[o]? (?:di |d'\s?)?apertura|opening (?:hours|times)|offnungszeiten)\W*(?:pranzo\W*)?$")
 
 _LOOSE = re.compile(r"\b\d{1,2}[:.]\d\d\b(?![\d.])")
 
@@ -141,13 +145,14 @@ def _read_block(tokens):
     text = tokens[0].string
     ends = [m.start() for m in tokens[1:]] + [tokens[-1].end() + 25]
     week, closed, spread, general, groups = {}, set(), set(), set(), []
+    adding = False  # "tutti i giorni 12-15, cena dom-gio 19-22, ven e sab 19-23": anche l'ultimo si aggiunge
     fresh = excluding = closing = timed = meal = False  # fresh: giorni letti e non ancora usati
     kinds = [next(k for k in ("days", "slash", "time", "day", "all", "weekend", "ph", "closed", "unless") if m[k]) for m in tokens]
     early = []  # orari scritti prima dei giorni: "12:00-15:00 19:00-23:00, chiuso il martedì"
     for i, (m, end, kind) in enumerate(zip(tokens, ends, kinds)):
         if closing and kind == "days" and closed and kinds[i + 1:i + 2] == ["time"]:
             closing = False  # "chiuso il lunedì, mar-dom 12-15": il secondo gruppo è aperto
-        gap = text[m.end():end]
+        gap = _ONLY_MEAL.sub(" ", text[m.end():end]) if kind == "time" else text[m.end():end]
         current = [d for g in groups for d in g]
         if kind == "time":
             if closing and not fresh and not closed:
@@ -172,7 +177,9 @@ def _read_block(tokens):
                 if fresh and d in general and len(current) < 7:  # "tutti i giorni 11-20, domenica 11-15"
                     if len(set(current) - {"ph"}) <= 2 and _overlap(span, week[d]):
                         week[d] = []
-                    elif not meal:
+                    elif meal:
+                        adding = True
+                    elif not adding or _overlap(span, week[d]):
                         raise ValueError("si aggiunge o sostituisce?")
                 week.setdefault(d, []).append(span)
             if len(set(current) - {"ph"}) == 7:
@@ -212,7 +219,12 @@ def _read_block(tokens):
                 fresh = True
         meal = bool(_MEAL.search(gap)) or (meal and kind not in ("time", "closed"))
     if early:
-        if week or fresh or not closed - {"ph"} or len(early) > 2:
+        if fresh and groups == [[d for d in WEEK if d not in closed]] and not week and len(early) <= 2 and not _MEAL.search(text[ends[-1] - 25:ends[-1]]):
+            fresh = False  # "dalle 12:30 alle 14:30 e dalle 19:30 alle 22:30 tutti i giorni"
+            closed.add("ph")
+        elif not closed - {"ph"}:
+            raise Incomplete("orario senza giorni", week, closed)
+        if week or fresh or len(early) > 2:
             raise Incomplete("orario senza giorni", week, closed)
         week, timed = {d: list(early) for d in WEEK if d not in closed}, True
     if fresh and groups != [["ph"]]:
@@ -242,6 +254,8 @@ def from_text(page):
         else:
             blocks.append([m])
     good, partial, others, doubt = [], [], [], False
+    sure = []  # sotto il titolo "orari di apertura"
+    unsure = []  # capiti, ma con accanto qualcosa che non torna: se dicono gli stessi orari di una frase chiara non sono un dubbio
     blocks = [b for b in blocks if any(m["time"] or m["closed"] for m in b) or len(b) > 2]
     for i, b in enumerate(blocks):
         start, end = b[0].start(), b[-1].end()
@@ -252,6 +266,8 @@ def from_text(page):
         if _SEASON.search(text[max(0, start - 90):end + 60]):
             doubt = True
             continue
+        if _HOURS_LABEL.search(before):
+            before = before[-28:]  # "WhatsApp · Instagram · Orari: lun-sab …": quel che precede è un'altra voce
         elsewhere = any(not _MENU_WORDS.match(m[0]) or len(before) - m.end() < 25 for m in _NOT_VENUE.finditer(before))
         try:
             hours = _read_block(b)
@@ -268,13 +284,18 @@ def from_text(page):
             if not isinstance(hours, Loose):
                 others.append(hours)
             continue
+        titled = bool(_TITLED.search(text[max(0, start - 40):start]))
         near = i + 1 < len(blocks) and blocks[i + 1][0].start() - end < 40
         # un orario spaiato accanto ("lunedì dalle 18:00") vuol dire che manca un pezzo
         loose = _LOOSE.search(before[-35:]) or _LOOSE.search(_NOT_VENUE.split(after)[0][:45])
         if near and any(m[k] for m in blocks[i + 1] for k in ("days", "slash", "day", "all")) or loose or _AFTER.search(after):
-            doubt = True
+            unsure.append(hours)
             continue
         good.append(hours)
+        if titled:
+            sure.append(hours)
+    doubt |= any(list(h) not in map(list, good) for h in unsure)
+    others = [h for h in others if list(h) not in map(list, sure)]
     return good, doubt or not all(e.agrees(h) for e in partial for h in good), others
 
 
@@ -345,14 +366,18 @@ def from_schema(page, parse_text):
 
 def site_hours(pages, parse_text):
     """Gli orari del locale, solo se tutte le pagine dicono la stessa cosa."""
-    found, others, doubt = [], [], False
+    found, schema, others, doubt = [], [], [], False
     for page in pages:
         good, unsure = from_schema(page, parse_text)
+        schema += good
         doubt |= bool(_SHUT.search(plain(page)))
         written, unclear, extra = from_text(page)
-        found += good + written
+        found += written
         others += extra
         doubt |= unsure or unclear
+    if found and any(h is None for h in found[0]):
+        schema = [s for s in schema if any(a != b and b is not None for a, b in zip(s, found[0]))]
+    found = schema + found
     found = [h for h in found if not isinstance(h, Loose)] or [list(h) for h in found]
     if not found or doubt or any(h != found[0] for h in found) or found[0] in others or _office(found[0]) or round_the_clock(found[0]):
         return None

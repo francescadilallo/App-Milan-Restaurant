@@ -67,7 +67,7 @@ MIN_PLACES = 130_000  # sotto questa soglia i dati sono incompleti: non pubblica
 WEEKS = 8  # ogni sito già visto si ricontrolla dopo tante settimane
 BIG_TOWNS = 60  # le città con più locali: i loro siti si leggono per primi
 MAX_VISITS = 20_000  # siti per esecuzione: 25.000 vanno bene, con 40.000 e 100.000 GitHub ha spento la macchina
-VISIT_MINUTES = 15   # e comunque non oltre questo tempo: i siti rimasti toccano alla volta dopo
+VISIT_MINUTES = 25   # e comunque non oltre questo tempo: i siti rimasti toccano alla volta dopo
 GUESS_MINUTES = 12   # per cercare il sito di chi non ce l'ha
 
 DAYS = ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"]
@@ -697,7 +697,7 @@ def is_shallow(url):
 
 
 START = time.monotonic()
-READER = 3  # aumentarlo quando la lettura dei siti impara qualcosa: si rileggono tutti, un po' per volta
+READER = 4  # aumentarlo quando la lettura dei siti impara qualcosa: si rileggono tutti, un po' per volta
 GONE, HOME, LATER = "sparito", "solo la home", "un'altra volta"
 _GAMBLING = re.compile(r"\b(casinos?|slots?|betting|jackpot|roulette|blackjack|free spins|giri gratis|scommesse|bookmakers?|poker|judi|gacor|sportsbook)\b")
 _FOR_SALE = re.compile(r"domain (?:is|may be) for sale|buy this domain|sito web e in vendita|dominio (?:e )?in vendita|acquista questo dominio|domain has expired|\bdomain name for sale\b")

@@ -4,7 +4,7 @@ name: Aggiorna locali
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 4,10,16,22 * * *'  # ogni sei ore (UTC)
+    - cron: '23 0,6,12,18 * * *'  # ogni sei ore (UTC); non allo scoccare dell'ora, quando GitHub è pieno e salta i turni
   push:
     branches: [main]
     paths: ['scripts/build_places.py', 'scripts/site_hours.py', 'scripts/profili.json', 'MilanoLocali/Resources/locali.json']

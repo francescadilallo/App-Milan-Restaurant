@@ -20,6 +20,23 @@ class Text(unittest.TestCase):
         self.same("tutti i giorni 11:00-20:00 domenica e festivi 11:00-15:00", *["11:00-20:00"] * 6, "11:00-15:00")
     def test_english(self):
         self.same("Monday - Saturday 7:00 am - 12:00 am, Sunday closed", *["07:00-24:00"] * 6, None)
+    def test_exception_named(self):
+        two = "12:30-14:30,19:30-22:30"
+        self.same("Dalle 12:30 alle 14:30 e dalle 19:30 alle 22:30 tutti i giorni ad eccezione del martedì", two, None, *[two] * 5)
+    def test_slash_between_ranges(self):
+        self.same("Mar-Dom: 12.30-14.30/19.30-23.30, lunedì chiuso", None, *["12:30-14:30,19:30-23:30"] * 6)
+    def test_only_dinner(self):
+        self.same("Mar-Ven 12:00-15:00 19:00-23:00 Sabato 19:00-23:00 (solo a cena) Domenica e lunedì chiuso", None, *[f"{LP},{DP}"] * 4, DP, None)
+    def test_hours_before_every_day(self):
+        self.same("Orari di apertura 6:30 - 00:30 Lunedì - Domenica", *["06:30-00:30"] * 7)
+    def test_text_knows_the_closed_day(self):
+        schema = '<script type="application/ld+json">{"@type":"Restaurant","openingHours":"Mo-Su 19:00-23:00"}</script>'
+        self.same(schema + "Mar-Dom 19:00-23:00, lunedì chiuso", None, *[DP] * 6)
+        self.assertIsNone(read(schema + "Mar-Dom 18:00-22:00, lunedì chiuso"))
+    def test_still_refused(self):
+        for t in ("Milano: lun-dom 12:00-15:00. Per la sede di Roma in centro: lun-dom 19:00-23:00", "Orario estivo: lun-dom 19:00-23:00",
+                  "Consegne a domicilio lun-dom 19:00-23:00", "Uffici: lun-dom 9:00-18:00"):
+            self.assertIsNone(read(t), t)
     def test_hours_before_closed_day(self):
         self.same("Orari: 12:00-15:00 / 19:00-23:00, chiuso il martedì", f"{LP},{DP}", None, *[f"{LP},{DP}"] * 5)
         self.same("Dalle 12:00 alle 15:00, domenica chiuso <p>Venite a trovarci, vi aspettiamo in centro</p> Lun-Ven 12:00-15:00 Sab 19:00-23:00 Dom chiuso", *[LP] * 5, DP, None)
