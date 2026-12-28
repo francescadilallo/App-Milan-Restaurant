@@ -41,13 +41,13 @@ enum Automation {
 
     /// APERTO_WIDGET: al posto dell'app mostra i widget con dati veri.
     static var widgetPreview: UIViewController? {
-        if environment["APERTO_SIRI"] != nil { return UIHostingController(rootView: SiriPreview()) }
+        if environment["APERTO_COMANDO"] != nil { return UIHostingController(rootView: ShortcutPreview()) }
         return environment["APERTO_WIDGET"] == nil ? nil : UIHostingController(rootView: WidgetPreview())
     }
 }
 
-/// APERTO_SIRI: la risposta di Siri, a voce e in figura.
-private struct SiriPreview: View {
+/// APERTO_COMANDO: la risposta del comando rapido, scritta e in figura.
+private struct ShortcutPreview: View {
     @State private var state: NearbyState?
 
     var body: some View {
@@ -63,8 +63,8 @@ private struct SiriPreview: View {
             state = answer
             let start = Date.now // la seconda volta i dati ci sono già, come dopo aver aperto l'app
             let run = (try? await OpenNearbyIntent().perform()) != nil
-            print("APERTO_POSIZIONE siri in \(Date.now.timeIntervalSince(start)) secondi")
-            Automation.report("siri: \(NearbyAnswer.text(answer)) comando=\(run) frasi=\(AppShortcuts.appShortcuts.count)")
+            print("APERTO_POSIZIONE comando in \(Date.now.timeIntervalSince(start)) secondi")
+            Automation.report("comando rapido: \(NearbyAnswer.text(answer)) comando=\(run)")
         }
     }
 }

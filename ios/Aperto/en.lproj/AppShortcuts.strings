@@ -1,7 +1,0 @@
-"Chiedi ad ${applicationName} dove andare" = "Ask ${applicationName} where to go";
-"Dove vado con ${applicationName}" = "Where to go with ${applicationName}";
-"Locali vicini con ${applicationName}" = "Nearby places with ${applicationName}";
-"Cosa c'è di aperto con ${applicationName}" = "What's open with ${applicationName}";
-"Chi è aperto con ${applicationName}" = "Who's open with ${applicationName}";
-"Locali aperti con ${applicationName}" = "Open places with ${applicationName}";
-"Trova un locale con ${applicationName}" = "Find a place with ${applicationName}";

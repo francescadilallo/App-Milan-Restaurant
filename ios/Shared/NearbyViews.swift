@@ -92,7 +92,7 @@ struct SmallView: View {
 
 struct MediumView: View {
     let state: NearbyState
-    var links = true // nel riquadro di Siri si legge soltanto
+    var links = true // nel riquadro di Comandi Rapidi si legge soltanto
 
     var body: some View {
         HStack(spacing: 18) {

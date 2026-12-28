@@ -15,7 +15,7 @@ manca() { echo "ARCHIVIO NON VALIDO: $1"; exit 1; }
 for file in web/index.html web/hours.js PrivacyInfo.xcprivacy Assets.car PlugIns/Widget.appex/hours.js; do
   [ -f "$app/$file" ] || manca "$file"
 done
-[ -d "$app/Metadata.appintents" ] || manca "i comandi per Siri"
+[ -d "$app/Metadata.appintents" ] || manca "l'azione per Comandi Rapidi"
 [ "$(plutil -extract UIApplicationShortcutItems raw "$app/Info.plist")" = 3 ] || manca "le scorciatoie dell'icona"
 [ ! -e "$app/web/data" ] || manca "contiene i dati dei locali"
 for plist in "$app/Info.plist" "$app/PlugIns/Widget.appex/Info.plist"; do

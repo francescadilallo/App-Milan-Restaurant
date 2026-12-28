@@ -89,11 +89,11 @@ unset SIMCTL_CHILD_APERTO_WIDGET
 link=$(grep -ao 'apertoapp://[^ ]*' "$log" | tail -1)
 SIMCTL_CHILD_APERTO_LINK="$link" scena 9-dal-widget it 1 "$wait_data await until(() => isActive('detail'), 10); await pause(4); return 'dal widget: ' + currentDetail.name;"
 
-# Siri, ricerca dell'iPhone e scorciatoie dell'icona
-export SIMCTL_CHILD_APERTO_SIRI=1
-con_posizione 11-siri it 2 ""
-con_posizione en-11-siri en 2 ""
-unset SIMCTL_CHILD_APERTO_SIRI
+# Comandi Rapidi, ricerca dell'iPhone e scorciatoie dell'icona
+export SIMCTL_CHILD_APERTO_COMANDO=1
+con_posizione 11-comando it 2 ""
+con_posizione en-11-comando en 2 ""
+unset SIMCTL_CHILD_APERTO_COMANDO
 scena 12-preferito it 1 "$wait_data favorites.clear(); toggleFav(Store.all().find(x => x.id === 'marchesi-duomo')); await pause(4); return 'preferito ' + favorites.size;"
 SIMCTL_CHILD_APERTO_SCORCIATOIA=preferiti scena 13-scorciatoia it 1 "$wait_data await pause(1); return 'scorciatoia ' + activeScreen();"
 
@@ -111,7 +111,7 @@ xcrun simctl terminate "$udid" $id; xcrun simctl privacy "$udid" reset location 
 scena 10-permesso it 4 "locate(); return 'permesso';"
 
 xcrun simctl listapps "$udid" | grep -a "aperto" | tee -a "$log"
-for atteso in '"ready":true,"fonte":"gps","citta":"Milano"' '"riaperta":true,"fonte":"gps"' '"gl":true' '"senzaRete":true' '"testo":"1.35","esceDiLato":false,"scritteIngrandite":true' 'Stasera alle 20:30.' 'widget aperti=' 'widget di notte: ' 'dal widget: ' 'siri: Ci sono ' 'siri: There are ' 'comando=true frasi=1' 'preferiti nella ricerca=1 primo=marchesi-duomo@' 'scorciatoia preferiti'; do
+for atteso in '"ready":true,"fonte":"gps","citta":"Milano"' '"riaperta":true,"fonte":"gps"' '"gl":true' '"senzaRete":true' '"testo":"1.35","esceDiLato":false,"scritteIngrandite":true' 'Stasera alle 20:30.' 'widget aperti=' 'widget di notte: ' 'dal widget: ' 'comando rapido: Ci sono ' 'comando rapido: There are ' 'comando=true' 'preferiti nella ricerca=1 primo=marchesi-duomo@' 'scorciatoia preferiti'; do
   grep -qaF "$atteso" "$log" || { echo "PROVA FALLITA: $atteso" | tee -a "$log"; exit 1; }
 done
 # app e widget devono contare gli stessi locali; pochi di scarto: il widget esclude chi chiude entro 15 minuti

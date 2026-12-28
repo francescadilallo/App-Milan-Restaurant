@@ -54,9 +54,6 @@ targets:
         ITSAppUsesNonExemptEncryption: false
         NSLocationWhenInUseUsageDescription: Serve a trovare i locali aperti vicino a te e a calcolare le distanze.
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
-        INAlternativeAppNames: # altri nomi che Siri riconosce
-          - INAlternativeAppName: App Aperto
-          - INAlternativeAppName: Aperto Locali
         CFBundleURLTypes:
           - CFBundleURLName: com.francescadilallo.aperto
             CFBundleURLSchemes: [apertoapp]

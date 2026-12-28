@@ -2,7 +2,8 @@ import AppIntents
 import CoreLocation
 import SwiftUI
 
-/// "Cosa c'è di aperto con Aperto": risponde senza aprire l'app, con lo stesso calcolo dei widget.
+/// L'azione per l'app Comandi Rapidi: risponde senza aprire l'app, con lo stesso calcolo dei widget.
+/// Niente frasi per Siri (AppShortcutsProvider): su un iPhone vero le capiva ma rispondeva "si è verificato un problema" (build 4 e 5).
 struct OpenNearbyIntent: AppIntent {
     static let title: LocalizedStringResource = "Locali aperti vicino a me"
     static let description = IntentDescription("Dice quali bar e ristoranti sono aperti adesso intorno a te.")
@@ -11,21 +12,6 @@ struct OpenNearbyIntent: AppIntent {
     func perform() async throws -> some IntentResult & ProvidesDialog & ShowsSnippetView {
         let state = await NearbyAnswer.now()
         return .result(dialog: IntentDialog(stringLiteral: NearbyAnswer.text(state)), view: NearbySnippet(state: state))
-    }
-}
-
-struct AppShortcuts: AppShortcutsProvider {
-    static var appShortcuts: [AppShortcut] {
-        // "aperto" è anche una parola comune: le prime frasi non somigliano a una ricerca di Siri
-        AppShortcut(intent: OpenNearbyIntent(), phrases: [
-            "Chiedi ad \(.applicationName) dove andare",
-            "Dove vado con \(.applicationName)",
-            "Locali vicini con \(.applicationName)",
-            "Cosa c'è di aperto con \(.applicationName)",
-            "Chi è aperto con \(.applicationName)",
-            "Locali aperti con \(.applicationName)",
-            "Trova un locale con \(.applicationName)",
-        ], shortTitle: "Aperti vicino a me", systemImageName: "fork.knife")
     }
 }
 
@@ -40,7 +26,7 @@ enum NearbyAnswer {
     @MainActor
     static func now() async -> NearbyState {
         guard let point = await position() else { return .noLocation }
-        // Siri si arrende dopo pochi secondi: meglio dire "riprova" che farle dare un errore
+        // il comando ha poco tempo: meglio dire "riprova" che finire in errore
         return await withTaskGroup(of: NearbyState.self) { group in
             group.addTask {
                 guard let nearby = try? await Nearby(around: point, hurry: true) else { return .offline }
@@ -62,7 +48,7 @@ enum NearbyAnswer {
 
     private static var prepared = false
 
-    /// Mentre l'app è aperta scarica quello che servirà a Siri per rispondere subito.
+    /// Mentre l'app è aperta scarica quello che servirà al comando per rispondere subito.
     static func prepare(around point: CLLocationCoordinate2D) {
         guard !prepared else { return }
         prepared = true
@@ -113,7 +99,7 @@ enum NearbyAnswer {
     }
 }
 
-/// L'ultima posizione, a circa 100 metri: resta sul telefono e serve solo a Siri.
+/// L'ultima posizione, a circa 100 metri: resta sul telefono e serve solo al comando rapido.
 enum LastSpot {
     private static let key = "ultimaPosizione"
 
