@@ -1,4 +1,6 @@
 import sys, unittest
+from concurrent.futures import ThreadPoolExecutor
+from unittest import mock
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import build_places as b
@@ -108,6 +110,15 @@ class InstagramFromSites(unittest.TestCase):
         add_from_sites([place("Old", "https://old.it"), place("New", "https://new.it")], {"https://old.it": {"i": [], "h": None, "v": b.READER}},
                        lambda u: seen.append(u) or ([], None), week)
         self.assertEqual(seen, ["https://new.it"])
+    def test_big_towns_first(self):
+        towns = [("grande", 0, 30)] + [(f"medio{n}", n, 5) for n in range(1, b.BIG_TOWNS)] + [("paese", 99, 2)]
+        ps = [{**place(f"{name} {i}", f"https://{name}{i}.it"), "c": c} for name, c, many in towns for i in range(many)]
+        seen = []
+        with mock.patch.object(b, "ThreadPoolExecutor", lambda n: ThreadPoolExecutor(1)):
+            add_from_sites(ps, {}, lambda u: seen.append(u) or ([], None))
+        self.assertEqual(len(seen), len(ps))
+        self.assertTrue(all("paese" in u for u in seen[-2:]))
+
     def test_visit_limit(self):
         """I siti rimasti fuori non risultano visti: toccherà a loro la volta dopo."""
         ps, kept = [place(f"P{i}", f"https://p{i}.it") for i in range(5)], {}

@@ -41,7 +41,7 @@ import zlib
 import unicodedata
 import urllib.parse
 import urllib.request
-from collections import defaultdict
+from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -63,6 +63,7 @@ AMENITIES = {"restaurant", "bar", "cafe", "pub", "fast_food", "food_court", "ice
 SHOPS = {"pastry", "bakery", "confectionery"}
 MIN_PLACES = 130_000  # sotto questa soglia i dati sono incompleti: non pubblicare
 WEEKS = 8  # ogni sito già visto si ricontrolla dopo tante settimane
+BIG_TOWNS = 20  # le città con più locali: i loro siti si leggono per primi
 MAX_VISITS = 20_000  # siti per esecuzione: 25.000 vanno bene, con 40.000 e 100.000 GitHub ha spento la macchina
 VISIT_MINUTES = 15   # e comunque non oltre questo tempo: i siti rimasti toccano alla volta dopo
 
@@ -841,13 +842,14 @@ def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS,
         seen = previous.get(u)
         old = seen is None or seen.get("v") != READER
         return 0 if u in no_hours and old and not (seen or {}).get("h") else 1 if old else 2 if due(u, week) else None
-    # a giro tra i comuni: i centri piccoli si completano prima, ma anche le città grandi avanzano a ogni esecuzione
+    # prima le città più grandi, poi a giro tra gli altri comuni; i siti solo da ricontrollare restano in fondo
+    big = {c for c, _ in Counter(p.get("c") for p in places).most_common(BIG_TOWNS)}
     lines = defaultdict(list)
     town = {p["websiteURL"]: p.get("c") for p in todo}
     for u in sorted(urls, key=lambda u: zlib.crc32(u.encode())):
         if turn(u) is not None:
             lines[turn(u), town[u]].append(u)
-    visit = [u for *_, u in sorted((t, i / math.sqrt(len(line)), zlib.crc32(u.encode()), u) for (t, _), line in lines.items() for i, u in enumerate(line))]
+    visit = [u for *_, u in sorted((t == 2, c not in big, t, i / math.sqrt(len(line)), zlib.crc32(u.encode()), u) for (t, c), line in lines.items() for i, u in enumerate(line))]
     count = [sum(turn(u) == n for u in visit) for n in range(3)]
     visit = visit[:limit]
     print(f"siti: {len(urls)} · orari da cercare {count[0]} · mai visti {count[1]} · da ricontrollare {count[2]}"

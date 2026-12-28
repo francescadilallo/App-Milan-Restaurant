@@ -1,8 +1,8 @@
 /* Testi dell'app in italiano e inglese. I nomi dei locali e le vie non si traducono. */
 const I18N = (() => {
   const it = {
-    tagline: 'Chi è aperto adesso, vicino a te.',
-    ob1: 'Bar, ristoranti e pasticcerie in tutta Italia', ob2: 'Aperti ora, e fino a che ora', ob3: 'Instagram e sito con un tocco',
+    tagline: 'I locali vicino a te, con Instagram a un tocco.',
+    ob1: 'Bar, ristoranti e pasticcerie in tutta Italia', ob2: 'Chi è aperto ora, quando lo sappiamo', ob3: 'Guarda il locale su Instagram prima di andarci',
     obStart: 'Trova i locali vicino a me', obNote: 'La posizione serve solo a calcolare le distanze: non viene salvata.',
     openIn: 'Aperto a {city}', openInA: 'Aperto ad {city}', changeCity: 'Cambia città',
     clock: 'Sono le {h}:{m}.', clock1: "È l'1:{m}.", clock0: 'È mezzanotte.', clock0m: 'È mezzanotte e {m}.',
@@ -50,8 +50,8 @@ const I18N = (() => {
     theme: 'Tema', color: 'Colore', language: 'Lingua',
   };
   const en = {
-    tagline: "Who's open right now, near you.",
-    ob1: 'Bars, restaurants and pastry shops across Italy', ob2: 'Open now, and until when', ob3: 'Instagram and website in one tap',
+    tagline: 'Places near you, with Instagram one tap away.',
+    ob1: 'Bars, restaurants and pastry shops across Italy', ob2: "Who's open now, when we know it", ob3: 'See a place on Instagram before you go',
     obStart: 'Find places near me', obNote: 'Your location is only used to work out distances. It is never saved.',
     openIn: 'Open in {city}', openInA: 'Open in {city}', changeCity: 'Change city',
     clock: "It's {h}:{m}.", clock1: "It's 1:{m}.", clock0: "It's midnight.", clock0m: "It's 0:{m}.",
