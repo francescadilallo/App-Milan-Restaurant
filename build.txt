@@ -1,0 +1,150 @@
+    export SYSTEM_DEVELOPER_BIN_DIR\=/Applications/Xcode_26.6.app/Contents/Developer/usr/bin
+    export SYSTEM_DEVELOPER_DEMOS_DIR\=/Applications/Xcode_26.6.app/Contents/Developer/Applications/Utilities/Built\ Examples
+    export SYSTEM_DEVELOPER_DIR\=/Applications/Xcode_26.6.app/Contents/Developer
+    export SYSTEM_DEVELOPER_DOC_DIR\=/Applications/Xcode_26.6.app/Contents/Developer/ADC\ Reference\ Library
+    export SYSTEM_DEVELOPER_GRAPHICS_TOOLS_DIR\=/Applications/Xcode_26.6.app/Contents/Developer/Applications/Graphics\ Tools
+    export SYSTEM_DEVELOPER_JAVA_TOOLS_DIR\=/Applications/Xcode_26.6.app/Contents/Developer/Applications/Java\ Tools
+    export SYSTEM_DEVELOPER_PERFORMANCE_TOOLS_DIR\=/Applications/Xcode_26.6.app/Contents/Developer/Applications/Performance\ Tools
+    export SYSTEM_DEVELOPER_RELEASENOTES_DIR\=/Applications/Xcode_26.6.app/Contents/Developer/ADC\ Reference\ Library/releasenotes
+    export SYSTEM_DEVELOPER_TOOLS\=/Applications/Xcode_26.6.app/Contents/Developer/Tools
+    export SYSTEM_DEVELOPER_TOOLS_DOC_DIR\=/Applications/Xcode_26.6.app/Contents/Developer/ADC\ Reference\ Library/documentation/DeveloperTools
+    export SYSTEM_DEVELOPER_TOOLS_RELEASENOTES_DIR\=/Applications/Xcode_26.6.app/Contents/Developer/ADC\ Reference\ Library/releasenotes/DeveloperTools
+    export SYSTEM_DEVELOPER_USR_DIR\=/Applications/Xcode_26.6.app/Contents/Developer/usr
+    export SYSTEM_DEVELOPER_UTILITIES_DIR\=/Applications/Xcode_26.6.app/Contents/Developer/Applications/Utilities
+    export SYSTEM_DEXT_INSTALL_PATH\=/System/Library/DriverExtensions
+    export SYSTEM_DOCUMENTATION_DIR\=/Library/Documentation
+    export SYSTEM_EXTENSIONS_FOLDER_PATH\=Aperto.app/SystemExtensions
+    export SYSTEM_EXTENSIONS_FOLDER_PATH_SHALLOW_BUNDLE_NO\=Aperto.app/Library/SystemExtensions
+    export SYSTEM_EXTENSIONS_FOLDER_PATH_SHALLOW_BUNDLE_YES\=Aperto.app/SystemExtensions
+    export SYSTEM_KEXT_INSTALL_PATH\=/System/Library/Extensions
+    export SYSTEM_LIBRARY_DIR\=/System/Library
+    export TAPI_DEMANGLE\=YES
+    export TAPI_ENABLE_PROJECT_HEADERS\=NO
+    export TAPI_LANGUAGE\=objective-c
+    export TAPI_LANGUAGE_STANDARD\=compiler-default
+    export TAPI_USE_SRCROOT\=YES
+    export TAPI_VERIFY_MODE\=Pedantic
+    export TARGETED_DEVICE_FAMILY\=1
+    export TARGETNAME\=Aperto
+    export TARGET_BUILD_DIR\=/Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator
+    export TARGET_NAME\=Aperto
+    export TARGET_TEMP_DIR\=/Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Intermediates.noindex/Aperto.build/Debug-iphonesimulator/Aperto.build
+    export TEMP_DIR\=/Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Intermediates.noindex/Aperto.build/Debug-iphonesimulator/Aperto.build
+    export TEMP_FILES_DIR\=/Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Intermediates.noindex/Aperto.build/Debug-iphonesimulator/Aperto.build
+    export TEMP_FILE_DIR\=/Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Intermediates.noindex/Aperto.build/Debug-iphonesimulator/Aperto.build
+    export TEMP_ROOT\=/Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Intermediates.noindex
+    export TEMP_SANDBOX_DIR\=/Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Intermediates.noindex/TemporaryTaskSandboxes
+    export TEST_FRAMEWORK_SEARCH_PATHS\=\ /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks\ /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks
+    export TEST_LIBRARY_SEARCH_PATHS\=\ /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib
+    export TOOLCHAINS\=com.apple.dt.toolchain.Metal.32023.883\ com.apple.dt.toolchain.XcodeDefault
+    export TOOLCHAIN_DIR\=/Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/5f4a441a6d0a11f2e9b28c67384263afe92320f7/Metal.xctoolchain
+    export TOOLCHAIN_VERSION\=32023.883
+    export TREAT_MISSING_BASELINES_AS_TEST_FAILURES\=NO
+    export TREAT_MISSING_SCRIPT_PHASE_OUTPUTS_AS_ERRORS\=NO
+    export TeamIdentifierPrefix\=FAKETEAMID.
+    export UID\=501
+    export UNINSTALLED_PRODUCTS_DIR\=/Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Intermediates.noindex/UninstalledProducts
+    export UNLOCALIZED_RESOURCES_FOLDER_PATH\=Aperto.app
+    export UNLOCALIZED_RESOURCES_FOLDER_PATH_SHALLOW_BUNDLE_NO\=Aperto.app/Resources
+    export UNLOCALIZED_RESOURCES_FOLDER_PATH_SHALLOW_BUNDLE_YES\=Aperto.app
+    export UNSTRIPPED_PRODUCT\=NO
+    export USER\=runner
+    export USER_APPS_DIR\=/Users/runner/Applications
+    export USER_LIBRARY_DIR\=/Users/runner/Library
+    export USE_DYNAMIC_NO_PIC\=YES
+    export USE_HEADERMAP\=YES
+    export USE_HEADER_SYMLINKS\=NO
+    export VALIDATE_DEVELOPMENT_ASSET_PATHS\=YES_ERROR
+    export VALIDATE_PRODUCT\=NO
+    export VALID_ARCHS\=arm64\ x86_64
+    export VERBOSE_PBXCP\=NO
+    export VERSIONPLIST_PATH\=Aperto.app/version.plist
+    export VERSION_INFO_BUILDER\=runner
+    export VERSION_INFO_FILE\=Aperto_vers.c
+    export VERSION_INFO_STRING\=\"@\(\#\)PROGRAM:Aperto\ \ PROJECT:Aperto-1\"
+    export WORKSPACE_DIR\=/Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/Aperto.xcodeproj
+    export WRAPPER_EXTENSION\=app
+    export WRAPPER_NAME\=Aperto.app
+    export WRAPPER_SUFFIX\=.app
+    export WRAP_ASSET_PACKS_IN_SEPARATE_DIRECTORIES\=NO
+    export XCODE_APP_SUPPORT_DIR\=/Applications/Xcode_26.6.app/Contents/Developer/Library/Xcode
+    export XCODE_PRODUCT_BUILD_VERSION\=17F113
+    export XCODE_VERSION_ACTUAL\=2660
+    export XCODE_VERSION_MAJOR\=2600
+    export XCODE_VERSION_MINOR\=2660
+    export XPCSERVICES_FOLDER_PATH\=Aperto.app/XPCServices
+    export YACC\=yacc
+    export _DISCOVER_COMMAND_LINE_LINKER_INPUTS\=YES
+    export _DISCOVER_COMMAND_LINE_LINKER_INPUTS_INCLUDE_WL\=YES
+    export _LD_MULTIARCH\=YES
+    export _WRAPPER_CONTENTS_DIR_SHALLOW_BUNDLE_NO\=/Contents
+    export _WRAPPER_PARENT_PATH_SHALLOW_BUNDLE_NO\=/..
+    export _WRAPPER_RESOURCES_DIR_SHALLOW_BUNDLE_NO\=/Resources
+    export __DIAGNOSE_DEPRECATED_ARCHS\=YES
+    export __IS_NOT_MACOS\=YES
+    export __IS_NOT_MACOS_macosx\=NO
+    export __IS_NOT_SIMULATOR\=NO
+    export __IS_NOT_SIMULATOR_simulator\=NO
+    export __ORIGINAL_SDK_DEFINED_LLVM_TARGET_TRIPLE_SYS\=ios
+    export arch\=undefined_arch
+    export variant\=normal
+    /bin/sh -c /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Intermediates.noindex/Aperto.build/Debug-iphonesimulator/Aperto.build/Script-83116BC450A3C3A65154D487.sh
+
+ExtractAppIntentsMetadata (in target 'Aperto' from project 'Aperto')
+    cd /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/5f4a441a6d0a11f2e9b28c67384263afe92320f7/Metal.xctoolchain --module-name Aperto --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 17.0 --bundle-identifier com.francescadilallo.aperto --output /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app --target-triple arm64-apple-ios17.0-simulator --target-triple x86_64-apple-ios17.0-simulator --binary-file /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app/Aperto --dependency-file /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Intermediates.noindex/Aperto.build/Debug-iphonesimulator/Aperto.build/Objects-normal/arm64/Aperto_dependency_info.dat --dependency-file /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Intermediates.noindex/Aperto.build/Debug-iphonesimulator/Aperto.build/Objects-normal/x86_64/Aperto_dependency_info.dat --stringsdata-file /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Intermediates.noindex/Aperto.build/Debug-iphonesimulator/Aperto.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --stringsdata-file /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Intermediates.noindex/Aperto.build/Debug-iphonesimulator/Aperto.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Intermediates.noindex/Aperto.build/Debug-iphonesimulator/Aperto.build/Objects-normal/arm64/Aperto.SwiftFileList --source-file-list /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Intermediates.noindex/Aperto.build/Debug-iphonesimulator/Aperto.build/Objects-normal/x86_64/Aperto.SwiftFileList --metadata-file-list /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Intermediates.noindex/Aperto.build/Debug-iphonesimulator/Aperto.build/Aperto.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Intermediates.noindex/Aperto.build/Debug-iphonesimulator/Aperto.build/Aperto.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Intermediates.noindex/Aperto.build/Debug-iphonesimulator/Aperto.build/Objects-normal/arm64/Aperto.SwiftConstValuesFileList --swift-const-vals-list /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Intermediates.noindex/Aperto.build/Debug-iphonesimulator/Aperto.build/Objects-normal/x86_64/Aperto.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-29 15:02:13.703 appintentsmetadataprocessor[19661:52985] Starting appintentsmetadataprocessor export
+2026-12-29 15:02:13.740 appintentsmetadataprocessor[19661:52985] Writing Metadata.appintents
+2026-12-29 15:02:13.740 appintentsmetadataprocessor[19661:52985] Metadata root: /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app/Metadata.appintents
+
+CopySwiftLibs /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app (in target 'Aperto' from project 'Aperto')
+    cd /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app/Aperto.debug.dylib --scan-folder /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app/Frameworks --scan-folder /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app/PlugIns --scan-folder /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app/SystemExtensions --scan-folder /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app/Extensions --platform iphonesimulator --toolchain /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/5f4a441a6d0a11f2e9b28c67384263afe92320f7/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Intermediates.noindex/Aperto.build/Debug-iphonesimulator/Aperto.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+
+AppIntentsSSUTraining (in target 'Aperto' from project 'Aperto')
+    cd /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app/Info.plist --temp-dir-path /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Intermediates.noindex/Aperto.build/Debug-iphonesimulator/Aperto.build/ssu --bundle-id com.francescadilallo.aperto --product-path /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app --extracted-metadata-path /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app/Metadata.appintents --metadata-file-list /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Intermediates.noindex/Aperto.build/Debug-iphonesimulator/Aperto.build/Aperto.DependencyMetadataFileList --source-file /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app/Info.plist --archive-ssu-assets
+2026-12-29 15:02:13.805 appintentsnltrainingprocessor[19667:53000] Parsing options for appintentsnltrainingprocessor
+2026-12-29 15:02:13.806 appintentsnltrainingprocessor[19667:53000] Starting AppIntents SSU YAML Generation
+2026-12-29 15:02:13.832 appintentsnltrainingprocessor[19667:53000] No AppShortcuts found - Skipping.
+
+CodeSign /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app/Aperto.debug.dylib (in target 'Aperto' from project 'Aperto')
+    cd /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app/Aperto.debug.dylib
+
+CodeSign /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app/__preview.dylib (in target 'Aperto' from project 'Aperto')
+    cd /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app/__preview.dylib
+
+CodeSign /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app (in target 'Aperto' from project 'Aperto')
+    cd /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app
+
+ValidateEmbeddedBinary /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app/PlugIns/Widget.appex (in target 'Aperto' from project 'Aperto')
+    cd /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/embeddedBinaryValidationUtility /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app/PlugIns/Widget.appex -signing-cert - -info-plist-path /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app/Info.plist
+
+RegisterExecutionPolicyException /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app (in target 'Aperto' from project 'Aperto')
+    cd /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios
+    builtin-RegisterExecutionPolicyException /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app
+
+Validate /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app (in target 'Aperto' from project 'Aperto')
+    cd /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios
+    builtin-validationUtility /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app (in target 'Aperto' from project 'Aperto')
+    cd /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios
+    /usr/bin/touch -c /Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator/Aperto.app
+
+note: Run script build phase 'Copia le pagine web' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'Aperto' from project 'Aperto')
+** BUILD SUCCEEDED **
+

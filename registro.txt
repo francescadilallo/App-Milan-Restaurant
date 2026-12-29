@@ -1,0 +1,99 @@
+Xcode 26.6
+Build version 17F113
+    export ALLOW_BUILD_REQUEST_OVERRIDES\=NO
+    export BUILD_ACTIVE_RESOURCES_ONLY\=NO
+    export BUILD_COMPONENTS\=headers\ build
+    export BUILD_DIR\=/Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products
+    export BUILD_LIBRARY_FOR_DISTRIBUTION\=NO
+    export BUILD_ONLY_KNOWN_LOCALIZATIONS\=NO
+    export BUILD_ROOT\=/Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products
+    export BUILD_STYLE\=
+    export BUILD_VARIANTS\=normal
+    export CLANG_MODULES_BUILD_SESSION_FILE\=/Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/ModuleCache.noindex/Session.modulevalidation
+    export CONFIGURATION_BUILD_DIR\=/Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator
+    export FUSE_BUILD_PHASES\=YES
+    export FUSE_BUILD_SCRIPT_PHASES\=NO
+    export INFOPLIST_EXPAND_BUILD_SETTINGS\=YES
+    export IS_UNOPTIMIZED_BUILD\=YES
+    export MAC_OS_X_PRODUCT_BUILD_VERSION\=25G342
+    export PLATFORM_PRODUCT_BUILD_VERSION\=23F81a
+    export SDK_PRODUCT_BUILD_VERSION\=23F81a
+    export TARGET_BUILD_DIR\=/Users/runner/work/App-Milan-Restaurant/App-Milan-Restaurant/ios/build/Build/Products/Debug-iphonesimulator
+    export VERSION_INFO_BUILDER\=runner
+    export XCODE_PRODUCT_BUILD_VERSION\=17F113
+** BUILD SUCCEEDED **
+telefono: 0AA1F280-BBF7-4AF3-B47D-5C7929129639 iPhone 17 Pro Max
+== 0-benvenuto (15:12:37)
+APERTO_RESULT benvenuto
+== 1-vicino (15:15:28)
+APERTO_RESULT {"ready":true,"fonte":"gps","citta":"Milano","aperti":"289 posti aperti intorno a te.","lingua":"it","native":true,"cronologia":true,"benvenuto":"1","secondi":21.5}
+== 1b-riaperta (15:16:22)
+APERTO_RESULT {"riaperta":true,"fonte":"gps","secondi":2.5}
+== 2-mappa (15:16:37)
+APERTO_POSIZIONE preferiti nella ricerca=0 primo=-
+APERTO_RESULT {"gl":true,"pin":45,"riserva":0}
+== 3-quartieri (15:17:36)
+APERTO_RESULT {"foto":12}
+== 3b-quando (15:18:10)
+APERTO_RESULT Stasera alle 20:30. 333 posti aperti intorno a te.
+== 4-dettaglio (15:18:30)
+APERTO_POSIZIONE preferiti nella ricerca=0 primo=-
+APERTO_RESULT Pasticceria Marchesi
+== 4b-aperto (15:18:49)
+APERTO_POSIZIONE preferiti nella ricerca=0 primo=-
+APERTO_RESULT Giacomo Caffè Letterario
+== 4c-confronto (15:19:22)
+APERTO_POSIZIONE preferiti nella ricerca=0 primo=-
+APERTO_RESULT confronto giusto=true indietro=true
+== 5-condividi (15:19:49)
+APERTO_POSIZIONE preferiti nella ricerca=0 primo=-
+APERTO_RESULT condividi
+== 6-scuro-inglese (15:20:06)
+APERTO_POSIZIONE preferiti nella ricerca=0 primo=-
+APERTO_RESULT en
+== 6b-testo-grande (15:20:26)
+APERTO_POSIZIONE preferiti nella ricerca=0 primo=-
+APERTO_RESULT {"testo":"1.35","esceDiLato":false,"scritteIngrandite":true}
+== 7-senza-rete (15:20:49)
+APERTO_RESULT {"senzaRete":true,"locali":17729}
+== 8-widget (15:21:17)
+APERTO_POSIZIONE widget di notte: Miyabi 18:45
+APERTO_RESULT widget aperti=289 primo=Granaio link=apertoapp://locale/osm-n4253569791@454_91 dati=1.7445909976959229s calcolo=1.1782920360565186s memoria=+21MB
+== 9-dal-widget (15:21:47)
+APERTO_POSIZIONE preferiti nella ricerca=0 primo=-
+APERTO_RESULT dal widget: Granaio
+== 11-comando (15:22:15)
+APERTO_POSIZIONE comando in 2.0659101009368896 secondi
+APERTO_RESULT comando rapido: Ci sono 289 locali aperti vicino a te. I più vicini: Granaio, fino alle 00:00; Giacomo Caffè Letterario, fino alle 19:30; Pasticceria Marchesi, fino alle 20:00. comando=true
+== en-11-comando (15:22:34)
+APERTO_POSIZIONE comando in 2.0326449871063232 secondi
+APERTO_RESULT comando rapido: There are 289 places open near you. The closest: Granaio, until 00:00; Giacomo Caffè Letterario, until 19:30; Pasticceria Marchesi, until 20:00. comando=true
+== 12-preferito (15:22:59)
+APERTO_POSIZIONE preferiti nella ricerca=0 primo=-
+APERTO_POSIZIONE preferiti nella ricerca=1 primo=marchesi-duomo@454_91
+APERTO_RESULT preferito 1
+== 15-barra (15:23:28)
+APERTO_RESULT barra di iOS=49px
+== 15b-pannello (15:23:50)
+APERTO_RESULT pannello
+== 14-lista (15:24:25)
+APERTO_RESULT lista pronta=true segno=want
+== 13-scorciatoia (15:25:03)
+APERTO_RESULT scorciatoia preferiti
+== en-1-vicino (15:25:16)
+APERTO_RESULT inglese en
+== en-2-mappa (15:25:37)
+APERTO_RESULT mappa
+== en-3b-quando (15:26:18)
+APERTO_RESULT quando
+== en-4b-aperto (15:26:38)
+APERTO_RESULT Giacomo Caffè Letterario
+== en-8-widget (15:27:00)
+APERTO_POSIZIONE widget di notte: Miyabi 18:45
+APERTO_RESULT widget aperti=289 primo=Granaio link=apertoapp://locale/osm-n4253569791@454_91 dati=1.763936996459961s calcolo=1.2442909479141235s memoria=+23MB
+== 10-permesso (15:27:15)
+APERTO_POSIZIONE preferiti nella ricerca=3 primo=marchesi-duomo@454_91
+APERTO_RESULT permesso
+    "com.francescadilallo.aperto" =     {
+        CFBundleIdentifier = "com.francescadilallo.aperto";
+PROVE SUPERATE
