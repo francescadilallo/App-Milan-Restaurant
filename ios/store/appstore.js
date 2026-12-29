@@ -2,7 +2,7 @@
 // Lo avvia .github/workflows/app-store.yml. MODE=read guarda soltanto. Il registro è pubblico: niente contatti né chiavi.
 const crypto = require('crypto'), fs = require('fs'), path = require('path');
 const { APPLE_KEY, APPLE_KEY_ID, APPLE_ISSUER_ID, MODE = 'read', BUILD = '' } = process.env;
-const BUNDLE = 'com.francescadilallo.aperto', write = MODE === 'write' || MODE === 'build';
+const BUNDLE = 'com.francescadilallo.aperto', write = ['write', 'build', 'requisiti'].includes(MODE);
 const b64 = x => Buffer.from(x).toString('base64url');
 function token() {
   const now = Math.floor(Date.now() / 1000);
@@ -24,6 +24,7 @@ async function api(method, url, data, included) {
 }
 const problems = [];
 async function step(name, fn) {
+  if (MODE === 'requisiti' && !['content rights', 'availability'].includes(name)) return;
   if (MODE === 'build' && name !== 'build') return; // leave texts edited by hand alone
   try { const r = await fn(); console.log('ok   ' + name + (r ? ': ' + r : '')); return r; }
   catch (e) { problems.push(name); console.log(`::error::${name}: ${e.message}`); }
@@ -69,14 +70,15 @@ for (const [l, x] of Object.entries(LANGS))
   const review = await api('GET', `/v1/appStoreVersions/${version.id}/appStoreReviewDetail`).then(r => r.data?.attributes, () => null);
   console.log('review contact: ' + ['contactFirstName', 'contactLastName', 'contactPhone', 'contactEmail'].map(k => `${k.slice(7)} ${review?.[k] ? 'yes' : 'no'}`).join(', ') + ` | notes ${(review?.notes || '').length} chars`);
   const cats = await api('GET', `/v1/appInfos/${info.id}?include=primaryCategory,secondaryCategory`).then(r => (r.included || []).map(c => c.id).join(', '), e => e.message);
+  console.log('content rights: ' + (app.attributes.contentRightsDeclaration || '-'));
   console.log('categories: ' + (cats || '-'));
   console.log('price: ' + await api('GET', `/v1/apps/${app.id}/appPriceSchedule?include=manualPrices,baseTerritory`).then(async r => {
     const p = await api('GET', `/v1/appPriceSchedules/${r.data.id}/manualPrices?include=appPricePoint&limit=5`);
     return (p.included || []).map(x => x.attributes.customerPrice).join(', ') || 'none';
   }, e => 'not set (' + e.message.slice(0, 120) + ')'));
   console.log('availability: ' + await api('GET', `/v1/apps/${app.id}/appAvailabilityV2`).then(async r => {
-    const t = await api('GET', `/v2/appAvailabilities/${r.data.id}/territoryAvailabilities?limit=200`);
-    return `${t.data.filter(x => x.attributes.available).length} of ${t.data.length} countries`;
+    const t = await api('GET', `/v2/appAvailabilities/${r.data.id}/territoryAvailabilities?include=territory&limit=200`);
+    return `${t.data.filter(x => x.attributes.available).length} of ${t.data.length} countries, not in: ${t.data.filter(x => !x.attributes.available).map(x => x.relationships.territory.data.id).join(' ') || '-'}`;
   }, e => 'not set (' + e.message.slice(0, 120) + ')'));
   if (!write) return;
   if (!['PREPARE_FOR_SUBMISSION', 'DEVELOPER_REJECTED', 'REJECTED', 'METADATA_REJECTED'].includes(vstate)) throw new Error('version not editable: ' + vstate);
@@ -151,13 +153,22 @@ for (const [l, x] of Object.entries(LANGS))
       [{ type: 'appPrices', id: '${gratis}', attributes: { startDate: null }, relationships: { appPricePoint: { data: { type: 'appPricePoints', id: free.id } } } }]);
     return 'free';
   });
+  // i dati dei locali sono di altri (OpenStreetMap, Overture, Foursquare), usati con le loro licenze aperte e citati nei crediti
+  await step('content rights', () => api('PATCH', `/v1/apps/${app.id}`, { type: 'apps', id: app.id, attributes: { contentRightsDeclaration: 'USES_THIRD_PARTY_CONTENT' } }).then(r => r.data.attributes.contentRightsDeclaration));
+  // la Cina continentale chiede una valutazione di sicurezza e registrazioni locali: l'app riguarda l'Italia, si lascia fuori
   await step('availability', async () => {
-    if (await api('GET', `/v1/apps/${app.id}/appAvailabilityV2`).then(() => true, e => { if (/ 404 /.test(e.message)) return false; throw e; })) return 'already set';
+    const out = ['CHN'], old = await api('GET', `/v1/apps/${app.id}/appAvailabilityV2`).then(r => r.data, e => { if (/ 404 /.test(e.message)) return null; throw e; });
+    if (old) {
+      const now = (await api('GET', `/v2/appAvailabilities/${old.id}/territoryAvailabilities?include=territory&limit=200`)).data;
+      const extra = now.filter(t => out.includes(t.relationships.territory.data.id) && t.attributes.available);
+      for (const t of extra) await api('PATCH', `/v1/territoryAvailabilities/${t.id}`, { type: 'territoryAvailabilities', id: t.id, attributes: { available: false } });
+      return `${extra.length} removed`;
+    }
     const all = (await api('GET', '/v1/territories?limit=200')).data.map(t => t.id), ref = t => ({ type: 'territoryAvailabilities', id: '${' + t + '}' });
     await api('POST', '/v2/appAvailabilities', { type: 'appAvailabilities', attributes: { availableInNewTerritories: true }, relationships: {
       app: { data: { type: 'apps', id: app.id } }, territoryAvailabilities: { data: all.map(ref) } } },
-      all.map(t => ({ ...ref(t), attributes: { available: true }, relationships: { territory: { data: { type: 'territories', id: t } } } })));
-    return all.length + ' countries';
+      all.map(t => ({ ...ref(t), attributes: { available: !out.includes(t) }, relationships: { territory: { data: { type: 'territories', id: t } } } })));
+    return all.length - out.length + ' countries';
   });
   await step('review notes', async () => {
     const old = await api('GET', `/v1/appStoreVersions/${version.id}/appStoreReviewDetail`).then(r => r.data, e => { if (/ 404 /.test(e.message)) return null; throw e; });

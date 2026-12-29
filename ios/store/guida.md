@@ -4,7 +4,8 @@ Da fare su [App Store Connect](https://appstoreconnect.apple.com), una volta sol
 
 1. **Informazioni sull'app:** nome, sottotitolo, categoria "Cibo e bevande" (secondaria "Viaggi"), URL privacy.
 2. **Lingue:** italiano come principale; aggiungi l'inglese con i suoi testi.
-3. **Prezzo:** gratis. **Disponibilità:** tutti i paesi.
+3. **Prezzo:** gratis. **Disponibilità:** tutti i paesi tranne la Cina continentale, che chiede certificazioni locali.
+   **Diritti sui contenuti** (Informazioni sull'app): sì, ci sono contenuti di terzi e ne abbiamo i diritti (dati aperti, citati nei crediti).
 4. **Privacy dell'app:** "No, non raccogliamo dati da questa app".
    L'app non ha account, pubblicità né statistiche, e la posizione non viene inviata a chi la sviluppa.
 5. **Età:** rispondi con quello che l'app fa davvero:
