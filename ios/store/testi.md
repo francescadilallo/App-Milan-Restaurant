@@ -8,8 +8,8 @@ Limiti di Apple: nome e sottotitolo 30 caratteri, parole chiave 100, testo promo
 | Prezzo | Gratis, senza acquisti |
 | Età | nessun contenuto da segnalare; i locali possono servire alcolici |
 | Privacy | "Dati non raccolti" |
-| URL privacy | https://francescadilallo.github.io/App-Milan-Restaurant/privacy.html |
-| URL assistenza | https://github.com/francescadilallo/App-Milan-Restaurant/issues |
+| URL privacy | https://aperto-app.github.io/privacy.html |
+| URL assistenza | https://github.com/aperto-app/aperto-app.github.io/issues |
 | ID | `com.francescadilallo.aperto` |
 
 ## Italiano
@@ -92,4 +92,4 @@ Native features you can try:
 - Favourites in iPhone search (Core Spotlight): tap the heart on a place, then search its name from the Home Screen
 - Home Screen quick actions: touch and hold the app icon
 - Core Location, system share sheet, haptics, offline storage of places data.
-Places data is open data from OpenStreetMap (ODbL), Overture Maps and Foursquare OS Places; credits: https://francescadilallo.github.io/App-Milan-Restaurant/crediti.html
+Places data is open data from OpenStreetMap (ODbL), Overture Maps and Foursquare OS Places; credits: https://aperto-app.github.io/crediti.html

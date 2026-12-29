@@ -231,7 +231,7 @@ async function start() {
 
 /* L'app per iPhone (ios/) apre queste stesse pagine e aggiunge window.apertoApp */
 const nativeApp = window.apertoApp || null;
-const SITE = 'https://francescadilallo.github.io/App-Milan-Restaurant/';
+const SITE = 'https://aperto-app.github.io/';
 
 /* ── Dove siamo ── */
 function askGeo() {
@@ -937,7 +937,8 @@ function renderZona() {
 }
 
 /* ── Condividi, avvisi, scorrimento ── */
-const linkTo = hash => (nativeApp ? SITE : location.href.split('#')[0]) + hash;
+// sempre l'indirizzo ufficiale, anche da chi usa ancora quello vecchio; in prova resta quello locale
+const linkTo = hash => (/^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? location.href.split('#')[0] : SITE) + hash;
 const shareLocale = l => share(l.name, [`${l.name} — ${I18N.city(l.city)}`, l.address].filter(Boolean).join('\n'), linkTo(placeHash(l)));
 async function share(title, text, url) {
   try {
@@ -1099,7 +1100,7 @@ function bindSeen() {
 }
 
 /* Le segnalazioni arrivano nella pagina pubblica del progetto: si manda solo il nome del locale, mai la posizione di chi scrive */
-const REPORTS = 'https://github.com/francescadilallo/App-Milan-Restaurant/issues/new';
+const REPORTS = 'https://github.com/aperto-app/aperto-app.github.io/issues/new';
 const reportUrl = l => `${REPORTS}?title=${encodeURIComponent(t('reportTitle', { name: l.name }))}&body=${encodeURIComponent(t('reportBody', { name: l.name, address: [l.address, l.city].filter(Boolean).join(', '), url: SITE + placeHash(l) }))}`;
 
 /* ── Dettaglio ── */

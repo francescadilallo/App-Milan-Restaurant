@@ -27,7 +27,7 @@ enum NearbyState {
 /// Trova i locali aperti intorno a un punto. Legge i dati riga per riga: i widget hanno pochissima memoria.
 /// Se è aperto o no lo decide hours.js, lo stesso file che usa l'app.
 struct Nearby {
-    static let site = URL(string: "https://francescadilallo.github.io/App-Milan-Restaurant/")!
+    static let site = URL(string: "https://aperto-app.github.io/")!
     static let nearKm = 1.5, farKm = 6.0, maxPlaces = 1500 // più di quanti ne abbia il centro di Roma o Firenze entro nearKm
 
     private struct Place { let id, name, tile, json: String; let km: Double }

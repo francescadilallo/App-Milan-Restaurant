@@ -42,6 +42,25 @@ jobs:
           rm -rf docs/data
           mv dati/site docs/data
 
+      # L'indirizzo ufficiale è aperto-app.github.io: un repository a parte, che contiene solo il sito.
+      # Un solo commit, sempre sostituito. La chiave SITO_KEY può scrivere solo lì.
+      - name: Pubblica su aperto-app.github.io
+        env:
+          SITO_KEY: ${{ secrets.SITO_KEY }}
+        run: |
+          [ -n "$SITO_KEY" ] || { echo "::warning::Manca SITO_KEY: aperto-app.github.io non aggiornato"; exit 0; }
+          umask 077
+          printf '%s\n' "$SITO_KEY" > "$RUNNER_TEMP/chiave"
+          cp -R docs "$RUNNER_TEMP/sito"
+          cd "$RUNNER_TEMP/sito"
+          touch .nojekyll
+          git init -q -b main
+          git add -A
+          git -c user.name=Aperto -c user.email=aperto-app@users.noreply.github.com commit -q -m "Aperto."
+          export GIT_SSH_COMMAND="ssh -i $RUNNER_TEMP/chiave -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new"
+          git push -q --force git@github.com:aperto-app/aperto-app.github.io.git main
+          rm -f "$RUNNER_TEMP/chiave"
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
