@@ -134,7 +134,25 @@ class InstagramFromSites(unittest.TestCase):
         kept = add_from_sites(ps, {"https://m.it": ["marchesi1824"], "https://l.it": ["luini"]},
                               lambda u: None if "m.it" in u else ([], None), next(w for w in range(8) if due("https://l.it", w)))
         self.assertEqual([p["instagramHandle"] for p in ps], ["marchesi1824", None])
+        for v in kept.values():
+            v.pop("w")
         self.assertEqual(kept, {"https://m.it": {"i": ["marchesi1824"], "v": b.READER, "h": None}, "https://l.it": {"i": [], "h": None, "v": b.READER}})
+    def test_empty_page_does_not_erase(self):
+        """Una pagina vuota una volta sola non cancella; se manca anche la settimana dopo, sì."""
+        h, u = ["12:00-15:00"] * 7, "https://marchesi.it"
+        week = next(w for w in range(8) if due(u, w))
+        kept = {u: {"i": ["marchesi1824"], "h": h, "v": b.READER}}
+        def visit(result, w):
+            ps = [place("Marchesi", u)]
+            return add_from_sites(ps, kept, lambda _: result, w), (ps[0]["instagramHandle"], ps[0].get("hours"))
+        empty = ([], None)
+        kept, shown = visit(empty, week)
+        self.assertEqual(shown, ("marchesi1824", h))
+        same, shown = visit((["altro"], None), week)  # già visto in questa settimana: non si rilegge
+        self.assertEqual((same, shown), (kept, ("marchesi1824", h)))
+        self.assertNotIn("m", visit((["marchesi1824"], h), week + 1)[0][u])
+        kept, shown = visit(empty, week + 1)
+        self.assertEqual((shown, kept[u]), ((None, None), {"i": [], "h": None, "v": b.READER, "w": week + 1}))
     def test_rotation(self):
         urls = [f"https://s{i}.it" for i in range(200)]
         turns = [sum(due(u, w) for w in range(8)) for u in urls]
@@ -170,7 +188,7 @@ class InstagramFromSites(unittest.TestCase):
         kept = add_from_sites(ps, {"https://marchesi.it": ["m"]}, lambda u: (["m"], h), week)
         self.assertEqual((ps[0]["hours"], ps[0]["hoursFrom"], "hoursText" in ps[0]), (h, "site", False))
         self.assertEqual(ps[1]["hours"][0], "08:00-20:00"); self.assertNotIn("hours", ps[2]); self.assertNotIn("hours", ps[3])
-        self.assertEqual(kept["https://marchesi.it"], {"i": ["m"], "h": h, "v": b.READER})
+        self.assertEqual(kept["https://marchesi.it"], {"i": ["m"], "h": h, "v": b.READER, "w": week})
         add_from_sites(ps[:1], kept, lambda u: self.fail("già visto"), week)
     def test_small_towns_do_not_wait(self):
         """Prima gli orari, poi Instagram; il paese con 4 siti si completa mentre la città da 400 avanza."""

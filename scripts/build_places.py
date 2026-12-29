@@ -853,15 +853,18 @@ def site_matches(p):
     return resembles(host_of(p["websiteURL"]).rsplit(".", 1)[0], p["name"]) or (not is_shallow(p["websiteURL"]) and resembles(u.path, p["name"]))
 
 
-def due(url, week):
-    """Il turno di un sito già visitato."""
-    return zlib.crc32(url.encode()) % WEEKS == week % WEEKS
+def due(url, week, seen={}):
+    """Il turno di un sito già visitato: una volta sola nella settimana, e subito quella dopo se l'ultima volta mancava qualcosa."""
+    if seen.get("w") == week:
+        return False
+    return "m" in seen or zlib.crc32(url.encode()) % WEEKS == week % WEEKS
 
 
 def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS, guess=visit_guess, towns={}):
     """Completa Instagram e orari dai siti; restituisce da conservare
     {sito: {"i": profili, "h": orari, "v": versione che li ha letti, "x": GONE o HOME se la pagina non c'è più,
-    "u": indirizzo che risponde, per i siti ricavati dalle email}}."""
+    "u": indirizzo che risponde, per i siti ricavati dalle email, "w": settimana dell'ultima visita,
+    "m": 1 se all'ultima visita mancava qualcosa che c'era: si tiene, ma solo fino alla visita dopo}}."""
     previous = {u: v if isinstance(v, dict) else {"i": v} for u, v in previous.items()}
     owned = owned_sites(places)
     no_hours = {p["websiteURL"] for p in places if not p.get("hours") and p["websiteURL"] in owned
@@ -872,7 +875,7 @@ def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS,
     def turn(u):
         seen = previous.get(u)
         old = seen is None or seen.get("v") != READER
-        return 0 if u in no_hours and old and not (seen or {}).get("h") else 1 if old else 2 if due(u, week) else None
+        return 0 if u in no_hours and old and not (seen or {}).get("h") else 1 if old else 2 if due(u, week, seen) else None
     # prima le città più grandi, poi a giro tra gli altri comuni; i siti solo da ricontrollare restano in fondo
     big = {c for c, _ in Counter(p.get("c") for p in places).most_common(BIG_TOWNS)}
     lines = defaultdict(list)
@@ -882,14 +885,14 @@ def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS,
             lines[turn(u), town[u]].append(u)
     visit = [u for *_, u in sorted((t == 2, c not in big, t, i / math.sqrt(len(line)), zlib.crc32(u.encode()), u) for (t, c), line in lines.items() for i, u in enumerate(line))]
     count = [sum(turn(u) == n for u in visit) for n in range(3)]
-    visit = visit[:limit]
+    visit_all, visit = visit, visit[:limit]
     print(f"siti: {len(urls)} · orari da cercare {count[0]} · mai visti {count[1]} · da ricontrollare {count[2]}"
           f" · da visitare ora {len(visit)}", flush=True)
     end = time.monotonic() + VISIT_MINUTES * 60
     with ThreadPoolExecutor(48) as pool:
         results = dict(zip(visit, pool.map(lambda u: (guess if u in GUESSED else fetch)(u) if time.monotonic() < end else LATER, visit)))
     results = {u: r for u, r in results.items() if r != LATER}
-    left = sum(count[:2]) - len(results)
+    left = sum(turn(u) != 2 for u in visit_all) - sum(turn(u) != 2 for u in results)
     notice(f"siti letti {len(results)}, da fare ancora {left}")
     if os.environ.get("GITHUB_OUTPUT"):  # il workflow riparte da solo, ma non se la rete non va e non si legge nulla
         with open(os.environ["GITHUB_OUTPUT"], "a") as f:
@@ -901,10 +904,17 @@ def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS,
             found[u] = {"i": (old or {}).get("i", []), "h": None, "v": READER, "x": new}
         elif new is not None:
             found[u] = {"i": new[0], "h": new[1], "v": READER, **({"u": new[2]} if len(new) > 2 else {})}
+            # una pagina vuota o a metà non cancella quanto già trovato: deve mancare anche la volta dopo
+            if old and old.get("v") == READER and "m" not in old and "x" not in old:
+                for k in "ih":
+                    if old.get(k) and not found[u][k]:
+                        found[u][k], found[u]["m"] = old[k], 1
         elif u in results:  # momentaneamente irraggiungibile: vale quanto trovato la volta prima
             found[u] = {"i": [], "h": None, **(old or {}), "v": READER}
         elif old is not None:
             found[u] = old
+        if u in results:
+            found[u]["w"] = week
     names = defaultdict(set)
     for p in places:
         names[host_of(p["websiteURL"])].add(norm(p["name"]))
