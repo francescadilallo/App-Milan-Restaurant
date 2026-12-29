@@ -56,7 +56,8 @@ OUT = ROOT / "docs/data"
 CACHE = ROOT / "data/cache"  # non versionata
 REPORT = CACHE / "curati-da-verificare.json"  # locali di locali.json non ritrovati
 SITES = CACHE / "instagram.json"  # {sito: {"i": profili, "h": orari o null}}; una lista = visto solo per Instagram
-GUESSES = CACHE / "siti-indovinati.json"  # {id: sito, o "" se si è cercato senza trovarlo}
+GUESSES = CACHE / "siti-indovinati.json"  # {id: sito, o NO_SITE se si è cercato senza trovarlo}
+NO_SITE = "-"  # il vecchio "" vuol dire cercato quando si provavano meno indirizzi: si ricerca, per ultimo
 COMUNI = CACHE / "comuni.geojson"
 COMUNI_URL = "https://raw.githubusercontent.com/openpolis/geojson-italy/master/geojson/limits_IT_municipalities.geojson"
 GEOFABRIK = "https://download.geofabrik.de/europe/italy/%s-latest.osm.pbf"
@@ -69,7 +70,7 @@ WEEKS = 8  # ogni sito già visto si ricontrolla dopo tante settimane
 BIG_TOWNS = 60  # le città con più locali: i loro siti si leggono per primi
 MAX_VISITS = 20_000  # siti per esecuzione: 25.000 vanno bene, con 40.000 e 100.000 GitHub ha spento la macchina
 VISIT_MINUTES = 25   # e comunque non oltre questo tempo: i siti rimasti toccano alla volta dopo
-GUESS_MINUTES = 12   # per cercare il sito di chi non ce l'ha
+GUESS_MINUTES = 35   # per cercare il sito di chi non ce l'ha
 
 DAYS = ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"]
 _DAY = r"(?:Mo|Tu|We|Th|Fr|Sa|Su|PH)"
@@ -864,7 +865,7 @@ def due(url, week, seen={}):
     return "m" in seen or zlib.crc32(url.encode()) % WEEKS == week % WEEKS
 
 
-def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS, guess=visit_guess, towns={}):
+def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS, guess=visit_guess, towns={}, dead=frozenset()):
     """Completa Instagram e orari dai siti; restituisce da conservare
     {sito: {"i": profili, "h": orari, "v": versione che li ha letti, "x": GONE o HOME se la pagina non c'è più,
     "u": indirizzo che risponde, per i siti ricavati dalle email, "w": settimana dell'ultima visita,
@@ -877,6 +878,8 @@ def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS,
     urls = sorted({p["websiteURL"] for p in todo})
     # quanto è urgente: 0 = può dare gli orari e non si sono cercati, 1 = mai visto, 2 = da ricontrollare, None = non ora
     def turn(u):
+        if urllib.parse.urlsplit(u).hostname in dead:
+            return None  # il dominio non esiste: inutile provarci
         seen = previous.get(u)
         # letto senza trovare nulla quando non si annotava ("w") se il sito aveva risposto: si riprova
         old = seen is None or seen.get("v") != READER or not (seen.get("i") or seen.get("h") or "x" in seen or "w" in seen)
@@ -951,6 +954,8 @@ def likely_hosts(p, town):
     kind = norm(p.get("categoria") or "")
     if kind in ("ristorante", "pizzeria", "pasticceria", "bar") and kind not in joined:
         out.append(kind + joined + ".it")
+    if " " in name:
+        out += [name.replace(" ", "-") + ".it", name.replace(" ", "-") + ".com"]
     page = re.sub(r"[^a-z0-9]", "", (p.get("facebook") or "").lower())
     if len(page) >= 5 and not page.isdigit():
         out += [page + ".it", page + ".com"]
@@ -990,15 +995,17 @@ def find_site(p, hosts, fetch=lambda u: fetch_page(u, 6)):
     return ""
 
 
-def guess_sites(places, known, towns, find=find_site, alive=resolve, minutes=GUESS_MINUTES, batch=2000):
-    """Cerca il sito di chi ha solo il telefono, un po' per volta in tutte le città; restituisce known aggiornato."""
+def guess_sites(places, known, towns, find=find_site, alive=resolve, minutes=GUESS_MINUTES, batch=2000, dead=frozenset()):
+    """Cerca il sito di chi ha solo il telefono, o un sito che non esiste più ("dead": i domini spenti),
+    un po' per volta in tutte le città; restituisce (known aggiornato, quanti ne restano per un altro giro)."""
+    without = lambda p: not p["websiteURL"] or urllib.parse.urlsplit(p["websiteURL"]).hostname in dead
     ids = {p["id"] for p in places}
     known = {i: u for i, u in known.items() if i in ids}
-    todo = [p for p in places if not p["websiteURL"] and p.get("phone") and p["id"] not in known]
+    todo = [p for p in places if without(p) and p.get("phone") and not known.get(p["id"])]
     lines = defaultdict(list)
     for p in sorted(todo, key=lambda p: zlib.crc32(p["id"].encode())):
         lines[p.get("c")].append(p)
-    rank = {p["id"]: (len(line) < 100, (i + 1) / len(line)) for line in lines.values() for i, p in enumerate(line)}
+    rank = {p["id"]: (p["id"] in known, len(line) < 100, (i + 1) / len(line)) for line in lines.values() for i, p in enumerate(line)}
     todo.sort(key=lambda p: rank[p["id"]])  # un pezzetto di ogni città per volta, i paesi alla fine
     end, tried = time.monotonic() + minutes * 60, 0
     with ThreadPoolExecutor(48) as pool:
@@ -1012,13 +1019,15 @@ def guess_sites(places, known, towns, find=find_site, alive=resolve, minutes=GUE
             look = lambda p: find(p, [h for h in hosts[p["id"]] if h in live]) if time.monotonic() < end else None
             for p, url in zip(group, pool.map(look, group)):
                 if url is not None:
-                    known[p["id"]] = url
+                    known[p["id"]] = url or NO_SITE
                     tried += 1
     for p in places:
-        if not p["websiteURL"]:
-            p["websiteURL"] = known.get(p["id"]) or None
-    notice(f"siti cercati dal nome: {tried} locali, da fare {len(todo) - tried}, trovati finora {sum(map(bool, known.values()))}")
-    return known
+        url = known.get(p["id"]) or NO_SITE
+        if without(p) and url != NO_SITE:
+            p["websiteURL"] = url
+    left, good = len(todo) - tried, sum(bool(u) and u != NO_SITE for u in known.values())
+    notice(f"siti cercati dal nome: {tried} locali, da fare {left}, trovati finora {good}")
+    return known, left if tried >= 1000 else 0  # se la rete non va non serve ripartire
 
 
 def share_between_branches(places):
@@ -1258,20 +1267,28 @@ def main():
     CACHE.mkdir(parents=True, exist_ok=True)
     previous = json.loads(SITES.read_text()) if SITES.exists() else {}
     towns = {c: item[0] for c, item in (comuni.items.items() if isinstance(comuni.items, dict) else enumerate(comuni.items))}
-    guesses = guess_sites(places, json.loads(GUESSES.read_text()) if GUESSES.exists() else {}, towns, minutes=0 if args.no_sites else GUESS_MINUTES)
+    hosts = {urllib.parse.urlsplit(p["websiteURL"]).hostname for p in places if p["websiteURL"]} - {None}
+    dead = set() if args.no_sites else dead_hosts(hosts)
+    for p in places:  # il sito spento può essere sostituito da uno nuovo: il profilo letto lì a suo tempo resta
+        old = previous.get(p["websiteURL"]) if p["websiteURL"] and urllib.parse.urlsplit(p["websiteURL"]).hostname in dead else None
+        if isinstance(old, dict) and old.get("i") and not p["instagramHandle"]:
+            p["instagramHandle"] = choose_instagram(old["i"], p["name"], host_of(p["websiteURL"]), True, towns.get(p.get("c"), ""))
+    guesses, unsearched = guess_sites(places, json.loads(GUESSES.read_text()) if GUESSES.exists() else {}, towns,
+                                      minutes=0 if args.no_sites else GUESS_MINUTES, dead=dead)
     GUESSES.write_text(json.dumps(guesses, ensure_ascii=False, indent=0, sort_keys=True) + "\n")
     before = sum(1 for p in places if p["instagramHandle"])
     week = datetime.date.today().toordinal() // 7
     if args.no_sites:
         sites = add_from_sites(places, previous, lambda url: None, week, guess=lambda url: None, towns=towns)
     else:
-        sites = add_from_sites(places, previous, visit_site, week, towns=towns)
+        sites = add_from_sites(places, previous, visit_site, week, towns=towns, dead=dead)
+        if unsearched and os.environ.get("GITHUB_OUTPUT"):  # anche per questi il workflow riparte da solo
+            with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+                f.write("continua=si\n")
         SITES.write_text(json.dumps(sites, ensure_ascii=False, indent=0, sort_keys=True) + "\n")
     from_sites = sum(1 for p in places if p["instagramHandle"]) - before
     hours_from_sites = sum(1 for p in places if p.get("hoursFrom"))
     from_branches = share_between_branches(places)
-    hosts = {urllib.parse.urlsplit(p["websiteURL"]).hostname for p in places if p["websiteURL"]} - {None}
-    dead = set() if args.no_sites else dead_hosts(hosts)
     gone, home = drop_lost_sites(places, sites, dead)
     notice(f"domini spenti: {len(dead)} su {len(hosts)}, siti tolti da {gone} schede")
     print(f"domini spenti: {len(dead)} su {len(hosts)} · siti tolti: {gone} schede · riportati alla pagina iniziale: {home}", flush=True)

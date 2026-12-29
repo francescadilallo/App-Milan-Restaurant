@@ -73,7 +73,7 @@ Confini dei comuni: ISTAT, elaborati da [openpolis](https://github.com/openpolis
 Non serve un Mac con Xcode: il workflow *App iPhone* la compila su GitHub e salva schermate e registro nel branch `ios-anteprime`.
 Le modifiche a `docs/` arrivano sull'app solo con una nuova versione; i dati dei locali invece sono sempre quelli del sito.
 
-I siti che mancano si ricavano dal dominio delle email (`info@nomelocale.it`) e si mostrano solo se rispondono. `scripts/foursquare.json` contiene i profili Instagram presi da Foursquare OS Places (Apache 2.0, copia di novembre 2024) e abbinati per nome e posizione.
+I siti che mancano si ricavano dal dominio delle email (`info@nomelocale.it`) e si mostrano solo se rispondono. Per chi ha solo il telefono, o un sito che non esiste più, si provano gli indirizzi più probabili (`nomelocale.it`, `nome-locale.it`…): valgono solo se nella pagina c'è lo stesso numero di telefono. `scripts/foursquare.json` contiene i profili Instagram presi da Foursquare OS Places (Apache 2.0, copia di novembre 2024) e abbinati per nome e posizione.
 
 Per aggiungere o correggere a mano un profilo Instagram: `scripts/profili.json`, con l'id del locale o, per le catene, con il nome.
 

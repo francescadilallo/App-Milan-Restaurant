@@ -115,14 +115,21 @@ class InstagramFromSites(unittest.TestCase):
             return u, page + ("tel 091 545270" if "contatti" in u else "")
         seen = []
         find = lambda p, hosts: seen.append(p["id"]) or b.find_site(p, hosts, fetch)
-        known = b.guess_sites(ps, {"sparito": ""}, {1: "Palermo"}, find, lambda h: True)
-        self.assertEqual(known, {"Koffea": "https://koffea.it/", "Altro Nome": ""})
+        known, left = b.guess_sites(ps, {"sparito": ""}, {1: "Palermo"}, find, lambda h: True)
+        self.assertEqual(known, {"Koffea": "https://koffea.it/", "Altro Nome": b.NO_SITE})
+        self.assertEqual(left, 0)
         self.assertEqual([p["websiteURL"] for p in ps], ["https://koffea.it/", None, "https://s.it"])
         seen.clear()
         ps[0]["websiteURL"] = None
         b.guess_sites(ps, known, {1: "Palermo"}, find, lambda h: True)
         self.assertEqual((seen, ps[0]["websiteURL"]), ([], "https://koffea.it/"))
         self.assertEqual(b.likely_hosts({"name": "Bar Milano"}, "Milano"), [])
+        self.assertIn("la-lampara.it", b.likely_hosts({"name": "La Lampara"}, "Fano"))
+        # chi ha un sito spento ne cerca uno nuovo; chi era stato cercato con meno indirizzi si ricerca
+        ps[0]["websiteURL"], ps[1]["websiteURL"] = "https://vecchio.it/x", None
+        known, _ = b.guess_sites(ps, {"Altro Nome": ""}, {1: "Palermo"}, find, lambda h: True, dead={"vecchio.it"})
+        self.assertEqual((seen, ps[0]["websiteURL"], ps[1]["websiteURL"]), (["Koffea", "Altro Nome"], "https://koffea.it/", None))
+        add_from_sites(ps[:1], {}, lambda u: self.fail("dominio spento"), dead={"koffea.it"})
     def test_guess_visits_every_town(self):
         ps = [{**place(f"Locale {c} {i}", None), "id": f"{c}-{i}", "phone": "+39091545270", "c": c} for c, n in ((1, 400), (2, 200), (3, 50)) for i in range(n)]
         order = []
