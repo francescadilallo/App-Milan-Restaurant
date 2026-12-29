@@ -10,10 +10,10 @@ function token() {
     b64(JSON.stringify({ iss: APPLE_ISSUER_ID, iat: now, exp: now + 900, aud: 'appstoreconnect-v1' }));
   return body + '.' + crypto.sign('sha256', Buffer.from(body), { key: APPLE_KEY, dsaEncoding: 'ieee-p1363' }).toString('base64url');
 }
-async function api(method, url, data) {
+async function api(method, url, data, included) {
   if (method !== 'GET' && !write) throw new Error('read mode');
   const res = await fetch('https://api.appstoreconnect.apple.com' + url, {
-    method, headers: { Authorization: 'Bearer ' + token(), 'Content-Type': 'application/json' }, body: data && JSON.stringify({ data }) });
+    method, headers: { Authorization: 'Bearer ' + token(), 'Content-Type': 'application/json' }, body: data && JSON.stringify({ data, included }) });
   const text = await res.text();
   if (!res.ok) {
     let why = text;
@@ -140,6 +140,23 @@ for (const [l, x] of Object.entries(LANGS))
       throw new Error('Apple is still processing the images');
     });
   }
+  await step('price', async () => {
+    if (await api('GET', `/v1/apps/${app.id}/appPriceSchedule`).then(() => true, e => { if (/ 404 /.test(e.message)) return false; throw e; })) return 'already set';
+    const free = (await api('GET', `/v1/apps/${app.id}/appPricePoints?filter[territory]=ITA&limit=200`)).data.find(p => Number(p.attributes.customerPrice) === 0);
+    if (!free) throw new Error('free price not found');
+    await api('POST', '/v1/appPriceSchedules', { type: 'appPriceSchedules', relationships: { app: { data: { type: 'apps', id: app.id } },
+      baseTerritory: { data: { type: 'territories', id: 'ITA' } }, manualPrices: { data: [{ type: 'appPrices', id: '${gratis}' }] } } },
+      [{ type: 'appPrices', id: '${gratis}', attributes: { startDate: null }, relationships: { appPricePoint: { data: { type: 'appPricePoints', id: free.id } } } }]);
+    return 'free';
+  });
+  await step('availability', async () => {
+    if (await api('GET', `/v1/apps/${app.id}/appAvailabilityV2`).then(() => true, e => { if (/ 404 /.test(e.message)) return false; throw e; })) return 'already set';
+    const all = (await api('GET', '/v1/territories?limit=200')).data.map(t => t.id), ref = t => ({ type: 'territoryAvailabilities', id: '${' + t + '}' });
+    await api('POST', '/v2/appAvailabilities', { type: 'appAvailabilities', attributes: { availableInNewTerritories: true }, relationships: {
+      app: { data: { type: 'apps', id: app.id } }, territoryAvailabilities: { data: all.map(ref) } } },
+      all.map(t => ({ ...ref(t), attributes: { available: true }, relationships: { territory: { data: { type: 'territories', id: t } } } })));
+    return all.length + ' countries';
+  });
   await step('review notes', async () => {
     const old = await api('GET', `/v1/appStoreVersions/${version.id}/appStoreReviewDetail`).then(r => r.data, e => { if (/ 404 /.test(e.message)) return null; throw e; });
     const attributes = { notes: NOTES, demoAccountRequired: false };
