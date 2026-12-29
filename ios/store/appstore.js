@@ -141,7 +141,9 @@ for (const [l, x] of Object.entries(LANGS))
     });
   }
   await step('price', async () => {
-    if (await api('GET', `/v1/apps/${app.id}/appPriceSchedule`).then(() => true, e => { if (/ 404 /.test(e.message)) return false; throw e; })) return 'already set';
+    // Apple risponde con un calendario anche quando dentro non c'è nessun prezzo
+    const none = e => { if (/ 404 /.test(e.message)) return { data: [] }; throw e; };
+    if ((await api('GET', `/v1/appPriceSchedules/${app.id}/manualPrices?limit=5`).catch(none)).data.length) return 'already set';
     const free = (await api('GET', `/v1/apps/${app.id}/appPricePoints?filter[territory]=ITA&limit=200`)).data.find(p => Number(p.attributes.customerPrice) === 0);
     if (!free) throw new Error('free price not found');
     await api('POST', '/v1/appPriceSchedules', { type: 'appPriceSchedules', relationships: { app: { data: { type: 'apps', id: app.id } },
