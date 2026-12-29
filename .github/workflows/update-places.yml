@@ -34,11 +34,21 @@ jobs:
             git show FETCH_HEAD:cache/instagram.json > data/cache/instagram.json
             git show FETCH_HEAD:cache/siti-indovinati.json > data/cache/siti-indovinati.json || rm -f data/cache/siti-indovinati.json
           fi
+      # Le mappe pesano circa 2 GB e cambiano poco: si scaricano una volta a settimana, non a ogni giro
+      - name: Settimana
+        id: settimana
+        run: echo "n=$(date +%G-%V)" >> "$GITHUB_OUTPUT"
+      - name: Mappe già scaricate questa settimana
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/mappe
+          key: mappe-${{ steps.settimana.outputs.n }}
       - name: Scarica i locali
         id: locali
         run: |
           python3 -m venv "$RUNNER_TEMP/py" && "$RUNNER_TEMP/py/bin/pip" install --quiet osmium duckdb
-          "$RUNNER_TEMP/py/bin/python" scripts/build_places.py
+          mkdir -p "$RUNNER_TEMP/mappe"
+          "$RUNNER_TEMP/py/bin/python" scripts/build_places.py --raw "$RUNNER_TEMP/mappe"
       - name: Salva nel branch "data" e pubblica
         env:
           GH_TOKEN: ${{ github.token }}
