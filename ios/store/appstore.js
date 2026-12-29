@@ -60,7 +60,7 @@ for (const [l, x] of Object.entries(LANGS))
   for (const l of infoLocs) console.log(`info ${l.attributes.locale}: name "${l.attributes.name}", subtitle "${l.attributes.subtitle || ''}", privacy ${l.attributes.privacyPolicyUrl || '-'}`);
   for (const l of verLocs) {
     const sets = (await api('GET', `/v1/appStoreVersionLocalizations/${l.id}/appScreenshotSets?include=appScreenshots`));
-    console.log(`version ${l.attributes.locale}: description ${(l.attributes.description || '').length} chars, keywords ${(l.attributes.keywords || '').length}, screenshots ${(sets.included || []).length}`);
+    console.log(`version ${l.attributes.locale}: description ${(l.attributes.description || '').length} chars, keywords ${(l.attributes.keywords || '').length}, screenshots ${(sets.included || []).length} (${(sets.included || []).map(x => x.attributes.fileName + ' ' + x.attributes.assetDeliveryState?.state).join(', ')})`);
   }
   const builds = (await api('GET', `/v1/builds?filter[app]=${app.id}&sort=-uploadedDate&limit=10`)).data;
   console.log('builds: ' + builds.map(b => `${b.attributes.version} ${b.attributes.processingState}`).join(', '));
