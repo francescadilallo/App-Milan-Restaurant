@@ -5,6 +5,7 @@ import WebKit
 final class Bridge: NSObject, WKScriptMessageHandlerWithReply {
     weak var presenter: UIViewController?
     var onStatusBar: (Bool) -> Void = { _ in }
+    var onTabs: ([String: Any]) -> Bool = { _ in false }
     private let quick = Locator(.quick), precise = Locator(.precise)
     private let tap = UIImpactFeedbackGenerator(style: .light)
 
@@ -37,6 +38,8 @@ final class Bridge: NSObject, WKScriptMessageHandlerWithReply {
         case "statusBar":
             onStatusBar(body["light"] as? Bool ?? false)
             replyHandler(nil, nil)
+        case "tabs":
+            if onTabs(body) { replyHandler(TabBar.height, nil) } else { replyHandler(nil, "barra non disponibile") }
         case "tap":
             tap.impactOccurred()
             replyHandler(nil, nil)

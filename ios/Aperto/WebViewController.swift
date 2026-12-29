@@ -37,7 +37,13 @@ final class WebViewController: UIViewController {
         webView.scrollView.bounces = false
         view.addSubview(webView)
 
+        let tabs = TabBar(in: view)
+        tabs.onTap = { [weak self] index in
+            self?.webView.evaluateJavaScript("document.querySelectorAll('.tab')[\(index)].click()", completionHandler: nil)
+        }
+
         bridge.presenter = self
+        bridge.onTabs = { [weak tabs] in tabs?.update($0) ?? false }
         bridge.onStatusBar = { [weak self] light in
             self?.lightStatusBar = light
             self?.setNeedsStatusBarAppearanceUpdate()
