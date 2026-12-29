@@ -136,7 +136,19 @@ class InstagramFromSites(unittest.TestCase):
         self.assertEqual([p["instagramHandle"] for p in ps], ["marchesi1824", None])
         for v in kept.values():
             v.pop("w")
-        self.assertEqual(kept, {"https://m.it": {"i": ["marchesi1824"], "v": b.READER, "h": None}, "https://l.it": {"i": [], "h": None, "v": b.READER}})
+        self.assertEqual(kept, {"https://m.it": {"i": ["marchesi1824"], "v": b.READER, "h": None, "n": 1}, "https://l.it": {"i": [], "h": None, "v": b.READER}})
+    def test_silent_site_is_tried_again(self):
+        """Chi non risponde si riprova ai giri dopo, ma non all'infinito; appena risponde il conto riparte."""
+        u, seen = "https://marchesi.it", []
+        week = next(w for w in range(8) if not due(u, w))
+        kept = {u: {"i": [], "h": None, "v": b.READER}}  # letto quando non si annotava se rispondeva
+        for _ in range(6):
+            kept = add_from_sites([place("Marchesi", u)], kept, lambda x: seen.append(x), week)
+        self.assertEqual((len(seen), kept[u]["n"]), (b.TRIES, b.TRIES))
+        kept[u]["n"] = 1
+        kept = add_from_sites([place("Marchesi", u)], kept, lambda x: (["marchesi1824"], None), week)
+        self.assertEqual(kept[u], {"i": ["marchesi1824"], "h": None, "v": b.READER, "w": week})
+        add_from_sites([place("Marchesi", u)], kept, lambda x: self.fail("già visto"), week)
     def test_empty_page_does_not_erase(self):
         """Una pagina vuota una volta sola non cancella; se manca anche la settimana dopo, sì."""
         h, u = ["12:00-15:00"] * 7, "https://marchesi.it"
@@ -159,7 +171,7 @@ class InstagramFromSites(unittest.TestCase):
         self.assertEqual(set(turns), {1})
         seen = []
         week = next(w for w in range(8) if not due("https://old.it", w))
-        add_from_sites([place("Old", "https://old.it"), place("New", "https://new.it")], {"https://old.it": {"i": [], "h": None, "v": b.READER}},
+        add_from_sites([place("Old", "https://old.it"), place("New", "https://new.it")], {"https://old.it": {"i": [], "h": None, "v": b.READER, "w": -1}},
                        lambda u: seen.append(u) or ([], None), week)
         self.assertEqual(seen, ["https://new.it"])
     def test_big_towns_first(self):

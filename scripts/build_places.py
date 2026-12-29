@@ -64,6 +64,7 @@ AREAS = ("nord-ovest", "nord-est", "centro", "sud", "isole")
 AMENITIES = {"restaurant", "bar", "cafe", "pub", "fast_food", "food_court", "ice_cream"}
 SHOPS = {"pastry", "bakery", "confectionery"}
 MIN_PLACES = 130_000  # sotto questa soglia i dati sono incompleti: non pubblicare
+TRIES = 3  # un sito che non risponde si riprova ai giri successivi, fino a tante volte
 WEEKS = 8  # ogni sito già visto si ricontrolla dopo tante settimane
 BIG_TOWNS = 60  # le città con più locali: i loro siti si leggono per primi
 MAX_VISITS = 20_000  # siti per esecuzione: 25.000 vanno bene, con 40.000 e 100.000 GitHub ha spento la macchina
@@ -854,7 +855,10 @@ def site_matches(p):
 
 
 def due(url, week, seen={}):
-    """Il turno di un sito già visitato: una volta sola nella settimana, e subito quella dopo se l'ultima volta mancava qualcosa."""
+    """Il turno di un sito già visitato: una volta sola nella settimana, e subito quella dopo se l'ultima volta mancava qualcosa.
+    Chi non ha risposto si riprova già al prossimo giro."""
+    if 0 < seen.get("n", 0) < TRIES:
+        return True
     if seen.get("w") == week:
         return False
     return "m" in seen or zlib.crc32(url.encode()) % WEEKS == week % WEEKS
@@ -864,7 +868,7 @@ def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS,
     """Completa Instagram e orari dai siti; restituisce da conservare
     {sito: {"i": profili, "h": orari, "v": versione che li ha letti, "x": GONE o HOME se la pagina non c'è più,
     "u": indirizzo che risponde, per i siti ricavati dalle email, "w": settimana dell'ultima visita,
-    "m": 1 se all'ultima visita mancava qualcosa che c'era: si tiene, ma solo fino alla visita dopo}}."""
+    "n": quante volte di fila non ha risposto, "m": 1 se all'ultima visita mancava qualcosa che c'era: si tiene, ma solo fino alla visita dopo}}."""
     previous = {u: v if isinstance(v, dict) else {"i": v} for u, v in previous.items()}
     owned = owned_sites(places)
     no_hours = {p["websiteURL"] for p in places if not p.get("hours") and p["websiteURL"] in owned
@@ -874,7 +878,8 @@ def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS,
     # quanto è urgente: 0 = può dare gli orari e non si sono cercati, 1 = mai visto, 2 = da ricontrollare, None = non ora
     def turn(u):
         seen = previous.get(u)
-        old = seen is None or seen.get("v") != READER
+        # letto senza trovare nulla quando non si annotava ("w") se il sito aveva risposto: si riprova
+        old = seen is None or seen.get("v") != READER or not (seen.get("i") or seen.get("h") or "x" in seen or "w" in seen)
         return 0 if u in no_hours and old and not (seen or {}).get("h") else 1 if old else 2 if due(u, week, seen) else None
     # prima le città più grandi, poi a giro tra gli altri comuni; i siti solo da ricontrollare restano in fondo
     big = {c for c, _ in Counter(p.get("c") for p in places).most_common(BIG_TOWNS)}
@@ -893,7 +898,10 @@ def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS,
         results = dict(zip(visit, pool.map(lambda u: (guess if u in GUESSED else fetch)(u) if time.monotonic() < end else LATER, visit)))
     results = {u: r for u, r in results.items() if r != LATER}
     left = sum(turn(u) != 2 for u in visit_all) - sum(turn(u) != 2 for u in results)
-    notice(f"siti letti {len(results)}, da fare ancora {left}")
+    silent = sum(r is None for r in results.values())
+    empty = lambda v: not v or not (v.get("i") or v.get("h"))
+    fresh = sum(isinstance(r, tuple) and bool(r[0] or r[1]) and empty(previous.get(u)) for u, r in results.items())
+    notice(f"siti letti {len(results)}, da fare ancora {left}; non rispondono {silent}, danno qualcosa per la prima volta {fresh}")
     if os.environ.get("GITHUB_OUTPUT"):  # il workflow riparte da solo, ma non se la rete non va e non si legge nulla
         with open(os.environ["GITHUB_OUTPUT"], "a") as f:
             f.write(f"continua={'si' if left > 0 and len(results) >= 5000 else 'no'}\n")
@@ -910,7 +918,7 @@ def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS,
                     if old.get(k) and not found[u][k]:
                         found[u][k], found[u]["m"] = old[k], 1
         elif u in results:  # momentaneamente irraggiungibile: vale quanto trovato la volta prima
-            found[u] = {"i": [], "h": None, **(old or {}), "v": READER}
+            found[u] = {"i": [], "h": None, **(old or {}), "v": READER, "n": (old or {}).get("n", 0) + 1}
         elif old is not None:
             found[u] = old
         if u in results:
