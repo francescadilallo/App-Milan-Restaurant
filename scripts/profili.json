@@ -5153,6 +5153,754 @@
     "osm-n4851406430": {
       "name": "Cartoline Caffè",
       "hours": "Mo-Fr 08:30-17:00; Sa 09:00-17:00"
+    },
+    "osm-n1460204693": {
+      "name": "Box",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 12:30-15:00,19:30-23:30"
+    },
+    "ov-35b2857db69d454d": {
+      "name": "Bekky's Pizza",
+      "hours": "Mo,Tu,We,Th,Fr 12:00-14:00,19:00-23:00; Sa,Su 19:00-23:00"
+    },
+    "ov-c8f59c7852e04296": {
+      "name": "L'Angolo del Gusto",
+      "hours": "Mo off; Tu,We,Th,Fr 08:30-13:00,16:00-19:30; Sa,Su 08:30-19:30"
+    },
+    "osm-n10030041334": {
+      "name": "Michele Turco",
+      "hours": "Mo,Tu 10:30-19:00; We,Th,Fr,Sa 10:30-19:30; Su 10:00-19:30"
+    },
+    "osm-n10588752695": {
+      "name": "Mare Nostro",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa 12:30-14:30,19:30-22:30; Su 12:30-14:30"
+    },
+    "osm-n14378045027": {
+      "name": "Alba Julia",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 09:00-20:00"
+    },
+    "ov-e44347c181274c2f": {
+      "name": "Ristorante Thai Seangkan",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 12:00-15:00,18:00-23:00"
+    },
+    "osm-n2381215289": {
+      "name": "Caffè degli Artisti",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 07:00-01:00"
+    },
+    "ov-3aba79f50e414080": {
+      "name": "Ristorante Gohan",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 12:00-15:00,19:00-23:00"
+    },
+    "ov-ef3bb2c63c3640f2": {
+      "name": "Caffe' Porteno",
+      "hours": "Mo,Tu,We,Th,Fr,Su 09:00-19:30; Sa 09:00-20:00"
+    },
+    "ov-6446f2e4c3b04512": {
+      "name": "Scapin in Fiera",
+      "hours": "Mo,Tu,We,Th,Fr 07:30-15:00; Sa,Su off"
+    },
+    "ov-83f7e527714d4b46": {
+      "name": "Gusto Fresco",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 09:00-22:00"
+    },
+    "ov-51ca56b60b4744a7": {
+      "name": "Rio Brasilian Restaurant",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 18:00-02:00"
+    },
+    "osm-n454492631": {
+      "name": "Ristorante Pizzeria Troncadero",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 12:00-14:30,19:00-22:30"
+    },
+    "osm-n4553748711": {
+      "name": "Osteria da Ugo",
+      "hours": "Mo,We,Th,Fr,Sa 12:00-15:30,19:30-00:30; Tu off; Su 12:00-16:00"
+    },
+    "osm-n11545879961": {
+      "name": "Bar CAFETERIA GARIBALDI",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 06:30-24:00; Su off"
+    },
+    "osm-n5405323037": {
+      "name": "Chocabek",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 06:00-20:00; Su 06:00-14:00"
+    },
+    "ov-c5646c6f257b44e6": {
+      "name": "La Sfoglia",
+      "hours": "Mo,Tu,We,Th,Fr 09:00-17:00; Sa 10:00-13:00; Su off"
+    },
+    "osm-n4540271079": {
+      "name": "Gelateria 90",
+      "hours": "Mo,Tu,We,Th,Fr 11:00-24:00; Sa,Su 10:30-24:00"
+    },
+    "osm-n3902912697": {
+      "name": "Antica Pasticceria Izzo Michele",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa 07:30-18:30; Su 07:30-13:00"
+    },
+    "osm-n6540189389": {
+      "name": "Cutulisci",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 10:30-24:00"
+    },
+    "ov-ac13143521604735": {
+      "name": "Il Molo Olbia",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 08:00-00:30"
+    },
+    "osm-n12134459099": {
+      "name": "Melli Da Gentilia",
+      "hours": "Mo 06:30-14:30; Tu 06:30-21:30; We,Th,Fr,Sa 06:30-23:00; Su 08:00-12:30,18:00-22:30"
+    },
+    "osm-n8994531975": {
+      "name": "Sapio",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 19:30-23:30"
+    },
+    "osm-n8964395253": {
+      "name": "Trattoria Da Nuccio",
+      "hours": "Mo off; Tu,We,Th,Fr 19:00-23:00; Sa 12:00-15:30,19:00-23:00; Su 12:00-15:00"
+    },
+    "ov-d187f780c2224578": {
+      "name": "Caffe Sardella",
+      "hours": "Mo,Tu,We,Th,Fr 08:30-13:00,16:30-19:00; Sa 08:30-13:00; Su off"
+    },
+    "osm-n11472864628": {
+      "name": "Basalto",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 12:30-14:00,19:30-22:30"
+    },
+    "ov-51f1f87602f840f2": {
+      "name": "Ca' Dei Mori",
+      "hours": "Mo,Tu,We,Fr,Sa,Su 12:00-15:00,18:30-23:30; Th off"
+    },
+    "osm-n5568043621": {
+      "name": "Antica Sicilia",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 12:00-24:00"
+    },
+    "osm-n9012714232": {
+      "name": "La Bomboniera dei Reale",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 06:30-21:00"
+    },
+    "osm-n10774307921": {
+      "name": "Camuri",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 19:30-22:30; Su off"
+    },
+    "osm-n10699077602": {
+      "name": "Senso unico",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 06:45-22:00; Su off"
+    },
+    "osm-n11854217051": {
+      "name": "I Bianchi",
+      "hours": "Mo 18:00-23:00; Tu,We,Th,Fr,Sa 10:00-15:00,18:00-23:00; Su off"
+    },
+    "osm-n3468339293": {
+      "name": "Gigino",
+      "hours": "Mo off; Tu,We,Th,Fr 20:00-23:00; Sa,Su 12:30-15:00,20:00-23:00"
+    },
+    "ov-f705eba3eea04286": {
+      "name": "Savini Ragusa",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 12:00-15:00,19:00-24:00"
+    },
+    "osm-n1928546912": {
+      "name": "Trattoria da Olindo",
+      "hours": "Mo,Tu,We,Th,Fr 19:30-23:00; Sa,Su 12:30-14:30,19:30-23:00"
+    },
+    "osm-n10132496930": {
+      "name": "Adesso è Così",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 11:30-22:30"
+    },
+    "ov-f283696d53c24254": {
+      "name": "Buffet Franceschini",
+      "hours": "Mo,Tu,We 07:30-15:00; Th 07:30-20:00; Fr 07:30-20:30; Sa,Su off"
+    },
+    "ov-4724bcac3ca848f7": {
+      "name": "Bistro 51",
+      "hours": "Mo off; Tu,We,Th,Fr 17:00-22:00; Sa,Su 12:00-14:00,17:00-22:00"
+    },
+    "ov-7e230f94cd734cd3": {
+      "name": "AMO Fish Different Burger & Co.",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 12:00-15:00,19:00-22:30"
+    },
+    "ov-96ac4cdb27d54b01": {
+      "name": "Antica Sosta Dei Cavalli Piacenza",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa 12:00-14:30,19:00-22:30; Su 12:00-14:30"
+    },
+    "ov-b6ee794a81d64464": {
+      "name": "Pizza Amore e Fantasia",
+      "hours": "Mo,Tu,Th,Fr,Sa 11:30-14:30,18:15-23:00; We off; Su 18:00-23:00"
+    },
+    "ov-f813403ffff54797": {
+      "name": "La Casa dellArrosticino",
+      "hours": "Mo off; Tu,We,Th 18:00-22:30; Fr,Sa,Su 12:00-14:00,18:00-22:30"
+    },
+    "ov-97ca6a21c12449e2": {
+      "name": "Yama Sushi Piacenza",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 12:00-15:00,19:00-23:30"
+    },
+    "osm-n746601291": {
+      "name": "Tribeca Lounge",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 05:30-24:00; Su 06:00-22:00"
+    },
+    "ov-12449e08862c47fe": {
+      "name": "Ristorante Barbe-cue",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa 18:30-24:00; Su 12:30-14:30,18:30-24:00"
+    },
+    "ov-7a44709d877742a4": {
+      "name": "Il Mare Di Felice",
+      "hours": "Mo off; Tu,We,Th 12:00-14:30,19:00-22:00; Fr,Sa,Su 12:00-14:30,19:00-22:30"
+    },
+    "ov-3453542ed8a3490a": {
+      "name": "Pizza In Centro",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 18:00-22:00"
+    },
+    "osm-w158768396": {
+      "name": "Ristorante Riesling, Vino e Cucina",
+      "hours": "Mo 19:15-23:00; Tu,We,Th,Fr,Sa 12:00-14:30,19:15-23:00; Su 12:00-15:00"
+    },
+    "ov-8933dec1cb5543c6": {
+      "name": "Antiqua Trattoria Tamiro",
+      "hours": "Mo,We,Th,Fr,Sa 19:30-22:00; Tu off; Su 12:00-15:00"
+    },
+    "ov-fa47a58377d74727": {
+      "name": "Cialdeitalia",
+      "hours": "Mo,Tu,We,Th,Fr 09:00-13:00,15:00-19:00; Sa 09:00-12:30; Su off"
+    },
+    "ov-de75feca5dce41d0": {
+      "name": "Tabacchi Scappatura",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 06:00-20:30; Su off"
+    },
+    "osm-n7880739085": {
+      "name": "Napol‘e",
+      "hours": "Mo,Tu,Th,Fr,Sa,Su 12:00-23:00; We off"
+    },
+    "osm-w443873899": {
+      "name": "Un Mondo di Pizza",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 12:00-14:30,18:00-21:45; Su off"
+    },
+    "ov-0898c6ef07034bec": {
+      "name": "Saudade - Cucina Asiatica",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 12:00-15:00,18:30-24:00; Su off"
+    },
+    "ov-fe953a3ad36c43ac": {
+      "name": "Panetteria Agnese",
+      "hours": "Mo,Tu,We,Th,Fr 07:00-14:00,17:00-20:30; Sa 07:00-14:00; Su off"
+    },
+    "ov-16143abe69eb4150": {
+      "name": "Eurasia",
+      "hours": "Mo,We,Th,Fr,Sa 12:45-15:00,18:00-24:00; Tu off; Su 18:00-24:00"
+    },
+    "ov-29ebcd48b38c4585": {
+      "name": "Barstrami Cagliari",
+      "hours": "Mo,Tu,We 07:00-15:00,19:00-22:30; Th 07:00-15:00,19:00-23:00; Fr 07:00-15:00,19:00-23:30; Sa 19:00-23:30; Su off"
+    },
+    "ov-cb55fee1b3854eaa": {
+      "name": "Bar Pasticceria Gelateria Foti",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 07:00-21:00"
+    },
+    "ov-87576f3038b444b3": {
+      "name": "Panefratteria Cagliari",
+      "hours": "Mo,We,Th,Fr,Sa,Su 12:30-15:00,19:30-23:00; Tu off"
+    },
+    "ov-2a07ec66d4354399": {
+      "name": "Mamas Viale Calabria",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 18:15-24:00"
+    },
+    "ov-08aaeaef074a46c2": {
+      "name": "Osteria dei Mondin",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa 12:30-14:30,20:00-22:30; Su 12:30-14:30"
+    },
+    "ov-552bbdc31c754940": {
+      "name": "Stella Marina Restaurant & Beach Club",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa 20:00-22:30; Su 12:30-14:30,20:00-22:30"
+    },
+    "osm-n14256260287": {
+      "name": "Ramagnam",
+      "hours": "Mo,We,Th,Fr 12:00-14:00,19:00-22:30; Tu off; Sa,Su 12:00-14:00,19:00-23:00"
+    },
+    "ov-be8457d70e774eb5": {
+      "name": "CHIC 53",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 07:00-22:00; Su off"
+    },
+    "ov-2a565384bccd4f05": {
+      "name": "Ristorante Basilio",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa 12:30-15:00,20:00-23:00; Su 12:30-15:00"
+    },
+    "ov-c810cf98e0a74ac2": {
+      "name": "La Boccaccia",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 16:30-22:00; Su off"
+    },
+    "ov-5ddc8a6a9cd94e36": {
+      "name": "Chest'e Pizza",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 18:30-23:00"
+    },
+    "ov-a386d56a751e4826": {
+      "name": "Na/Bu Bistrot Ristorante",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa 12:00-15:00,18:30-23:00; Su 12:00-15:00"
+    },
+    "osm-n5861146431": {
+      "name": "Good",
+      "hours": "Mo,Tu,We,Th,Su 09:00-23:30; Fr,Sa 09:00-24:00"
+    },
+    "ov-f558e08a56024383": {
+      "name": "Maoya Garden Cagliari",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 12:00-15:00,19:00-23:00"
+    },
+    "osm-n5624721280": {
+      "name": "Caffè Apollo",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 07:00-21:00"
+    },
+    "osm-n6936171460": {
+      "name": "Macallè",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 11:30-15:30,19:30-22:00"
+    },
+    "osm-n4550639991": {
+      "name": "Osteria San Giorgio",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 12:00-15:00,19:00-22:30"
+    },
+    "osm-n8418124417": {
+      "name": "Pane & Marmellata",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa 07:00-20:00; Su 07:30-20:00"
+    },
+    "osm-n12737421240": {
+      "name": "Trattoria Ponte delle Bele",
+      "hours": "Mo,Su off; Tu,We,Th,Fr,Sa 12:00-14:00,19:00-22:00"
+    },
+    "osm-n6129486285": {
+      "name": "Al Company",
+      "hours": "Mo,Tu,We,Th,Fr 12:00-15:00,18:00-23:30; Sa,Su off"
+    },
+    "osm-n6454738045": {
+      "name": "Biasio Centro",
+      "hours": "Mo off; Tu 17:00-24:00; We,Th,Fr,Sa 08:00-24:00; Su 09:00-24:00"
+    },
+    "ov-62fcbff90d76422b": {
+      "name": "My Way Caffe",
+      "hours": "Mo,Tu,We,Th,Fr 07:30-19:30; Sa,Su off"
+    },
+    "ov-c37f4efa317e4a40": {
+      "name": "Lavagna 10",
+      "hours": "Mo,Tu,We,Th,Su 17:30-00:30; Fr,Sa 17:30-02:00"
+    },
+    "ov-9f89b79d32134a7a": {
+      "name": "LUNICO - l'aperitivo sartoriale",
+      "hours": "Mo,Tu,We,Th 17:30-22:30; Fr,Sa 17:30-01:00; Su off"
+    },
+    "osm-n4526596268": {
+      "name": "Luckybrews",
+      "hours": "Mo,Tu,We,Th 07:00-15:00,17:00-24:00; Fr 07:00-15:00,17:00-01:00; Sa 17:00-01:00; Su 17:00-24:00"
+    },
+    "osm-n2575970803": {
+      "name": "Öosteria",
+      "hours": "Mo 19:00-22:30; Tu,We,Th,Fr,Sa,Su 12:00-14:30,19:00-22:30"
+    },
+    "osm-n9434246324": {
+      "name": "Pizzeria dal Doc",
+      "hours": "Mo,Tu,Th,Fr,Sa,Su 18:30-22:30; We off"
+    },
+    "osm-n10148959308": {
+      "name": "Fish'n Street",
+      "hours": "Mo,Su off; Tu,We,Th,Sa 11:30-16:00; Fr 11:30-16:00,18:30-22:30"
+    },
+    "osm-n3244303381": {
+      "name": "Bier Stube Treef",
+      "hours": "Mo 12:00-15:00; Tu,We,Th,Su 12:00-15:00,18:00-24:00; Fr 12:00-15:00,18:00-02:00; Sa 18:00-02:00"
+    },
+    "ov-8c451b0e05fb4372": {
+      "name": "Pasticceria Strano",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa 07:30-19:00; Su 09:00-19:00"
+    },
+    "ov-ab89a568d69740dd": {
+      "name": "Il Coffee Shop Di Genova",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 09:00-13:00,15:00-19:00; Su off"
+    },
+    "ov-b946b5cb0c1e44e4": {
+      "name": "Isi Ivano Ricchebono Chef",
+      "hours": "Mo,Tu,We,Th,Fr 12:30-14:30,18:00-22:00; Sa 18:00-22:00; Su off"
+    },
+    "osm-n1741587339": {
+      "name": "Mentelocale",
+      "hours": "Mo,Tu,We,Th,Fr 07:30-18:00; Sa,Su 08:00-18:00"
+    },
+    "osm-n4148377689": {
+      "name": "Biggie",
+      "hours": "Mo,We,Th 17:00-01:00; Tu off; Fr,Sa 17:00-03:00; Su 17:00-24:00"
+    },
+    "ov-7f1317740712452b": {
+      "name": "Yama Sushi Experience",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 12:00-15:00,19:00-23:00"
+    },
+    "ov-edaeba7d331e4df3": {
+      "name": "Nouvelle Vague Ristorante Caffe Eno-Libreria",
+      "hours": "Mo off; Tu,We,Th,Su 17:00-01:00; Fr,Sa 17:00-03:00"
+    },
+    "osm-n6447456585": {
+      "name": "Osteria da Fiore",
+      "hours": "Mo,Tu,We,Th,Fr 19:00-22:15; Sa 12:30-14:15,19:00-22:15; Su off"
+    },
+    "osm-n4437784215": {
+      "name": "Principessa",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 08:00-23:00"
+    },
+    "osm-n4797951780": {
+      "name": "Osteria Ae Sconte",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 11:30-23:00"
+    },
+    "osm-n4028181220": {
+      "name": "Trattoria alle Vignole",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 10:00-22:00"
+    },
+    "ov-da4f16394cc84035": {
+      "name": "Cantina Arnaldi",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 10:00-01:00"
+    },
+    "osm-n4414687804": {
+      "name": "Ristorante Cantinone Storico",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 12:00-23:00"
+    },
+    "osm-n6352417485": {
+      "name": "Piazza Roma",
+      "hours": "Mo,We,Th,Fr,Sa,Su 12:00-14:30,19:00-22:30; Tu off"
+    },
+    "osm-n9362253034": {
+      "name": "The Plaza",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 08:00-01:00"
+    },
+    "osm-n1380081391": {
+      "name": "Don Segundo Sombra",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 12:00-14:30,19:00-22:30"
+    },
+    "osm-n5609422236": {
+      "name": "Cremeria",
+      "hours": "Mo off; Tu,We,Th,Fr 06:00-13:00,15:00-19:00; Sa 07:00-13:00,15:00-19:00; Su 07:30-13:00"
+    },
+    "osm-n4320678489": {
+      "name": "Ristorante Antico Martini",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 12:00-23:00"
+    },
+    "ov-93683f69fcb249ae": {
+      "name": "Barac",
+      "hours": "Mo 12:00-15:00; Tu 12:00-15:00,19:00-23:00; We,Th 12:00-15:00,19:00-24:00; Fr,Sa 12:00-15:00,19:00-01:00; Su off"
+    },
+    "ov-26d1172c3b8849c3": {
+      "name": "Le Eccellenze di Marta",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 09:00-21:00; Su 10:00-21:00"
+    },
+    "ov-cc5a536a245945cc": {
+      "name": "Al Moretto",
+      "hours": "Mo-Th 09:00-16:00; Fr,Sa 09:00-16:00,19:30-24:00; Su 12:00-16:00"
+    },
+    "osm-n455927859": {
+      "name": "Pasticceria Forin",
+      "hours": "Mo 06:45-14:00; Tu,We,Th,Fr 06:45-19:30; Sa 06:45-13:00,15:30-19:30; Su 07:00-13:00"
+    },
+    "ov-148d612a1cb94088": {
+      "name": "Belvedere.21",
+      "hours": "Mo,Tu,We,Th,Fr 06:00-22:00; Sa 06:00-16:30; Su off"
+    },
+    "osm-n3105989511": {
+      "name": "La Taverna del Maltese",
+      "hours": "Mo,Tu,We,Th,Su 18:00-02:00; Fr,Sa 18:00-03:00"
+    },
+    "osm-n7504583995": {
+      "name": "Pasticceria Mazzari",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa 07:00-13:00,15:30-19:30; Su 08:00-13:00,15:30-19:30"
+    },
+    "ov-28bc13e5dfc5499c": {
+      "name": "Coffee Like Le Compatibili",
+      "hours": "Mo,Tu,We,Th,Fr 09:00-13:00,17:30-20:00; Sa 09:00-13:00; Su off"
+    },
+    "osm-n10959864597": {
+      "name": "Caffè Big Ben",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 06:00-19:00; Su 06:00-13:00"
+    },
+    "ov-f814174103564955": {
+      "name": "La Fondue des Sans Culottes",
+      "hours": "Mo 12:00-15:00; Tu,We,Th,Fr,Sa,Su 12:00-15:00,19:00-23:00"
+    },
+    "osm-n9793621652": {
+      "name": "Divina",
+      "hours": "Mo off; Tu-Fr 19:00-24:00; Sa 19:00-00:30; Su 12:00-15:30,19:00-24:00"
+    },
+    "ov-875b0afbee02416b": {
+      "name": "From - Bonta Da Tutta Italia",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 12:00-15:00,19:30-24:00; Su 19:30-24:00"
+    },
+    "ov-cf929eab76294e74": {
+      "name": "Pasticceria Michetti",
+      "hours": "Mo,Th 07:00-13:30; Tu off; We,Fr,Sa 07:00-13:30,17:30-19:30; Su 07:00-14:00"
+    },
+    "ov-925f05a62bcb49b7": {
+      "name": "TreQuarti Padova",
+      "hours": "Mo 17:00-02:00; Tu-Fr 10:00-02:00; Sa,Su 09:00-02:00"
+    },
+    "ov-4c11d3041cea4482": {
+      "name": "Ai Porteghi Bistrot",
+      "hours": "Mo,Su off; Tu,We,Th,Fr,Sa 12:30-14:30,19:30-23:00"
+    },
+    "osm-n6096542904": {
+      "name": "Ristorante Belle Parti",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 12:30-14:30,19:30-22:30; Su off"
+    },
+    "osm-n4144481689": {
+      "name": "Trattoria Isoletta",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 12:00-14:30,19:30-22:30"
+    },
+    "ov-d9075eb870424c18": {
+      "name": "Panificio DOLCE PANE",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 07:00-21:30; Su off"
+    },
+    "osm-n1459276929": {
+      "name": "Trattoria San Pietro",
+      "hours": "Mo,Tu,We,Fr,Sa 10:30-14:00,19:30-22:00; Th 19:30-22:00; Su off"
+    },
+    "osm-n7935452650": {
+      "name": "Osteria al Peronio",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 12:00-14:30,19:00-23:00"
+    },
+    "ov-8271f350ba4e4355": {
+      "name": "Oktoberfest Padova",
+      "hours": "Mo off; Tu,We,Th,Fr 19:00-24:00; Sa 12:00-15:00,19:00-24:00; Su 12:00-15:00"
+    },
+    "osm-n392688074": {
+      "name": "Pronto pizza",
+      "hours": "Mo,We,Th,Fr,Sa,Su 18:00-22:00; Tu off"
+    },
+    "osm-n2780426651": {
+      "name": "Il Calesse",
+      "hours": "Mo,Tu,We,Th off; Fr,Sa 12:00-14:30,19:45-22:00; Su 12:00-14:30"
+    },
+    "osm-n1719919487": {
+      "name": "Yogurteria Fiori Rosa",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 10:30-01:30"
+    },
+    "osm-n5063747070": {
+      "name": "Bar Baccini",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 05:00-21:00; Su 05:00-13:00"
+    },
+    "ov-91674f8e59204c96": {
+      "name": "PepeNero Vineria Mestre",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 18:00-24:00; Su off"
+    },
+    "ov-913fa5f1db1e4be0": {
+      "name": "RISTORANTE CARDUCCI",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 19:00-23:00; Su off"
+    },
+    "ov-6535deb776254474": {
+      "name": "Otello Pizza",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 19:00-24:00"
+    },
+    "ov-e41d7947dccd4d19": {
+      "name": "ITARIA extraordinary sushi",
+      "hours": "Mo,Tu,We,Th,Fr 12:30-14:30,19:00-23:00; Sa,Su 19:00-23:00"
+    },
+    "ov-5dcb1c7fe52b49ba": {
+      "name": "La Cantina Degli Amici Mestre",
+      "hours": "Mo,Su off; Tu,We,Th,Fr,Sa 09:00-12:30,16:00-19:30"
+    },
+    "osm-n9999739917": {
+      "name": "La Luna",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 11:30-23:30"
+    },
+    "ov-caff7e38466a4444": {
+      "name": "Pizzeria Tre Punto Zero",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 12:00-13:45,18:00-21:30"
+    },
+    "osm-n1588634042": {
+      "name": "Caffetteria Merano",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 05:00-21:00; Su off"
+    },
+    "ov-e342be3e3a8e45b1": {
+      "name": "Nico Milano Marittima",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 07:00-24:00"
+    },
+    "osm-n2399389799": {
+      "name": "Ristorante al Caminetto",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 19:00-23:00; Su 12:00-14:30,19:00-23:00"
+    },
+    "osm-n4772378457": {
+      "name": "Taj Mahal",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 08:00-24:00"
+    },
+    "osm-n13356707344": {
+      "name": "Libreria Caffetteria Ferrata",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 09:00-12:30,15:00-19:30; Su off"
+    },
+    "osm-n4598786764": {
+      "name": "wamarà",
+      "hours": "Mo off; Tu,We,Th 19:00-23:00; Fr 19:00-24:00; Sa,Su 12:00-14:30,19:00-24:00"
+    },
+    "osm-n319500163": {
+      "name": "Pizzeria Amalfitana",
+      "hours": "Mo,Tu,Th,Fr,Sa,Su 11:00-15:00,18:00-04:00; We off"
+    },
+    "ov-ec03475f9e274f55": {
+      "name": "Il Paffutello",
+      "hours": "Mo,Tu,Th,Fr 18:30-23:00; We off; Sa 12:00-15:00,18:30-23:00; Su 18:30-22:30"
+    },
+    "ov-c285d51c300a407b": {
+      "name": "Viselli",
+      "hours": "Mo,Su off; Tu,We,Th,Fr,Sa 18:30-22:00"
+    },
+    "ov-ea3fc84b07b84190": {
+      "name": "Pizzeria da Calogero",
+      "hours": "Mo,We,Th,Fr,Sa,Su 18:00-24:00; Tu off"
+    },
+    "osm-n11962289484": {
+      "name": "Giordano",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 12:00-15:00,18:30-24:00"
+    },
+    "ov-f9222103704b413c": {
+      "name": "Educazione Marinara",
+      "hours": "Mo,Th,Fr,Sa,Su 12:00-15:30,19:00-23:30; Tu off; We 19:00-23:30"
+    },
+    "osm-n9744943466": {
+      "name": "Crazy Cook",
+      "hours": "Mo off; Tu,We,Fr,Sa,Su 12:00-15:00,19:00-23:00; Th 19:00-23:00"
+    },
+    "osm-n9740913600": {
+      "name": "Sanstefanp",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 12:30-16:00,19:00-23:00"
+    },
+    "osm-n5732551705": {
+      "name": "Bang Parma",
+      "hours": "Mo,Tu,We 12:00-14:30; Th 12:00-14:30,20:00-01:00; Fr 12:00-14:30,20:00-03:00; Sa 20:00-03:00; Su off"
+    },
+    "osm-n13392090049": {
+      "name": "Essenze Bistrot",
+      "hours": "Mo off; Tu,We,Th 11:00-23:00; Fr,Sa 11:00-24:00; Su 11:00-22:00"
+    },
+    "ov-ba65f66a44954f64": {
+      "name": "Squilibrio",
+      "hours": "Mo,Tu,We,Th,Fr 07:30-15:30,18:30-23:30; Sa 18:30-23:30; Su off"
+    },
+    "osm-w376079913": {
+      "name": "Vittoria Gourmet",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 12:00-15:00,19:00-24:00"
+    },
+    "ov-7e6b707f6aed4275": {
+      "name": "Cielo",
+      "hours": "Mo,Tu,We,Th,Fr 15:30-01:00; Sa,Su 11:30-01:00"
+    },
+    "ov-08eec15c80204ab2": {
+      "name": "Pizzeria 420",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 19:00-24:00"
+    },
+    "osm-n458701961": {
+      "name": "Pizza & Cuore",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 11:30-15:00,18:00-22:00; Su 18:00-22:00"
+    },
+    "ov-f3e22b59c83f4e48": {
+      "name": "Tenji",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 12:00-15:00,19:00-24:00"
+    },
+    "ov-ed484317ef3942eb": {
+      "name": "Cannolificio Siciliana Dolci Di Alfonzo D'agostino",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 05:00-15:00; Su off"
+    },
+    "osm-n957157459": {
+      "name": "Pasticceria San Francesco",
+      "hours": "Mo 08:00-13:00; Tu,We,Th,Fr,Sa,Su 08:00-13:00,15:00-19:00"
+    },
+    "ov-061bee69b7a34335": {
+      "name": "King Istanbul",
+      "hours": "Mo,Tu,We,Th,Fr,Su 11:00-23:00; Sa 11:00-24:00"
+    },
+    "osm-n5919142886": {
+      "name": "Al Carroponte",
+      "hours": "Mo,Su off; Tu,We,Th 12:00-15:00,18:00-23:00; Fr,Sa 12:00-15:00,18:00-01:00"
+    },
+    "osm-n11230774014": {
+      "name": "Bistrò Popolare",
+      "hours": "Mo,Tu,We 12:00-14:15; Th,Fr 12:00-14:15,19:15-22:00; Sa 19:15-22:00; Su off"
+    },
+    "osm-n2665095796": {
+      "name": "Trattoria Il Melograno",
+      "hours": "Mo,Tu,Th,Fr,Sa 12:00-14:00,19:30-22:00; We off; Su 12:00-14:00"
+    },
+    "osm-n3081281222": {
+      "name": "Pasta & Basta",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 12:00-14:30,19:00-22:30; Su off"
+    },
+    "osm-n1744458088": {
+      "name": "Sushi Yi",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 12:00-15:00,19:00-24:00"
+    },
+    "osm-n1915159428": {
+      "name": "Il Giardino del Thè",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 15:30-19:30,21:30-00:30; Su 15:30-00:30"
+    },
+    "osm-n1756979888": {
+      "name": "Trattoria La Fontana",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 12:30-14:30,19:30-22:30"
+    },
+    "ov-c746492b10744947": {
+      "name": "Il Casale Corte Rossa",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 09:00-21:00"
+    },
+    "osm-n2665826307": {
+      "name": "Trattoria \"L'ortica\"",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa 19:30-22:30; Su 12:30-14:30"
+    },
+    "osm-n1855469708": {
+      "name": "Ristorante \"Cusina e Butega\"",
+      "hours": "Mo,We,Th,Fr,Sa,Su 12:30-14:30,19:30-23:00; Tu off"
+    },
+    "ov-972d1b23e96e4736": {
+      "name": "Graniteria Gelateria Pasticceria",
+      "hours": "Mo off; Tu,We,Th,Fr 07:30-13:30,16:30-21:30; Sa 07:30-13:30,16:30-23:00; Su 07:30-13:30,16:30-22:00"
+    },
+    "osm-n2314411916": {
+      "name": "Gelateria Baluardi",
+      "hours": "Mo off; Tu,We,Th,Fr 12:00-22:30; Sa 11:30-22:30; Su 11:30-22:00"
+    },
+    "ov-203e2dd7290d4cc5": {
+      "name": "Este Bar",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 12:00-15:00,19:00-24:00"
+    },
+    "osm-n4761876949": {
+      "name": "Carli Pasticceria",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 07:00-20:30"
+    },
+    "ov-123d1f5e701d423d": {
+      "name": "Maki Flores",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 12:00-14:30,18:00-22:00"
+    },
+    "ov-f4b1a30502554651": {
+      "name": "Pane Vino e Baghino",
+      "hours": "Mo,Th,Fr,Sa,Su 18:30-22:30; Tu off; We 12:00-14:00,18:30-22:30"
+    },
+    "osm-w1422645567": {
+      "name": "Z Club",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 08:00-24:00"
+    },
+    "osm-n10246572329": {
+      "name": "il pescato",
+      "hours": "Mo off; Tu,We,Th,Fr,Su 12:30-14:30,19:30-22:30; Sa 19:30-22:30"
+    },
+    "osm-n5482607421": {
+      "name": "La Esse Romagnola",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 12:30-15:00,19:00-23:00"
+    },
+    "ov-986a5daee785415d": {
+      "name": "Ristorante Il Pesce Innamorato",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 12:00-15:00,19:00-23:00"
+    },
+    "osm-n13033288965": {
+      "name": "Smash Lab",
+      "hours": "Mo off; Tu,We,Th 19:00-22:30; Fr,Sa 19:00-23:00; Su 19:00-22:00"
+    },
+    "ov-d7d028ad88f24323": {
+      "name": "Mezzamaro",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa 20:00-22:30; Su 13:00-14:30"
+    },
+    "ov-1e2da68bd76e4a8d": {
+      "name": "Gelateria Sirio",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 09:00-22:00"
+    },
+    "ov-b8da783b5db3405c": {
+      "name": "Alldays Brunch Bar",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 06:30-21:30; Su off"
+    },
+    "osm-n4495264485": {
+      "name": "Il buco",
+      "hours": "Mo,Tu,Th,Fr,Sa,Su 18:30-24:00; We off"
+    },
+    "ov-00682fcc4c7e4119": {
+      "name": "Ristorante Mulinello",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa 12:30-14:30,19:30-22:30; Su 12:30-14:30"
     }
   },
   "chains": {
