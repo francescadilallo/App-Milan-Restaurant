@@ -4213,7 +4213,8 @@
     },
     "osm-n3363433331": {
       "name": "Pasticceria Abrate",
-      "instagram": "pasticceria_abrate"
+      "instagram": "pasticceria_abrate",
+      "hours": "Mo-Su 07:00-20:30"
     },
     "osm-n4518468936": {
       "name": "Riecco",
@@ -4462,6 +4463,475 @@
     "osm-n5045374322": {
       "name": "Megu Lab",
       "instagram": "megurestaurants"
+    },
+    "osm-n10169325765": {
+      "name": "Senza Cipolla",
+      "instagram": "pizzeriakebapsenzacipolla"
+    },
+    "osm-n11230010247": {
+      "name": "Mumbao Navigli",
+      "instagram": "mumbao_milano"
+    },
+    "osm-n11934586794": {
+      "name": "Mumbao",
+      "instagram": "mumbao_milano"
+    },
+    "osm-n11506395949": {
+      "name": "Pasticceria Massimo 1970",
+      "instagram": "pasticceriamassimo"
+    },
+    "osm-n11616917394": {
+      "name": "Masu",
+      "instagram": "masu.milano"
+    },
+    "osm-n3308345147": {
+      "name": "Manhattan",
+      "instagram": "manhattannavigli",
+      "hours": "Mo-Su 16:00-02:00"
+    },
+    "osm-n3913310541": {
+      "name": "Trattoria Trinacria",
+      "instagram": "trinacriamilano"
+    },
+    "osm-n4142385792": {
+      "name": "Bar Azzurra",
+      "instagram": "barazzurra_official"
+    },
+    "osm-n4641908014": {
+      "name": "Ristorante Da Gerri",
+      "instagram": "ristorante_da_gerri"
+    },
+    "osm-n9561991502": {
+      "name": "Santa Lucia",
+      "instagram": "pizzeria_santa_lucia.milano"
+    },
+    "osm-n9795249384": {
+      "name": "Gennarì",
+      "instagram": "pizzeriagennari"
+    },
+    "ov-2c2830d299284428": {
+      "name": "Piadineria Ripamonti",
+      "instagram": "piadineriaripamonti"
+    },
+    "ov-30fbc477147446d1": {
+      "name": "Pizzeria Naturale",
+      "instagram": "pizzerianaturale"
+    },
+    "ov-770708a31fe944ef": {
+      "name": "Johnny Take Ué",
+      "instagram": "johnnytakeuebligny"
+    },
+    "ov-82ed0e26a0d642c6": {
+      "name": "La Giara",
+      "instagram": "la_giara_milano"
+    },
+    "ov-9950b4e325d2496f": {
+      "name": "Jia Club",
+      "instagram": "jiaclubmilano"
+    },
+    "osm-n13588167601": {
+      "name": "Mango Esotico",
+      "instagram": "mangoesotico"
+    },
+    "osm-n2279487852": {
+      "name": "Time Out 2",
+      "instagram": "ristorante_timeout_2"
+    },
+    "osm-n6155206085": {
+      "name": "Ivan & Frank",
+      "instagram": "ivanfrank1restaurant"
+    },
+    "ov-2034b452f3fb4378": {
+      "name": "Esperides",
+      "instagram": "ristorantegrecoesperides"
+    },
+    "osm-n3590010984": {
+      "name": "Ristorante L'Oasi",
+      "instagram": "ristoranteoasimilano"
+    },
+    "ov-5d181ce231d94240": {
+      "name": "JOKER BAR",
+      "instagram": "jokerbarmilano"
+    },
+    "ov-a6babf72d82047a1": {
+      "name": "El Cafferin",
+      "instagram": "elcafferinmilano"
+    },
+    "osm-n3991747640": {
+      "name": "Raw",
+      "instagram": "raw_restaurant_milano",
+      "hours": "Mo-Sa 12:30-14:00,19:30-22:00"
+    },
+    "osm-n11012641847": {
+      "name": "Pub24",
+      "instagram": "_pub24",
+      "hours": "Mo-Su 17:00-02:00"
+    },
+    "osm-n10991568485": {
+      "name": "Mondo Arancina",
+      "instagram": "mondoarancina_flaminio"
+    },
+    "osm-n11896735613": {
+      "name": "Mr Tabù",
+      "instagram": "mrtabu_roma"
+    },
+    "osm-n13404088201": {
+      "name": "Magnifico Food Store",
+      "instagram": "magnificofoodstore"
+    },
+    "osm-n1923912448": {
+      "name": "L'archetto di Cavour",
+      "instagram": "archetto_di_cavour"
+    },
+    "osm-n5296434073": {
+      "name": "Imperio Gaucho Churrascaria",
+      "instagram": "churrascaria_imperiogaucho"
+    },
+    "osm-n5435192276": {
+      "name": "Ramen Shifu Roma Trastevere",
+      "instagram": "ramenshifu_roma"
+    },
+    "osm-n5935111989": {
+      "name": "Forno Castelli Romani",
+      "instagram": "forno_castelli_romani"
+    },
+    "osm-n6757935197": {
+      "name": "Delizie di Sicilia",
+      "instagram": "caffedeliziedisicilia985"
+    },
+    "osm-w690495057": {
+      "name": "Rinaldo all'Acquedotto",
+      "instagram": "villarinaldoallacquedotto"
+    },
+    "ov-0c19866b213e4263": {
+      "name": "Ristorante Il Casale",
+      "instagram": "ilcasale_ristorante"
+    },
+    "ov-1b7f93978a234f01": {
+      "name": "Lavi Bar",
+      "instagram": "barlaviroma"
+    },
+    "ov-37e97fdf0e4c45d1": {
+      "name": "Rossomattone Ristorante - Pizzeria",
+      "instagram": "rossomattone2.0"
+    },
+    "ov-437357d518394d02": {
+      "name": "Moku",
+      "instagram": "moku.tiburtina"
+    },
+    "ov-8d3d794a372144d6": {
+      "name": "Pizzeria Mancami",
+      "instagram": "pizzeria.mancami"
+    },
+    "ov-a0bf29511e4c4254": {
+      "name": "Olio santo",
+      "instagram": "olio_santo_centocelle",
+      "hours": "Mo-Sa 10:00-22:00"
+    },
+    "ov-bc2bbd3c829d4de0": {
+      "name": "Da Max - Trattoria Borghesiana",
+      "instagram": "trattoria_da_max"
+    },
+    "ov-c3c8d6ced4654e01": {
+      "name": "Piacere Matilda",
+      "instagram": "piacerematildaappianuova"
+    },
+    "ov-c519f62184b24038": {
+      "name": "I Padellari - Ristorante Roma Ostiense",
+      "instagram": "i_padellari_ostiense"
+    },
+    "ov-b3565c6d4a5945c7": {
+      "name": "Flaminia Osteria",
+      "instagram": "flaminia_osteria"
+    },
+    "osm-n5422811896": {
+      "name": "Da Michele",
+      "instagram": "ristorantedamichele1976"
+    },
+    "osm-n10587569015": {
+      "name": "Pho 1",
+      "instagram": "pho1_roma"
+    },
+    "osm-n2309328470": {
+      "name": "Roberto's",
+      "instagram": "ristorante_robertos"
+    },
+    "ov-5e1ec9a12b304633": {
+      "name": "Ristorante Life - Club Le Palme",
+      "instagram": "lifebyliverotti"
+    },
+    "osm-n4319411131": {
+      "name": "Laghi del Salice",
+      "instagram": "laghidelsalice"
+    },
+    "ov-0a57cf0cf09345c0": {
+      "name": "Laghi del Salice",
+      "instagram": "laghidelsalice"
+    },
+    "osm-n5983433427": {
+      "name": "White Cafè Cornetteria",
+      "instagram": "white.cafe.roma"
+    },
+    "osm-w524096841": {
+      "name": "Locanda dei Massimi",
+      "instagram": "locandadeimassimi"
+    },
+    "ov-0333339f62ab4619": {
+      "name": "Mamamì Portuense",
+      "instagram": "ristorantimamami"
+    },
+    "ov-03be956c898a4ba5": {
+      "name": "Semplice",
+      "instagram": "semplice_pizza"
+    },
+    "ov-21987ba1105f4c15": {
+      "name": "LUCARELLI Via Nomentana",
+      "instagram": "lucarelli.nomentana"
+    },
+    "ov-885cb10f0615464d": {
+      "name": "Da Gabriele",
+      "instagram": "ristorantedagabriele"
+    },
+    "ov-a1fb48e63faf4e12": {
+      "name": "Amico",
+      "instagram": "ristoranteamicoroma"
+    },
+    "ov-b3439060b79d4930": {
+      "name": "Ristorante Il Fontanile Roma",
+      "instagram": "ilfontanileristorante"
+    },
+    "ov-e59d1881bcab4f13": {
+      "name": "La Belle Epoque",
+      "instagram": "la_belle_epoque_ristorante"
+    },
+    "ov-e696213887f2472b": {
+      "name": "Memento Burger Cassia",
+      "instagram": "memento_burger"
+    },
+    "ov-a5660f79a8784f8e": {
+      "name": "BAR Pasticceria Food & Drink",
+      "instagram": "foodedrinkbarpasticceria"
+    },
+    "ov-06271d342e48435e": {
+      "name": "Sensounico",
+      "instagram": "sensounicopub"
+    },
+    "osm-w553706791": {
+      "name": "Kebap Station",
+      "instagram": "kebab.station1",
+      "hours": "24/7"
+    },
+    "osm-n5598361506": {
+      "name": "Pizzeria La Gianicolense",
+      "instagram": "lagianicolense"
+    },
+    "osm-n11220624554": {
+      "name": "Impasto",
+      "instagram": "impasto_to"
+    },
+    "osm-n12238994478": {
+      "name": "Renatino",
+      "instagram": "renatino_ladietadomani",
+      "hours": "Mo-Su 12:00-15:00,19:00-24:00"
+    },
+    "osm-n2041740039": {
+      "name": "Pizze & Cozze",
+      "instagram": "pizze.e.cozze.69"
+    },
+    "osm-n2404144298": {
+      "name": "L'Uliveto",
+      "instagram": "lulivetoristorante_torino"
+    },
+    "ov-0943a31e9d3e4684": {
+      "name": "Pasticceria Monginevro",
+      "instagram": "pasticceria_monginevro3"
+    },
+    "ov-0ced9de54e9544ca": {
+      "name": "Kaula Kitchen",
+      "instagram": "kaulakitchen"
+    },
+    "ov-1197c45e2a474b12": {
+      "name": "Ristorante Eridano",
+      "instagram": "circoloeridanoasd"
+    },
+    "ov-7ca06bdd9f8342d0": {
+      "name": "Star Caffe",
+      "instagram": "starcaffetorino",
+      "hours": "Mo-Su 07:00-23:30"
+    },
+    "ov-f37f720bef57483e": {
+      "name": "La Scaletta Ristorante dal 1981",
+      "instagram": "ristorante_lascaletta"
+    },
+    "osm-n6522033685": {
+      "name": "Enò",
+      "instagram": "enotorino"
+    },
+    "osm-n4735830458": {
+      "name": "Mikien Sushi Bar",
+      "instagram": "mikien_sushibar"
+    },
+    "osm-n8980212017": {
+      "name": "Trattoria Alle Volte",
+      "instagram": "trattoria_allevolte"
+    },
+    "osm-n10785413680": {
+      "name": "Biffi",
+      "instagram": "bar_biffi_torino",
+      "hours": "24/7"
+    },
+    "osm-n9488941563": {
+      "name": "Cannella bistrot",
+      "instagram": "cannella_bistrot_to"
+    },
+    "osm-w215560926": {
+      "name": "The Temple Pub",
+      "instagram": "the_temple_pub__"
+    },
+    "ov-dfd1468aea054165": {
+      "name": "New Dejavu",
+      "instagram": "new__dejavu"
+    },
+    "osm-n5375768483": {
+      "name": "Caffetteria - Pasticceria Dejà Vu",
+      "instagram": "new__dejavu"
+    },
+    "ov-e6d7e4c5fe424327": {
+      "name": "GEF Torino",
+      "instagram": "gef.torino"
+    },
+    "ov-433bb623f2054c39": {
+      "name": "The Bakery Arrivabene",
+      "instagram": "panetteriarrivabene"
+    },
+    "osm-n9408732108": {
+      "name": "Marble",
+      "instagram": "marble_bar"
+    },
+    "ov-1f89b7cc2315425b": {
+      "name": "Misture Cocktail Bar",
+      "instagram": "misturecocktailbar"
+    },
+    "osm-n7080578302": {
+      "name": "Moccia",
+      "instagram": "mocciaaposillipo"
+    },
+    "ov-52057591eb6b4a17": {
+      "name": "Maxiforno",
+      "instagram": "maxiforno"
+    },
+    "ov-77ca3c8e76d84482": {
+      "name": "Crema & Cioccolato Via Epomeo",
+      "instagram": "cremaecioccolatoviaepomeo"
+    },
+    "ov-78ecd95edfb943e9": {
+      "name": "Blackwood Vomero",
+      "instagram": "blackwoodnapoli"
+    },
+    "ov-852a9978088b4b9c": {
+      "name": "Napoli Centrale Caffe",
+      "instagram": "bar_napolicentrale"
+    },
+    "ov-9520f6a21a5640eb": {
+      "name": "Ristorante Da Ettore",
+      "instagram": "ettorebarristorante"
+    },
+    "osm-n4031133542": {
+      "name": "L.u.i.s.e.",
+      "instagram": "luise.viatoledo"
+    },
+    "osm-n10293920728": {
+      "name": "Pizza Loca",
+      "instagram": "pizzalocanapoli"
+    },
+    "osm-n2942654347": {
+      "name": "Boteco",
+      "instagram": "botecobologna"
+    },
+    "osm-n671382637": {
+      "name": "SPAN Pizzeria",
+      "instagram": "span_bologna"
+    },
+    "ov-17bcbb3b24e64c37": {
+      "name": "Foodstock",
+      "instagram": "foodstockbologna"
+    },
+    "ov-e1769dd40876481b": {
+      "name": "Il Casalone di RitmoLento",
+      "instagram": "casalone.ritmolento.bologna"
+    },
+    "osm-n3645563614": {
+      "name": "Vanilia & Comics",
+      "instagram": "vaniliabologna"
+    },
+    "osm-n14313746439": {
+      "name": "Pizzeria Trattoria di Porta San Felice",
+      "instagram": "trattoria_pizzeria_san_felice"
+    },
+    "osm-n2917644001": {
+      "name": "Black Cat pub",
+      "instagram": "blackcat.neri"
+    },
+    "ov-a13ad63e14d9479d": {
+      "name": "Nasty Burger Club",
+      "instagram": "nastyburgerclub"
+    },
+    "osm-n12301326485": {
+      "name": "Pizzeria Orchidea",
+      "instagram": "pizzeriaorchideabo"
+    },
+    "osm-n6176252286": {
+      "name": "Ghibellina forno",
+      "instagram": "ghibellina_bakery"
+    },
+    "osm-n7486825536": {
+      "name": "Industria",
+      "instagram": "ristoranteindustria"
+    },
+    "osm-n10804729000": {
+      "name": "Vecchio Forno",
+      "instagram": "vecchiofornofirenze",
+      "hours": "Mo-Sa 07:30-20:00"
+    },
+    "osm-n3442442555": {
+      "name": "Mangiafuoco",
+      "instagram": "mangiafuoco_bracerie_firenze"
+    },
+    "osm-n7484619747": {
+      "name": "Sisters' Bar",
+      "instagram": "__sistersbar__"
+    },
+    "osm-n5145868821": {
+      "name": "Antica Osteria 1 Rosso",
+      "instagram": "osteria_1rosso"
+    },
+    "ov-e5397f537f4a4899": {
+      "name": "L'osteria",
+      "instagram": "osteriafirenze"
+    },
+    "ov-0ab95f7d577940b0": {
+      "name": "Pizza al taglio dal Cavaliere",
+      "instagram": "pizzaaltagliodalcavaliere"
+    },
+    "osm-n9726294817": {
+      "name": "Casamatta",
+      "instagram": "casamattafirenze"
+    },
+    "ov-a55993a404d64b3c": {
+      "name": "Living Thai Food",
+      "instagram": "livingthaifood"
+    },
+    "ov-ed46865d40294644": {
+      "name": "Parlor",
+      "hours": "Mo-Su 12:30-15:00,19:30-24:00"
+    },
+    "osm-n12877234421": {
+      "name": "Gianni Vini",
+      "hours": "Mo-Sa 08:00-21:30"
+    },
+    "osm-n9968650609": {
+      "name": "Jiani's",
+      "hours": "Tu-Su 12:30-15:00,18:00-02:00"
     }
   },
   "chains": {
