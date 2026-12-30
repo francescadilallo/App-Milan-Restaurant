@@ -77,6 +77,12 @@ def plain(page):
     return re.sub(r"\s+", " ", text)
 
 
+def phones(page):
+    """Le ultime otto cifre dei numeri di telefono scritti nella pagina (o nei link "chiama")."""
+    text = plain(page) + " " + " ".join(re.findall(r"tel:([+\d\s().%-]{8,40})", page))
+    return {d[-8:] for d in (re.sub(r"\D", "", x.replace("%20", "")) for x in re.findall(r"\+?\d[\d\s./()%-]{6,24}\d", text)) if 8 <= len(d) <= 14}
+
+
 def _day(text):
     text = text.strip(" .")
     return next(i for i, n in enumerate(_NAMES) if re.fullmatch(n, text))
@@ -246,7 +252,7 @@ def _read_block(tokens):
 
 def from_text(page):
     """(orari, dubbio, altri). dubbio: ci sono orari del locale che non si capiscono; altri: consegne, uffici, cucina."""
-    text = plain(page)
+    text = re.sub(r"\b(?:mezzanotte|midnight)\b", "24:00", plain(page))
     tokens, blocks = list(_TOKEN.finditer(text)), []
     for m in tokens:
         if blocks and len(blocks[-1]) < 100 and _FILLER.fullmatch(text, blocks[-1][-1].end(), m.start()) and m.start() - blocks[-1][-1].end() < 60:
@@ -366,7 +372,7 @@ def from_schema(page, parse_text):
 
 def site_hours(pages, parse_text):
     """Gli orari del locale, solo se tutte le pagine dicono la stessa cosa."""
-    found, schema, others, doubt = [], [], [], False
+    found, schema, others, doubt, broken = [], [], [], False, False
     for page in pages:
         good, unsure = from_schema(page, parse_text)
         schema += good
@@ -374,9 +380,16 @@ def site_hours(pages, parse_text):
         written, unclear, extra = from_text(page)
         found += written
         others += extra
-        doubt |= unsure or unclear
+        broken |= unsure
+        doubt |= unclear
     if found and any(h is None for h in found[0]):
         schema = [s for s in schema if any(a != b and b is not None for a, b in zip(s, found[0]))]
+    # i dati nascosti nella pagina spesso perdono un turno o sono scritti male: se non dicono altro che gli orari del testo, vale il testo
+    clear = [h for h in found if not isinstance(h, Loose)]
+    if clear and all(h == clear[0] for h in clear):
+        schema = [s for s in schema if any(set((a or "").split(",")) - set((b or "").split(",")) - {""} for a, b in zip(s, clear[0]) if b)]
+    else:
+        doubt |= broken
     found = schema + found
     found = [h for h in found if not isinstance(h, Loose)] or [list(h) for h in found]
     if not found or doubt or any(h != found[0] for h in found) or found[0] in others or _office(found[0]) or round_the_clock(found[0]):

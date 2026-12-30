@@ -2,7 +2,7 @@ import sys, time, unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 from build_places import parse_hours
-from site_hours import site_hours, hours_link
+from site_hours import site_hours, hours_link, phones
 
 read = lambda *pages: site_hours(pages, parse_hours)
 LP, DP = "12:00-15:00", "19:00-23:00"
@@ -72,7 +72,21 @@ class Schema(unittest.TestCase):
         self.assertEqual(read(self.page('"openingHours":["Mo-Su 12:00-15:00"]')), [LP] * 7)
         self.assertIsNone(read(self.page('"openingHours":["Mo,Tu,We,Th,Fr,Sa,Su 09:00-17:00"]')))
 
+    def test_text_completes_the_schema(self):
+        schema = self.page('"openingHours":["Mo-Su 19:00-23:00"]')
+        both = [LP + ",19:00-23:00"] * 7
+        self.assertEqual(read(schema + "Tutti i giorni 12:00-15:00 e 19:00-23:00"), both)
+        self.assertIsNone(read(schema + "Tutti i giorni 12:00-15:00 e 18:00-23:00"))
+        self.assertIsNone(read(self.page('"openingHours":["Mo-Su 12:00-15:00, 19:00-23:00"]') + "Tutti i giorni 19:00-23:00"))
+        broken = self.page('"openingHours":["aperto sempre"]')
+        self.assertIsNone(read(broken)); self.assertEqual(read(broken + "Tutti i giorni 12:00-15:00"), [LP] * 7)
+    def test_midnight(self):
+        self.assertEqual(read("Tutti i giorni dalle 18:00 a mezzanotte"), ["18:00-24:00"] * 7)
+
 class Pages(unittest.TestCase):
+    def test_phones(self):
+        page = 'Tel. 02 1234 5678 <a href="tel:+39%20340%201112223">chiama</a> P.IVA 01234567890'
+        self.assertLessEqual({"12345678", "01112223"}, phones(page))
     def test_link(self):
         page = '<a href="/menu">Menu</a><a href="https://altro.it/orari">Orari</a><a href="/contatti">Contatti</a>'
         self.assertEqual(hours_link(page, "https://a.it/"), "https://a.it/contatti")

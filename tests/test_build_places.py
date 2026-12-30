@@ -184,6 +184,15 @@ class InstagramFromSites(unittest.TestCase):
         self.assertNotIn("m", visit((["marchesi1824"], h), week + 1)[0][u])
         kept, shown = visit(empty, week + 1)
         self.assertEqual((shown, kept[u]), ((None, None), {"i": [], "h": None, "v": b.READER, "w": week + 1}))
+    def test_phone_ties_the_site_to_the_place(self):
+        week = ["12:00-15:00"] * 7
+        for found, hours in ((([], week, True), week), (([], week), None)):
+            p = {**place("Fermati Qui", "https://lorologiosrl.it"), "phone": "+39 02 12345678"}
+            kept = add_from_sites([p], {}, lambda u: self.assertEqual(b.PHONES[u], {"12345678"}) or found)
+            self.assertEqual(p.get("hours"), hours)
+            p = {**place("Fermati Qui", "https://lorologiosrl.it"), "phone": "+39 02 12345678"}
+            add_from_sites([p], kept, lambda u: None)  # e resta anche senza rileggerlo
+            self.assertEqual(p.get("hours"), hours)
     def test_rotation(self):
         urls = [f"https://s{i}.it" for i in range(200)]
         turns = [sum(due(u, w) for w in range(8)) for u in urls]

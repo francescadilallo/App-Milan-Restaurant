@@ -705,7 +705,7 @@ def is_shallow(url):
 
 
 START = time.monotonic()
-READER = 4  # aumentarlo quando la lettura dei siti impara qualcosa: si rileggono tutti, un po' per volta
+READER = 5  # aumentarlo quando la lettura dei siti impara qualcosa: si rileggono tutti, un po' per volta
 GONE, HOME, LATER = "sparito", "solo la home", "un'altra volta"
 _GAMBLING = re.compile(r"\b(casinos?|slots?|betting|jackpot|roulette|blackjack|free spins|giri gratis|scommesse|bookmakers?|poker|judi|gacor|sportsbook)\b")
 _FOR_SALE = re.compile(r"domain (?:is|may be) for sale|buy this domain|sito web e in vendita|dominio (?:e )?in vendita|acquista questo dominio|domain has expired|\bdomain name for sale\b")
@@ -731,8 +731,11 @@ def is_missing(error):
     return getattr(error, "code", None) in (404, 410)
 
 
+PHONES = {}  # sito: le ultime cifre del telefono dei locali che lo dichiarano
+
+
 def visit_site(url):
-    """(profili Instagram, orari o None) trovati nel sito; None se non risponde; GONE se non c'è più; HOME se resta solo la pagina iniziale."""
+    """(profili Instagram, orari o None) trovati nel sito, e True se c'è scritto il telefono del locale; None se non risponde; GONE se non c'è più; HOME se resta solo la pagina iniziale."""
     try:
         final, page = fetch_page(url)
     except Exception as e:
@@ -762,7 +765,8 @@ def visit_site(url):
                 handles = extract_instagram(fetch_page(urllib.parse.urljoin(final, "/"))[1])
             except Exception:
                 pass
-        return handles, site_hours.site_hours(pages, parse_hours)
+        hours = site_hours.site_hours(pages, parse_hours)
+        return (handles, hours, True) if hours and any(PHONES.get(url, set()) & site_hours.phones(x) for x in pages) else (handles, hours)
     except Exception:
         return None
 
@@ -778,7 +782,7 @@ def visit_guess(url):
         if is_hijacked(u, final, page) or (len(site_hours.plain(page)) < 250 and not extract_instagram(page)):
             return GONE
         found = visit_site(u)
-        return (*found, u) if isinstance(found, tuple) else found
+        return (*found[:2], u) if isinstance(found, tuple) else found
     return None
 
 
@@ -874,12 +878,16 @@ def due(url, week, seen={}):
 def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS, guess=visit_guess, towns={}, dead=frozenset()):
     """Completa Instagram e orari dai siti; restituisce da conservare
     {sito: {"i": profili, "h": orari, "v": versione che li ha letti, "x": GONE o HOME se la pagina non c'è più,
-    "u": indirizzo che risponde, per i siti ricavati dalle email, "w": settimana dell'ultima visita,
+    "u": indirizzo che risponde, per i siti ricavati dalle email, "t": 1 se c'è scritto il telefono del locale, "w": settimana dell'ultima visita,
     "n": quante volte di fila non ha risposto, "m": 1 se all'ultima visita mancava qualcosa che c'era: si tiene, ma solo fino alla visita dopo}}."""
     previous = {u: v if isinstance(v, dict) else {"i": v} for u, v in previous.items()}
     owned = owned_sites(places)
     no_hours = {p["websiteURL"] for p in places if not p.get("hours") and p["websiteURL"] in owned
-                and site_matches(p) and not SEASONAL.search(norm(p["name"]))}
+                and (site_matches(p) or p.get("phone")) and not SEASONAL.search(norm(p["name"]))}
+    PHONES.clear()
+    for p in places:
+        if p["websiteURL"] in no_hours and p.get("phone"):
+            PHONES.setdefault(p["websiteURL"], set()).add(re.sub(r"\D", "", p["phone"])[-8:])
     todo = [p for p in places if p["websiteURL"] and not PORTALS.search(host_of(p["websiteURL"]))]  # anche solo per sapere se c'è ancora
     urls = sorted({p["websiteURL"] for p in todo})
     # quanto è urgente: 0 = può dare gli orari e non si sono cercati, 1 = mai visto, 2 = da ricontrollare, None = non ora
@@ -920,12 +928,14 @@ def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS,
         if new in (GONE, HOME):
             found[u] = {"i": (old or {}).get("i", []), "h": None, "v": READER, "x": new}
         elif new is not None:
-            found[u] = {"i": new[0], "h": new[1], "v": READER, **({"u": new[2]} if len(new) > 2 else {})}
+            found[u] = {"i": new[0], "h": new[1], "v": READER, **({} if len(new) < 3 else {"t": 1} if new[2] is True else {"u": new[2]})}
             # una pagina vuota o a metà non cancella quanto già trovato: deve mancare anche la volta dopo
             if old and old.get("v") == READER and "m" not in old and "x" not in old:
                 for k in "ih":
                     if old.get(k) and not found[u][k]:
                         found[u][k], found[u]["m"] = old[k], 1
+                        if k == "h" and old.get("t"):
+                            found[u]["t"] = 1
         elif u in results:  # momentaneamente irraggiungibile: vale quanto trovato la volta prima
             found[u] = {"i": [], "h": None, **(old or {}), "v": READER, "n": (old or {}).get("n", 0) + 1}
         elif old is not None:
@@ -939,7 +949,7 @@ def add_from_sites(places, previous, fetch=visit_site, week=0, limit=MAX_VISITS,
         site, host = found.get(p["websiteURL"], {}), host_of(p["websiteURL"])
         if not p["instagramHandle"]:
             p["instagramHandle"] = choose_instagram(site.get("i") or [], p["name"], host, len(names[host]) > 2, towns.get(p.get("c"), ""))
-        if not p.get("hours") and site.get("h") and not site_hours.round_the_clock(site["h"]) and p["websiteURL"] in no_hours and site_matches(p) and not SEASONAL.search(norm(p["name"])):
+        if not p.get("hours") and site.get("h") and not site_hours.round_the_clock(site["h"]) and p["websiteURL"] in no_hours and (site_matches(p) or site.get("t")) and not SEASONAL.search(norm(p["name"])):
             p["hours"], p["hoursFrom"] = site["h"], "site"
             p.pop("hoursText", None)
     for p in places:
