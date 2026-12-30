@@ -3718,6 +3718,122 @@
     "ov-0bcdc418d5ba4dfc": {
       "name": "Torrefazione Il Caffè",
       "hours": "Mo,Tu,We,Th,Fr 09:00-12:30,15:00-19:00; Sa,Su off"
+    },
+    "ov-ff99850dfdcb4f88": {
+      "name": "Cantine Isola",
+      "instagram": "cantine_isola"
+    },
+    "ov-99044b31d9b14bbc": {
+      "name": "F.lli Nicosia",
+      "instagram": "fratellinicosia"
+    },
+    "ov-6e03654a3f824b1a": {
+      "name": "Emilio - Osteria Di Mare",
+      "instagram": "emilioosteriadimare"
+    },
+    "osm-n2132925442": {
+      "name": "Caffé Trastevere",
+      "instagram": "caffetrastevere"
+    },
+    "osm-n9893021318": {
+      "name": "Bazar Taverna Curdo Meticcia",
+      "instagram": "bazartaverna"
+    },
+    "osm-n5113891621": {
+      "name": "Flann O'Brien Irish Pub",
+      "instagram": "theflannobrien_roma"
+    },
+    "osm-n10074889578": {
+      "name": "Forno Campo de' Fiori",
+      "instagram": "fornocampodefiori"
+    },
+    "ov-9eace656557e48f8": {
+      "name": "ilwinebar Trimani",
+      "instagram": "ilwinebartrimani"
+    },
+    "osm-n1092254644": {
+      "name": "Mò Mò Republic",
+      "instagram": "momorepublic_it"
+    },
+    "osm-n4923989585": {
+      "name": "The Place to Beer",
+      "instagram": "theplace_tobeer"
+    },
+    "osm-n4665431291": {
+      "name": "Trapizzino Testaccio",
+      "instagram": "trapizzino"
+    },
+    "osm-n13555975291": {
+      "name": "Adelaide! Bottega Bar",
+      "instagram": "adelaide_bottegabar"
+    },
+    "osm-n13359032260": {
+      "name": "Dapper Coffee",
+      "instagram": "dappercoffeetorino"
+    },
+    "osm-n9907368246": {
+      "name": "Hops Torino",
+      "instagram": "hopstorino"
+    },
+    "osm-n4735827837": {
+      "name": "Il Barbabuc",
+      "instagram": "ristorante_il_barbabuc"
+    },
+    "ov-6438689d004549f8": {
+      "name": "50 Teglie",
+      "instagram": "50_teglie_pizza_in_teglia"
+    },
+    "osm-n4736084304": {
+      "name": "Magic Lair",
+      "instagram": "magiclairtorino"
+    },
+    "ov-cd9c146113474026": {
+      "name": "Mame Ostrichina & Tarot bar",
+      "instagram": "mame.sushi"
+    },
+    "ov-df4d6d758a6c49fc": {
+      "name": "Darcy Osteria Contemporanea",
+      "instagram": "darcybolognaristorante"
+    },
+    "osm-n10871640705": {
+      "name": "moustache bar e cucina",
+      "instagram": "moustachebologna"
+    },
+    "ov-34270615dfb44abe": {
+      "name": "Ristorante Banchan Korean Restaurant",
+      "instagram": "banchan_bologna"
+    },
+    "osm-n2361755831": {
+      "name": "Gelateria La Carraia in Santa Croce",
+      "instagram": "gelaterialacarraiainsantacroce"
+    },
+    "osm-n12688879323": {
+      "name": "Old River Pub",
+      "instagram": "oldriverpub__florence"
+    },
+    "osm-n13305978818": {
+      "name": "Trattoria Angiolino Ai 13 Arrosti",
+      "instagram": "ristoranteangiolino"
+    },
+    "osm-n1260432730": {
+      "name": "BluRame al Poggetto",
+      "instagram": "bluramealpoggetto"
+    },
+    "osm-n6334066463": {
+      "name": "Fitzcarraldo",
+      "instagram": "fitzcarraldofirenze"
+    },
+    "osm-n4463224989": {
+      "name": "Pasticceria Sieni",
+      "instagram": "anticapasticceriasieni"
+    },
+    "osm-n12903081366": {
+      "name": "Han Korean Barbecue",
+      "instagram": "hanfirenze"
+    },
+    "osm-n14298986359": {
+      "name": "Trattoria Tiberio",
+      "instagram": "trattoriatiberio"
     }
   },
   "chains": {
