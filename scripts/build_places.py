@@ -360,12 +360,18 @@ def merge_curated(places, curated):
 
 
 def apply_profiles(places, profiles):
-    """Mette i profili Instagram controllati a mano: singoli locali, poi le insegne riconoscibili dal nome che ne sono senza.
+    """Mette i dati controllati a mano (Instagram, sito, orari letti sul sito): singoli locali, poi le insegne riconoscibili dal nome che ne sono senza.
     Restituisce gli id che non ci sono più."""
     by_id = {p["id"]: p for p in places}
     for key, profile in profiles["places"].items():
-        if key in by_id:
-            by_id[key]["instagramHandle"] = clean_instagram(profile["instagram"])
+        p = by_id.get(key)
+        if p and "instagram" in profile:
+            p["instagramHandle"] = clean_instagram(profile["instagram"])
+        if p and "website" in profile:  # null: il dominio è scaduto o finito ad altri
+            p["websiteURL"] = profile["website"]
+        if p and "hours" in profile and not p.get("hours"):  # se una fonte li ha, i suoi restano aggiornati da soli
+            p["hours"], p["holidayHours"] = parse_hours(profile["hours"])
+            p["hoursText"], p["hoursFrom"] = None, "site"
     for p in places:
         p["instagramHandle"] = p["instagramHandle"] or profiles["chains"].get(norm(p["name"]))
     return [key for key in profiles["places"] if key not in by_id]

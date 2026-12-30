@@ -198,7 +198,8 @@
     },
     "osm-n13001316573": {
       "name": "Biffi",
-      "instagram": "ristorantebiffi"
+      "instagram": "ristorantebiffi",
+      "hours": "Mo-Su 12:00-24:00"
     },
     "bar-brera": {
       "name": "Bar Brera",
@@ -250,7 +251,8 @@
     },
     "osm-n10870808123": {
       "name": "Sadler",
-      "instagram": "ristorantesadler"
+      "instagram": "ristorantesadler",
+      "hours": "Mo-Sa 19:30-22:30"
     },
     "osm-n4761260927": {
       "name": "Santeria",
@@ -358,7 +360,8 @@
     },
     "osm-n10117169983": {
       "name": "Cesarina",
-      "instagram": "ristorantecesarina"
+      "instagram": "ristorantecesarina",
+      "hours": "Mo,Su 12:30-15:00; Tu-Sa 12:30-15:00,19:30-23:00"
     },
     "ov-f5b0510e646946ea": {
       "name": "Club Derriere",
@@ -426,7 +429,8 @@
     },
     "osm-n4239352107": {
       "name": "Hosteria Grappolo d'oro",
-      "instagram": "hosteriagrappolodoro"
+      "instagram": "hosteriagrappolodoro",
+      "hours": "Mo,Tu,Th-Su 12:30-15:00,18:30-22:30; We 18:30-22:30"
     },
     "osm-n550325597": {
       "name": "Il Baffetto",
@@ -438,7 +442,8 @@
     },
     "osm-n1253979817": {
       "name": "Ketumbar",
-      "instagram": "ketumbar.roma"
+      "instagram": "ketumbar.roma",
+      "website": null
     },
     "ov-973faaf7ba774551": {
       "name": "L'Elementare",
@@ -526,11 +531,13 @@
     },
     "ov-df15dce55ca54c13": {
       "name": "Tiberino",
-      "instagram": "tiberino_roma"
+      "instagram": "tiberino_roma",
+      "hours": "Mo 08:30-16:30; Tu-Sa 10:00-24:00; Su 11:00-16:30"
     },
     "osm-n630680592": {
       "name": "Tiberino",
-      "instagram": "tiberino_roma"
+      "instagram": "tiberino_roma",
+      "hours": "Mo 08:30-16:30; Tu-Sa 10:00-24:00; Su 11:00-16:30"
     },
     "ov-520787572f9643fd": {
       "name": "Tordomatto",
@@ -654,7 +661,8 @@
     },
     "osm-n6045063185": {
       "name": "Dezzutto",
-      "instagram": "dezzutto_pasticceria"
+      "instagram": "dezzutto_pasticceria",
+      "hours": "Mo-Fr 07:00-21:00; Sa,Su 08:00-21:00"
     },
     "osm-n6664922334": {
       "name": "Gerla 1927",
@@ -822,7 +830,8 @@
     },
     "osm-n4257693666": {
       "name": "Ristorante Pizzeria Gorizia",
-      "instagram": "pizzeria_gorizia1916"
+      "instagram": "pizzeria_gorizia1916",
+      "hours": "Mo-Su 12:30-16:00,19:30-24:00"
     },
     "osm-n7015766885": {
       "name": "Pizzeria i Decumani",
@@ -1038,11 +1047,13 @@
     },
     "osm-n1088164251": {
       "name": "Trattoria Gianni",
-      "instagram": "trattoria_gianni"
+      "instagram": "trattoria_gianni",
+      "hours": "Tu-Sa 12:30-14:15,19:30-22:15; Su 12:30-14:15"
     },
     "osm-n5746137621": {
       "name": "Vicolo Colombina",
-      "instagram": "vicolocolombina"
+      "instagram": "vicolocolombina",
+      "hours": "Mo-Su 12:30-15:30,19:30-23:30"
     },
     "osm-n6932237085": {
       "name": "Trattoria Leonida",
@@ -1198,7 +1209,8 @@
     },
     "osm-n2361697572": {
       "name": "Osteria Belle Donne",
-      "instagram": "osteriabelledonnefirenze"
+      "instagram": "osteriabelledonnefirenze",
+      "hours": "Mo-Su 12:00-23:00"
     },
     "ov-3fdf74ea981441c9": {
       "name": "Panificio Pasticceria Pugi",
@@ -1210,7 +1222,8 @@
     },
     "osm-n5901394475": {
       "name": "Rivoire",
-      "instagram": "rivoire1872"
+      "instagram": "rivoire1872",
+      "hours": "Mo-Su 08:00-22:00"
     },
     "osm-n2361867774": {
       "name": "Semel",
@@ -1239,6 +1252,378 @@
     "osm-n5194827121": {
       "name": "Vivo",
       "instagram": "vivo.firenze"
+    },
+    "osm-w496611170": {
+      "name": "Birrificio La Ribalta",
+      "instagram": "birrificiolaribalta_"
+    },
+    "osm-n4960050786": {
+      "name": "Caffetteria Villa Necchi",
+      "instagram": "caffetteriavillanecchi"
+    },
+    "ov-86fb819449054d6c": {
+      "name": "Casa Sofia Milano",
+      "instagram": "casasofia.milano"
+    },
+    "ov-3b312c1c14684dbc": {
+      "name": "Casa Tobago",
+      "instagram": "casatobago.milano"
+    },
+    "osm-n11406279756": {
+      "name": "Drogheria Sociale",
+      "instagram": "drogheriasociale_venini"
+    },
+    "osm-n14227463101": {
+      "name": "Gobbato Bakery",
+      "instagram": "gobbatobakerymilano"
+    },
+    "osm-n6763575210": {
+      "name": "Jin Yong Ristorante Cinese",
+      "instagram": "jinyong.sarpi.duomo"
+    },
+    "osm-n3586768308": {
+      "name": "Kobe",
+      "instagram": "kobe.189"
+    },
+    "osm-n10162028040": {
+      "name": "Mag - Mastri Artigiani del Gelato",
+      "instagram": "mag_gelatocorsogenova"
+    },
+    "osm-n13543749848": {
+      "name": "Offside Sports Pub",
+      "instagram": "the_offside_mi"
+    },
+    "osm-n5570504421": {
+      "name": "Pasto - Laboratorio di pasta con cucina",
+      "instagram": "pastomilano"
+    },
+    "osm-n9338200949": {
+      "name": "Pizza Garage",
+      "instagram": "pizzagaragemilano"
+    },
+    "ov-700c080b7377499b": {
+      "name": "Rosticceria Galli",
+      "instagram": "rosticceria_galli"
+    },
+    "osm-n1726715799": {
+      "name": "Salsamenteria di Parma",
+      "instagram": "salsamenteriadiparma"
+    },
+    "osm-n12762670829": {
+      "name": "Sberla Smash Burger",
+      "instagram": "sberlaburger"
+    },
+    "ov-bf5bc48c7de84abb": {
+      "name": "Si Ma Townhouse",
+      "instagram": "si_ma_townhouse"
+    },
+    "osm-n4544124491": {
+      "name": "Terrazza Triennale - Osteria con vista",
+      "instagram": "terrazza.triennale"
+    },
+    "osm-n11879389710": {
+      "name": "The Roof Milano Bar & Restaurant",
+      "instagram": "theroofmilano"
+    },
+    "osm-n2485605764": {
+      "name": "Torre di Pisa",
+      "instagram": "torredipisa_trattoria"
+    },
+    "osm-n3848624780": {
+      "name": "Tramé",
+      "instagram": "venetiantrame"
+    },
+    "osm-n3122333546": {
+      "name": "Tramé",
+      "instagram": "venetiantrame"
+    },
+    "osm-n2744645401": {
+      "name": "Vetusta Insigna",
+      "instagram": "vetustainsigna"
+    },
+    "osm-n12696941235": {
+      "name": "Viro Steakhouse",
+      "instagram": "virosteakrestaurant"
+    },
+    "osm-n2581588698": {
+      "name": "al Matarel",
+      "hours": "Mo,Th 12:15-14:15,19:15-22:15; We 19:15-22:15; Fr,Sa 12:15-14:15,19:15-22:30; Su 12:15-14:30,19:15-22:00"
+    },
+    "osm-n8845522233": {
+      "name": "Altatto",
+      "hours": "Mo-Fr 19:00-23:00"
+    },
+    "osm-n2947888053": {
+      "name": "Antica Trattoria della Pesa",
+      "hours": "Mo-Sa 12:30-14:30,19:00-23:00"
+    },
+    "ov-ca286c5811d94133": {
+      "name": "Antico Ristorante Boeucc",
+      "hours": "Mo-Fr 12:30-14:30,19:30-23:00; Sa 19:30-23:00"
+    },
+    "osm-n11941724923": {
+      "name": "Beefbar",
+      "hours": "Mo-Fr 12:30-15:00,19:00-23:30; Sa,Su 12:30-16:00,19:00-23:30"
+    },
+    "dry-milano": {
+      "name": "Dry Milano",
+      "hours": "Tu-Su 18:00-02:00"
+    },
+    "ov-c33edaac8fef44f4": {
+      "name": "Il Baretto Milano",
+      "hours": "Mo-Sa 09:30-15:00,19:00-24:00"
+    },
+    "osm-n5170146121": {
+      "name": "Lacerba",
+      "hours": "Tu-Fr 12:00-14:30,19:00-23:30; Mo,Sa 19:00-23:30"
+    },
+    "osm-n702128708": {
+      "name": "Living",
+      "hours": "Mo-We 08:00-23:00; Th-Sa 08:00-24:00; Su 08:00-22:00"
+    },
+    "osm-n13001316579": {
+      "name": "Motta Milano 1928",
+      "hours": "Mo-Su 07:00-23:00"
+    },
+    "osm-n2838407512": {
+      "name": "Noor",
+      "hours": "Mo-Su 16:00-02:00"
+    },
+    "ov-65665e83e4ff487f": {
+      "name": "Osteria Del Treno",
+      "hours": "Mo-Fr 12:30-15:00,19:30-23:30; Sa 19:30-23:30; Su 12:30-16:00"
+    },
+    "osm-n11420783012": {
+      "name": "Pause",
+      "hours": "Mo-Su 09:00-18:00"
+    },
+    "osm-n2070671974": {
+      "name": "Warsa",
+      "hours": "Mo,Tu,Th-Su 12:00-15:00,19:00-23:30"
+    },
+    "ov-372667d608564527": {
+      "name": "Caffè Rosati",
+      "hours": "Mo-Su 06:00-21:00"
+    },
+    "osm-n2276163507": {
+      "name": "Cesare",
+      "hours": "Mo-Su 12:30-15:00,19:30-23:00"
+    },
+    "osm-n4575776863": {
+      "name": "Checchino",
+      "hours": "We-Su 12:30-15:00,19:30-23:00"
+    },
+    "osm-n3248374122": {
+      "name": "Checco er Carettiere",
+      "hours": "Mo-Su 12:00-14:30,19:00-22:30"
+    },
+    "osm-n2773389726": {
+      "name": "Cucina del Teatro",
+      "hours": "Mo,We-Su 11:00-23:30"
+    },
+    "ov-d17bf90850c64e6b": {
+      "name": "Drink Kong",
+      "hours": "Mo-Su 18:30-02:00"
+    },
+    "osm-n2828718765": {
+      "name": "Flavio al Velavevodetto",
+      "hours": "Mo-Su 12:30-15:00,19:30-23:00"
+    },
+    "osm-n2156864533": {
+      "name": "Grandma Bistrot",
+      "hours": "Mo,We-Sa 18:00-01:00; Su 12:00-15:30,19:00-02:00"
+    },
+    "osm-n4460276305": {
+      "name": "Il Fico Ristorante",
+      "hours": "Mo-Th 07:30-22:30; Fr-Su 07:30-23:30"
+    },
+    "osm-n4407697793": {
+      "name": "Il Sorpasso",
+      "hours": "Mo-Sa 08:30-01:00"
+    },
+    "osm-n4783618324": {
+      "name": "L'Arcangelo",
+      "hours": "Mo-Sa 19:15-22:45"
+    },
+    "osm-n4508518489": {
+      "name": "La Matricianella",
+      "hours": "Mo-Sa 12:30-15:00,19:30-23:00"
+    },
+    "ov-d83ebabb50864fac": {
+      "name": "Mazzo",
+      "hours": "Mo-Sa 19:00-24:00"
+    },
+    "osm-n14405564217": {
+      "name": "Orma",
+      "hours": "Tu-Sa 12:30-14:00,19:30-22:00"
+    },
+    "osm-n5161894421": {
+      "name": "Rimessa Roscioli",
+      "hours": "Mo-Fr 17:00-23:00; Sa,Su 12:00-15:00,17:00-23:00"
+    },
+    "osm-n1832916515": {
+      "name": "Ristorante Piperno",
+      "hours": "Tu-Fr 19:45-22:30; Sa 12:45-14:30,19:45-22:30; Su 12:45-14:30"
+    },
+    "osm-n13324212701": {
+      "name": "Ruma",
+      "hours": "We 16:00-23:00; Th-Su 11:00-23:00"
+    },
+    "osm-n4502453792": {
+      "name": "Taverna Trilussa",
+      "hours": "Mo-Sa 19:00-24:00"
+    },
+    "ov-1c84f121b5774dfd": {
+      "name": "Trattoria Sora Lella",
+      "hours": "Mo-Sa 12:30-14:50,19:20-22:50"
+    },
+    "osm-n6363288688": {
+      "name": "Trattoria Sora Lella",
+      "hours": "Mo-Sa 12:30-14:50,19:20-22:50"
+    },
+    "osm-n11832975814": {
+      "name": "Berberè",
+      "hours": "Mo-Th,Su 12:00-14:30,18:30-23:00; Fr,Sa 12:00-14:30,18:30-24:00"
+    },
+    "osm-n4736077870": {
+      "name": "L'osto del \"Borgh vej\"",
+      "hours": "Mo-Su 12:30-14:30,17:00-22:30"
+    },
+    "ov-b63ec06fec0140ba": {
+      "name": "Pasticceria Sabauda",
+      "hours": "Mo-Sa 07:30-20:00; Su 08:00-20:00"
+    },
+    "ov-f6c07f2faed24f51": {
+      "name": "Piano 35 Lounge Bar",
+      "hours": "We-Su 17:00-01:00"
+    },
+    "osm-n5117627163": {
+      "name": "Zucca",
+      "hours": "Tu-Su 08:00-22:30"
+    },
+    "osm-n4169939673": {
+      "name": "Bar Pasticceria Moccia",
+      "hours": "Mo-Sa 08:00-19:00; Su 08:30-13:30"
+    },
+    "osm-n10907484941": {
+      "name": "Cuori di Sfogliatella",
+      "hours": "Mo-Su 06:00-22:00"
+    },
+    "osm-n11777839769": {
+      "name": "Pasticceria di Costanzo",
+      "hours": "Mo,We-Sa 07:00-20:00; Su 08:00-18:00"
+    },
+    "ov-becdb20a72b34064": {
+      "name": "Pizzeria Brandi",
+      "hours": "Tu-Su 12:30-15:30,19:30-23:30"
+    },
+    "ov-ae91d54be09b4ff4": {
+      "name": "Umberto",
+      "hours": "Mo 19:30-23:00; Tu-Su 13:00-15:00,19:30-23:00"
+    },
+    "ov-410453a25c714d0d": {
+      "name": "Bitone",
+      "hours": "We-Sa 12:30-14:15,19:30-22:30; Su 12:30-14:30,19:30-22:30"
+    },
+    "ov-9111786f3ef14758": {
+      "name": "Camera con Vista",
+      "hours": "Mo-Fr 17:30-01:00; Sa,Su 11:00-01:00"
+    },
+    "osm-n2750318480": {
+      "name": "Cantina Bentivoglio",
+      "hours": "Mo-Sa 20:00-01:00; Su 12:30-15:30,20:00-01:00"
+    },
+    "osm-n1685784828": {
+      "name": "Gelateria Gianni",
+      "hours": "Mo,Tu,Th 12:00-23:00; We 12:00-22:00; Fr,Sa 12:00-23:30; Su 11:00-23:00"
+    },
+    "ov-1c38ae754e4d4cd1": {
+      "name": "La Bolognina",
+      "hours": "Mo-Sa 08:00-13:00"
+    },
+    "osm-n5834678986": {
+      "name": "Oltre",
+      "hours": "Mo,Sa,Su 12:30-15:30,19:30-23:30; Th,Fr 19:30-23:30"
+    },
+    "osm-n3982333867": {
+      "name": "Ristorante Donatello",
+      "hours": "Mo,We-Sa 12:00-14:30,19:00-22:00; Su 12:00-14:30"
+    },
+    "osm-n6419104888": {
+      "name": "Coco Lezzone",
+      "hours": "Mo,We-Sa 12:00-14:15,19:00-22:15; Tu 12:00-14:15"
+    },
+    "osm-n6515514919": {
+      "name": "L'antico trippaio",
+      "hours": "Mo-Su 08:30-20:30"
+    },
+    "ov-29a06af76986471f": {
+      "name": "L'Antico Trippaio",
+      "hours": "Mo-Su 08:30-20:30"
+    },
+    "osm-n1341528408": {
+      "name": "La Beppa Fioraia",
+      "hours": "Mo-Fr 19:30-23:30; Sa,Su 12:30-14:30,19:30-23:30"
+    },
+    "ov-86ae821e18684263": {
+      "name": "La Divina Enoteca",
+      "hours": "Tu-Su 10:30-20:30"
+    },
+    "osm-n3685222279": {
+      "name": "La Menagere",
+      "hours": "Mo-Su 08:00-02:00"
+    },
+    "osm-n2361919717": {
+      "name": "Osteria dell'Enoteca",
+      "hours": "Mo,We,Th 18:30-22:00; Fr-Su 12:00-14:30,18:30-22:00"
+    },
+    "osm-n6015908286": {
+      "name": "Osteria delle Tre Panche",
+      "hours": "Mo-Su 12:00-24:00"
+    },
+    "osm-n2361645349": {
+      "name": "Osteria delle Tre Panche",
+      "hours": "Mo-Su 12:00-24:00"
+    },
+    "osm-n1737407713": {
+      "name": "Rex",
+      "hours": "Mo-Su 18:00-02:00"
+    },
+    "osm-n2361956899": {
+      "name": "Trattoria La Casalinga",
+      "hours": "Mo-Sa 12:00-14:30,19:00-22:00"
+    },
+    "osm-n6173987700": {
+      "name": "Trattoria Nella",
+      "hours": "Mo-Sa 12:00-15:00,19:00-22:00; Su 12:00-15:00"
+    },
+    "osm-n6334187457": {
+      "name": "Trattoria Omero",
+      "hours": "Mo-Su 12:15-14:30,19:30-22:30"
+    },
+    "osm-n266384203": {
+      "name": "Alice",
+      "website": null
+    },
+    "osm-n7028331170": {
+      "name": "Panificio Davide Longoni",
+      "website": null
+    },
+    "osm-n2411481228": {
+      "name": "Davide Longoni",
+      "website": null
+    },
+    "ov-2fa4e966be1748ab": {
+      "name": "Alice Ristorante",
+      "website": null
+    },
+    "rita-navigli": {
+      "name": "Rita & Cocktails",
+      "website": null
+    },
+    "casa-ramen-super": {
+      "name": "Casa Ramen",
+      "website": null
     }
   },
   "chains": {
