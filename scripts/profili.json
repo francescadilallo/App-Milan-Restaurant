@@ -7485,7 +7485,8 @@
     },
     "osm-n4527242258": {
       "name": "Dempsey's Perugia",
-      "instagram": "dempseysperugia"
+      "instagram": "dempseysperugia",
+      "hours": "Mo-Su 18:00-01:30"
     },
     "osm-n9930551420": {
       "name": "Maghera",
@@ -7641,7 +7642,8 @@
     },
     "ov-e3b10dcfc9d54c7b": {
       "name": "Osteria Al Corder",
-      "instagram": "osteria_alcorder"
+      "instagram": "osteria_alcorder",
+      "hours": "Tu-Su 11:00-15:00,18:00-23:00; Mo off"
     },
     "osm-n6454473339": {
       "name": "Gelateria Brustolon",
@@ -7650,6 +7652,359 @@
     "ov-da079c84204e4b66": {
       "name": "Kashima Sushi",
       "instagram": "kashimasushivicenza"
+    },
+    "osm-n1238991033": {
+      "name": "Trattoria Clarice",
+      "instagram": "trattoriaclarice"
+    },
+    "osm-n1238991050": {
+      "name": "Trattoria La Moretta",
+      "instagram": "trattoria_la_moretta"
+    },
+    "osm-n1276195698": {
+      "name": "Trattoria Irma",
+      "instagram": "trattoriairma"
+    },
+    "osm-n1339932771": {
+      "name": "Osteria del Gomito",
+      "instagram": "osteriadelgomito"
+    },
+    "osm-n1580677561": {
+      "name": "Osteria del Poggio",
+      "instagram": "osteriadelpoggio"
+    },
+    "osm-n429157607": {
+      "name": "Gelato Più",
+      "instagram": "gelatopiu"
+    },
+    "osm-n9634608737": {
+      "name": "Bar Pasticceria Orazi",
+      "instagram": "pasticceriaorazi"
+    },
+    "osm-n13100492560": {
+      "name": "Fuin Como Lago",
+      "instagram": "pasticceriafuincomo"
+    },
+    "ov-4f424e8eec7b473c": {
+      "name": "Sushibar Tavernola",
+      "instagram": "sushibartavernola"
+    },
+    "ov-d7ca67ed001a43b0": {
+      "name": "Koicha Room",
+      "instagram": "koicharoom"
+    },
+    "osm-n10814898670": {
+      "name": "Il ritrovino osteria",
+      "instagram": "il_ritrovino_livorno"
+    },
+    "osm-n11449223788": {
+      "name": "Dollino Marradi",
+      "instagram": "dollino_pasticceria"
+    },
+    "osm-n13533811021": {
+      "name": "La braceria",
+      "instagram": "labraceriaosteria"
+    },
+    "osm-n13609553265": {
+      "name": "Elektro fusion",
+      "instagram": "elektrofusion_"
+    },
+    "osm-n14091427920": {
+      "name": "Pasticceria Accademia",
+      "instagram": "pasticceriaaccademia"
+    },
+    "osm-n14097814869": {
+      "name": "Tailored Cocktail Bar",
+      "instagram": "tailored_cocktail_bar"
+    },
+    "osm-n1719919407": {
+      "name": "Gelateria Popolare 2",
+      "instagram": "gelateriapopolare2"
+    },
+    "osm-n2115105791": {
+      "name": "Da un’altra parte",
+      "instagram": "osteriadaunaltraparte"
+    },
+    "osm-n2459874408": {
+      "name": "Ghinè Cambrì",
+      "instagram": "ghinecambri"
+    },
+    "osm-n2976102720": {
+      "name": "Gennarino",
+      "instagram": "ristorantegennarinolivorno"
+    },
+    "osm-n366528631": {
+      "name": "Il punto gelato",
+      "instagram": "ilpuntogelato_colline"
+    },
+    "osm-n4212951129": {
+      "name": "Caciaia in Banditella",
+      "instagram": "caciaia_inbanditella"
+    },
+    "osm-n7599039726": {
+      "name": "Trattoria da Armandino",
+      "instagram": "trattoriadaarmandinolivorno"
+    },
+    "osm-n8408229066": {
+      "name": "Il barroccino",
+      "instagram": "ilbarroccino"
+    },
+    "osm-n8845994626": {
+      "name": "Frankie Pub",
+      "instagram": "frankie_pub"
+    },
+    "osm-n8901646385": {
+      "name": "Magrì",
+      "instagram": "pasticceriamagri"
+    },
+    "ov-2f35421f09d8433f": {
+      "name": "Miami House - Livorno",
+      "instagram": "miamilivorno"
+    },
+    "ov-fde89947a7b142ad": {
+      "name": "Osteria Dietro L'angolo",
+      "instagram": "osteria.dietro.angolo"
+    },
+    "osm-n13002570599": {
+      "name": "Screwdriver, Cocktail Bar",
+      "instagram": "screwdriver_lucca"
+    },
+    "osm-n13850662908": {
+      "name": "Betty Blue",
+      "instagram": "betty_blue1922",
+      "hours": "Mo-Sa 17:00-02:00; Su off"
+    },
+    "osm-n1686180748": {
+      "name": "Antica Osteria di Meati",
+      "instagram": "anticaosteriadimeati"
+    },
+    "osm-n2432453289": {
+      "name": "Caffetteria San Colombano",
+      "instagram": "sancolombano_ristorante"
+    },
+    "osm-n3632055505": {
+      "name": "Trattoria da \"Leo\"",
+      "instagram": "trattoriadaleo"
+    },
+    "osm-n4898172757": {
+      "name": "Gelateria Anfiteatro",
+      "instagram": "gelateriaanfiteatro"
+    },
+    "osm-n5918974639": {
+      "name": "Gelateria Paniko",
+      "instagram": "gelateriapaniko"
+    },
+    "osm-n9130024158": {
+      "name": "Franklin 33",
+      "instagram": "franklin33_ilbar",
+      "hours": "Mo-Su 19:00-02:00"
+    },
+    "osm-n9133156448": {
+      "name": "Baffardello",
+      "instagram": "trattoriabaffardellodaandrea"
+    },
+    "ov-16078c1628c84ca1": {
+      "name": "Osteria Baffardello",
+      "instagram": "trattoriabaffardellodaandrea"
+    },
+    "ov-0621e7bcda574d52": {
+      "name": "Topbar",
+      "instagram": "topbar_sanlucapalace"
+    },
+    "ov-b67f3b2e63e74647": {
+      "name": "Ristorante Pizzeria Vecchi Sapori - Cucina Tipica Lucchese",
+      "instagram": "ristorantevecchisapori"
+    },
+    "osm-n7372623689": {
+      "name": "Braceria Ardente",
+      "instagram": "ardentepescara"
+    },
+    "osm-n7467832542": {
+      "name": "Gelateria Paradiso",
+      "instagram": "gelateriaparadisopescara"
+    },
+    "osm-n7930645941": {
+      "name": "Peter's Bar",
+      "instagram": "petersbarpescara"
+    },
+    "osm-n7991662711": {
+      "name": "Delice",
+      "instagram": "delice.pescara"
+    },
+    "osm-n8644309334": {
+      "name": "Bottega del Gelato",
+      "instagram": "labottegadelgelato__"
+    },
+    "ov-0a86c73878614253": {
+      "name": "Pachamama HiFi Bar",
+      "instagram": "pachamama_cocktailbar"
+    },
+    "ov-fc5f3eb436e64fad": {
+      "name": "Ristorante Market Street - braceria - arrosticini artigianali",
+      "instagram": "marketstreet_braceria"
+    },
+    "osm-n4482981013": {
+      "name": "Trattoria Milvera 1919",
+      "instagram": "trattoriamilvera1919"
+    },
+    "osm-n4484422009": {
+      "name": "Osteria d'una Volta",
+      "instagram": "osteriadunavolta"
+    },
+    "osm-n5406828223": {
+      "name": "Trattoria San Giovanni",
+      "instagram": "trattoriasangiovanni_pc"
+    },
+    "ov-3e0c1d9f0f7f4138": {
+      "name": "Cooperativa Lupi",
+      "instagram": "trattorialupi"
+    },
+    "ov-5cac079f3afe4190": {
+      "name": "Da Milion",
+      "instagram": "trattoriamilione",
+      "hours": "Mo-Fr 12:00-14:00,19:00-22:00; Sa 12:00-14:00; Su off"
+    },
+    "ov-6f1b4f0dcb204dce": {
+      "name": "Ristorante Vecchia Piacenza",
+      "instagram": "ristorante.vecchiapiacenza"
+    },
+    "osm-n11598571269": {
+      "name": "Intenso Bistrot",
+      "instagram": "intenso_bistrot"
+    },
+    "osm-n12073556593": {
+      "name": "Osteria Del Liffo Ristorante",
+      "instagram": "osteriadelliffo"
+    },
+    "ov-a7b50c7de5cf4f49": {
+      "name": "Osteria del Liffo",
+      "instagram": "osteriadelliffo"
+    },
+    "osm-n12193583187": {
+      "name": "MyShibuya Store Via Emilia",
+      "instagram": "myshibuya_via_emilia"
+    },
+    "osm-n4278518516": {
+      "name": "Burro&Salvia",
+      "instagram": "burroe.salvia"
+    },
+    "osm-n5966007954": {
+      "name": "Taberu Fusion Experience",
+      "instagram": "taberu_reggioemilia"
+    },
+    "ov-d7792fff7bdd4706": {
+      "name": "Taberu Reggio Emilia",
+      "instagram": "taberu_reggioemilia"
+    },
+    "osm-n6166818410": {
+      "name": "La Gargotta del Popol Giost",
+      "instagram": "gargottapopolgiost"
+    },
+    "osm-n813000866": {
+      "name": "Ristorante Pizzeria Il Buontempone",
+      "instagram": "trattoria_delbuontempone"
+    },
+    "ov-2059549e13cb4cd7": {
+      "name": "Sushi Top",
+      "instagram": "sushitopreggioemilia"
+    },
+    "ov-d0d4cc8a8ac64a6d": {
+      "name": "Pasticceria Tre Fontane",
+      "instagram": "_pasticceriatrefontane_"
+    },
+    "ov-e96fca157cc74670": {
+      "name": "Iyomi Sushi",
+      "instagram": "iyomi_sushi"
+    },
+    "osm-n12798642107": {
+      "name": "Puros",
+      "instagram": "puros_siracusa"
+    },
+    "osm-n2464506776": {
+      "name": "Arricriati",
+      "instagram": "ristorante_arricriati"
+    },
+    "osm-n2992689951": {
+      "name": "Sicilia in Tavola",
+      "instagram": "siciliaintavola"
+    },
+    "osm-n4370007317": {
+      "name": "Gelati Bianca",
+      "instagram": "gelatibianca_siracusa"
+    },
+    "osm-n5828455407": {
+      "name": "Gelati Bianca",
+      "instagram": "gelatibianca_siracusa"
+    },
+    "osm-n6188902872": {
+      "name": "Gelati Bianca",
+      "instagram": "gelatibianca_siracusa"
+    },
+    "osm-n7700306841": {
+      "name": "Gelati Bianca",
+      "instagram": "gelatibianca_siracusa"
+    },
+    "osm-n5187794923": {
+      "name": "Koala Pub",
+      "instagram": "koala_pub"
+    },
+    "osm-n6373947803": {
+      "name": "City Life",
+      "instagram": "citylifesiracusa"
+    },
+    "osm-n7040636962": {
+      "name": "Antica Locanda",
+      "instagram": "anticalocandasiracusa"
+    },
+    "osm-n7042592725": {
+      "name": "Schiticchio",
+      "instagram": "schiticchio_cavour"
+    },
+    "osm-n7833905364": {
+      "name": "Belbon",
+      "instagram": "gelateriabelbon"
+    },
+    "ov-6ef47d3b6ce04515": {
+      "name": "Belbon",
+      "instagram": "gelateriabelbon"
+    },
+    "osm-w685135316": {
+      "name": "Meditè",
+      "instagram": "medite_siracusa"
+    },
+    "osm-w745958232": {
+      "name": "La Pizzuteria",
+      "instagram": "la_pizzuteria______"
+    },
+    "ov-6509860fa49b4022": {
+      "name": "Il Giardino di Medea",
+      "instagram": "ilgiardinodimedea",
+      "hours": "Mo,We-Su 19:00-24:00; Tu off"
+    },
+    "ov-84a47ad9733b433d": {
+      "name": "Poppy's Bar",
+      "instagram": "poppys_bar_siracusa",
+      "hours": "Tu-Sa 19:00-01:30; Su,Mo off"
+    },
+    "ov-d8639196dc234357": {
+      "name": "Havana Loungebar Leonardi",
+      "instagram": "havana_lounge_bar_leonardi"
+    },
+    "osm-n5938266537": {
+      "name": "Sushi City",
+      "hours": "Mo-Su 12:00-15:00,19:00-23:00"
+    },
+    "ov-d14b1a348fcb467e": {
+      "name": "LEF Bar-Pasticceria",
+      "hours": "Mo-Sa 06:30-20:00; Su 07:00-13:30"
+    },
+    "osm-n5337601968": {
+      "name": "Bond",
+      "hours": "Tu-Su 17:00-02:00; Mo off"
+    },
+    "osm-n2628926801": {
+      "name": "Pasticceria Cioccolateria \"Dario\"",
+      "hours": "Mo-Th,Sa,Su 07:00-20:00; Fr 06:30-20:00"
     }
   },
   "chains": {
