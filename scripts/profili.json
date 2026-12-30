@@ -8855,7 +8855,8 @@
     },
     "osm-n1581317994": {
       "name": "Sushi Hisyou",
-      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 12:15-15:00,18:00-23:30"
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 12:15-15:00,18:00-23:30",
+      "instagram": "hisyou_bassano"
     },
     "ov-6b5e98cea9a24dcc": {
       "name": "L'Antico Borgo",
@@ -9243,7 +9244,8 @@
     },
     "ov-4d75d1db3afd4879": {
       "name": "Osteria Lo Spietato",
-      "hours": "Mo,We,Th,Fr,Sa,Su 19:00-22:00; Tu off"
+      "hours": "Mo,We,Th,Fr,Sa,Su 19:00-22:00; Tu off",
+      "instagram": "osterialospietato"
     },
     "osm-n13015682019": {
       "name": "Fooda",
@@ -10781,6 +10783,408 @@
     "ov-c91ee46c47414d93": {
       "name": "Pizza Record",
       "instagram": "pizzarecord"
+    },
+    "osm-n13938737401": {
+      "name": "Regelato",
+      "instagram": "regelatoalghero"
+    },
+    "osm-n14235420553": {
+      "name": "Pazzi Per La Pizza",
+      "instagram": "pazziperlapizzaalghero"
+    },
+    "osm-n4752485431": {
+      "name": "Osteria Barcellonetta",
+      "instagram": "osteriabarcellonetta"
+    },
+    "osm-n5908305690": {
+      "name": "Sa Mesa",
+      "instagram": "samesa_alghero"
+    },
+    "osm-n9073897417": {
+      "name": "Trattoria Caragol",
+      "instagram": "caragolalghero"
+    },
+    "osm-n9930319394": {
+      "name": "Tarragona",
+      "instagram": "pasticceriatarragona"
+    },
+    "ov-31a2f8804aec4c2e": {
+      "name": "Grano Ristorante Pizzeria Alghero",
+      "instagram": "grano_alghero"
+    },
+    "ov-80d1e3294ea34698": {
+      "name": "Chez Michel Cafe",
+      "instagram": "chezmicheloungebar"
+    },
+    "osm-n1416534851": {
+      "name": "Crema Gelato",
+      "instagram": "cremagelatobassano"
+    },
+    "osm-n1417129039": {
+      "name": "Saiso",
+      "instagram": "alsaiso"
+    },
+    "osm-n1420137917": {
+      "name": "Pizzeria Grotta",
+      "instagram": "allagrotta_bassano"
+    },
+    "osm-n1420838459": {
+      "name": "Sotto la Torre",
+      "instagram": "sottolatorrebassano"
+    },
+    "osm-n1420842754": {
+      "name": "Cu.pi",
+      "instagram": "cu.pizz"
+    },
+    "osm-n1616779368": {
+      "name": "Ostaria Cà Brando",
+      "instagram": "ostaria_cabrando"
+    },
+    "osm-n2430315832": {
+      "name": "Antichi Sapori",
+      "instagram": "pasticceria.antichisapori"
+    },
+    "osm-n909021039": {
+      "name": "Conca D'Oro",
+      "instagram": "concadoro.fattoriasociale"
+    },
+    "ov-3c081b9dd3864889": {
+      "name": "Dal Col",
+      "instagram": "dalcol1924"
+    },
+    "ov-cd112f68e0274a18": {
+      "name": "Riviera",
+      "instagram": "riviera_ristorante_pizzeria"
+    },
+    "osm-n11173764763": {
+      "name": "Bar Gelateria San Giuseppe",
+      "instagram": "sangiuseppecivitanova"
+    },
+    "osm-n13277595975": {
+      "name": "Caffè Pasticceria Lattanzi Lucrezio",
+      "instagram": "pasticcerialattanzilucrezio"
+    },
+    "osm-n4988463721": {
+      "name": "Romana 1970",
+      "instagram": "laromanacivitanova"
+    },
+    "osm-n5595996455": {
+      "name": "L'Oasi",
+      "instagram": "oasi_ristorante"
+    },
+    "osm-n5596101366": {
+      "name": "La Lampara",
+      "instagram": "lalamparafontespina"
+    },
+    "osm-n5596101382": {
+      "name": "Galileo",
+      "instagram": "ristorantegalileo"
+    },
+    "ov-89339ffb3dc8430e": {
+      "name": "Ristorante Mangia",
+      "instagram": "mangiacivitanova"
+    },
+    "ov-eccc747626164b9d": {
+      "name": "Civico 66",
+      "instagram": "__civico66pizzeria__"
+    },
+    "osm-n12496386105": {
+      "name": "Osteria Pani e Pesci",
+      "instagram": "osteria_paniepesci_fano"
+    },
+    "osm-n2037614601": {
+      "name": "Bar Orchidea",
+      "instagram": "orchideapasticceria"
+    },
+    "osm-n3668387152": {
+      "name": "Gelateria Pino Bar",
+      "instagram": "gelateria.pino.bar"
+    },
+    "osm-n4225292718": {
+      "name": "Il caffè del pasticciere",
+      "instagram": "ilcaffedelpasticciere"
+    },
+    "osm-n6644116727": {
+      "name": "La Rustita",
+      "instagram": "larustita_fano"
+    },
+    "ov-16d0c0d094ec4389": {
+      "name": "Gelateria Si Lo So",
+      "instagram": "gelateria_si_lo_so_"
+    },
+    "ov-714764542ad9483d": {
+      "name": "Maremio Ristorante",
+      "instagram": "maremio_ristorante"
+    },
+    "ov-a8539bdc52104780": {
+      "name": "Bar Gastronomia Pizzeria Vivo Con Gusto",
+      "instagram": "vivo_con_gusto"
+    },
+    "ov-2db359b84b8f4b98": {
+      "name": "Egopizza",
+      "instagram": "ego_pizza"
+    },
+    "osm-n12002596470": {
+      "name": "Pasticceria Pasquale",
+      "instagram": "pasticceriapasquale"
+    },
+    "osm-n12009176171": {
+      "name": "Frescolatte Gelaterie di Puglia",
+      "instagram": "frescolattemonopoli"
+    },
+    "osm-n13882261101": {
+      "name": "Trattoria San Domenico",
+      "instagram": "adriano.abbruzzese_chef"
+    },
+    "osm-n14019606201": {
+      "name": "Pizzeria Pulcinella",
+      "instagram": "pulcinella_monopoli"
+    },
+    "osm-n1876259330": {
+      "name": "Osteria Perricci",
+      "instagram": "osteriaperricci_1910"
+    },
+    "osm-n6433200825": {
+      "name": "Bar Della Stazione",
+      "instagram": "stazionemonopoli"
+    },
+    "ov-186a090ca4ea42f4": {
+      "name": "Osteria Sangiovanni - Monopoli",
+      "instagram": "sangiovanni.osteria"
+    },
+    "ov-18e42549bda54e06": {
+      "name": "Maccaroni - Trattoria Italianissima",
+      "instagram": "maccaroni.trattoria"
+    },
+    "ov-6ea7386f29e64f98": {
+      "name": "Ostinati - Nati per fare gli Osti",
+      "instagram": "ostinatimonopoli",
+      "hours": "Mo-Su 18:30-24:00"
+    },
+    "ov-508b8029e174404a": {
+      "name": "Don Angelo - Pizza Napoletana, Qualità Calabrese",
+      "instagram": "donangelorende"
+    },
+    "ov-a476bee3c5db4448": {
+      "name": "Easy Rider Pub",
+      "instagram": "easy_rider_pub_rende"
+    },
+    "ov-c434eec7b5be4050": {
+      "name": "Salsera Ristorante Pizzeria",
+      "instagram": "salsera_ristorante_pizzeria"
+    },
+    "ov-c56ad3b81df84dce": {
+      "name": "Nettuno",
+      "instagram": "nettuno_rende"
+    },
+    "ov-e4bf452654f14631": {
+      "name": "Bar Tabacchi",
+      "instagram": "bartabacchipasticceriatucci"
+    },
+    "ov-ece45ee9fd634356": {
+      "name": "L'Accademia",
+      "instagram": "laccademia_publichouse"
+    },
+    "ov-f6571992a6d4450d": {
+      "name": "Agorà Rende",
+      "instagram": "agora.rende"
+    },
+    "osm-n11332477469": {
+      "name": "Ser Caramello",
+      "instagram": "ser_caramello"
+    },
+    "osm-n13874669234": {
+      "name": "Porta Braschi",
+      "instagram": "porta_braschi"
+    },
+    "osm-n14456516957": {
+      "name": "Nello by Elena",
+      "instagram": "pasticcerianellobyelena"
+    },
+    "osm-n4595244692": {
+      "name": "Nello by Elena",
+      "instagram": "pasticcerianellobyelena"
+    },
+    "ov-0693d9a152664233": {
+      "name": "Pregiata Forneria Albanesi",
+      "instagram": "albanesi_senigallia"
+    },
+    "ov-375cc740893541d4": {
+      "name": "Pasticceria Nello Pasta fresca",
+      "instagram": "pasticceria_nello"
+    },
+    "ov-79a34f88edd343ca": {
+      "name": "Jannello Pasticceria",
+      "instagram": "pasticceria_jannello"
+    },
+    "osm-n6314751567": {
+      "name": "Ristorante Pizzeria Dune",
+      "instagram": "dune_agrigento"
+    },
+    "ov-a3fc5551023d4f4a": {
+      "name": "Le dune",
+      "instagram": "dune_agrigento"
+    },
+    "ov-372fb6c83afb48bc": {
+      "name": "Le Terrazze Aster Ristorante",
+      "instagram": "le_terrazze_aster"
+    },
+    "ov-73c10f5661364777": {
+      "name": "Acamante restaurant food and drink",
+      "instagram": "acamante_restaurant"
+    },
+    "osm-n4473500666": {
+      "name": "Miramare Ristorante & Pizzaria",
+      "instagram": "miramarealghero"
+    },
+    "osm-n9835574608": {
+      "name": "Deliciòs Ristorante Alghero",
+      "instagram": "delicios_alghero_sassari"
+    },
+    "ov-1ddab55cc65048a7": {
+      "name": "Il Piccolo Lido Pizzeria",
+      "instagram": "piccololidoalghero"
+    },
+    "osm-n4587486591": {
+      "name": "Palazzo delle Misture",
+      "instagram": "palazzodellemisture"
+    },
+    "ov-5297de08b4184644": {
+      "name": "Cucu",
+      "instagram": "cucu_bassano"
+    },
+    "ov-98d78a63bae34458": {
+      "name": "Bassian 998",
+      "instagram": "bassian998"
+    },
+    "osm-n12776762428": {
+      "name": "Caffè Galleria",
+      "instagram": "caffe_galleria"
+    },
+    "osm-n5039644035": {
+      "name": "La Contessa",
+      "instagram": "ristorante_lacontessa"
+    },
+    "osm-n5595996453": {
+      "name": "Cala Maretto",
+      "instagram": "calamaretto_civitanova"
+    },
+    "osm-n5595996458": {
+      "name": "Madeira",
+      "instagram": "madeira.brazilian"
+    },
+    "ov-97e4a0c367954856": {
+      "name": "Piccadilly Pub",
+      "instagram": "piccadilly.civitanova"
+    },
+    "osm-n11012973844": {
+      "name": "La Perla",
+      "instagram": "ristorante_laperla_fano"
+    },
+    "osm-n12532173099": {
+      "name": "Buddha Pub",
+      "instagram": "buddhapub_fano"
+    },
+    "osm-n6606646149": {
+      "name": "Da Ciarro",
+      "instagram": "da_ciarro_fano"
+    },
+    "ov-b3d18b483f5d4be7": {
+      "name": "Kalaverde",
+      "instagram": "kalaverde_ristorante"
+    },
+    "ov-01a437dab1124862": {
+      "name": "Pizzeria Tudisco",
+      "instagram": "pizzeria_tudisco"
+    },
+    "ov-c43600f9d1a94948": {
+      "name": "Pizzeria Tudisco",
+      "instagram": "pizzeria_tudisco"
+    },
+    "ov-2b99860fc7fe4688": {
+      "name": "Santa Maria Restaurant",
+      "instagram": "santamariarestaurantelounge"
+    },
+    "ov-daec6bae2b824565": {
+      "name": "Santa Maria Restaurant & Lounge Bar",
+      "instagram": "santamariarestaurantelounge"
+    },
+    "osm-n5170589376": {
+      "name": "La Merceria",
+      "instagram": "la_merceria_modica"
+    },
+    "osm-n7546447173": {
+      "name": "Caffe dell'Arte",
+      "instagram": "caffedellarte_modica"
+    },
+    "osm-w986756664": {
+      "name": "Paolino",
+      "instagram": "ristorante_pizzeria_paolino"
+    },
+    "ov-57eb1c5d5ff14982": {
+      "name": "Vi Sushi Modica",
+      "instagram": "visushi_modica"
+    },
+    "ov-779502dd54264c93": {
+      "name": "Punta Regilione - Beach & Restaurant",
+      "instagram": "puntaregilione_beach"
+    },
+    "ov-da7029d2258244c5": {
+      "name": "Bisboccia",
+      "instagram": "bisbocciamodica"
+    },
+    "ov-e22beb36fdba4aa1": {
+      "name": "Invito",
+      "instagram": "invito_modica"
+    },
+    "ov-f35f93cb514448fd": {
+      "name": "Ottonero Lo Studio",
+      "instagram": "ottonero_lostudio"
+    },
+    "osm-n12731408707": {
+      "name": "Tiger Bar",
+      "instagram": "tiger_bar_monopoli"
+    },
+    "osm-n6018944985": {
+      "name": "Tamborr Pizza and Cocktail Bar",
+      "instagram": "tamborr.monopoli",
+      "hours": "Mo-Su 11:00-24:00"
+    },
+    "ov-7ba2148a15044293": {
+      "name": "The Cockney Pub Monopoli",
+      "instagram": "cockneypubofficial"
+    },
+    "ov-e9163bdb607d4aff": {
+      "name": "Alchemicamente Chine",
+      "instagram": "alchemicamentechine"
+    },
+    "osm-n11652855096": {
+      "name": "Room 55",
+      "instagram": "room55ragusa"
+    },
+    "osm-w1111828942": {
+      "name": "Le Currule",
+      "instagram": "lecurrule"
+    },
+    "ov-701c54f12438435e": {
+      "name": "Bitter lounge drink e food",
+      "instagram": "bitter_marinadrg"
+    },
+    "osm-n11470455907": {
+      "name": "Casa Nana Social Club",
+      "instagram": "casananasenigallia"
+    },
+    "osm-n11953874725": {
+      "name": "Pizzeria Simoncelli",
+      "instagram": "pizzeriasimoncelli"
+    },
+    "osm-n13603273518": {
+      "name": "Pizzeria del Portico",
+      "instagram": "pizzeria_del_portico"
+    },
+    "osm-w310488687": {
+      "name": "Bar Cesare",
+      "instagram": "dacesaresenigallia"
     }
   },
   "chains": {
