@@ -9196,7 +9196,8 @@
     },
     "osm-n2045480259": {
       "name": "Con Gusto",
-      "hours": "Mo off; Tu,We,Th 09:00-16:00; Fr,Sa 09:00-16:00,20:00-24:00; Su 10:00-16:00"
+      "hours": "Mo off; Tu,We,Th 09:00-16:00; Fr,Sa 09:00-16:00,20:00-24:00; Su 10:00-16:00",
+      "instagram": "congustobenevento"
     },
     "osm-n13446528473": {
       "name": "Cioccolateria Calvani",
@@ -12211,6 +12212,826 @@
     "osm-w714707606": {
       "name": "Portanova",
       "hours": "Mo,Tu,We,Th,Fr,Sa,Su 11:30-01:00"
+    },
+    "osm-n14483341796": {
+      "name": "Aurora",
+      "instagram": "baraurora_andria"
+    },
+    "ov-784611c04868400b": {
+      "name": "Habla Restaurant",
+      "instagram": "hablarestaurant"
+    },
+    "ov-9833049b4d1a41be": {
+      "name": "Caffe Astoria",
+      "instagram": "pasticceriastoria"
+    },
+    "ov-bc36966e6aca4000": {
+      "name": "Madre Terra",
+      "instagram": "osteriamadreterra"
+    },
+    "ov-cdd60e2e029d4b26": {
+      "name": "Madre Terra",
+      "instagram": "osteriamadreterra"
+    },
+    "ov-f252494e39e44b05": {
+      "name": "Coffee Cream",
+      "instagram": "coffeecream_andria"
+    },
+    "osm-n14015812315": {
+      "name": "Bar Pasticceria dei Graziosi",
+      "instagram": "pasticceriagraziosi"
+    },
+    "osm-n8127940571": {
+      "name": "La Corte del Gelato",
+      "instagram": "lacortedelgelato"
+    },
+    "ov-3d5fcec7ac8c4b00": {
+      "name": "Bar Pasticceria Marotta",
+      "instagram": "marottaanzio"
+    },
+    "ov-9df8f20b9c854ac0": {
+      "name": "Origini",
+      "instagram": "originianzio"
+    },
+    "ov-d67411eeea8f4c10": {
+      "name": "Pasticceria Salernitana",
+      "instagram": "pasticceriala_salernitana"
+    },
+    "ov-0c30373556d84dc5": {
+      "name": "Pasticceria Zeolla",
+      "instagram": "pasticceria_zeolla"
+    },
+    "ov-3bdbd8c202ff4318": {
+      "name": "Anema e Pizza",
+      "instagram": "anemaepizza_"
+    },
+    "ov-817f26fb6c114128": {
+      "name": "Pasticceria Bianchini Guido e Figli",
+      "instagram": "pasticceria_bianchini"
+    },
+    "ov-a56de5394af54ab7": {
+      "name": "Giuly Bar",
+      "instagram": "giuly_bar_"
+    },
+    "ov-c898aa1027a94fd1": {
+      "name": "Da Eugenio Pizzeria & Lounge Bar",
+      "instagram": "daeugenio.benevento"
+    },
+    "ov-f3ea6e327f024b43": {
+      "name": "Da Eugenio Pizzeria & Lounge Bar",
+      "instagram": "daeugenio.benevento"
+    },
+    "osm-n11838254878": {
+      "name": "Rosso Arancio",
+      "instagram": "rossoaranciobiella"
+    },
+    "ov-e43483283c564961": {
+      "name": "Osteria 1992",
+      "instagram": "osteria1992"
+    },
+    "osm-n10291130935": {
+      "name": "Ghiottonerie",
+      "instagram": "barghiottonerie"
+    },
+    "osm-n14081711234": {
+      "name": "Mirò",
+      "instagram": "cafe_miro_bisceglie"
+    },
+    "osm-n4993550518": {
+      "name": "Ilrestomancia",
+      "instagram": "ilrestomancia_bisceglie"
+    },
+    "osm-n8119275840": {
+      "name": "Il Buco dei Pescatori",
+      "instagram": "albucodeipescatori"
+    },
+    "osm-n9111450786": {
+      "name": "Bar Oriente",
+      "instagram": "baroriente_bisceglie",
+      "hours": "Mo-Su 06:00-24:00"
+    },
+    "osm-n9792011015": {
+      "name": "pizzeria BEVERLY",
+      "instagram": "beverlyristorante"
+    },
+    "ov-19432262d32f449f": {
+      "name": "Bar Mignon - Caffetteria - Pasticceria - Gelateria",
+      "instagram": "barmignonbisceglie_pastore"
+    },
+    "ov-4cdb70559487484a": {
+      "name": "Osteria U'nglesce",
+      "instagram": "osteria_unglesce_bisceglie"
+    },
+    "osm-n3592921386": {
+      "name": "Pasticceria Rivolta",
+      "instagram": "pasticceriarivolta"
+    },
+    "osm-n3738256409": {
+      "name": "Via Vai",
+      "instagram": "viavaibartabaccheria"
+    },
+    "osm-n3851865981": {
+      "name": "Osteria dul Tarlisu",
+      "instagram": "osteria.dul.tarlisu"
+    },
+    "osm-n5283840276": {
+      "name": "Trattoria Pizzeria La Perla",
+      "instagram": "pizzerialaperla1988"
+    },
+    "ov-948ec470400543f8": {
+      "name": "La taverna vecchia",
+      "instagram": "vecchia_osteria_la_taverna"
+    },
+    "ov-e58d39ceaf4744f3": {
+      "name": "Trattoria Le Romane",
+      "instagram": "trattorialeromane"
+    },
+    "ov-f5dfb0beccdf4a87": {
+      "name": "Da Coso Bar",
+      "instagram": "dacosobargelateria"
+    },
+    "osm-n1674952234": {
+      "name": "Winner",
+      "instagram": "winner_foligno"
+    },
+    "osm-n3195383402": {
+      "name": "Il Cavaliere",
+      "instagram": "il_cavaliere_foligno"
+    },
+    "osm-n926478212": {
+      "name": "Shanghai",
+      "instagram": "ristorante_shanghai_foligno"
+    },
+    "ov-f5d9a1a9fb2f4876": {
+      "name": "Central Bar",
+      "instagram": "centralbarfoligno"
+    },
+    "ov-11c20e93051640dc": {
+      "name": "Marrangia",
+      "instagram": "marrangia"
+    },
+    "ov-15c66f04f88a43f4": {
+      "name": "Da Maurizio",
+      "instagram": "pizzeria.da.maurizio"
+    },
+    "ov-2a22448d1cda4afe": {
+      "name": "Pizzeria I Tre Santi",
+      "instagram": "itresanti"
+    },
+    "ov-365e0ba07ed84842": {
+      "name": "Pasticceria Esposito & figli",
+      "instagram": "pasticceriaespositoefigli"
+    },
+    "ov-3855353f14604a51": {
+      "name": "Fatt Na Pizza",
+      "instagram": "fattnapizza"
+    },
+    "ov-c047ef8bff714b1e": {
+      "name": "Pizzeria Totò",
+      "instagram": "pizzeria_da_toto98"
+    },
+    "ov-fe6d09cb9bb7481f": {
+      "name": "Le Baiser",
+      "instagram": "lebaiserristorante"
+    },
+    "osm-n10114720913": {
+      "name": "Antiche Dolcezze",
+      "instagram": "antichedolcezze_"
+    },
+    "osm-n10120632651": {
+      "name": "Mou",
+      "instagram": "moupasticceria"
+    },
+    "osm-n11420730424": {
+      "name": "I Sognatori",
+      "instagram": "isognatori.osteria"
+    },
+    "osm-n11619624566": {
+      "name": "Pasticceria del borgo",
+      "instagram": "pasticceria.del.borgo"
+    },
+    "osm-n1390232975": {
+      "name": "La Piazzetta",
+      "instagram": "lapiazzettadilauro"
+    },
+    "osm-n9409981193": {
+      "name": "Sushi Miyako",
+      "instagram": "sushi.miyako.imperia"
+    },
+    "osm-n11002185277": {
+      "name": "La Sparacima",
+      "instagram": "sparacima"
+    },
+    "osm-n4436751695": {
+      "name": "Tito Schipa",
+      "instagram": "titoschipaostuni"
+    },
+    "osm-n4970302832": {
+      "name": "Osteria Piazzetta Cattedrale",
+      "instagram": "osteria_piazzettacattedrale"
+    },
+    "osm-n5664228621": {
+      "name": "Ciccio in Piazza",
+      "instagram": "ciccioinpiazza"
+    },
+    "osm-n4248823235": {
+      "name": "Bar Pasticceria Da Ciccio",
+      "instagram": "da_ciccio_ostuni"
+    },
+    "ov-1f718b2672c842e8": {
+      "name": "Ristorante Pinzimonio",
+      "instagram": "pinzimonio_ostuni"
+    },
+    "ov-743e2886fb1949db": {
+      "name": "Hanky Panky",
+      "instagram": "hankypanky_ostuni"
+    },
+    "ov-b95813122a9c4261": {
+      "name": "Etre",
+      "instagram": "etre_mood"
+    },
+    "ov-ba6931c581b7475e": {
+      "name": "Ristorante Pizzeria Il Ritrovo",
+      "instagram": "il_ritrovo_ostuni_"
+    },
+    "ov-bcb1fc297c35474d": {
+      "name": "Gipas 111",
+      "instagram": "gipas111"
+    },
+    "ov-cc817cb856934ee4": {
+      "name": "Pasticceria Gelateria La Cassata",
+      "instagram": "pasticceria_la_cassata_ostuni"
+    },
+    "ov-e6476f84c2d74bef": {
+      "name": "Bellavista Ostuni Ristorante Pizzeria",
+      "instagram": "bellavistaostuni"
+    },
+    "ov-e749fb2d07684cec": {
+      "name": "Bar pasticceria Meridionale",
+      "instagram": "bar_pasticceria_meridionale_"
+    },
+    "osm-n282472015": {
+      "name": "Osteria del Riccio",
+      "instagram": "osteria_del_riccio1999"
+    },
+    "osm-n3949540261": {
+      "name": "Bar Pasticceria Le Corti",
+      "instagram": "caffe_le_corti"
+    },
+    "osm-n5367921692": {
+      "name": "Pattini",
+      "instagram": "pattini.bakery"
+    },
+    "osm-n5624566038": {
+      "name": "Il Vero Gusto",
+      "instagram": "ilverogustosesto"
+    },
+    "ov-ed768b123ea841ee": {
+      "name": "Pasticceria Nemo",
+      "instagram": "pasticcerianemo"
+    },
+    "osm-n5274155980": {
+      "name": "Trattoria Caprese",
+      "instagram": "trattoriacapresebustoarsizio"
+    },
+    "osm-n10736030237": {
+      "name": "Bar Belvedere",
+      "instagram": "belvedere_acireale"
+    },
+    "osm-n6858148059": {
+      "name": "Cafè Europa",
+      "instagram": "cafeeuropa_acireale"
+    },
+    "ov-1d90401f044a40e6": {
+      "name": "Graffiti Bar",
+      "instagram": "graffiti_bar_"
+    },
+    "ov-51e4ce2b9a3f4a2a": {
+      "name": "Pizzeria Vecchio Teatro",
+      "instagram": "pizzeria_vecchioteatro"
+    },
+    "ov-68a08c16d08d4ddb": {
+      "name": "Golden Bar",
+      "instagram": "goldenbaracireale"
+    },
+    "ov-dbf7d18a313d483e": {
+      "name": "Pasticceria_trovato.acireale",
+      "instagram": "pasticceria_trovato.acireale"
+    },
+    "ov-dd7b1b498f6d4f10": {
+      "name": "Bar Trovato Giuseppe",
+      "instagram": "pasticceria_trovato.acireale"
+    },
+    "osm-n14005475501": {
+      "name": "Pasticceria De Santis",
+      "instagram": "pasticceria.desantis"
+    },
+    "osm-n9605272588": {
+      "name": "Vecchio Ristoro",
+      "instagram": "vecchioristoro"
+    },
+    "ov-0eaeb714a5d64c62": {
+      "name": "Osteria Perbene",
+      "instagram": "osteriaperbene"
+    },
+    "ov-37fe5ae76a514639": {
+      "name": "Da Ciccio all'Agora",
+      "instagram": "da_ciccio_allagora"
+    },
+    "ov-428b01eb276a4ce4": {
+      "name": "Antica Trattoria Martella",
+      "instagram": "ristorantemartella"
+    },
+    "ov-580fe4d5f757461f": {
+      "name": "Osteria La Fraschetta Cucina Tipica Romana",
+      "instagram": "osterialafraschettaa"
+    },
+    "ov-a38d98d0aba94ac6": {
+      "name": "Pueblo Pub and Beer",
+      "instagram": "pueblopub"
+    },
+    "ov-c0596000527f46be": {
+      "name": "Braciami",
+      "instagram": "braciami_avellino"
+    },
+    "ov-d698b6fb62874750": {
+      "name": "Gió Carbonara Trattoria",
+      "instagram": "giocarbonara_"
+    },
+    "osm-n10610817455": {
+      "name": "Capricci di... Pizza",
+      "instagram": "capricci_chieti"
+    },
+    "osm-n12396257718": {
+      "name": "Tentazioni",
+      "instagram": "tentazionipasticceria",
+      "hours": "Mo-Fr 06:00-15:00; Sa,Su 06:00-13:00"
+    },
+    "osm-n1563065795": {
+      "name": "Adelante Caffè",
+      "instagram": "adelantecaffe_chietiscalo"
+    },
+    "ov-558ba06a51b54bcc": {
+      "name": "Grancaffetteria Garibaldi",
+      "instagram": "bar.garibaldi.chieti"
+    },
+    "osm-n2376110535": {
+      "name": "Pizzeria Teatro Alberti",
+      "instagram": "ristorante_al_teatro",
+      "hours": "Mo-Su 12:00-15:00,18:00-23:30"
+    },
+    "ov-fc36d47ca68045db": {
+      "name": "Ristorante Bar Pizzeria Al Teatro",
+      "instagram": "ristorante_al_teatro",
+      "hours": "Mo-Su 12:00-15:00,18:00-23:30"
+    },
+    "osm-n3013990817": {
+      "name": "Linus",
+      "instagram": "linusrevolution"
+    },
+    "osm-n4311820497": {
+      "name": "Alessi",
+      "instagram": "alessidesenzano"
+    },
+    "osm-n4440230969": {
+      "name": "Cappelletti",
+      "instagram": "cappelletti_ristorante"
+    },
+    "osm-n6029204717": {
+      "name": "Chiosco Zattera",
+      "instagram": "chioscozattera"
+    },
+    "osm-n897026229": {
+      "name": "Agorà",
+      "instagram": "bar_agora_desenzano"
+    },
+    "ov-61b160100c844b66": {
+      "name": "Gelateria Artigianale Venturelli",
+      "instagram": "gelateriaventurelli2.0",
+      "hours": "Mo-Th 10:00-22:00; Fr-Su 09:00-23:00"
+    },
+    "ov-6aef62d86da648f2": {
+      "name": "Delizie di Sicilia",
+      "instagram": "deliziedisiciliadesenzano"
+    },
+    "ov-c3778b852860489a": {
+      "name": "Lemon Tree Ristorante",
+      "instagram": "lemontree_italy",
+      "hours": "Mo-Su 07:00-03:00"
+    },
+    "osm-n2751668538": {
+      "name": "Pagani",
+      "instagram": "pasticceriapagani"
+    },
+    "osm-n3012195105": {
+      "name": "Il Gelatiere",
+      "instagram": "ilgelatieregallarate"
+    },
+    "osm-n5179674902": {
+      "name": "L'Osteria dei Mercanti",
+      "instagram": "osteriadeimercantigallarate"
+    },
+    "ov-1d10f0688df9482e": {
+      "name": "Luxale Bakery Gallarate",
+      "instagram": "luxale_gallarate",
+      "hours": "Mo-Sa 05:00-21:00; Su off"
+    },
+    "ov-87282e3b15e74b12": {
+      "name": "Pasticceria Aurora Gallarate",
+      "instagram": "aurora.pasticceria.gallarate"
+    },
+    "ov-b2252341c42e417d": {
+      "name": "ONE BISTRÒ - Tapas & Lounge",
+      "instagram": "onebistro_gallarate"
+    },
+    "osm-n4483440926": {
+      "name": "Morello",
+      "instagram": "morello_legnano"
+    },
+    "ov-1fe490495cab4826": {
+      "name": "CROMA",
+      "instagram": "croma_155"
+    },
+    "ov-4443be068f1143ad": {
+      "name": "Surriento 2.0 Pizzeria e Pasticceria",
+      "instagram": "surriento_legnano"
+    },
+    "ov-f494c484d7a84c00": {
+      "name": "Pasticceria Stefanetti Legnano",
+      "instagram": "pasticceriastefanettilegnano"
+    },
+    "osm-n306463971": {
+      "name": "Dolce Capriccio",
+      "instagram": "gelateria.dolcecapriccio"
+    },
+    "osm-n365307319": {
+      "name": "La Pecorella",
+      "instagram": "ristorantelapecorella"
+    },
+    "osm-n491582701": {
+      "name": "Bar Gelateria 490",
+      "instagram": "490.montesilvano"
+    },
+    "osm-w1122903743": {
+      "name": "Ristorante Alle Botti",
+      "instagram": "allebottimontesilvano"
+    },
+    "ov-a7202a0483b94c70": {
+      "name": "Pub Ristorante Alle Botti",
+      "instagram": "allebottimontesilvano"
+    },
+    "ov-d746e3f4e54d4669": {
+      "name": "Pub Ristorante Alle Botti",
+      "instagram": "allebottimontesilvano"
+    },
+    "ov-14bee709cbbd4155": {
+      "name": "Mercato 25",
+      "instagram": "mercato_25"
+    },
+    "ov-1fb4744211b54cef": {
+      "name": "Pizzart",
+      "instagram": "pizzartmontesilvano"
+    },
+    "osm-n3223209415": {
+      "name": "La Bocca della Verità",
+      "instagram": "ristorante.laboccadellaverita"
+    },
+    "osm-n3495247176": {
+      "name": "Ristorante Usini",
+      "instagram": "usini_ristorante_pomezia"
+    },
+    "ov-8de093c857e44a11": {
+      "name": "Ristorante Usini",
+      "instagram": "usini_ristorante_pomezia"
+    },
+    "osm-n4705015307": {
+      "name": "Del Pino",
+      "instagram": "barpasticceriadelpino"
+    },
+    "ov-bd43b401f6364150": {
+      "name": "Dolci Notti Cafe",
+      "instagram": "dolci_notti_caffe"
+    },
+    "ov-cb82e017300541de": {
+      "name": "Bar Pasticceria La Salernitana",
+      "instagram": "la_salernitana_di_pomezia"
+    },
+    "osm-n10607782996": {
+      "name": "Insolito",
+      "instagram": "insolitosorrento"
+    },
+    "osm-n10752732903": {
+      "name": "Puà Bakery and More - Pasticceria Bar",
+      "instagram": "puabakeryandmore"
+    },
+    "ov-2d40f86243c34be1": {
+      "name": "Pua bakery and more Sorrento",
+      "instagram": "puabakeryandmore"
+    },
+    "osm-n10992329026": {
+      "name": "Le Sirene",
+      "instagram": "le_sirene_bar_pasticceria"
+    },
+    "osm-n11992348270": {
+      "name": "Good Pizza & Much more",
+      "instagram": "goodsorrento"
+    },
+    "osm-n6216720891": {
+      "name": "Primavera",
+      "instagram": "gelateria_primaverasorrento"
+    },
+    "ov-3cdea114f5bf4a19": {
+      "name": "Osteria Nel Cortile",
+      "instagram": "il_cortile_sorrento"
+    },
+    "ov-89dc90c6cd49408f": {
+      "name": "SHUB",
+      "instagram": "shubsorrento"
+    },
+    "ov-8a949f3213274b23": {
+      "name": "Torna a Surriento Trattoria Pizzeria",
+      "instagram": "trattoriatornaasurriento"
+    },
+    "ov-bca30c2e877341d8": {
+      "name": "Cappuccino Sorrento",
+      "instagram": "cappuccinosorrento"
+    },
+    "ov-e1849eb365f3409d": {
+      "name": "Nino'S",
+      "instagram": "ninos_sorrento"
+    },
+    "osm-n1574092119": {
+      "name": "Caffè del Duomo",
+      "instagram": "caffedelduomo_1793"
+    },
+    "osm-n1916183296": {
+      "name": "Il Caminetto",
+      "instagram": "ristorante_caminetto_terracina"
+    },
+    "ov-114e5a7644334973": {
+      "name": "Ristorante Pulcinella",
+      "instagram": "pulcinella_terracina"
+    },
+    "ov-a4885621bc964452": {
+      "name": "Ristorante Pulcinella di Ptaskova Lucie",
+      "instagram": "pulcinella_terracina"
+    },
+    "ov-2a175aee2a624b6f": {
+      "name": "Ristorante Pizzeria Carme",
+      "instagram": "ristocarme"
+    },
+    "osm-n3605426436": {
+      "name": "La Smorfia",
+      "instagram": "lasmorfia__"
+    },
+    "ov-06ad46e9b3e34f02": {
+      "name": "AFTER21-Bistrot & Loungebar",
+      "instagram": "after21bistrot_loungebar"
+    },
+    "ov-088f9dba77ed4572": {
+      "name": "Gelateria Giuraf",
+      "instagram": "giuraf_gelateria"
+    },
+    "ov-12c2c1e13d1c4741": {
+      "name": "Ekklesia - Cocktail Bar & Food",
+      "instagram": "ekklesia_tdg",
+      "hours": "Mo,We-Su 19:00-02:00; Tu off"
+    },
+    "ov-136dd7fc30db442d": {
+      "name": "Pizzeria 76",
+      "instagram": "pizzeria76"
+    },
+    "ov-17af1e1b213e4ad9": {
+      "name": "Nunù Trattoria Moderna",
+      "instagram": "nunu.trattoriamoderna"
+    },
+    "ov-5480ed20e23b4a17": {
+      "name": "De Palma Ristorante",
+      "instagram": "de_palma_ristorante"
+    },
+    "ov-6fe71d6a22394798": {
+      "name": "Retrobanco Pizza e Bistrot",
+      "instagram": "retrobanco_pizza_bistrot"
+    },
+    "ov-8e17061dcf194237": {
+      "name": "Baraonda Bar Gelateria",
+      "instagram": "baraondatdg"
+    },
+    "ov-ac98999231e145b3": {
+      "name": "Di Cristo Emilio",
+      "instagram": "dicristopasticceria"
+    },
+    "ov-eabc958b527649b0": {
+      "name": "Terrazza Mare",
+      "instagram": "terrazza_mare"
+    },
+    "osm-n13676060354": {
+      "name": "Cascina Doss",
+      "hours": "Mo,We,Th,Fr,Sa,Su 12:00-14:00,19:00-22:00; Tu off"
+    },
+    "osm-n1427381852": {
+      "name": "Pane al Sale",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 12:00-15:00,19:00-22:30"
+    },
+    "osm-n9846385513": {
+      "name": "Les Maudits",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 18:00-02:00"
+    },
+    "ov-331b5811ca614bb9": {
+      "name": "GusTo",
+      "hours": "Mo,Tu,We,Fr,Sa,Su 18:30-22:00; Th off"
+    },
+    "osm-n1510090826": {
+      "name": "Pasticceria LD",
+      "hours": "Mo,Tu,Th,Fr 06:30-14:00,16:00-19:00; We off; Sa 07:00-12:30,16:00-19:00; Su 07:30-12:30"
+    },
+    "ov-1ac06b9ef42147ac": {
+      "name": "Osteria VinVoglia",
+      "hours": "Mo,Tu,We,Th 18:30-23:30; Fr,Sa 18:00-24:00; Su off"
+    },
+    "ov-3ab6581eac1d47f0": {
+      "name": "Planet Pizza",
+      "hours": "Mo off; Tu,We,Th,Fr,Su 18:00-23:00; Sa 18:00-23:30"
+    },
+    "osm-n7296709604": {
+      "name": "Papupaio",
+      "hours": "Mo,We 19:30-22:30; Tu off; Th,Fr,Sa,Su 12:30-14:30,19:30-22:30"
+    },
+    "ov-e01c75eb21144684": {
+      "name": "Ristorante Terrazza Quattroventi",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 12:30-15:00,20:00-23:00"
+    },
+    "ov-b1e1f458a73848d9": {
+      "name": "HEMEI",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 12:00-15:00,19:00-23:00"
+    },
+    "osm-n830580556": {
+      "name": "Trattoria \"da Rocco\"",
+      "hours": "Mo off; Tu,Th,Fr,Sa,Su 11:00-14:30,18:30-23:00; We 11:00-14:30"
+    },
+    "ov-b775f60d9ea84888": {
+      "name": "Boys Verona",
+      "hours": "Mo,Tu,Su off; We,Th 22:30-04:00; Fr,Sa 23:00-06:00"
+    },
+    "osm-n1717555041": {
+      "name": "Cometto Giuseppe",
+      "hours": "Mo,Tu,Th,Fr,Sa 05:00-13:30,16:00-19:00; We 05:00-13:30; Su off"
+    },
+    "ov-3f8e1ec79d5d4434": {
+      "name": "Satrincha Cafe",
+      "hours": "Mo 07:00-00:30; Tu,We,Th,Fr 07:00-02:00; Sa 09:00-02:00; Su 15:00-00:30"
+    },
+    "ov-44464218ffa14ece": {
+      "name": "Mamalu Osteria di Pesce e Pizzeria",
+      "hours": "Mo off; Tu 13:00-14:00,19:00-23:00; We,Th,Fr 13:00-14:30,19:00-23:00; Sa,Su 19:00-23:00"
+    },
+    "ov-7167cd0bb26c455d": {
+      "name": "Giorgini Home",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa 19:00-23:00; Su 10:30-15:00"
+    },
+    "osm-n13009995486": {
+      "name": "La Baguetterie Corato",
+      "hours": "Mo off; Tu,We,Th,Fr,Su 19:00-24:00; Sa 19:00-01:00"
+    },
+    "ov-16583097b0fb4704": {
+      "name": "Gradisca Bistronomia",
+      "hours": "Mo,Tu,We,Th,Fr,Sa 19:00-24:00; Su 12:00-15:00,19:00-24:00"
+    },
+    "ov-dace7cbd27f1460c": {
+      "name": "Babi's Home Restaurant",
+      "hours": "Mo,Su 12:00-14:30,18:00-24:00; Tu off; We,Th,Fr,Sa 18:00-24:00"
+    },
+    "ov-da8c952855aa45b3": {
+      "name": "360",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 11:45-15:00,17:30-23:30"
+    },
+    "ov-ab464ca4e767487f": {
+      "name": "Fratelli Candela - Braceria",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 15:30-22:00"
+    },
+    "osm-n2634037970": {
+      "name": "Il Camino da Ugo",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 12:00-14:30,19:30-22:30"
+    },
+    "osm-n3936465628": {
+      "name": "L'Isola",
+      "hours": "Mo,Tu,We 07:00-24:00; Th,Fr 07:00-02:00; Sa,Su 07:30-02:00"
+    },
+    "ov-9021843f84d241e9": {
+      "name": "Al Fresco Restaurant",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 12:30-14:30,19:30-22:00"
+    },
+    "osm-n12405529712": {
+      "name": "ME Restaurant",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 11:00-15:30,18:30-24:00"
+    },
+    "osm-n1952404948": {
+      "name": "Nonna Emilia",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 12:00-14:30,19:00-22:30"
+    },
+    "osm-n9534780691": {
+      "name": "Cascina Malingamba",
+      "hours": "Mo,Tu,We,Th,Fr 12:00-14:30,19:00-22:30; Sa 19:00-22:30; Su 12:00-14:30"
+    },
+    "ov-5abdc3ce29cc46ab": {
+      "name": "il fusillo",
+      "hours": "Mo,Tu,We,Th,Fr 09:00-21:00; Sa 09:00-17:00; Su 09:00-14:00"
+    },
+    "ov-f402422bb8e74676": {
+      "name": "Il Ghiottone pizzeria",
+      "hours": "Mo,Tu off; We,Th,Su 18:00-21:00; Fr,Sa 18:00-21:30"
+    },
+    "ov-9ef397f4deb34179": {
+      "name": "Pizzeria Profumo di Grano",
+      "hours": "Mo,Tu off; We,Th,Fr,Sa,Su 18:45-22:15"
+    },
+    "ov-7b64f8e1497e4e65": {
+      "name": "Barhacca",
+      "hours": "Mo off; Tu,We 07:30-14:30,18:00-23:00; Th 07:00-14:30,17:00-23:00; Fr,Sa 07:00-14:30,17:00-24:00; Su 08:00-13:30,17:00-23:00"
+    },
+    "ov-3684d9725ef54e42": {
+      "name": "New Capovolto",
+      "hours": "Mo,Tu,We,Th,Fr 07:00-20:00; Sa 07:00-14:00; Su off"
+    },
+    "ov-0125309b87624966": {
+      "name": "Pizza Number One",
+      "hours": "Mo,We,Th,Fr 12:00-14:00,18:00-21:00; Tu off; Sa 12:00-14:00,18:00-21:30; Su 18:00-21:30"
+    },
+    "ov-9cb63950d2b843ee": {
+      "name": "Giusy pizzeria",
+      "hours": "Mo,Tu,Th-Su 19:00-24:00; We off"
+    },
+    "ov-087f9b0787d24d0a": {
+      "name": "PranzoGiusto by reold",
+      "hours": "Mo,Tu,We,Th,Fr 11:00-15:00; Sa,Su off"
+    },
+    "osm-w97559125": {
+      "name": "Ristorante la Punta",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 11:30-22:00"
+    },
+    "osm-n9575684174": {
+      "name": "Burger eat",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 20:00-24:00"
+    },
+    "ov-a35cef7c0da844e7": {
+      "name": "L'osti",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 12:00-14:00,18:30-22:00"
+    },
+    "osm-n6723478277": {
+      "name": "Gelateria K2",
+      "hours": "Mo,Tu,Th,Fr 11:00-21:30; We off; Sa 09:00-22:30; Su 09:00-21:30"
+    },
+    "ov-4b8f8d05e76a4660": {
+      "name": "El Fuego Pizzeria di Mancini Gaetano",
+      "hours": "Mo off; Tu,We,Th,Fr 18:00-24:00; Sa,Su 18:00-01:00"
+    },
+    "osm-n1956510479": {
+      "name": "La Spiga",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 20:00-02:00"
+    },
+    "ov-5260065d095f46b1": {
+      "name": "Pizze Delizie",
+      "hours": "Mo,We,Th,Fr,Sa,Su 17:30-24:00; Tu off"
+    },
+    "ov-9dfcb80653154d05": {
+      "name": "Mica Pasta-bistrot",
+      "hours": "Mo off; Tu-Th 12:30-14:30,19:30-22:30; Fr,Sa 12:30-14:30,19:30-23:00; Su 11:30-14:30"
+    },
+    "ov-a7601d3fcd204b5c": {
+      "name": "Il Cavaliere di Castello di Gabbiano",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa 12:30-14:30,19:00-21:00; Su 12:30-14:30"
+    },
+    "osm-n14297312015": {
+      "name": "Il Napoleone all'Allea",
+      "hours": "Mo,Th,Fr,Sa,Su 12:15-14:30,19:30-23:30; Tu off; We 19:30-23:30"
+    },
+    "ov-e82b1e1ce15b46e0": {
+      "name": "Punicum",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 12:00-15:30"
+    },
+    "ov-2948cc554be247df": {
+      "name": "Pizza In Piazza",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa 12:30-14:30,19:00-23:30; Su 19:00-23:30"
+    },
+    "osm-n11232537527": {
+      "name": "La Fornacella",
+      "hours": "Mo off; Tu,We,Th,Fr,Sa,Su 08:00-23:00"
+    },
+    "osm-n253783845": {
+      "name": "Pasticceria Generoso",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 08:00-20:00"
+    },
+    "ov-98156f9874ae4002": {
+      "name": "Coffee Company",
+      "hours": "Mo,Su 06:30-14:00; Tu,We,Th,Fr,Sa 05:00-21:00"
+    },
+    "osm-n3107757581": {
+      "name": "La Mia Gioia",
+      "hours": "Mo,Tu,Th,Fr,Sa 20:00-23:00; We off; Su 12:30-15:00,20:00-23:00"
+    },
+    "osm-n11396477975": {
+      "name": "Miò Sushi",
+      "hours": "Mo,Tu,We,Th,Fr,Sa,Su 12:00-15:00,19:00-23:30"
     }
   },
   "chains": {
