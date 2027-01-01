@@ -13790,6 +13790,98 @@
     "osm-n1652682808": {
       "name": "Mandarin 2",
       "hours": "Tu-Su 12:30-14:30,19:30-23:00; Mo off"
+    },
+    "osm-n1918683463": {
+      "name": "La Cappelletta",
+      "hours": "Mo 19:00-22:30; Tu-Su 12:00-14:30,19:00-22:30"
+    },
+    "ov-e2f5c0b5f1214abd": {
+      "name": "Cantine A Mare - Ristorante Di Pesce",
+      "hours": "Mo-Su 12:30-14:30,19:00-23:00"
+    },
+    "ov-1a6afade90d346ba": {
+      "name": "Il Giardino dei Segreti",
+      "hours": "Mo-Sa 12:30-14:30,19:30-23:30; Su off"
+    },
+    "ov-8afbb23c24644233": {
+      "name": "Churrascaria Brasa",
+      "hours": "Tu-Sa 19:30-24:00; Su 12:00-15:00"
+    },
+    "osm-n7884580754": {
+      "name": "Bacancito",
+      "hours": "Tu-Su 17:30-24:00; Mo off"
+    },
+    "ov-669ecdf370794ba9": {
+      "name": "Tradizioni Alimentari",
+      "hours": "Mo-Sa 12:00-15:00,19:00-23:00"
+    },
+    "ov-0c18ab2e6cac423f": {
+      "name": "Kungfu bao friuli",
+      "hours": "Tu-Su 12:00-15:00,18:30-23:30; Mo off"
+    },
+    "osm-n10316680200": {
+      "name": "L'Angolo Nascosto",
+      "hours": "Mo-Th 12:15-14:30,19:15-22:45; Fr 12:15-14:30,19:15-23:00; Sa 19:15-23:00; Su off"
+    },
+    "osm-n5999727416": {
+      "name": "Alba d'Oro",
+      "hours": "Su-Fr 12:00-14:30,19:00-23:00; Sa 19:00-23:00"
+    },
+    "ov-25b6d6c3910b43ac": {
+      "name": "Muffinworld",
+      "hours": "Mo-Fr 10:00-13:00,15:30-19:00; Sa 10:00-17:00"
+    },
+    "osm-n5927144103": {
+      "name": "Il Capestrano – Ristorante abruzzese",
+      "hours": "Mo-Sa 12:30-14:30,19:30-22:30; Su off"
+    },
+    "ov-1b447175f75c4279": {
+      "name": "La Mongolfiera",
+      "hours": "Mo,Tu,Th-Su 12:30-14:30,19:30-23:30; We off"
+    },
+    "osm-n13915424101": {
+      "name": "Meatart",
+      "hours": "Mo-Sa 18:00-23:00; Su off"
+    },
+    "osm-n9573544417": {
+      "name": "Pane e tulipani",
+      "hours": "Mo-Sa 12:00-15:00,19:00-23:00; Su 19:00-23:00"
+    },
+    "osm-n13698285901": {
+      "name": "Tram-Tram",
+      "hours": "Mo,Su 18:00-24:00; Tu-Sa 12:00-15:00,18:00-24:00"
+    },
+    "osm-n13831424603": {
+      "name": "Yuzu",
+      "hours": "Mo-Fr 12:30-14:30,19:30-22:30; Sa 19:30-22:30; Su off"
+    },
+    "osm-n3861246182": {
+      "name": "Da Gigi",
+      "hours": "Mo-Su 12:00-23:00"
+    },
+    "ov-9abbc476d3484994": {
+      "name": "L'angolo di Napoli Experience",
+      "hours": "Mo-Fr 12:30-15:00,19:30-23:30; Sa 12:30-15:00,19:30-24:00; Su 12:30-15:00,19:30-23:30"
+    },
+    "ov-7605db28cad14106": {
+      "name": "Dim Sum",
+      "hours": "Tu-Su 12:00-14:30,19:00-23:30; Mo off"
+    },
+    "ov-4edf07011dc8402e": {
+      "name": "Gòodurie Soresina",
+      "hours": "Mo 08:00-16:00; Tu-Fr 08:00-22:00; Sa 11:00-22:00; Su off"
+    },
+    "ov-423468fe74ea473a": {
+      "name": "El Nonno Bar Ristorante",
+      "hours": "Mo-Fr 07:00-19:00; Sa,Su off"
+    },
+    "ov-d09f76cbeada47f2": {
+      "name": "Cingapura",
+      "hours": "Mo off; Tu 19:00-23:30; We-Su 12:15-15:00,19:00-23:30"
+    },
+    "joia": {
+      "name": "Joia",
+      "hours": "Tu-Fr 12:30-14:00,19:30-21:15; Sa 12:30-13:30,19:30-21:15; Mo,Su off"
     }
   },
   "chains": {
