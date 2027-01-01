@@ -13927,6 +13927,130 @@
     "ov-39ff9b3128e94cb6": {
       "name": "Smile Caffe",
       "hours": "Mo-Sa 06:00-20:00; Su off"
+    },
+    "osm-n14514490901": {
+      "name": "All'origine",
+      "hours": "Mo-Fr 07:00-23:30; Sa,Su 12:00-15:00,18:00-23:30"
+    },
+    "ov-1b82fa00054d449b": {
+      "name": "Nata A Milano",
+      "hours": "Mo-Sa 11:00-23:00; Su off"
+    },
+    "ov-b111495bc1284461": {
+      "name": "La Risacca Blu",
+      "hours": "Tu-Su 12:30-14:30,19:45-23:00; Mo off"
+    },
+    "osm-n11138440756": {
+      "name": "Norman",
+      "hours": "Mo-Su 12:30-15:00,19:30-24:00"
+    },
+    "osm-n13598646544": {
+      "name": "Robata Kan",
+      "hours": "Tu-Su 19:00-23:00; Mo off"
+    },
+    "ov-bfbee99ae9854bb0": {
+      "name": "Milano Bicocca Village",
+      "hours": "Mo-Th 12:00-23:30; Fr,Sa 12:00-00:30; Su 12:00-23:30"
+    },
+    "osm-n4568361057": {
+      "name": "Orto Gelato",
+      "hours": "Tu-Su 11:00-23:00; Mo off"
+    },
+    "ov-ad5e543a950f4f5a": {
+      "name": "Osteria San Giovanni",
+      "hours": "Mo-Fr 12:00-15:00,19:00-23:30; Sa 12:00-15:00,19:00-24:00; Su 12:00-16:00,19:00-23:00"
+    },
+    "ov-717a81c2a11b49a0": {
+      "name": "Gelateria Balina",
+      "hours": "Mo 14:00-19:00; Tu-Th 14:00-22:30; Fr,Sa 14:00-23:00; Su 11:00-12:30,15:30-20:00"
+    },
+    "ov-842a41d748f447b7": {
+      "name": "Cascina Corten",
+      "hours": "Mo-Th 07:00-24:00; Fr,Sa 07:00-01:00; Su 07:00-24:00"
+    },
+    "osm-n12042224422": {
+      "name": "Bioch Milano",
+      "hours": "Mo-Su 06:00-20:00"
+    },
+    "osm-n2774913909": {
+      "name": "Al Coniglio Bianco",
+      "hours": "Mo,We-Su 12:00-14:30,18:45-22:30; Tu off"
+    },
+    "osm-n2744645397": {
+      "name": "Bella Riva",
+      "hours": "Mo-Th,Su 12:00-15:00,18:00-22:00; Fr,Sa 12:00-15:00,18:00-22:30"
+    },
+    "ov-1687a742d62a4745": {
+      "name": "The Rowing Club",
+      "hours": "Mo-Su 08:00-23:00"
+    },
+    "osm-n9468636221": {
+      "name": "Motelombroso",
+      "hours": "Tu-Fr 19:00-01:00; Sa 12:30-01:30; Su 12:30-18:00; Mo off"
+    },
+    "osm-n320075111": {
+      "name": "La Prosciutteria",
+      "hours": "Mo-Su 11:30-01:00"
+    },
+    "osm-n13369587250": {
+      "name": "La Rue",
+      "hours": "Mo-Su 12:00-15:00,19:00-23:00"
+    },
+    "osm-n2447621200": {
+      "name": "Caffè Italia",
+      "hours": "Mo-Sa 06:00-22:00; Su off"
+    },
+    "osm-n540813358": {
+      "name": "La Parrilla Mexicana Milano",
+      "hours": "Tu-Su 19:30-03:00; Mo off"
+    },
+    "osm-n3042190533": {
+      "name": "Mancuso",
+      "hours": "Mo-Th 10:00-21:00; Fr,Sa 10:00-22:00; Su 10:00-21:00"
+    },
+    "osm-n13135672281": {
+      "name": "Le Bollicine",
+      "hours": "Mo-Fr 06:00-21:00; Sa 06:00-20:00; Su 06:00-15:00"
+    },
+    "ov-7f37ae7d7a434f00": {
+      "name": "Casa Curci",
+      "hours": "Tu-Su 12:00-15:00,19:00-23:00; Mo off"
+    },
+    "osm-n13001399315": {
+      "name": "Ristorante Galleria",
+      "hours": "Mo-Su 11:00-00:30"
+    },
+    "osm-n2471320040": {
+      "name": "Osteria La Vecchia Lira",
+      "hours": "Mo-Fr 12:30-14:30,19:30-23:30; Sa 19:30-23:30; Su 12:30-14:30"
+    },
+    "ov-49c60294ef344435": {
+      "name": "Sevilla Mia - Moscova",
+      "hours": "Mo-Su 12:00-15:00,18:00-24:00"
+    },
+    "ov-1cb978724dba4af2": {
+      "name": "Papilla Milano",
+      "hours": "Mo-Su 12:30-14:30,18:30-23:30"
+    },
+    "osm-n4262838791": {
+      "name": "Cittamani",
+      "hours": "Mo-Fr 12:30-15:00,19:00-23:00; Sa 19:00-23:00; Su off"
+    },
+    "osm-n5245976911": {
+      "name": "Tommasi",
+      "hours": "Mo-Fr 08:00-02:00; Sa 09:30-02:00; Su 09:30-22:00"
+    },
+    "ov-ef47afd80c264446": {
+      "name": "Casa Bi Restaurant",
+      "hours": "Mo-We,Su 12:30-23:00; Th-Sa 12:30-24:00"
+    },
+    "ov-60aeaa943cdd43ef": {
+      "name": "Grammeat",
+      "hours": "Mo-Fr 18:30-23:00; Sa,Su 12:15-15:00,18:30-23:30"
+    },
+    "ov-a39925bacf89453f": {
+      "name": "Poliform Café",
+      "hours": "Mo-Sa 08:00-21:00"
     }
   },
   "chains": {
