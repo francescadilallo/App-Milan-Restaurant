@@ -304,7 +304,8 @@
     },
     "ov-a9b238cf70c747d4": {
       "name": "El Carnicero",
-      "instagram": "elcarniceromilano"
+      "instagram": "elcarniceromilano",
+      "hours": "Mo-Sa 19:00-24:00; Su 12:00-14:30,19:00-24:00"
     },
     "osm-n9236561058": {
       "name": "Gusto 17",
@@ -13882,6 +13883,50 @@
     "joia": {
       "name": "Joia",
       "hours": "Tu-Fr 12:30-14:00,19:30-21:15; Sa 12:30-13:30,19:30-21:15; Mo,Su off"
+    },
+    "ov-e128ffca867b445a": {
+      "name": "Risus - Risotteria Contemporanea",
+      "hours": "Tu-Su 12:00-16:00,19:00-23:30"
+    },
+    "ov-6ea1d3ca21764950": {
+      "name": "Mitú",
+      "hours": "Tu-Fr 19:00-23:00; Sa 12:00-15:00,19:00-23:00; Su 12:00-15:00; Mo off"
+    },
+    "osm-n9992955595": {
+      "name": "Ricci Osteria",
+      "hours": "Mo-Fr 19:00-23:00; Sa,Su 12:00-15:30,19:00-23:00"
+    },
+    "osm-n14412629388": {
+      "name": "Giacomo Rosticceria",
+      "hours": "Mo-Su 12:30-15:00,19:00-24:00"
+    },
+    "osm-n2050577608": {
+      "name": "Osteria Nanin",
+      "hours": "Mo-Su 12:00-15:30,19:00-24:00"
+    },
+    "osm-n3501250330": {
+      "name": "L'Antro della Sibilla",
+      "hours": "Mo-Su 12:00-23:30"
+    },
+    "ov-e4b32159f6e34903": {
+      "name": "Il Delfino",
+      "hours": "Tu-Su 12:00-14:30,19:00-23:00; Mo off"
+    },
+    "osm-n13786155943": {
+      "name": "El Galet",
+      "hours": "Su-Fr 12:00-14:30,19:00-01:00; Sa 19:00-01:00"
+    },
+    "osm-n14089836050": {
+      "name": "Monzù Bistrot",
+      "hours": "Mo,Sa 19:00-24:00; Tu-Fr 12:00-15:00,19:00-24:00; Su off"
+    },
+    "osm-n11801632808": {
+      "name": "L'Angolo del Dessert",
+      "hours": "Mo-Fr 07:30-18:00; Sa 09:00-18:00"
+    },
+    "ov-39ff9b3128e94cb6": {
+      "name": "Smile Caffe",
+      "hours": "Mo-Sa 06:00-20:00; Su off"
     }
   },
   "chains": {
