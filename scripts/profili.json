@@ -13417,6 +13417,58 @@
     "ov-644450a66cce47a3": {
       "name": "Trattoria da Giacomo",
       "hours": "Tu-Sa 12:00-14:30,19:00-22:30; Su 12:00-14:30; Mo off"
+    },
+    "osm-n12698198759": {
+      "name": "L'Ostaia in darsena",
+      "hours": "Tu-Su 12:00-14:30,19:00-22:30; Mo off"
+    },
+    "ov-fb5557664d44493f": {
+      "name": "Pasticceria Morisot",
+      "hours": "Mo-Sa 07:30-20:30; Su 07:30-13:30,15:30-20:30"
+    },
+    "ov-675b05c79f0c4678": {
+      "name": "Genova Mercato",
+      "hours": "Mo-Th 11:30-23:30; Fr,Sa 11:30-24:00; Su 11:30-23:30"
+    },
+    "ov-9ff6ab92b3cf4b7a": {
+      "name": "Chicco Caffè",
+      "hours": "Mo-Sa 08:00-12:30,15:30-19:30; Su off"
+    },
+    "osm-n3790631976": {
+      "name": "Bar Il Cavaturaccioli",
+      "hours": "Mo-Su 12:00-22:00"
+    },
+    "osm-n5330825976": {
+      "name": "Trattoria Arvigo",
+      "hours": "Th 09:00-17:00; We,Fr,Sa 09:00-24:00; Su 09:00-18:00; Mo,Tu off"
+    },
+    "osm-n14430179514": {
+      "name": "Wan Chai",
+      "hours": "Mo-Su 12:00-15:00,18:00-22:00"
+    },
+    "ov-2c6373d515f94e2e": {
+      "name": "Pesto DiVino",
+      "hours": "Tu-Sa 12:00-14:30,19:30-22:00; Su 12:30-15:00; Mo off"
+    },
+    "ov-081618e63cf842a9": {
+      "name": "Ristorante Giotto",
+      "hours": "Mo-Su 12:30-14:30,19:00-22:30"
+    },
+    "osm-n968677901": {
+      "name": "Soho",
+      "hours": "Mo-Su 12:00-23:00"
+    },
+    "osm-n752772597": {
+      "name": "Ristorante Il Baluardo",
+      "hours": "Tu-Fr 07:30-15:30,18:00-23:30; Sa 09:00-15:30,18:00-24:00; Su 10:30-15:30,18:00-24:00; Mo off"
+    },
+    "ov-d402bbd5387c4356": {
+      "name": "Casa Zu'",
+      "hours": "Mo off; Tu-Fr 18:30-23:00; Sa,Su 12:00-14:30,18:30-23:00"
+    },
+    "ov-c1dd35ba09c34d9c": {
+      "name": "Trattoria da Franca",
+      "hours": "Mo-Sa 12:00-15:00,19:00-22:00; Su off"
     }
   },
   "chains": {
