@@ -14287,6 +14287,70 @@
     "osm-n12018220624": {
       "name": "Marè Osteria",
       "hours": "Tu-Th,Su 12:30-15:00,19:30-23:00; Fr,Sa 12:30-15:00,19:30-23:30; Mo off"
+    },
+    "ov-19d68dc3f68e402c": {
+      "name": "Gusto Gelaterie",
+      "hours": "Mo-Su 09:00-20:00"
+    },
+    "ov-c4263ffd45294ed6": {
+      "name": "Gusto Gelaterie",
+      "hours": "Mo-Su 09:00-20:00"
+    },
+    "ov-a721d3f40053455b": {
+      "name": "Ristorante Moka e Padelle",
+      "hours": "Mo-Sa 12:00-16:00,18:30-23:30; Su 12:00-17:00"
+    },
+    "ov-afac172692de44f0": {
+      "name": "Mundus Club",
+      "hours": "We-Fr 18:00-23:00; Sa 12:30-15:30,18:00-23:00; Su 12:30-15:30; Mo,Tu off"
+    },
+    "ov-2cad758ec7ab4275": {
+      "name": "Meatball Family",
+      "hours": "Mo-Su 10:00-23:00"
+    },
+    "ov-80823abeef9b4ad0": {
+      "name": "Ristorante La Boscaglia",
+      "hours": "We-Fr 19:30-22:30; Sa,Su 12:30-15:00,19:30-22:30; Mo,Tu off"
+    },
+    "ov-01b22fc2bc0d498d": {
+      "name": "Luxna",
+      "hours": "Tu-Sa 19:30-00:30; Mo,Su off"
+    },
+    "ov-b4944400942a402c": {
+      "name": "Bartoli",
+      "hours": "Tu-Su 06:00-22:00; Mo off"
+    },
+    "ov-6bd95427774d4da0": {
+      "name": "Ristorante Eur",
+      "hours": "Mo-Sa 19:00-24:00; Su 12:00-24:00"
+    },
+    "ov-5ff0c51c02ba43b1": {
+      "name": "Kaos Cafe",
+      "hours": "Mo-Sa 05:30-02:00; Su 06:30-02:00"
+    },
+    "ov-70bec531c0504e5a": {
+      "name": "Sarkos Roma",
+      "hours": "Mo-Su 19:00-01:00"
+    },
+    "ov-114c5cc449b9400d": {
+      "name": "Taste Of India",
+      "hours": "Mo-Su 11:30-14:30,18:00-22:30"
+    },
+    "osm-n13246088852": {
+      "name": "Bar I Due Scalini",
+      "hours": "Mo-Th 05:00-02:00; Fr,Sa 05:00-24:00; Su 05:00-02:00"
+    },
+    "osm-n1694664159": {
+      "name": "Dea di Roma",
+      "hours": "Mo-Sa 06:00-24:00; Su 06:30-24:00"
+    },
+    "ov-de8d661afc4e428f": {
+      "name": "Terzo Gusto",
+      "hours": "Mo-Fr 19:00-23:00; Sa,Su 12:00-15:00,19:00-23:00"
+    },
+    "osm-n1271631044": {
+      "name": "Petrini",
+      "hours": "Mo-Su 10:30-24:00"
     }
   },
   "chains": {
