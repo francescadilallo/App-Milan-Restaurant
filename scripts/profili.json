@@ -14151,6 +14151,82 @@
     "osm-n9654325019": {
       "name": "Cafe Marziali",
       "hours": "Mo-Sa 08:00-23:00; Su off"
+    },
+    "ov-f5fbb7d3f86a49b2": {
+      "name": "Primiera",
+      "hours": "Mo-Su 12:00-01:00"
+    },
+    "ov-887996055a75445b": {
+      "name": "Antico Caffè Greco",
+      "hours": "Mo-Su 09:00-21:00"
+    },
+    "osm-n12430268821": {
+      "name": "Osteria del Tempo Perso",
+      "hours": "Mo-Su 12:00-23:00"
+    },
+    "ov-b792d77149214415": {
+      "name": "Carnezzeria di Kilo",
+      "hours": "Mo-Su 10:00-23:00"
+    },
+    "osm-n4176683414": {
+      "name": "Ciampino bistrot",
+      "hours": "Mo-Su 08:00-22:00"
+    },
+    "osm-n628824972": {
+      "name": "New Town",
+      "hours": "Mo-Su 11:30-15:00,18:30-23:30"
+    },
+    "osm-n12017494097": {
+      "name": "La Pecora Pazza",
+      "hours": "Mo-Su 09:30-21:30"
+    },
+    "osm-n13711872401": {
+      "name": "Prosciutteria Cantina dei Papi",
+      "hours": "Mo-Su 11:00-23:00"
+    },
+    "osm-n6110122085": {
+      "name": "Alfredo Allá",
+      "hours": "Mo-Su 12:30-15:30,18:30-23:00"
+    },
+    "osm-n9193831017": {
+      "name": "Osteria della Vite",
+      "hours": "Mo-Su 11:00-24:00"
+    },
+    "osm-n12015609721": {
+      "name": "Sofia",
+      "hours": "Mo-Fr 17:30-22:30; Sa,Su 12:00-15:30,17:30-22:30"
+    },
+    "osm-n614403585": {
+      "name": "Ercoli 1928",
+      "hours": "Mo-Su 09:00-01:00"
+    },
+    "ov-76bb2502ecc845e1": {
+      "name": "Alain Ducasse at ROMEO Roma",
+      "hours": "Tu-Sa 19:30-22:00; Su,Mo off"
+    },
+    "ov-fac04b20af1547bd": {
+      "name": "Diana's Place",
+      "hours": "Mo-Su 16:30-22:30"
+    },
+    "ov-67b57e0fa92f4c7a": {
+      "name": "Pasta all'Uovo Taddei",
+      "hours": "Mo-Sa 09:00-13:30,16:00-19:30; Su off"
+    },
+    "ov-5167ddee126d44d4": {
+      "name": "Tiz Cucina e Sofa",
+      "hours": "Mo,Tu 17:30-23:00; We,Th,Su 12:00-15:00,17:30-23:00; Fr,Sa 12:00-15:00,17:30-24:00"
+    },
+    "ov-b7774378573840eb": {
+      "name": "Panificio e Pasticceria Todaro Carlo",
+      "hours": "Mo-Sa 06:30-14:00,16:00-19:30; Su off"
+    },
+    "ov-8bfb604da3c044d3": {
+      "name": "Aji Ristorante",
+      "hours": "Mo,We-Su 11:00-15:00,18:30-23:30; Tu off"
+    },
+    "ov-73d51a49e34640e1": {
+      "name": "Marziali",
+      "hours": "Mo 17:00-24:00; Tu,We 12:00-24:00; Th-Sa 12:00-01:00; Su 12:00-24:00"
     }
   },
   "chains": {
