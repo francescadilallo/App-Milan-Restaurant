@@ -14599,6 +14599,126 @@
     "osm-n4464465298": {
       "name": "Caffè Doria",
       "hours": "Tu-Su 09:00-21:00; Mo off"
+    },
+    "ov-4ec28eaf83474348": {
+      "name": "La Scaletta",
+      "hours": "Mo-Su 12:00-24:00"
+    },
+    "ov-acd6e5c4ea4345fe": {
+      "name": "Pret A Polpett",
+      "hours": "Mo,We-Su 17:30-23:00; Tu off"
+    },
+    "ov-172fe9d0531d4af5": {
+      "name": "Ristorante Cinese Fantastico",
+      "hours": "Mo 19:00-23:30; Tu-Su 12:00-24:00"
+    },
+    "osm-w550145409": {
+      "name": "Cambio",
+      "hours": "Mo-Su 08:00-02:00"
+    },
+    "osm-n11774331669": {
+      "name": "Bottega Ciccone",
+      "hours": "Mo-Su 07:00-24:00"
+    },
+    "osm-n13188470270": {
+      "name": "Osteria Romana di Simmi",
+      "hours": "Mo-Sa 12:00-15:30,19:30-23:30; Su off"
+    },
+    "ov-f779c724d317478c": {
+      "name": "Tonnarello Santa Maria",
+      "hours": "Mo-Su 11:30-23:00"
+    },
+    "osm-n4566872268": {
+      "name": "Tiki Bar",
+      "hours": "Mo-Su 11:00-24:00"
+    },
+    "osm-n3663816871": {
+      "name": "Spaten Lounge",
+      "hours": "Mo-Th 08:30-24:00; Fr-Su 08:30-01:00"
+    },
+    "ov-8ada5270488e472a": {
+      "name": "Jing Du",
+      "hours": "Mo-Sa 12:15-15:00,19:00-23:30; Su 12:15-15:00,19:00-23:00"
+    },
+    "ov-2a10f9d4a72b4259": {
+      "name": "So Eat",
+      "hours": "Tu-Su 18:30-22:30; Mo off"
+    },
+    "osm-n3738275863": {
+      "name": "Anita",
+      "hours": "Mo-Th 07:00-24:00; Fr-Su 07:00-01:00"
+    },
+    "osm-n2680495930": {
+      "name": "Garden Bar",
+      "hours": "Mo-Sa 06:30-19:30; Su off"
+    },
+    "ov-d412152764634a67": {
+      "name": "Hedera - Osteria Contemporanea",
+      "hours": "Mo-Su 09:00-23:00"
+    },
+    "ov-5dbf10bf53004b2e": {
+      "name": "Ristorante dei Condotti",
+      "hours": "Mo-Su 07:30-23:00"
+    },
+    "ov-3463d1032b414820": {
+      "name": "Pesciolino",
+      "hours": "Mo-Su 11:00-23:00"
+    },
+    "ov-7e8f697f78524d40": {
+      "name": "La Cantinola da Livio",
+      "hours": "Mo-Sa 12:15-15:30,18:30-23:30; Su off"
+    },
+    "ov-a3e673bc873a42a2": {
+      "name": "Perilli al Flaminio",
+      "hours": "Tu-Su 12:00-15:00,19:00-24:00; Mo off"
+    },
+    "ov-6c465da658b24abe": {
+      "name": "da Mariolino",
+      "hours": "Mo-Su 12:00-22:30"
+    },
+    "osm-n10574674842": {
+      "name": "Il Tagliere Toscano",
+      "hours": "Mo-Su 11:00-23:30"
+    },
+    "ov-7d136eb951dd4045": {
+      "name": "Il Tagliere Toscano Prati",
+      "hours": "Mo-Su 11:00-23:30"
+    },
+    "osm-n4228358177": {
+      "name": "Gabrini",
+      "hours": "Mo-Sa 07:45-24:00; Su 08:30-20:30"
+    },
+    "ov-09d0f39361844237": {
+      "name": "Caffe Fleming",
+      "hours": "Mo-Su 06:45-21:00"
+    },
+    "ov-f5822bc261a84312": {
+      "name": "Enosteria66 - Via Flavia 66",
+      "hours": "Mo 12:00-23:00; Tu-Su 12:00-23:30"
+    },
+    "ov-0f209ffc76ef437a": {
+      "name": "Delicatezze Parioli",
+      "hours": "Mo-Sa 07:00-20:00; Su off"
+    },
+    "osm-n11274233369": {
+      "name": "Brucio",
+      "hours": "Mo-Su 12:00-23:30"
+    },
+    "osm-n2244896667": {
+      "name": "Maccheroni",
+      "hours": "Mo-Su 12:00-15:00,19:00-23:00"
+    },
+    "ov-986f5a6d638f4b0b": {
+      "name": "Ristorante Briseide",
+      "hours": "Mo-Sa 12:30-15:30,19:00-23:00; Su 12:30-15:30"
+    },
+    "osm-n259608486": {
+      "name": "Caffé Parnaso",
+      "hours": "Tu-Th 18:00-01:00; Fr-Su 11:00-02:00"
+    },
+    "ov-fb5f92f382d24d6d": {
+      "name": "Il Simposio",
+      "hours": "Mo-Sa 12:30-15:00,19:00-23:00; Su off"
     }
   },
   "chains": {
