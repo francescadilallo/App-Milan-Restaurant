@@ -14511,6 +14511,94 @@
     "osm-n1987857548": {
       "name": "Naumachia",
       "hours": "Mo-Su 11:00-23:30"
+    },
+    "ov-c24ac3b1d7e14be7": {
+      "name": "Sozo",
+      "hours": "Mo-Su 12:00-14:30,19:00-23:00"
+    },
+    "osm-n2293350588": {
+      "name": "Osteria degli Amici",
+      "hours": "Mo,We-Su 12:30-14:30,20:00-23:00; Tu off"
+    },
+    "osm-n10436565651": {
+      "name": "Osteria dei Pontefici",
+      "hours": "Mo-Su 12:00-15:00,19:00-23:00"
+    },
+    "osm-n5202705063": {
+      "name": "Cookstock",
+      "hours": "Tu-Su 17:30-24:00; Mo off"
+    },
+    "ov-9eb4fbca1aba4593": {
+      "name": "Casa Vidaschi",
+      "hours": "Tu-Th 18:00-24:00; Fr 18:00-00:30; Sa 11:00-16:30,18:00-00:30; Su 11:00-16:30,18:00-24:00; Mo off"
+    },
+    "osm-n2925051759": {
+      "name": "Consolini",
+      "hours": "Tu-Sa 12:30-15:00,19:30-23:30; Mo off"
+    },
+    "osm-n9590344617": {
+      "name": "Contrario",
+      "hours": "Mo-Su 12:00-16:00,18:00-22:30"
+    },
+    "osm-n4897538720": {
+      "name": "Trattoria Tavernelle",
+      "hours": "Tu-Su 12:30-15:00,19:30-23:00; Mo off"
+    },
+    "osm-n4327670490": {
+      "name": "al callarello",
+      "hours": "Tu-Sa 11:00-15:00,19:00-23:00; Su 12:00-15:00; Mo off"
+    },
+    "ov-73609a9bb7724746": {
+      "name": "Mila Osteria Contemporanea",
+      "hours": "Tu-Su 19:00-23:00; Mo off"
+    },
+    "ov-55fa3850ae394fbc": {
+      "name": "Mizio's Street Food",
+      "hours": "Mo-Sa 09:00-21:00; Su 09:00-18:00"
+    },
+    "osm-n4847968429": {
+      "name": "Taverna Urbana",
+      "hours": "Mo-Su 09:00-23:30"
+    },
+    "osm-n5029068922": {
+      "name": "Osteria dei Cappellari",
+      "hours": "Mo,Tu,Th-Su 12:30-15:00,19:00-23:00; We off"
+    },
+    "osm-n5349402622": {
+      "name": "Argot",
+      "hours": "Mo-Su 22:00-04:00"
+    },
+    "ov-5b06fd8028894ce1": {
+      "name": "Rosciolino",
+      "hours": "Mo-Su 12:30-15:30,19:00-23:30"
+    },
+    "osm-n767940527": {
+      "name": "Girasole",
+      "hours": "Mo-Sa 12:30-15:00,19:30-23:30; Su off"
+    },
+    "osm-n11400208539": {
+      "name": "Er Faciolaro",
+      "hours": "Mo-Su 12:00-15:30,19:00-23:30"
+    },
+    "ov-7beff6897ec949c3": {
+      "name": "Il Calderone Incantato",
+      "hours": "Mo-Th 11:00-24:00; Fr,Sa 11:00-01:00; Su 11:00-24:00"
+    },
+    "ov-cd64a4e3515243c5": {
+      "name": "Polpetta Gazometro",
+      "hours": "Mo-Su 12:00-24:00"
+    },
+    "osm-n7192761767": {
+      "name": "Plebiscito Roma",
+      "hours": "Mo-Su 07:00-23:00"
+    },
+    "ov-02a4721defe54bd0": {
+      "name": "Toraldo Roma",
+      "hours": "Mo-Su 07:00-23:00"
+    },
+    "osm-n4464465298": {
+      "name": "Caffè Doria",
+      "hours": "Tu-Su 09:00-21:00; Mo off"
     }
   },
   "chains": {
