@@ -1043,7 +1043,8 @@
     },
     "osm-n1704157708": {
       "name": "Trattoria di Via Serra",
-      "instagram": "trattoriadiviaserra"
+      "instagram": "trattoriadiviaserra",
+      "hours": "We-Sa 12:00-14:00,19:00-21:45"
     },
     "osm-n1088164251": {
       "name": "Trattoria Gianni",
@@ -13661,6 +13662,86 @@
     "osm-n13006169590": {
       "name": "Rio Grande Ristorante",
       "hours": "Tu-Su 19:00-23:15; Mo off"
+    },
+    "osm-n6857723433": {
+      "name": "Bettolina",
+      "hours": "Tu-Su 12:00-14:30,19:30-23:30; Mo off"
+    },
+    "ov-007418a0e4e147ad": {
+      "name": "Bettolina",
+      "hours": "Tu-Su 12:00-14:30,19:30-23:30; Mo off"
+    },
+    "ov-09cc19296bc54e42": {
+      "name": "La Casa del Tortellino",
+      "hours": "Mo-Sa 06:30-16:30; Su off"
+    },
+    "ov-70893cbd34264707": {
+      "name": "I Love Poke Bologna",
+      "hours": "Mo-Su 11:30-22:00"
+    },
+    "osm-n12748085701": {
+      "name": "RUI",
+      "hours": "Tu-Th 11:00-15:00,18:30-23:00; Fr 11:00-15:00,18:30-01:00"
+    },
+    "ov-03b028f678204631": {
+      "name": "Longevity Restaurant Cucina Evolution",
+      "hours": "We-Su 12:30-15:30,19:30-22:00; Mo,Tu off"
+    },
+    "ov-1c1fe014097446dc": {
+      "name": "Osteria Cannone",
+      "hours": "Mo 12:00-15:00,19:00-22:30; Tu off; We,Fr-Su 12:00-15:00,19:00-22:30; Th 12:00-15:00"
+    },
+    "ov-ad93cf97327d4e80": {
+      "name": "Konstantina Ristorante Greco",
+      "hours": "Mo-Th 18:30-22:30; Fr-Su 12:00-15:00,18:30-22:30"
+    },
+    "osm-n8401420217": {
+      "name": "Da Lucia",
+      "hours": "Mo-Th 19:00-23:30; Fr-Su 12:00-14:30,19:00-23:30"
+    },
+    "osm-n3813830907": {
+      "name": "Da Nello",
+      "hours": "Tu-Su 12:00-15:00,19:00-23:00; Mo off"
+    },
+    "osm-n4793771934": {
+      "name": "La Svolta",
+      "hours": "Mo-Fr 19:00-22:30; Sa,Su 12:00-15:00,19:00-22:30"
+    },
+    "osm-n1332550294": {
+      "name": "Ciaokebab",
+      "hours": "Su-Th 12:30-23:00; Fr,Sa 12:00-23:30"
+    },
+    "ov-9aec88743adc40aa": {
+      "name": "Cremeria Marconi",
+      "hours": "Mo,Sa,Su 12:00-22:30; Tu-Fr 12:00-21:00"
+    },
+    "ov-52bffa6c71ba4164": {
+      "name": "GranVia Cafe Bar de Tapas",
+      "hours": "Mo-Fr 12:00-15:00,18:30-23:00; Sa 18:30-23:00; Su off"
+    },
+    "osm-n12155460128": {
+      "name": "I Carracci",
+      "hours": "Mo-Su 12:30-14:00,19:30-22:00"
+    },
+    "osm-n5604842672": {
+      "name": "Delis",
+      "hours": "Tu-Sa 07:00-19:30; Su 07:30-14:00; Mo off"
+    },
+    "ov-49b52993819e487e": {
+      "name": "Al Solito Posto",
+      "hours": "Mo-Su 12:00-14:45,19:00-23:30"
+    },
+    "osm-n2879547101": {
+      "name": "Impero",
+      "hours": "Mo-Fr 07:30-21:00; Sa 07:30-21:30; Su 08:00-21:00"
+    },
+    "osm-n11916173617": {
+      "name": "Benso",
+      "hours": "Tu-Sa 12:30-14:30,19:30-22:30; Su 11:00-15:30; Mo off"
+    },
+    "ov-dd8e8c511ce148c1": {
+      "name": "Ca' Piadina",
+      "hours": "Mo-Su 11:00-15:00"
     }
   },
   "chains": {
