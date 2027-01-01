@@ -14791,6 +14791,70 @@
     "osm-n12311435927": {
       "name": "Wave",
       "hours": "Mo-Sa 08:00-20:00; Su off"
+    },
+    "osm-n13275912530": {
+      "name": "Hello Poké",
+      "hours": "Mo-Su 12:30-15:00,19:30-23:00"
+    },
+    "ov-8bd528da64b741e3": {
+      "name": "O' Mar For",
+      "hours": "Mo-Su 12:00-24:00"
+    },
+    "osm-n4708126890": {
+      "name": "Pulcinella",
+      "hours": "Mo-We 19:00-23:00; Th-Su 12:00-23:00"
+    },
+    "osm-n7230611155": {
+      "name": "Centrale Del Caffè",
+      "hours": "Mo-Su 07:00-20:00"
+    },
+    "osm-n7099914369": {
+      "name": "'O Cerriglio",
+      "hours": "Mo-Su 10:00-24:00"
+    },
+    "ov-2bc015dbb5e24118": {
+      "name": "Il Cantiere Pub And Grill",
+      "hours": "Mo-Su 20:00-01:00"
+    },
+    "ov-35bea2d7ab35481e": {
+      "name": "Panificio Lai | Eccellenze del pane",
+      "hours": "Mo-Fr 08:00-20:00; Sa,Su 08:00-14:00"
+    },
+    "osm-n4706337989": {
+      "name": "monastero",
+      "hours": "Mo-Th 12:00-15:30,19:00-23:00; Fr,Sa 12:00-15:30,19:00-23:30; Su 12:00-15:30,19:00-23:00"
+    },
+    "ov-200f0defc6ce4dd9": {
+      "name": "Tokyo",
+      "hours": "Su-Th 12:00-15:00,19:00-24:00; Fr,Sa 12:00-15:00,20:00-24:00"
+    },
+    "osm-n9382014232": {
+      "name": "Napoli 1820",
+      "hours": "Mo-Su 12:00-16:00,19:00-24:00"
+    },
+    "ov-ace3c2eafe6543fa": {
+      "name": "MindFood Napoli",
+      "hours": "Mo-Fr 10:00-19:00; Sa 10:00-17:00; Su off"
+    },
+    "ov-45119c301eb24124": {
+      "name": "UnPizzicoDi",
+      "hours": "Tu-Fr 19:00-24:00; Sa 12:00-16:00,19:00-24:00; Su 12:00-17:00; Mo off"
+    },
+    "ov-da25f810bf004b84": {
+      "name": "Villa Granada",
+      "hours": "Tu-Fr 19:30-23:30; Sa 13:00-15:30,19:30-23:30; Su 13:00-17:00; Mo off"
+    },
+    "ov-efe85cd2bf024521": {
+      "name": "Antica Cioccolateria Napoletana",
+      "hours": "Mo-Fr 09:00-17:00; Sa,Su off"
+    },
+    "ov-5db45d6290304a24": {
+      "name": "Risto Pub Da Umberto",
+      "hours": "Mo-Sa 11:00-24:00; Su 11:00-23:00"
+    },
+    "osm-n6424049988": {
+      "name": "Trattoria a Pignata",
+      "hours": "Tu-Fr 12:00-15:30,19:00-23:00; Sa,Su 12:00-15:30,19:00-24:00; Mo off"
     }
   },
   "chains": {
