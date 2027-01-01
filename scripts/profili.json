@@ -14719,6 +14719,78 @@
     "ov-fb5f92f382d24d6d": {
       "name": "Il Simposio",
       "hours": "Mo-Sa 12:30-15:00,19:00-23:00; Su off"
+    },
+    "ov-71466c5a16f244d0": {
+      "name": "Antica Cioccolateria Salvo",
+      "hours": "Mo-Fr 07:00-24:00; Sa,Su 07:00-02:00"
+    },
+    "ov-85285c9a64a441cd": {
+      "name": "Gelateria Del'ice",
+      "hours": "Mo-Fr 07:00-24:00; Sa,Su 07:00-02:00"
+    },
+    "osm-n11202060856": {
+      "name": "'O Cerriglio",
+      "hours": "Mo-Su 10:00-24:00"
+    },
+    "ov-b14f0d28c0914503": {
+      "name": "EVO 50",
+      "hours": "Mo-Sa 19:00-23:00; Su off"
+    },
+    "ov-ad8c9e77d75241d3": {
+      "name": "Caffè Ciampa",
+      "hours": "Mo-Fr 07:00-19:00; Sa 07:00-12:30; Su off"
+    },
+    "ov-7883466c20204143": {
+      "name": "Il Ristorante Alain Ducasse Napoli",
+      "hours": "Tu-Sa 19:30-22:00; Su,Mo off"
+    },
+    "ov-8dc3c7ebaea94b12": {
+      "name": "Coccodè",
+      "hours": "Mo-Sa 17:30-22:30; Su off"
+    },
+    "ov-133e4c23582748eb": {
+      "name": "Pasticceria e caffè Troise",
+      "hours": "Mo-Fr 06:00-19:00; Sa,Su 07:00-14:00"
+    },
+    "osm-n4964232121": {
+      "name": "Antica Osteria Pisano",
+      "hours": "Mo,Tu,Th-Su 12:00-23:30; We off"
+    },
+    "osm-n13192100629": {
+      "name": "Clap",
+      "hours": "Mo-Th 19:00-24:00; Fr-Su 12:00-15:30,19:00-24:00"
+    },
+    "ov-447ccd6795fe4464": {
+      "name": "Antica Freselleria Di Paolo",
+      "hours": "Mo 06:30-15:00; Tu-Sa 06:30-18:00; Su off"
+    },
+    "osm-n9863436224": {
+      "name": "Staj",
+      "hours": "Tu-Th 12:30-15:00,18:30-24:00; Fr,Sa 12:30-15:00,18:30-01:00; Su 18:30-24:00; Mo off"
+    },
+    "ov-444f1fad0fa14b09": {
+      "name": "Tavernetta Colauri",
+      "hours": "Mo 19:00-23:00; Tu-Sa 12:00-16:00,19:00-23:00; Su 12:00-16:00"
+    },
+    "osm-n6289114885": {
+      "name": "KarmaCore",
+      "hours": "Mo 07:30-15:00; Tu-Th 07:30-02:00; Fr,Sa 07:30-03:00; Su 07:30-02:00"
+    },
+    "osm-n10291352113": {
+      "name": "Bèchamel",
+      "hours": "Mo,We-Sa 12:30-15:00,19:30-23:00; Su 12:30-16:30; Tu off"
+    },
+    "osm-n8691336437": {
+      "name": "Buatta - Trattoria di Conversazione",
+      "hours": "Mo-Su 12:00-23:00"
+    },
+    "osm-n2508912751": {
+      "name": "El Poble",
+      "hours": "Mo-Su 12:00-16:00,19:00-24:00"
+    },
+    "osm-n12311435927": {
+      "name": "Wave",
+      "hours": "Mo-Sa 08:00-20:00; Su off"
     }
   },
   "chains": {
