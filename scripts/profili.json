@@ -14051,6 +14051,106 @@
     "ov-a39925bacf89453f": {
       "name": "Poliform Café",
       "hours": "Mo-Sa 08:00-21:00"
+    },
+    "ov-89de5d0600ce40a9": {
+      "name": "Brown café",
+      "hours": "Mo-Su 07:00-21:00"
+    },
+    "osm-n4540248491": {
+      "name": "Culinaria",
+      "hours": "Mo-Fr 12:00-15:00,18:00-23:00; Sa 18:00-23:00; Su off"
+    },
+    "ov-96acaeaaa68e47ed": {
+      "name": "Ristorante Quinoa Roma",
+      "hours": "Mo-Sa 12:00-15:30,19:00-22:30; Su off"
+    },
+    "ov-f7fd979f49c44fb0": {
+      "name": "Sano Lab",
+      "hours": "Mo-Fr 11:30-16:00; Sa,Su off"
+    },
+    "ov-b6f8717cac084811": {
+      "name": "Sicilia in Bocca Prati",
+      "hours": "Mo-Sa 12:30-14:30,19:30-23:30; Su off"
+    },
+    "osm-n12055986819": {
+      "name": "Rosamunda's",
+      "hours": "Mo-Su 10:00-18:00"
+    },
+    "ov-d600c1ce078d4fff": {
+      "name": "Atlas Coelestis",
+      "hours": "Tu-Fr 17:30-23:00; Sa 12:30-23:00; Su 12:30-15:30; Mo off"
+    },
+    "ov-481f5ea7fad24689": {
+      "name": "Genkai 2",
+      "hours": "Mo,Tu,Th,Fr 12:15-15:15,19:00-24:00; We 19:00-24:00; Sa,Su 12:15-15:15,19:00-24:00"
+    },
+    "osm-n925229045": {
+      "name": "Doveralu",
+      "hours": "Mo-Su 09:00-24:00"
+    },
+    "ov-5d2c34eb3f514bd6": {
+      "name": "Ambrosia Rooftop Restaurant & Bar",
+      "hours": "Mo-Su 11:00-23:30"
+    },
+    "ov-05faad7c18ce4e6c": {
+      "name": "Punto Mare Restaurant",
+      "hours": "Mo-Sa 12:00-16:00,19:00-23:30; Su off"
+    },
+    "ov-5a46234d774e4c18": {
+      "name": "Bao Bao",
+      "hours": "Mo-Su 12:00-15:30,18:00-23:00"
+    },
+    "ov-3360b126235f4ee1": {
+      "name": "Biondamara",
+      "hours": "Mo 18:00-23:00; Tu-Su 12:00-15:00,18:00-23:00"
+    },
+    "ov-f107d97c9b6a46d4": {
+      "name": "Blu Mare Restaurant",
+      "hours": "Mo 18:00-23:00; Tu-Su 12:00-15:00,18:00-23:00"
+    },
+    "ov-868f23a2a5d940c5": {
+      "name": "EMME Restaurant",
+      "hours": "Mo-Su 11:00-24:00"
+    },
+    "osm-n8455936336": {
+      "name": "Madleine",
+      "hours": "Tu-Su 08:00-01:00; Mo off"
+    },
+    "ov-9ecd938da6eb4156": {
+      "name": "Maffi Bar",
+      "hours": "Mo-Su 07:00-19:00"
+    },
+    "ov-7f9e9d8d0cee49bb": {
+      "name": "Ristorante Mazze",
+      "hours": "Mo,Tu,Th-Sa 18:30-23:00; Su 12:30-16:00,18:30-23:00; We off"
+    },
+    "ov-a3638bd02db94145": {
+      "name": "Meze Bistrot",
+      "hours": "Tu-Fr 18:00-23:00; Sa 12:30-14:30,18:00-23:00; Su 12:30-15:00,18:00-23:00; Mo off"
+    },
+    "osm-n10117396940": {
+      "name": "Sardegna",
+      "hours": "Mo-Fr 12:00-15:00,19:00-23:30; Sa 19:00-23:30; Su off"
+    },
+    "ov-1e6ad7c2bb0747a5": {
+      "name": "Ristorante Galà",
+      "hours": "Mo-Fr 12:00-15:00,19:00-23:30; Sa 19:00-23:30; Su off"
+    },
+    "ov-f44c4f6bf9034d83": {
+      "name": "Dao Restaurant",
+      "hours": "Tu-Su 12:30-15:00,19:00-23:00; Mo off"
+    },
+    "ov-ac9eb736dffd4227": {
+      "name": "Piccolo Abruzzo",
+      "hours": "Mo-Sa 13:00-15:00,18:30-23:00"
+    },
+    "osm-n4464466197": {
+      "name": "Kilo",
+      "hours": "Mo-Su 12:00-15:30,19:00-24:00"
+    },
+    "osm-n9654325019": {
+      "name": "Cafe Marziali",
+      "hours": "Mo-Sa 08:00-23:00; Su off"
     }
   },
   "chains": {
