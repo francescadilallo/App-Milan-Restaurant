@@ -13349,6 +13349,30 @@
     "osm-n701102295": {
       "name": "Bagni Ondina",
       "instagram": "bagni.ondina_finaleligure"
+    },
+    "osm-n3275234521": {
+      "name": "Ristorante Kalispera",
+      "hours": "Mo,Tu,Th-Su 12:00-14:00,18:30-22:30; We off"
+    },
+    "osm-n13277763097": {
+      "name": "Sikè",
+      "hours": "Mo-Su 07:00-24:00"
+    },
+    "osm-n4736201071": {
+      "name": "Trattoria Tiramisu",
+      "hours": "Mo,Tu,Fr-Su 12:30-14:30,18:30-22:30; We,Th 18:00-22:30"
+    },
+    "osm-n1672583711": {
+      "name": "Fiorentina",
+      "hours": "Tu-Sa 06:30-13:00,15:00-19:00; Su 07:00-13:00; Mo off"
+    },
+    "osm-n11359230963": {
+      "name": "Baia Castello",
+      "hours": "Tu-Su 12:00-14:30,18:00-24:00; Mo off"
+    },
+    "osm-n1467964814": {
+      "name": "IL Giardino di Giada",
+      "hours": "Tu-Su 12:30-14:30,18:30-23:00; Mo off"
     }
   },
   "chains": {
