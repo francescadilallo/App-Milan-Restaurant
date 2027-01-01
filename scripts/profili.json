@@ -13469,6 +13469,66 @@
     "ov-c1dd35ba09c34d9c": {
       "name": "Trattoria da Franca",
       "hours": "Mo-Sa 12:00-15:00,19:00-22:00; Su off"
+    },
+    "ov-44210fe06f114ab8": {
+      "name": "Trattoria Crotto",
+      "hours": "Mo-Fr 12:00-14:30; Sa,Su off"
+    },
+    "ov-16608039938c43cf": {
+      "name": "Ceccarelli",
+      "hours": "Mo off; Tu 19:30-22:30; We-Su 12:30-14:30,19:30-22:30"
+    },
+    "ov-24df2301d40645ae": {
+      "name": "Da o Faina",
+      "hours": "We-Su 18:00-23:00; Mo,Tu off"
+    },
+    "osm-n253311643": {
+      "name": "Al Mulino",
+      "hours": "Mo 19:00-23:30; Tu off; We-Fr 19:00-23:30; Sa,Su 12:00-15:00,19:00-23:30"
+    },
+    "osm-n1978422840": {
+      "name": "Bar Euro",
+      "hours": "Mo-Su 05:00-21:00"
+    },
+    "osm-n599312684": {
+      "name": "Lenzino",
+      "hours": "Tu-Sa 07:30-12:30,15:30-19:30; Su 07:30-13:00; Mo off"
+    },
+    "osm-n6774086764": {
+      "name": "Bar Cristallo",
+      "hours": "Mo-Su 06:00-24:00"
+    },
+    "osm-n4735656844": {
+      "name": "Bifrò",
+      "hours": "Mo-Sa 19:30-23:00; Su off"
+    },
+    "osm-w1363863098": {
+      "name": "La Cloche 1967",
+      "hours": "We-Sa 19:30-23:30; Su 12:00-16:00"
+    },
+    "osm-n11247130721": {
+      "name": "Pub Net.Uno",
+      "hours": "Mo-Su 17:30-03:00"
+    },
+    "osm-n4735824420": {
+      "name": "Gelateria Papalele",
+      "hours": "Mo-Th,Su 12:00-24:00; Fr,Sa 11:00-24:00"
+    },
+    "ov-26d790ddb6804661": {
+      "name": "Azhar Dinner & Club",
+      "hours": "Tu-Su 20:00-23:00"
+    },
+    "ov-b5d641c1833b44b7": {
+      "name": "La Pasta di Papa",
+      "hours": "Mo-Sa 09:00-18:00; Su off"
+    },
+    "ov-b86c884b022c444c": {
+      "name": "Red Carrot",
+      "hours": "Tu-Sa 07:00-20:00; Su 08:00-13:00; Mo off"
+    },
+    "osm-n13596321735": {
+      "name": "Galfer Bistrot & Café",
+      "hours": "Mo,Tu 08:00-16:00; We-Fr 08:00-23:00; Sa 08:00-15:00,18:00-23:00; Su off"
     }
   },
   "chains": {
