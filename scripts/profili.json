@@ -14227,6 +14227,66 @@
     "ov-73d51a49e34640e1": {
       "name": "Marziali",
       "hours": "Mo 17:00-24:00; Tu,We 12:00-24:00; Th-Sa 12:00-01:00; Su 12:00-24:00"
+    },
+    "osm-n11634026885": {
+      "name": "Il mattarello",
+      "hours": "Mo-Su 12:30-15:30,17:30-23:30"
+    },
+    "ov-97494e2a8b3d4e16": {
+      "name": "Osteria Urbana",
+      "hours": "Mo-Su 12:30-15:30,17:30-23:30"
+    },
+    "ov-8d6fa5a0d6f54c04": {
+      "name": "Sale Fino",
+      "hours": "Mo-Su 12:00-15:30,19:30-23:00"
+    },
+    "ov-e46918a70b3743c9": {
+      "name": "Monte Street Bistro",
+      "hours": "Mo-Su 18:00-02:00"
+    },
+    "osm-n3578161512": {
+      "name": "Tribeca Cafe",
+      "hours": "Mo-Sa 12:00-15:30,18:00-23:30; Su 18:00-23:30"
+    },
+    "osm-n966235015": {
+      "name": "Galligani",
+      "hours": "Tu-Su 07:00-21:00; Mo off"
+    },
+    "osm-n9756503474": {
+      "name": "Taverna Pretoriana",
+      "hours": "Mo-Fr,Su 12:00-15:30,18:00-24:00; Sa off"
+    },
+    "osm-n11446850292": {
+      "name": "Abitudini E Follie",
+      "hours": "Mo-Sa 10:30-15:00,17:30-23:30; Su off"
+    },
+    "ov-187e02f101a14f47": {
+      "name": "Gallo Cedrone",
+      "hours": "Mo-Sa 19:30-24:00; Su off"
+    },
+    "osm-n4876583721": {
+      "name": "Strada Romana",
+      "hours": "Mo-Su 12:00-15:00,17:00-23:00"
+    },
+    "osm-n9750156699": {
+      "name": "Strada romana",
+      "hours": "Mo-Su 12:00-15:00,17:00-23:00"
+    },
+    "ov-2ea3432d19b04c45": {
+      "name": "Breccia Trattoria Moderna",
+      "hours": "Mo-Su 12:00-15:00,18:00-23:00"
+    },
+    "osm-n9915201364": {
+      "name": "Straforno",
+      "hours": "Mo-Fr 12:30-15:00,17:30-23:30; Sa,Su 12:30-23:30"
+    },
+    "ov-263868b0eba74be4": {
+      "name": "Birreria Zero56",
+      "hours": "Su-Th 18:00-01:00; Fr,Sa 18:00-01:30"
+    },
+    "osm-n12018220624": {
+      "name": "Marè Osteria",
+      "hours": "Tu-Th,Su 12:30-15:00,19:30-23:00; Fr,Sa 12:30-15:00,19:30-23:30; Mo off"
     }
   },
   "chains": {
