@@ -14351,6 +14351,82 @@
     "osm-n1271631044": {
       "name": "Petrini",
       "hours": "Mo-Su 10:30-24:00"
+    },
+    "osm-n12556225114": {
+      "name": "Egeo",
+      "hours": "Tu-Th 19:45-23:00; Fr,Sa 19:45-23:30; Su 19:45-23:00; Mo off"
+    },
+    "ov-9c2d12e62adf438d": {
+      "name": "Bar Lucani",
+      "hours": "Mo-Sa 06:30-20:00; Su 06:30-14:00"
+    },
+    "ov-690921f3409947f4": {
+      "name": "Sampietrino - L'osteria Di San Giovanni",
+      "hours": "Mo,We-Su 12:00-16:00,19:00-23:30; Tu 19:00-23:30"
+    },
+    "ov-8ede0bb3d0194eff": {
+      "name": "Bussarakham",
+      "hours": "Mo,We-Su 11:30-15:00,18:30-23:00; Tu 18:30-23:00"
+    },
+    "ov-a3198d6fbaa642bc": {
+      "name": "Moki Japanese Restaurant",
+      "hours": "Mo-Su 11:30-15:00,18:30-23:30"
+    },
+    "osm-n12926504187": {
+      "name": "Tira e Molla",
+      "hours": "Mo-Th 10:00-01:00; Fr,Sa 10:00-01:30; Su 10:00-01:00"
+    },
+    "osm-n14040398701": {
+      "name": "Tira e Molla",
+      "hours": "Mo-Th 10:00-01:00; Fr,Sa 10:00-01:30; Su 10:00-01:00"
+    },
+    "ov-ec94936b3f094143": {
+      "name": "Giulia Antica Tradizione",
+      "hours": "Mo,Tu,Th,Fr 12:00-15:00,19:00-23:00; Sa 12:00-15:00,21:00-23:30; Su 12:00-15:30; We off"
+    },
+    "ov-3a4286effe6c4bd7": {
+      "name": "AURUM Ristorante",
+      "hours": "Tu-Sa 16:45-24:00; Su 09:00-17:00; Mo off"
+    },
+    "ov-f9d5836ec3704e8d": {
+      "name": "5e28 - Cucina e Miscele",
+      "hours": "Mo-Th 18:00-24:00; Fr,Sa 18:00-02:00; Su 12:00-15:00,18:00-24:00"
+    },
+    "osm-n10951596005": {
+      "name": "180Grammi",
+      "hours": "Mo,We-Su 19:00-24:00; Tu off"
+    },
+    "ov-f5dd4f07da71439e": {
+      "name": "Pasticceria Savarese Roma Bottega Storica",
+      "hours": "Mo,We-Sa 07:30-13:00,16:00-19:30; Su 07:30-14:00,16:00-18:00; Tu off"
+    },
+    "ov-6bae979afaeb4ad9": {
+      "name": "Gelateria L'Artigiana",
+      "hours": "Mo-Sa 12:30-00:30; Su 11:30-00:30"
+    },
+    "ov-ed6ad22acc1844b7": {
+      "name": "Onerestaurant一餐厅",
+      "hours": "Mo-Su 11:30-15:00,18:30-23:30"
+    },
+    "ov-8ee318162fb3426d": {
+      "name": "E mo se magna",
+      "hours": "Mo-Su 19:00-23:00"
+    },
+    "osm-n8869570415": {
+      "name": "Mangio",
+      "hours": "Mo 19:45-23:00; Tu-Sa 12:30-14:30,19:45-23:00; Su 12:30-15:00"
+    },
+    "ov-fa216884d5d14c21": {
+      "name": "Cottage",
+      "hours": "Tu-Sa 19:30-23:30; Su 12:30-15:30,19:30-23:30; Mo off"
+    },
+    "osm-n8867574176": {
+      "name": "FASSANGUE La Bottega",
+      "hours": "Mo,Tu,Th-Su 13:00-24:00; We off"
+    },
+    "ov-34dfbbfa8312465c": {
+      "name": "Ristorante Rumino",
+      "hours": "Tu-Sa 18:30-01:00; Su 12:30-15:30,18:30-01:00; Mo off"
     }
   },
   "chains": {
