@@ -13605,6 +13605,62 @@
     "osm-n12866433902": {
       "name": "Trattoria da Chef Enrico",
       "hours": "Mo-Su 11:30-23:00"
+    },
+    "osm-n9084737818": {
+      "name": "La Chicca",
+      "hours": "Mo-Su 12:00-15:00,18:30-22:30"
+    },
+    "ov-4d8f87c32da8462d": {
+      "name": "La Chicca",
+      "hours": "Mo-Su 12:00-15:00,18:30-22:30"
+    },
+    "osm-n2361676062": {
+      "name": "Il Cibreo Trattoria",
+      "hours": "Mo-Su 12:30-14:30,19:00-22:30"
+    },
+    "osm-n6419119113": {
+      "name": "Oggi",
+      "hours": "Tu-Su 16:00-24:00; Mo off"
+    },
+    "ov-41e246aaf71a4f8f": {
+      "name": "Take Thai Firenze",
+      "hours": "Mo 18:30-23:00; Tu-Su 12:00-15:00,18:30-22:30"
+    },
+    "ov-2c9b42776cc64260": {
+      "name": "Altrocanto",
+      "hours": "Mo,Tu 07:00-21:00; We-Su 07:00-24:00"
+    },
+    "ov-459cd3f6eafc448d": {
+      "name": "Kikawa Japanese Restaurant",
+      "hours": "Mo-Su 12:00-15:00,19:00-23:30"
+    },
+    "osm-n2361801042": {
+      "name": "I' giuggiolo",
+      "hours": "Mo-Su 12:15-15:00,19:15-24:00"
+    },
+    "osm-n942823560": {
+      "name": "Ristorante Alfredo",
+      "hours": "Tu-Su 12:30-14:30,19:00-23:00; Mo off"
+    },
+    "osm-n6384353726": {
+      "name": "Quinoa",
+      "hours": "Mo-Su 11:00-24:00"
+    },
+    "osm-w150987067": {
+      "name": "Trattoria del Pontelungo",
+      "hours": "Mo-Fr 12:00-14:15,19:00-22:15; Sa 19:00-22:15; Su off"
+    },
+    "osm-n3423369893": {
+      "name": "Fratelli Ballarini",
+      "hours": "Mo,Tu,Su 08:00-15:30; We-Sa 08:00-15:30,19:00-22:00"
+    },
+    "osm-n1940388855": {
+      "name": "Lo Strettoio",
+      "hours": "Tu-Fr 19:30-22:30; Sa,Su 12:30-15:00,19:30-22:30; Mo off"
+    },
+    "osm-n13006169590": {
+      "name": "Rio Grande Ristorante",
+      "hours": "Tu-Su 19:00-23:15; Mo off"
     }
   },
   "chains": {
