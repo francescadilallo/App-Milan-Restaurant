@@ -13742,6 +13742,54 @@
     "ov-dd8e8c511ce148c1": {
       "name": "Ca' Piadina",
       "hours": "Mo-Su 11:00-15:00"
+    },
+    "osm-n2146894829": {
+      "name": "Al Delicato",
+      "hours": "Mo-We,Fr-Su 12:00-15:00,19:00-24:00; Th off"
+    },
+    "osm-n13685178602": {
+      "name": "Domish",
+      "hours": "Mo-Th,Su 19:15-24:00; Fr,Sa 19:15-01:00"
+    },
+    "ov-2de89fa37d11454d": {
+      "name": "Café Milano",
+      "hours": "Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su off"
+    },
+    "osm-n14110635202": {
+      "name": "My Home Café",
+      "hours": "Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su off"
+    },
+    "ov-e68ca7d6131a4350": {
+      "name": "Rom'antica Milano XXII Marzo",
+      "hours": "Mo-Su 11:00-21:30"
+    },
+    "ov-298ba99f0cf64966": {
+      "name": "Godià",
+      "hours": "Mo-Fr 07:00-20:00; Sa,Su 08:00-20:00"
+    },
+    "osm-n11001907248": {
+      "name": "Marecrudo",
+      "hours": "Mo-Su 12:00-14:30,19:30-23:30"
+    },
+    "osm-n2535429045": {
+      "name": "Mamma Rosa",
+      "hours": "Mo-Su 12:00-23:30"
+    },
+    "ov-3c3af755085640c9": {
+      "name": "Euforia",
+      "hours": "Mo 08:00-17:00; Tu-Sa 08:00-02:00; Su 17:00-02:00"
+    },
+    "osm-n429421285": {
+      "name": "Ebony",
+      "hours": "Mo-Fr 06:00-21:00; Sa 06:00-20:00; Su off"
+    },
+    "osm-n13532249901": {
+      "name": "Off/flavour",
+      "hours": "Tu-Su 17:00-24:00; Mo off"
+    },
+    "osm-n1652682808": {
+      "name": "Mandarin 2",
+      "hours": "Tu-Su 12:30-14:30,19:30-23:00; Mo off"
     }
   },
   "chains": {
