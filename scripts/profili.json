@@ -13373,6 +13373,50 @@
     "osm-n1467964814": {
       "name": "IL Giardino di Giada",
       "hours": "Tu-Su 12:30-14:30,18:30-23:00; Mo off"
+    },
+    "ov-61098cd1a16f4ba2": {
+      "name": "Maréaviva Ostricheria Crostaceria Molluscheria",
+      "hours": "Mo-We,Fr,Sa 09:30-14:00,18:30-21:30; Th 09:30-14:00; Su 10:00-14:00"
+    },
+    "osm-w39429606": {
+      "name": "Trattoria delle Cozze - Basiricò",
+      "hours": "Mo-Su 12:30-15:00,19:30-23:00"
+    },
+    "osm-n5837662300": {
+      "name": "Geranio",
+      "hours": "Mo,We-Su 18:00-23:30; Tu off"
+    },
+    "ov-62b8bc440a724227": {
+      "name": "Zio Benny - Paninoteca & Food Service",
+      "hours": "Mo-Su 19:00-02:00"
+    },
+    "ov-c3eedfee990540a5": {
+      "name": "Ristorante Moby Dick - Bibione",
+      "hours": "Mo,We-Su 11:00-22:30; Tu off"
+    },
+    "osm-n7807520814": {
+      "name": "Miro'",
+      "hours": "Mo-Su 12:00-15:00,19:00-23:00"
+    },
+    "ov-57ae2b22f8ed45a3": {
+      "name": "Lido Lauretta",
+      "hours": "Mo-Su 08:00-23:00"
+    },
+    "osm-n1482483432": {
+      "name": "Tiffany",
+      "hours": "Mo-Su 06:30-20:30"
+    },
+    "osm-n1482489322": {
+      "name": "Tarttoria al Cjasal",
+      "hours": "Mo,Tu,Th,Fr 19:30-22:00; Sa,Su 12:30-14:00,19:30-22:00; We off"
+    },
+    "osm-n3437741413": {
+      "name": "Il fagottino",
+      "hours": "Tu-Sa 11:00-03:00; Su 17:00-04:00"
+    },
+    "ov-644450a66cce47a3": {
+      "name": "Trattoria da Giacomo",
+      "hours": "Tu-Sa 12:00-14:30,19:00-22:30; Su 12:00-14:30; Mo off"
     }
   },
   "chains": {
