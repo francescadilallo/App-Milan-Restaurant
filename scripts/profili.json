@@ -14427,6 +14427,90 @@
     "ov-34dfbbfa8312465c": {
       "name": "Ristorante Rumino",
       "hours": "Tu-Sa 18:30-01:00; Su 12:30-15:30,18:30-01:00; Mo off"
+    },
+    "ov-4492c1eac2ef4d78": {
+      "name": "Brado",
+      "hours": "Mo-Th 18:00-01:00; Fr 18:00-02:00; Sa 12:30-02:00; Su 12:30-01:00"
+    },
+    "osm-n4610388692": {
+      "name": "Il sogno",
+      "hours": "Mo-Su 06:30-24:00"
+    },
+    "ov-7a514c19a79b48e4": {
+      "name": "Ohana Caffè",
+      "hours": "Mo-Fr 06:00-19:30; Sa off; Su 06:00-13:00"
+    },
+    "osm-n13186202970": {
+      "name": "Beer Bubbles-Birreria",
+      "hours": "Mo-Su 18:00-02:30"
+    },
+    "ov-16498503974c4b42": {
+      "name": "Roma Beer Company",
+      "hours": "Mo-Su 11:00-02:00"
+    },
+    "ov-8b24c314314b4443": {
+      "name": "Grazia & Graziella",
+      "hours": "Mo-Su 10:00-01:00"
+    },
+    "osm-n14189313801": {
+      "name": "12 Apostoli",
+      "hours": "Mo-Su 06:00-23:00"
+    },
+    "osm-n9838950622": {
+      "name": "Hostaria Costanza",
+      "hours": "Mo-Sa 12:30-15:00,19:30-23:30; Su off"
+    },
+    "ov-d43b10468dab4788": {
+      "name": "Yotvata",
+      "hours": "Su-Th 12:00-15:00,18:00-23:30; Fr 12:00-15:00; Sa 20:00-23:45"
+    },
+    "osm-n4346226995": {
+      "name": "Da Meo Patacca",
+      "hours": "Mo-Fr 19:30-22:45; Sa,Su 12:30-14:45,19:30-22:45"
+    },
+    "ov-3fd8864100af438a": {
+      "name": "Tonnarello Pantheon",
+      "hours": "Mo-Su 11:30-23:00"
+    },
+    "osm-n12875263839": {
+      "name": "Tonnarello",
+      "hours": "Mo-Su 11:30-23:00"
+    },
+    "ov-e64817e4977a4695": {
+      "name": "BIXIO Caffè Bistrot",
+      "hours": "Mo-Sa 08:00-23:30; Su 09:00-17:00"
+    },
+    "osm-n14324272201": {
+      "name": "Volpetti Taverna",
+      "hours": "Tu-Sa 12:30-15:30,19:00-23:00; Su 12:30-15:30; Mo off"
+    },
+    "osm-n10012023319": {
+      "name": "Latta",
+      "hours": "Mo,Th 17:30-01:00; Fr 17:30-02:00; Sa 11:30-02:00; Su 11:30-01:00; Tu,We off"
+    },
+    "ov-ece11271a2a24fc5": {
+      "name": "Ristorante Arturo",
+      "hours": "Tu-Su 12:00-15:00,19:00-23:00; Mo off"
+    },
+    "osm-n1685947147": {
+      "name": "Arturo all'Antica Aurelia",
+      "hours": "Tu-Su 12:00-15:00,19:00-23:00; Mo off"
+    },
+    "ov-cc87b6be4d674a05": {
+      "name": "Fogna Bistrot",
+      "hours": "Mo-Th 15:00-24:00; Fr-Su 15:00-03:00"
+    },
+    "ov-d556a3c4f4ac4613": {
+      "name": "Ristorante Lo Schidione | Aurelia San Pietro",
+      "hours": "Tu-Su 11:30-15:30,18:00-24:00; Mo off"
+    },
+    "ov-c0e679e3a632488a": {
+      "name": "Trattoria da Massimo",
+      "hours": "Mo 19:00-23:00; Tu-Su 12:00-15:00,19:00-23:00"
+    },
+    "osm-n1987857548": {
+      "name": "Naumachia",
+      "hours": "Mo-Su 11:00-23:30"
     }
   },
   "chains": {
