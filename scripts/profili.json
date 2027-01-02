@@ -5911,7 +5911,8 @@
     },
     "ov-0dff2e2b140840bc": {
       "name": "Forno e Cucina",
-      "instagram": "forno_e_cucina"
+      "instagram": "forno_e_cucina",
+      "hours": "Tu-Sa 19:30-23:00; Su 12:45-15:30,19:30-23:00; Mo off"
     },
     "ov-3435ef6398d24e21": {
       "name": "Bar Squisito",
@@ -14951,6 +14952,82 @@
     "ov-67d101930ab246f6": {
       "name": "Borgese Tapas Bar e Ristorante",
       "hours": "Mo-Sa 18:30-02:00; Su 12:30-15:00,18:30-02:00"
+    },
+    "ov-34503bd2f3ed4c19": {
+      "name": "Paradice Gelateria",
+      "hours": "Mo-Su 10:00-24:00"
+    },
+    "osm-n2712730189": {
+      "name": "Freschette • BioBistrot + Market",
+      "hours": "Tu-Su 11:00-16:00,19:00-23:00; Mo off"
+    },
+    "osm-n5476722829": {
+      "name": "BAKERY CAFE",
+      "hours": "Mo-Fr 07:30-18:30; Sa 07:30-14:00; Su off"
+    },
+    "ov-41d4b65bfd834457": {
+      "name": "Coast to Coast Ristorante",
+      "hours": "Mo-Su 07:00-24:00"
+    },
+    "ov-9683a9c317da4405": {
+      "name": "Bar Misseri",
+      "hours": "Mo-Su 05:00-21:00"
+    },
+    "osm-n5081198398": {
+      "name": "La Tramontina",
+      "hours": "Mo-Sa 08:00-20:30; Su 08:00-13:30"
+    },
+    "ov-b740f196fb314f1a": {
+      "name": "Jun Kebab With Love",
+      "hours": "Tu-Su 19:00-23:00; Mo off"
+    },
+    "ov-b3e728078db44f94": {
+      "name": "Hard Rock Cafe Palermo",
+      "hours": "Mo-Su 11:00-23:00"
+    },
+    "ov-13359b916f06433c": {
+      "name": "Mufasa Restaurant",
+      "hours": "Mo-Fr 17:00-23:00; Sa,Su 12:00-15:00,17:00-23:00"
+    },
+    "osm-n9311072045": {
+      "name": "NOVA food pairing",
+      "hours": "Mo-Th,Su 18:00-01:00; Fr,Sa 18:00-01:30"
+    },
+    "ov-98d67b786c7f4615": {
+      "name": "Antico Caflisch",
+      "hours": "Mo-Su 06:30-24:00"
+    },
+    "ov-123bee2f6860493d": {
+      "name": "Noroc",
+      "hours": "Mo-Th 18:00-24:00; Fr,Sa 18:00-01:00; Su off"
+    },
+    "osm-n4472247402": {
+      "name": "Vossia",
+      "hours": "Mo-Su 12:00-16:00,17:00-23:30"
+    },
+    "ov-a114a96d5b60490f": {
+      "name": "La Brasserie Valderice",
+      "hours": "Tu-Sa 18:00-23:30; Su 12:00-16:00,18:00-23:00; Mo off"
+    },
+    "ov-4ef08caa56814d82": {
+      "name": "Osteria di quartiere Pinturicchio",
+      "hours": "Mo,Tu,Su 12:00-15:30; We-Sa 12:00-15:30,18:00-22:30"
+    },
+    "ov-2740bec6016e4446": {
+      "name": "Al Top Bistrot",
+      "hours": "Mo-Fr 07:00-16:00; Sa,Su off"
+    },
+    "ov-53daf4282f884126": {
+      "name": "Pasticceria MOKADOR",
+      "hours": "Mo-Sa 05:00-22:00; Su 05:00-21:00"
+    },
+    "ov-ecc9d67aa2e243d8": {
+      "name": "Forneria Messina “Viaggio nel gusto”",
+      "hours": "Mo-Sa 18:00-23:00; Su off"
+    },
+    "ov-79df979c5ae64baf": {
+      "name": "Tonaca di Monaco Caffè",
+      "hours": "Mo-Fr 08:00-18:00; Sa,Su off"
     }
   },
   "chains": {
