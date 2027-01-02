@@ -203,7 +203,8 @@
     },
     "bar-brera": {
       "name": "Bar Brera",
-      "instagram": "bar.brera"
+      "instagram": "bar.brera",
+      "hours": "Mo-Fr 06:00-02:00; Sa,Su 08:00-02:00"
     },
     "osm-n2016327997": {
       "name": "Al Mercato",
@@ -15028,6 +15029,62 @@
     "ov-79df979c5ae64baf": {
       "name": "Tonaca di Monaco Caffè",
       "hours": "Mo-Fr 08:00-18:00; Sa,Su off"
+    },
+    "osm-n2719698234": {
+      "name": "Casanori",
+      "hours": "Mo-Su 12:00-15:00,19:00-24:00"
+    },
+    "ov-66a0437b61d14456": {
+      "name": "Mitú",
+      "hours": "Tu-Fr 19:00-23:00; Sa 12:00-15:00,19:00-23:00; Su 12:00-15:00; Mo off"
+    },
+    "ov-68aff32b0e204554": {
+      "name": "Osteria Arnaldo",
+      "hours": "Mo-Sa 12:00-15:00,19:00-24:00; Su 12:00-15:00"
+    },
+    "osm-n14396206644": {
+      "name": "Wau",
+      "hours": "Mo off; Tu-Th,Su 18:00-24:00; Fr,Sa 18:00-01:00"
+    },
+    "ov-44875e154fd44dde": {
+      "name": "La Costiera Milano",
+      "hours": "Mo off; Tu-Fr 19:00-23:00; Sa 12:00-15:00,19:00-23:00; Su 12:00-15:00"
+    },
+    "osm-n10035801726": {
+      "name": "Mathilda Cafe",
+      "hours": "Mo-Su 07:00-23:00"
+    },
+    "osm-n9892031644": {
+      "name": "Hard Rock Cafe",
+      "hours": "Su-Th 11:00-23:00; Fr,Sa 11:00-24:00"
+    },
+    "ov-1a4eaa852ea64f03": {
+      "name": "Hard Rock Cafe Milan",
+      "hours": "Su-Th 11:00-23:00; Fr,Sa 11:00-24:00"
+    },
+    "osm-n2403719020": {
+      "name": "Pani e Tulipani",
+      "hours": "Mo-Sa 12:00-15:00,19:00-23:00; Su 19:00-23:00"
+    },
+    "osm-n9386628648": {
+      "name": "Green Bar",
+      "hours": "Mo-Su 06:30-21:00"
+    },
+    "osm-n13643667901": {
+      "name": "Pitbeef Milano",
+      "hours": "Tu-Sa 12:30-14:30,19:30-22:30; Mo,Su off"
+    },
+    "ratana": {
+      "name": "Ratanà",
+      "hours": "Mo-Su 12:00-16:00,18:00-23:30"
+    },
+    "osm-n3521819399": {
+      "name": "Clotilde Bistrot",
+      "hours": "Mo-Su 07:00-00:30"
+    },
+    "osm-n5499377511": {
+      "name": "Crema",
+      "hours": "Mo-Th 12:00-22:00; Fr-Su 12:00-23:00"
     }
   },
   "chains": {
