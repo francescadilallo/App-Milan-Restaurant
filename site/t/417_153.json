@@ -1,0 +1,9 @@
+[
+{"id":"osm-n227415011","name":"AdS San Trifone Ovest","categoria":"Street Food","latitude":41.78007,"longitude":15.38523,"c":5816},
+{"id":"ov-a9c8887d862d4427","name":"Cristal Bar Apricena","categoria":"Ristorante","latitude":41.70237,"longitude":15.38641,"facebook":"126528751302205","c":5861},
+{"id":"ov-eea9e827fa6d498b","name":"Area Servizio San Trifone","categoria":"Ristorante","address":"Autostrada Adriatica","latitude":41.78012,"longitude":15.38512,"facebook":"258883654130529","c":5816},
+{"id":"ov-0d6256b806454a55","name":"Agriturismo Fiore Cena Spettaoli & Grandi Eventi","categoria":"Ristorante","address":"Contrada madre di Cristo","latitude":41.7002,"longitude":15.39002,"tags":["italiana"],"facebook":"101084514888398","phone":"+393471890529","c":5861},
+{"id":"ov-0de6cbe8a2cc43c6","name":"Bar snack","categoria":"Ristorante","address":"Via Bologna, 14","latitude":41.78012,"longitude":15.38518,"websiteURL":"http://www.vyaggio.com/","facebook":"2074921359504676","c":5816},
+{"id":"ov-55a7ef1a3f6641d4","name":"Vesuvio Bistrò","categoria":"Caffè","address":"Via San Paolo","latitude":41.70526,"longitude":15.34462,"facebook":"105820234817557","phone":"+393792326797","c":5861},
+{"id":"ov-2a8fc384fd6e4389","name":"Microbirrificio Sancti Marci","categoria":"Pub","address":"Via delle Vittime del 3 Aprile 1989","latitude":41.71444,"longitude":15.37683,"facebook":"231344627057755","phone":"+393387459929","c":5861}
+]

@@ -1,0 +1,6 @@
+[
+{"id":"osm-w230868613","name":"Locanda Gaver","categoria":"Ristorante","address":"via Gaver","latitude":45.93244,"longitude":10.45732,"tags":["regionale","italiana"],"websiteURL":"https://locandagaver.it/","phone":"+39036599325","c":2103,"hours":["08:00-16:30","08:00-16:30","08:00-16:30","08:00-16:30","08:00-16:30","08:00-16:30","08:00-16:30"],"hoursFrom":"site"},
+{"id":"osm-n6018376028","name":"Rifugio Passo Crocedomini","categoria":"Ristorante","latitude":45.90723,"longitude":10.40974,"websiteURL":"https://www.rifugiopassocrocedomini.it/","phone":"+390364310425","c":2103},
+{"id":"osm-w227775016","name":"Blumonbreak","categoria":"Ristorante","latitude":45.92157,"longitude":10.45718,"tags":["italiana","regionale","dehor"],"instagramHandle":"vivilavalsabbia","websiteURL":"https://www.vivilavalsabbia.com/","phone":"+390365904972","c":2103},
+{"id":"osm-w818501831","name":"Bar Bruffione","categoria":"Caffè","latitude":45.91986,"longitude":10.45869,"c":2103}
+]

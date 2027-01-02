@@ -1,0 +1,17 @@
+[
+{"id":"osm-w185466329","name":"S'Axrjoba Srl","categoria":"Ristorante","address":"Via Giuseppe Verdi, snc","latitude":39.69471,"longitude":8.69908,"tags":["dehor"],"facebook":"SAXRJOBAsrl","phone":"+39078389568","hours":["00:00-02:00","07:00-24:00","00:00-01:00,07:00-24:00","00:00-01:00,07:00-24:00","00:00-01:00,07:00-24:00","00:00-01:00,07:00-24:00","00:00-02:00,09:00-24:00"],"c":7743},
+{"id":"osm-n13288549431","name":"Roadhouse Pub","categoria":"Pub","latitude":39.68409,"longitude":8.64597,"c":7717},
+{"id":"ov-c414fb297d634a12","name":"Vandre Bar","categoria":"Bar","address":"Giardini Pubblici","latitude":39.68549,"longitude":8.64584,"facebook":"151420171718180","c":7717},
+{"id":"ov-0e4c763f7d8a4b88","name":"Al parco da Barbara","categoria":"Ristorante","address":"Parco Enrico Berlinguer","latitude":39.69466,"longitude":8.69918,"tags":["italiana"],"instagramHandle":"alparcouras","facebook":"106332219188566","phone":"+3907831945171","c":7743},
+{"id":"osm-w1040612369","name":"Azienda Agrituristica Su Sattixeddu","categoria":"Ristorante","address":"SP47","latitude":39.68727,"longitude":8.66615,"tags":["regionale"],"c":7743},
+{"id":"osm-n5050439423","name":"Agriturismo Su Dominariu","categoria":"Ristorante","address":"SP64 - Località Corte Arena","latitude":39.63948,"longitude":8.66028,"phone":"+393468277822","c":7781},
+{"id":"ov-96734dabe0ad434b","name":"Papi Bar 2016","categoria":"Bar","address":"Via Antonio Segni, 13","latitude":39.68234,"longitude":8.64792,"facebook":"1993445027551609","phone":"+393898340668","c":7717},
+{"id":"osm-n4756742709","name":"Agriturismo Rioxoris","categoria":"Ristorante","address":"Via Case Sparse 10","latitude":39.66205,"longitude":8.68799,"tags":["italiana"],"websiteURL":"https://www.rioxoris.it/","phone":"+393471074124","c":7717},
+{"id":"ov-68a8b18408924870","name":"Agriturismo Rioxioris","categoria":"Ristorante","address":"Via Case Sparse 9","latitude":39.68393,"longitude":8.64724,"websiteURL":"http://www.rioxoris.it/","phone":"+393297451720","c":7717},
+{"id":"osm-n9945928137","name":"Trattoria Pizzeria Marlene","categoria":"Pizza","address":"Via Giacomo Matteotti, 64","latitude":39.67973,"longitude":8.64931,"tags":["pizza"],"facebook":"376341919586331","phone":"+393471493811","c":7717},
+{"id":"ov-fc49ae2e8ec847ab","name":"Pizzeria Lo Sfizio","categoria":"Pizza","address":"Via Roma 9","latitude":39.68452,"longitude":8.64481,"tags":["pizza"],"phone":"+393898425205","c":7717},
+{"id":"ov-10cfcb2336ae40aa","name":"Shine Bar","categoria":"Bar","address":"Via Roma, 13","latitude":39.68452,"longitude":8.64467,"facebook":"430346790434485","c":7717},
+{"id":"ov-aaac0e94c65a4f62","name":"Bar Lai Maddalena","categoria":"Bar","address":"Viale Repubblica 108","latitude":39.68281,"longitude":8.64766,"phone":"+39078388788","c":7717},
+{"id":"ov-f05d17a825534577","name":"Trattoria Zima","categoria":"Osteria","address":"Viale Repubblica, 120","latitude":39.68235,"longitude":8.64796,"tags":["italiana"],"facebook":"1022773444455516","phone":"+393458826857","c":7717},
+{"id":"osm-n11348261594","name":"Pasta e pizza","categoria":"Pizza","address":"Viale dei Giardini 3","latitude":39.68474,"longitude":8.64611,"tags":["pizza"],"phone":"+393773914767","c":7717}
+]

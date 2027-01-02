@@ -1,0 +1,12 @@
+[
+{"id":"osm-n1890703171","name":"Bar - Panini","categoria":"Caffè","latitude":43.50373,"longitude":12.30592,"c":4416},
+{"id":"osm-n1890703179","name":"Bar - Panini","categoria":"Caffè","latitude":43.5039,"longitude":12.3065,"c":4416},
+{"id":"osm-n1890703184","name":"Da Meo rist.","categoria":"Ristorante","latitude":43.50393,"longitude":12.30662,"tags":["regionale"],"websiteURL":"http://www.valtiberinafoodguide.it/","facebook":"642226759605307","phone":"+390758520590","c":4416},
+{"id":"osm-n1890703189","name":"La Collina pizz. rist.","categoria":"Ristorante","latitude":43.50368,"longitude":12.3056,"tags":["regionale"],"c":4416},
+{"id":"osm-n1890750733","name":"Merende casarecce","categoria":"Street Food","latitude":43.51579,"longitude":12.35589,"c":4416},
+{"id":"osm-n5133834343","name":"Bar della Cima","categoria":"Bar","latitude":43.51576,"longitude":12.35595,"c":4416},
+{"id":"osm-n9759889755","name":"On The Road","categoria":"Street Food","latitude":43.5478,"longitude":12.37305,"c":3954},
+{"id":"ov-46f99af73f094a9c","name":"Ristorante La Collina Fraccano","categoria":"Ristorante","address":"Sr257","latitude":43.50377,"longitude":12.30574,"facebook":"439001426279507","phone":"+390758553795","c":4416},
+{"id":"ov-fd7cd18003714c31","name":"Agriturismo Ca' Cirigiolo","categoria":"Ristorante","address":"Strada Comunale Per Scalocchio - Cà Cirigiolo","latitude":43.55674,"longitude":12.37085,"tags":["italiana"],"websiteURL":"http://www.cacirigiolo.it/","facebook":"436564816379864","phone":"+393480058169","c":3954},
+{"id":"osm-w178721898","name":"Ristorante Il Grillo","categoria":"Ristorante","address":"Strada Statale 257 Per Fano","latitude":43.51017,"longitude":12.32795,"facebook":"286254805433100","phone":"+390758510420","c":4416}
+]

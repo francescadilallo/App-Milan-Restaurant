@@ -1,0 +1,22 @@
+[
+{"id":"osm-n6919982162","name":"Ristorante Col d'Arciana","categoria":"Ristorante","address":"Località Col D'Arciana, 59/BIS","latitude":44.20259,"longitude":10.44944,"facebook":"ristorantecoldarciana","phone":"+390583649060","hours":[null,"07:30-15:00","07:30-15:00","07:30-15:00","07:30-22:00","07:30-22:00","07:30-22:00"],"c":4164},
+{"id":"osm-n290277066","name":"Ostaria della Peschiera","categoria":"Ristorante","latitude":44.2655,"longitude":10.49706,"c":3797},
+{"id":"osm-n3072940859","name":"Rifugio Il crinale","categoria":"Ristorante","latitude":44.282,"longitude":10.40146,"tags":["italiana"],"websiteURL":"https://www.infofebbio.com/","phone":"+393355839755","hoursText":"closed","c":3780},
+{"id":"osm-n3072948142","name":"Rifugio San Lorenzo","categoria":"Ristorante","latitude":44.28791,"longitude":10.41724,"websiteURL":"https://www.infofebbio.com/","phone":"+393355839755","hoursText":"closed","c":3780},
+{"id":"osm-n3939344788","name":"Pizzeria Bar Costi","categoria":"Pizza","latitude":44.27558,"longitude":10.4782,"c":3780},
+{"id":"osm-w235156760","name":"Hotel Ristorante Casone di Profecchia","categoria":"Ristorante","latitude":44.21163,"longitude":10.44532,"c":4164},
+{"id":"ov-962404ddf81148af","name":"Rifugio Pianvallese","categoria":"Ristorante","latitude":44.28492,"longitude":10.43122,"facebook":"423572514360550","phone":"+393388926786","c":3780},
+{"id":"osm-n1868449671","name":"da Donà","categoria":"Caffè","address":"Piazza Lama Golese 2/a","latitude":44.29803,"longitude":10.42956,"tags":["italiana"],"phone":"+390522800157","c":3780},
+{"id":"osm-n806453160","name":"Amorotto RistoBar","categoria":"Bar","address":"Piazza Umberto Monti, 10","latitude":44.2536,"longitude":10.47513,"facebook":"107116212222744","phone":"+390522807131","c":3780},
+{"id":"osm-n4587856143","name":"Rifugio Armaduk","categoria":"Ristorante","address":"Piste Di Febbio","latitude":44.28911,"longitude":10.41371,"facebook":"Rifugio-Armaduk-Febbio-Michel-456400814740916","phone":"+393355839755","c":3780},
+{"id":"ov-2ac8f3ad30e3425d","name":"Forno Gaspari Michela","categoria":"Panetteria","address":"Via Cà del Ponte 19","latitude":44.25348,"longitude":10.47573,"phone":"+390522807138","c":3780},
+{"id":"ov-33e582bc899845dd","name":"Rifugio Battisti","categoria":"Ristorante","address":"Via Lama Lite, 1","latitude":44.26186,"longitude":10.41268,"instagramHandle":"rifugio_battisti","websiteURL":"http://www.rifugio-battisti.it/","facebook":"230845897114932","phone":"+390522897497","c":3781},
+{"id":"ov-6c4160cd373a4468","name":"Ristorante Alla Peschiera","categoria":"Ristorante","address":"Via Provinciale, 1","latitude":44.26566,"longitude":10.49729,"tags":["italiana"],"facebook":"469501756467209","phone":"+390536968275","c":3780},
+{"id":"osm-n3968260487","name":"Pizzeria Lama Gallina","categoria":"Pizza","address":"Via Rescadore","latitude":44.29832,"longitude":10.42802,"tags":["pizza"],"c":3780},
+{"id":"osm-n3339534605","name":"Alpe di Cusna Pizzeria Bistrot","categoria":"Pizza","address":"Via Rescadore 46","latitude":44.29668,"longitude":10.42786,"tags":["pizza","regionale","asporto"],"instagramHandle":"alpedicusna","websiteURL":"https://alpedicusna.com/","phone":"+3905221074299","c":3780},
+{"id":"osm-n1868449679","name":"Mony & Miky","categoria":"Caffè","address":"Via Rescadore, 64","latitude":44.2967,"longitude":10.42805,"tags":["italiana"],"facebook":"ristobar.monyandmiky","phone":"+390522800393","c":3780},
+{"id":"ov-a5563293c5564ab3","name":"Belvedere","categoria":"Pizza","address":"Via Sommaterra, 36","latitude":44.27751,"longitude":10.47903,"tags":["pizza"],"facebook":"1506898136291761","phone":"+393402658883","c":3780},
+{"id":"ov-ab471255ded7442f","name":"Centro Turistico il Casone","categoria":"Ristorante","address":"Via Statale, 5","latitude":44.21167,"longitude":10.44543,"tags":["italiana"],"instagramHandle":"ilcasonediprofecchia","websiteURL":"https://hotelilcasone.it/","facebook":"1165137556869959","phone":"+390583649028","c":4164},
+{"id":"osm-n3738664636","name":"Bar Mangiafuoco","categoria":"Caffè","address":"Via Val d'Asta 21a","latitude":44.29702,"longitude":10.45609,"phone":"+390522800241","c":3780},
+{"id":"ov-637630ee3f45486d","name":"Asprella Saloon","categoria":"Caffè","address":"Villa Minozzo 45","latitude":44.29665,"longitude":10.4287,"facebook":"322530251906856","c":3780}
+]

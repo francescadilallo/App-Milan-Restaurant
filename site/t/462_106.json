@@ -1,0 +1,18 @@
+[
+{"id":"osm-n12279573100","name":"Osteria Tipica Trentina","categoria":"Osteria","latitude":46.29632,"longitude":10.68813,"c":2893},
+{"id":"osm-n1843660150","name":"Bar Bazzega","categoria":"Caffè","latitude":46.29844,"longitude":10.69132,"tags":["dehor"],"c":2893},
+{"id":"osm-n1843699853","name":"Panificio Mezzana","categoria":"Panetteria","latitude":46.29823,"longitude":10.69059,"c":2893},
+{"id":"osm-n2732485798","name":"Bar Roma","categoria":"Caffè","latitude":46.29437,"longitude":10.68553,"c":2893},
+{"id":"osm-w169149660","name":"Bar Carolina","categoria":"Caffè","latitude":46.29698,"longitude":10.69472,"c":2893},
+{"id":"osm-w411716123","name":"Agriturismo Volpaia","categoria":"Ristorante","latitude":46.28593,"longitude":10.67308,"c":2893},
+{"id":"osm-w95744513","name":"Baita Velon","categoria":"Ristorante","latitude":46.27445,"longitude":10.64962,"tags":["regionale"],"c":2893},
+{"id":"ov-fc742ccabf05412b","name":"Bar Uceli","categoria":"Bar","latitude":46.29892,"longitude":10.69347,"facebook":"655952651510679","phone":"+390463758204","c":2893},
+{"id":"osm-w411716099","name":"Agritur Malgola","categoria":"Ristorante","address":"Località MALGOLA, 8","latitude":46.27815,"longitude":10.65497,"instagramHandle":"agritur_malgola","websiteURL":"https://agriturmalgola.com/","facebook":"452566938263712","phone":"+393479377841","c":2893},
+{"id":"ov-ae61bcf4bfa04a44","name":"Agritur Volpaia","categoria":"Ristorante","address":"Località Volpaia, 3","latitude":46.28597,"longitude":10.67305,"tags":["italiana"],"websiteURL":"http://www.agriturvolpaia.it/","facebook":"1742864209281371","phone":"+390463758393","c":2893},
+{"id":"ov-b83347e3682640ca","name":"Bio Agritur Maso Celesta","categoria":"Ristorante","address":"Sp94, 12","latitude":46.27808,"longitude":10.65117,"instagramHandle":"bioagriturmasocelesta","websiteURL":"http://www.bioagriturcelesta.it/","facebook":"305869186196405","phone":"+390463758065","c":2893},
+{"id":"ov-939f35ef27f44bb2","name":"Il Cantuccio","categoria":"Ristorante","address":"Via del Fontanino 23","latitude":46.29386,"longitude":10.68818,"websiteURL":"https://prenotazioni.cooperto.it/in/151adfe4-8352-49","phone":"+390463743024","c":2893},
+{"id":"osm-n13182019006","name":"Bar Centro Fondo","categoria":"Caffè","address":"Via della Prada","latitude":46.29045,"longitude":10.68151,"tags":["dehor","accessibile"],"facebook":"815763598521372","phone":"+390463090069","c":2893},
+{"id":"ov-fea2390ce03c4afd","name":"Steak Stube Baldo","categoria":"Ristorante","address":"Via della Prada 20","latitude":46.2946,"longitude":10.68926,"websiteURL":"http://www.baldo1000.com/","phone":"+390458530092","c":2893},
+{"id":"osm-n9851307739","name":"Pizzeria Dossi","categoria":"Pizza","address":"Via di Dossi 30","latitude":46.29336,"longitude":10.68309,"tags":["pizza"],"phone":"+390463758444","c":2893},
+{"id":"ov-91e4ad65ba6847d4","name":"Albergo Alpino","categoria":"Ristorante","address":"Via di Pizzano, 32","latitude":46.29626,"longitude":10.68803,"tags":["italiana"],"websiteURL":"http://www.albergoalpino.org","facebook":"926815404033040","phone":"+390463758144","c":2893}
+]

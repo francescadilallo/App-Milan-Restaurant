@@ -1,0 +1,11 @@
+[
+{"id":"ov-4f9c4fdcfab04155","name":"Locanda Minerva","categoria":"Ristorante","address":"Monte Minerva","latitude":40.50345,"longitude":8.47061,"instagramHandle":"locanda_minerva","websiteURL":"https://www.monteminervaexperience.com","facebook":"422294304615645","phone":"+393289226392","c":7584},
+{"id":"osm-n1966452923","name":"Boyl Bar","categoria":"Caffè","address":"Piazza Boyl","latitude":40.56244,"longitude":8.46034,"facebook":"115631666865047","phone":"+393491643655","c":7565},
+{"id":"ov-aa5022cef471449a","name":"Cicchetto Wine-bar Restaurant Sassari - Lounge Attitude","categoria":"Vineria","address":"Sassari","latitude":40.50285,"longitude":8.47193,"phone":"+393470004720","c":7584},
+{"id":"ov-8c96501e53ae4209","name":"Echoes Ristopub","categoria":"Pub","address":"Via Chiesa","latitude":40.56356,"longitude":8.46002,"facebook":"79709622075","phone":"+393485168431","c":7565},
+{"id":"ov-94c13c9883264207","name":"Pizzeria e Ristorante da Gianni","categoria":"Pizza","address":"Via Concordia, 9","latitude":40.50204,"longitude":8.47336,"tags":["pizza"],"facebook":"617877984914491","phone":"+390799333285","c":7584},
+{"id":"ov-b21441a841bb43fa","name":"Pizzanu's Pizzeria Ristorante","categoria":"Pizza","address":"Via Concordia, 9","latitude":40.50194,"longitude":8.47331,"tags":["pizza"],"facebook":"111138278051238","phone":"+390799148525","c":7584},
+{"id":"ov-8f38a20544d5482c","name":"Panificio Il Mulino","categoria":"Panetteria","address":"Via Nazionale, 231","latitude":40.50281,"longitude":8.47052,"facebook":"269314293241603","phone":"+39079960355","c":7584},
+{"id":"ov-1aeb412e2f754d76","name":"Aquarius","categoria":"Bar","address":"Via Nazionale, 235","latitude":40.50274,"longitude":8.47057,"facebook":"197768450783918","phone":"+39079961046","c":7584},
+{"id":"ov-7106ecb85fb34b96","name":"NOBU Cafè","categoria":"Bar","address":"Via Pietro Nenni, 9","latitude":40.55958,"longitude":8.46125,"facebook":"110595677395201","phone":"+39078940181","c":7565}
+]

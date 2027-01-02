@@ -1,0 +1,17 @@
+[
+{"id":"osm-n4482069544","name":"Malò","categoria":"Ristorante","address":"Piazza Garibaldi, 1","latitude":44.58751,"longitude":8.45917,"facebook":"237269863120440","phone":"+393481590570","hours":["12:00-14:00,19:00-20:30","12:00-14:00,19:00-20:30","12:00-14:00,19:00-20:30","12:00-14:00,19:00-20:30","12:00-14:00,19:00-20:30",null,"12:00-14:00,19:00-20:30"],"c":974},
+{"id":"osm-n2728709360","name":"Bar","categoria":"Bar","latitude":44.59161,"longitude":8.41759,"c":879},
+{"id":"osm-n4269799408","name":"Ristorante","categoria":"Ristorante","latitude":44.55221,"longitude":8.48227,"c":974},
+{"id":"ov-4099e37e28c642e8","name":"Dominique Fornage et Ecole du Vin Nobilis","categoria":"Ristorante","latitude":44.59047,"longitude":8.4375,"websiteURL":"http://www.ecole-nobilis.ch/","facebook":"2294503250665280","c":879},
+{"id":"ov-6a2ffa429eff44d7","name":"Il Laghetto","categoria":"Ristorante","address":"Frazione Cimaferle, 145","latitude":44.55503,"longitude":8.49269,"facebook":"347700948697060","phone":"+393467749432","c":974},
+{"id":"ov-f6c68ceeef6c465d","name":"Azienda Agrituristica Venatoria Monteacuto","categoria":"Ristorante","address":"Localita' Sardi, 8","latitude":44.52575,"longitude":8.43564,"websiteURL":"https://www.gruppodemaria.it","facebook":"584360868405505","phone":"+393483534998","c":964},
+{"id":"ov-4046e867587c4e5b","name":"La Dolcezza Di Ely","categoria":"Pasticceria","address":"Località Gelati 7","latitude":44.55189,"longitude":8.43682,"instagramHandle":"ladolcezzadiely","websiteURL":"http://www.ladolcezzadiely.com/","phone":"+393337874084","c":929},
+{"id":"ov-3f26193f85f54225","name":"Amaretti Virginia","categoria":"Panetteria","address":"Località Prapicinin, 6","latitude":44.50254,"longitude":8.48376,"instagramHandle":"amarettivirginiaofficial","websiteURL":"http://www.amarettivirginia.com/","facebook":"1382740028717531","phone":"+39019724119","c":1226},
+{"id":"ov-2b43f23f59674c5d","name":"Cascina Bavino","categoria":"Ristorante","address":"Pareto","latitude":44.52074,"longitude":8.40008,"tags":["italiana"],"facebook":"499804370374622","phone":"+393474758640","c":964},
+{"id":"osm-w267676976","name":"La Pesca","categoria":"Ristorante","address":"Pesca,15015, SP334, 2","latitude":44.55233,"longitude":8.44529,"facebook":"1422105534551485","phone":"+39014440430","c":879},
+{"id":"osm-n9752214851","name":"L'Osteria della Torre","categoria":"Osteria","address":"Piazza Umberto Terracini 27","latitude":44.59187,"longitude":8.42036,"facebook":"LOsteria-della-Torre-102592158797453","phone":"+393492133147","c":879},
+{"id":"ov-1f3189cc299c4936","name":"Restaurant Alpe Rosa","categoria":"Ristorante","address":"Regione Isola Buona, 7","latitude":44.57178,"longitude":8.42736,"tags":["italiana"],"phone":"+39014440140","c":929},
+{"id":"ov-d260debdd9074440","name":"A.P.S. di Braai - Ponzone","categoria":"Ristorante","address":"Via Grattarola Mario, 18","latitude":44.58501,"longitude":8.4599,"facebook":"864018410118555","phone":"+393444696314","c":974},
+{"id":"osm-n2723864397","name":"Albergo Ristorante Cacciatori","categoria":"Ristorante","address":"Via Moreno, 30","latitude":44.59397,"longitude":8.42098,"instagramHandle":"albergo_ristorante_cacciatori_","websiteURL":"http://www.cacciatoricartosio.com","facebook":"319993284757127","phone":"+393793535274","c":879},
+{"id":"ov-ac582170c0454e83","name":"Bar Ristorante Lo Scoiattolo","categoria":"Bar","address":"Villaggio Lo Scoiattolo 434","latitude":44.58711,"longitude":8.46049,"phone":"+390144378885","c":974}
+]

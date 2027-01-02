@@ -1,0 +1,13 @@
+[
+{"id":"osm-n12165598303","name":"Bar Sesse","categoria":"Bar","latitude":41.76221,"longitude":14.7335,"c":5762},
+{"id":"ov-993a8cb6720e4ae2","name":"Bar del Cavaliere","categoria":"Bar","latitude":41.7659,"longitude":14.77485,"facebook":"348980605474566","phone":"+393397222562","c":5762},
+{"id":"osm-n11155921452","name":"Bar H","categoria":"Bar","address":"Corso Umberto Primo 4","latitude":41.75324,"longitude":14.70618,"facebook":"109245964319865","c":5741},
+{"id":"ov-c1673d302b9f4f62","name":"Iam’c a magnà na pizza","categoria":"Pizza","address":"Nuovo centro abitato","latitude":41.70079,"longitude":14.72992,"tags":["pizza"],"facebook":"2237914879803816","phone":"+3908741918542","c":5742},
+{"id":"osm-n2768533701","name":"Bar Biferno","categoria":"Bar","address":"Strada Statale 647 S.N.C.","latitude":41.7233,"longitude":14.72329,"facebook":"190987821057429","phone":"+393499471243","c":5761},
+{"id":"osm-n12632866568","name":"Bar Pizzeria Gyros","categoria":"Pizza","address":"Via Cristoforo Colombo 37","latitude":41.71043,"longitude":14.7839,"tags":["pizza"],"phone":"+393494277406","c":5776},
+{"id":"ov-15384380d4eb4876","name":"Panificio Melfi","categoria":"Panetteria","address":"Via Nuova, 3","latitude":41.71141,"longitude":14.78073,"instagramHandle":"panificiomelfi2016","websiteURL":"https://amelfi5.wixsite.com/panificiomelfi","facebook":"358653817818017","phone":"+393466849111","c":5776},
+{"id":"osm-n11155906212","name":"Lassotto","categoria":"Cocktail Bar","address":"Via Roma","latitude":41.70133,"longitude":14.72962,"facebook":"100191581505062","phone":"+393791516300","c":5742},
+{"id":"osm-n11155927954","name":"Il Nuovo Bar Centrale","categoria":"Pub","address":"Via Vittorio Emanuele 16","latitude":41.75291,"longitude":14.70706,"tags":["dehor"],"facebook":"669047723250874","phone":"+393341760696","c":5741},
+{"id":"ov-ca35a8c88a6b4f60","name":"Il Castellino da Raffaele e Pina","categoria":"Pizza","address":"Via nuovo abitato snc","latitude":41.70138,"longitude":14.73341,"tags":["pizza"],"facebook":"424570251787870","phone":"+393277772425","c":5742},
+{"id":"ov-730ddad6a9ab4cb8","name":"Chalet Casalpiano","categoria":"Ristorante","address":"ViaContrada Santa Maria in Casalpiano","latitude":41.73066,"longitude":14.78297,"tags":["italiana"],"facebook":"1289351907813207","phone":"+393881038800","c":5776}
+]

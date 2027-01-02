@@ -1,0 +1,18 @@
+[
+{"id":"osm-n486605923","name":"La Taverna degli Etruschi","categoria":"Ristorante","latitude":42.2964,"longitude":11.6463,"phone":"+390766814104","c":4545},
+{"id":"osm-n6561377957","name":"Bikini Bar","categoria":"Bar","latitude":42.29529,"longitude":11.6343,"c":4545},
+{"id":"osm-w261273798","name":"Bar 2000","categoria":"Bar","latitude":42.24323,"longitude":11.69332,"tags":["accessibile"],"c":4545},
+{"id":"ov-99ae344238804dba","name":"Agriturismo Podere Giulio","categoria":"Ristorante","address":"Loc Pian Di Spille","latitude":42.27925,"longitude":11.67413,"instagramHandle":"poderegiulio","websiteURL":"http://www.poderegiulio.it/","facebook":"278877162173779","phone":"+393289867955","c":4545},
+{"id":"ov-3b493d9c4c7a404e","name":"Agriturismo-Bagaglia","categoria":"Ristorante","address":"Loc. Vaccareccia","latitude":42.27954,"longitude":11.67732,"facebook":"1728611440695588","phone":"+390766814082","c":4545},
+{"id":"ov-0a197a76bfaa4416","name":"Stabilimento Ristorante Villa del Mare","categoria":"Ristorante","address":"Località Spinicci","latitude":42.29118,"longitude":11.63882,"websiteURL":"http://www.stabilimentovilladelmare.it/","facebook":"169928606465206","phone":"+390766814135","c":4545},
+{"id":"ov-14bc10ef645d4ad9","name":"Da Angelo","categoria":"Ristorante","address":"Marina Velca","latitude":42.25629,"longitude":11.69516,"tags":["italiana"],"facebook":"1044027848944499","phone":"+390766810003","c":4545},
+{"id":"ov-cdb4a6bca7394d2a","name":"Bar Par4","categoria":"Bar","address":"Marina Velca Golf","latitude":42.25629,"longitude":11.69502,"facebook":"223233074198952","phone":"+393420366510","c":4545},
+{"id":"ov-e6b21e2e95aa4e76","name":"il tempio di artemide","categoria":"Ristorante","address":"Marina Velca Loc. Voltone","latitude":42.23649,"longitude":11.69583,"tags":["italiana"],"facebook":"131459340670593","phone":"+390699999996","c":4545},
+{"id":"ov-5bc184b6412f4136","name":"Bar Par 4 by Civicozero","categoria":"Bar","address":"Marina Velca, Via Olimpia","latitude":42.25568,"longitude":11.69737,"websiteURL":"https://civicozeroresort.com/","facebook":"100192863017883","phone":"+3907661903041","c":4545},
+{"id":"ov-0d97cf6af4534592","name":"Ristorante Brizi","categoria":"Ristorante","address":"S.S. Aurelia Km. 83","latitude":42.28493,"longitude":11.69012,"tags":["italiana"],"websiteURL":"http://www.hotelbrizi.com","c":4545},
+{"id":"ov-c33047503a154679","name":"Lo Sperone","categoria":"Ristorante","address":"Strada Comunale delle Grottelle - Pian di Spille","latitude":42.25077,"longitude":11.69808,"tags":["italiana"],"websiteURL":"http://www.allosperone.it/","facebook":"347095905318184","phone":"+390766812258","c":4545},
+{"id":"ov-c6525e86580c41d8","name":"Bar Celletti","categoria":"Bar","address":"Via Dei Tarquiniensi, Tarquinia, VT 01016","latitude":42.25582,"longitude":11.69542,"facebook":"125563147522159","phone":"+390766810010","c":4545},
+{"id":"ov-ab47c15ddd734ce1","name":"Artisan Bar Gelateria Millennium","categoria":"Gelateria","address":"Via dei Vulcenti","latitude":42.23838,"longitude":11.69463,"facebook":"917640815243104","phone":"+393894741824","c":4545},
+{"id":"ov-505ea8f3e4c64538","name":"Beach Cafè - Torre del Sole","categoria":"Cocktail Bar","address":"Via di Manica Lunga, 01016 Tarquinia VT, Italia","latitude":42.24251,"longitude":11.68949,"facebook":"107150131563634","c":4545},
+{"id":"osm-n13961450873","name":"Boa Sorte","categoria":"Ristorante","address":"Viale delle Nereidi","latitude":42.23429,"longitude":11.69747,"facebook":"91437557073","phone":"+393287333840","c":4545}
+]

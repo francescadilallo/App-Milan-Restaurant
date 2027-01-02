@@ -1,0 +1,22 @@
+[
+{"id":"osm-n3039963934","name":"Il Canto del Gusto","categoria":"Ristorante","latitude":43.02832,"longitude":11.15775,"tags":["regionale"],"hours":["19:30-23:00","19:30-23:00","19:30-23:00","19:30-23:00","19:30-23:00","19:30-23:00","19:30-23:00"],"c":4396},
+{"id":"osm-n3508554597","name":"Il Fornaccio","categoria":"Pizza","address":"Via Garibaldi 73","latitude":43.02481,"longitude":11.10859,"tags":["pizza"],"facebook":"ultralightpizza","phone":"+390564567413","hours":["18:30-23:30",null,"18:30-23:30","18:30-23:30","18:30-23:30","18:30-23:30","18:30-23:30"],"c":4396},
+{"id":"osm-n3508180085","name":"Momos Bar","categoria":"Bar","latitude":43.02567,"longitude":11.11286,"c":4396},
+{"id":"osm-w1095326032","name":"Dolce Forno","categoria":"Pizza","latitude":43.01001,"longitude":11.16781,"tags":["pizza","panificio"],"c":4396},
+{"id":"ov-530d9d70776048fc","name":"Scalvaia","categoria":"Bar","latitude":43.08912,"longitude":11.15229,"facebook":"187583891358336","c":4357},
+{"id":"osm-n1321434326","name":"Le Fredde Lune","categoria":"Gelateria","address":"Corso Roma, 1","latitude":43.01039,"longitude":11.16766,"facebook":"100065345119047","phone":"+393387060010","c":4396},
+{"id":"ov-3c719e85ab3c46f3","name":"Fuori Orario","categoria":"Bar","address":"Corso Roma, 29","latitude":43.01093,"longitude":11.16736,"facebook":"792142250809991","phone":"+390564565167","c":4396},
+{"id":"ov-c774c196bf5b4c1c","name":"Bar Moderno","categoria":"Cocktail Bar","address":"Corso Roma, 41","latitude":43.01127,"longitude":11.16712,"facebook":"424152964396592","phone":"+390564565642","c":4396},
+{"id":"ov-d41e0f78b14b47de","name":"La Tavolaccia di Castagnoli Clarissa","categoria":"Ristorante","address":"Largo Garibaldi 14","latitude":43.00977,"longitude":11.16816,"phone":"+390564565025","c":4396},
+{"id":"ov-9f191f281806444a","name":"Ristorante In Borgo","categoria":"Ristorante","address":"Largo Giuseppe Garibaldi, 14","latitude":43.00982,"longitude":11.16805,"facebook":"108965078025034","phone":"+393393737043","c":4396},
+{"id":"ov-b025a04989604e29","name":"Tenuta Aia Vecchia","categoria":"Pizza","address":"Località Pod. Aia Vecchia","latitude":43.00885,"longitude":11.12171,"tags":["pizza"],"websiteURL":"http://www.tenuta-aia-vecchia.info","phone":"+390564567444","c":4396},
+{"id":"ov-20b17ca73af54c47","name":"Lalocandadiaurora","categoria":"Ristorante","address":"Strada Vicinale Selvolina, 18","latitude":43.01513,"longitude":11.16626,"instagramHandle":"la_locandadiaurora","facebook":"107969443904778","phone":"+3905641886268","c":4396},
+{"id":"osm-n3508180005","name":"Ristorante Pizzeria Da Momo","categoria":"Pizza","address":"Via Camillo Benso di Cavour, 16","latitude":43.02564,"longitude":11.11282,"tags":["italiana","pizza"],"facebook":"634016113350211","phone":"+390564569701","c":4396},
+{"id":"osm-n2326202353","name":"Bar vineria La Combriccola","categoria":"Vineria","address":"Via Cesare Battisti, 12","latitude":43.07388,"longitude":11.15387,"facebook":"310470039572109","phone":"+390564575458","c":4396},
+{"id":"ov-ba1e57f22d6044cb","name":"Gastropub - Il Glicine","categoria":"Pub","address":"Via Giuseppe Garibaldi 48","latitude":43.0252,"longitude":11.10891,"phone":"+393931980753","c":4396},
+{"id":"ov-a5ecff21d92e44e7","name":"Muzzi, Nelli & Cavina","categoria":"Panetteria","address":"Via Nazionale, 27","latitude":43.00794,"longitude":11.17034,"facebook":"184008768467258","phone":"+390564565149","c":4396},
+{"id":"osm-w1095326028","name":"Dal Conte Al Picio Matto","categoria":"Ristorante","address":"Via Quattro Novembre 31","latitude":43.00869,"longitude":11.16903,"tags":["italiana","regionale"],"facebook":"PicioMatto","phone":"+390564565412","c":4396},
+{"id":"osm-n2590042227","name":"Il Boscaiolo","categoria":"Ristorante","address":"Via Senese 18","latitude":43.07358,"longitude":11.15397,"phone":"+390564575492","c":4396},
+{"id":"ov-5a12a3b77c904645","name":"La Rosa Blu","categoria":"Ristorante","address":"Via dei Venturi","latitude":43.01514,"longitude":11.16616,"phone":"+390564563331","c":4396},
+{"id":"osm-n998383848","name":"Osteria Capanna","categoria":"Osteria","address":"Via la Nociona, 1","latitude":43.08951,"longitude":11.15268,"tags":["italiana"],"facebook":"1425547294419262","phone":"+390577759059","c":4357}
+]

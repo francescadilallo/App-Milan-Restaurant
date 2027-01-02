@@ -1,0 +1,21 @@
+[
+{"id":"osm-n2229899064","name":"Sorgente Sorgeto","categoria":"Ristorante","latitude":40.69948,"longitude":13.8781,"c":5086},
+{"id":"osm-n6555322240","name":"Antica Fattoria Greca Chiarito","categoria":"Ristorante","latitude":40.69903,"longitude":13.87896,"c":5086},
+{"id":"osm-n7086785747","name":"Lo Scoglio","categoria":"Ristorante","address":"Via Cava Ruffano, 58","latitude":40.6992,"longitude":13.89069,"facebook":"1668892336740853","phone":"+39081904412","c":5133},
+{"id":"osm-n7086805993","name":"Deus Neptunus","categoria":"Ristorante","address":"Via Chiaia Delle Rose, 13","latitude":40.69828,"longitude":13.89155,"facebook":"278863295615888","phone":"+393498471986","c":5133},
+{"id":"ov-403bac120a4b43b4","name":"Ristorante il Ponte","categoria":"Ristorante","address":"Via Chiaia delle Rose 89","latitude":40.69955,"longitude":13.89104,"tags":["italiana"],"phone":"+39081904255","c":5133},
+{"id":"ov-30fc8f8742eb4b31","name":"Casa Celestino","categoria":"Ristorante","address":"Via Chiaia di Rose","latitude":40.69741,"longitude":13.89246,"tags":["italiana"],"websiteURL":"http://www.casacelestino.it/","facebook":"776086782498118","phone":"+3908118187357","c":5133},
+{"id":"ov-d9accb92c7ab4237","name":"Ristorante La Conchiglia","categoria":"Ristorante","address":"Via Chiaia di Rose","latitude":40.69709,"longitude":13.89275,"tags":["pesce"],"facebook":"151643135008840","phone":"+393357102726","c":5133},
+{"id":"ov-91ec467de3fe42c8","name":"Enoteca la stadera","categoria":"Vineria","address":"Via Comandante Maddalena, 15","latitude":40.69731,"longitude":13.89365,"facebook":"1837516909883903","phone":"+393312137102","c":5133},
+{"id":"osm-n9764849117","name":"La Tavernetta Del Pirata","categoria":"Ristorante","address":"Via Darsena Di Sant'Angelo 1","latitude":40.69679,"longitude":13.89347,"tags":["deli","italiana","pesce","dehor"],"facebook":"2215354661832236","c":5133},
+{"id":"ov-1c8cd5d77c5941fc","name":"La Brezza","categoria":"Ristorante","address":"Via Nazario Sauro","latitude":40.69539,"longitude":13.89229,"instagramHandle":"labrezzabeachclub","facebook":"108981221845223","phone":"+393338509292","c":5133},
+{"id":"ov-e26e4a18baf442af","name":"Dolce e la Vita","categoria":"Ristorante","address":"Via Nazario Sauro, 10","latitude":40.69719,"longitude":13.89304,"tags":["italiana"],"facebook":"550013571804393","phone":"+393331438184","c":5133},
+{"id":"ov-a409bfd4e6384977","name":"Roccobarocco","categoria":"Bar","address":"Via Nazario Sauro, 12","latitude":40.69703,"longitude":13.89283,"facebook":"1444210058998520","phone":"+39081999804","c":5133},
+{"id":"osm-n4338314491","name":"Ridente","categoria":"Bar","address":"Via Nazario Sauro, 5","latitude":40.69675,"longitude":13.89295,"facebook":"180298128689542","phone":"+39081999837","c":5133},
+{"id":"ov-25d570d5d53b46d7","name":"Ranucci Ischia","categoria":"Ristorante","address":"Via Sant'Angelo 92/94 Via Luigi Mazzella 86","latitude":40.69703,"longitude":13.89329,"facebook":"969351743189636","phone":"+393480902818","c":5133},
+{"id":"osm-n4338314490","name":"Dal Pescatore","categoria":"Pizza","address":"Via Sant'Angelo, 5","latitude":40.69691,"longitude":13.89324,"tags":["italian pizza","dehor"],"websiteURL":"http://www.santangelodischia.com/","facebook":"239624942732792","phone":"+39081999206","c":5133},
+{"id":"ov-132d125589b84387","name":"Ristorante Il Pirata Sant' Angelo","categoria":"Ristorante","address":"Via Sant'Angelo, 77","latitude":40.69682,"longitude":13.89355,"tags":["italiana"],"websiteURL":"http://www.ilpirataceramiche.com/","facebook":"113478032069042","phone":"+39081999251","c":5133},
+{"id":"ov-9a201a3c867c44f1","name":"Pizzeria DA Pasquale","categoria":"Pizza","address":"Via Sant'Angelo, 79","latitude":40.69721,"longitude":13.89312,"tags":["pizza"],"websiteURL":"http://www.dapasquale.it","facebook":"240000709367062","phone":"+39081904208","c":5133},
+{"id":"ov-bb92b693fea54955","name":"Trattoria Marisa","categoria":"Osteria","address":"Via chiaia di rose, 89","latitude":40.69943,"longitude":13.89104,"facebook":"1053184464547942","phone":"+393278041026","c":5133},
+{"id":"ov-8404cb90bd2e4483","name":"Lido Carpe Diem","categoria":"Ristorante","address":"via nazario sauro","latitude":40.69727,"longitude":13.89326,"facebook":"208148265879185","phone":"+39081999286","c":5133}
+]

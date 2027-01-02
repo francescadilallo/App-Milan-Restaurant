@@ -1,0 +1,20 @@
+[
+{"id":"osm-n12115421026","name":"Ghiaccio e Fuoco","categoria":"Ristorante","latitude":44.27441,"longitude":7.95561,"tags":["dehor"],"c":726},
+{"id":"osm-n13516692651","name":"Le mura di Malapaga","categoria":"Ristorante","latitude":44.27705,"longitude":7.91402,"c":637},
+{"id":"osm-n13516897018","name":"Panetteria Nasi","categoria":"Panetteria","latitude":44.23918,"longitude":7.90371,"c":637},
+{"id":"osm-n13629574618","name":"La Baita","categoria":"Caffè","latitude":44.26304,"longitude":7.95256,"tags":["italiana"],"c":726},
+{"id":"osm-n14320386227","name":"Agriturismo I Monti","categoria":"Ristorante","latitude":44.27889,"longitude":7.90851,"tags":["regionale"],"phone":"+393490861819","c":637},
+{"id":"osm-n1779688399","name":"Trattoria Roma","categoria":"Osteria","latitude":44.2771,"longitude":7.91452,"c":637},
+{"id":"ov-6779ebe067ea48a4","name":"Agriturismo Il Balzo","categoria":"Ristorante","latitude":44.2846,"longitude":7.9576,"tags":["italiana"],"websiteURL":"http://www.campagnaamicacuneo.it/","facebook":"1362299767248203","phone":"+393332297816","c":726},
+{"id":"osm-n1046045485","name":"Gallo di Monte","categoria":"Bar","address":"Colle di Casotto 18","latitude":44.2172,"longitude":7.94432,"facebook":"278706675333484","phone":"+393492922597","c":573},
+{"id":"ov-c16d7a54e2f64c02","name":"bar sporting","categoria":"Bar","address":"Piazza Guglielmo Marconi, 29","latitude":44.29083,"longitude":7.96678,"facebook":"129728870217412","phone":"+393478617925","c":726},
+{"id":"ov-abfa4aab9b5f4c0f","name":"Il Biscottificio di Pamparato di Cristiano Mugavero e Giuseppina Magrì","categoria":"Panetteria","address":"Via Cantone, 79","latitude":44.27726,"longitude":7.91392,"instagramHandle":"biscottificiopamparato","websiteURL":"https://shop.ilbiscottificiodipamparato.it/","facebook":"278552418942231","phone":"+393472458594","c":637},
+{"id":"ov-d18549525b80466d","name":"Ristorante Pizzeria Il Rustico","categoria":"Pizza","address":"Via Chiesa, 36","latitude":44.28171,"longitude":7.90351,"tags":["pizza"],"facebook":"483373361749686","phone":"+390174351170","c":637},
+{"id":"osm-n1779578030","name":"Albergo Alpi","categoria":"Caffè","address":"Via Marconi, 44","latitude":44.27714,"longitude":7.91361,"tags":["accessibile"],"instagramHandle":"albergoalpi","websiteURL":"https://albergoalpi.com/","facebook":"106833889025051","phone":"+390174247644","c":637},
+{"id":"osm-n6178976640","name":"Pizzeria Gelateria Bar \"da Walter\"","categoria":"Gelateria","address":"Via Martini 3","latitude":44.29093,"longitude":7.96498,"phone":"+39017473129","c":726},
+{"id":"ov-c9509fb0a06b458e","name":"Albergo Ristorante S.Martino","categoria":"Ristorante","address":"Via Martini, 18","latitude":44.2934,"longitude":7.96428,"websiteURL":"http://www.violasanmartino.it/","facebook":"481865185344113","phone":"+39017473110","c":726},
+{"id":"ov-2319ba5cc89f4396","name":"Albergo Belsit","categoria":"Ristorante","address":"Via Rialdo 7","latitude":44.29139,"longitude":7.96541,"websiteURL":"https://albergo-belsit.italiavacanzeindimenticabili.top/","c":726},
+{"id":"osm-n2178270906","name":"Panetteria Lisbona Tomatis","categoria":"Panetteria","address":"Via Roma, 58","latitude":44.27684,"longitude":7.91431,"instagramHandle":"lisbona_tomatis","websiteURL":"http://www.lisbonatomatis.it","facebook":"120344534711693","phone":"+390174351127","c":637},
+{"id":"ov-04c8b198e6f24c83","name":"Al Buca","categoria":"Pizza","address":"Via San Grato, 46","latitude":44.27932,"longitude":7.96128,"tags":["pizza"],"facebook":"610778225655305","phone":"+390174730082","c":726},
+{"id":"osm-n420127156","name":"La locanda del Mulino","categoria":"Ristorante","address":"Via Santa Libera, 13","latitude":44.23972,"longitude":7.90412,"instagramHandle":"locandadelmulino","websiteURL":"http://locandadelmulino.it/","facebook":"304828086692486","phone":"+390174351007","c":637}
+]

@@ -1,0 +1,16 @@
+[
+{"id":"osm-n7404634041","name":"Prosciutteria Sous Le Pont de Bosses","categoria":"Ristorante","address":"1","latitude":45.83476,"longitude":7.18462,"tags":["italiana"],"websiteURL":"https://www.prosciuttificiodebosses-aosta.it/","phone":"+390165516060","hours":["08:00-12:00,13:30-17:30","08:00-12:00,13:30-17:30","08:00-12:00,13:30-17:30","08:00-12:00,13:30-17:30","08:00-12:00,13:30-17:30",null,null],"c":1095},
+{"id":"osm-n14070855235","name":"Ristorante Du Lac","categoria":"Ristorante","latitude":45.86763,"longitude":7.16573,"c":1095},
+{"id":"osm-n2385635346","name":"Da Tonino","categoria":"Bar","latitude":45.82192,"longitude":7.17953,"c":1095},
+{"id":"osm-n5577106429","name":"Prosciutteria Sous Le Pont De Bosses","categoria":"Ristorante","latitude":45.82375,"longitude":7.18312,"c":1095},
+{"id":"osm-r17911100","name":"Hôtel de l'Hospice","categoria":"Ristorante","latitude":45.86906,"longitude":7.17068,"c":1095},
+{"id":"osm-w1546995512","name":"La Tabla Garnia","categoria":"Caffè","latitude":45.8681,"longitude":7.16545,"c":1095},
+{"id":"osm-w1546995513","name":"Fondation Barry","categoria":"Caffè","latitude":45.86805,"longitude":7.16544,"c":1095},
+{"id":"osm-w83164173","name":"Enoetica","categoria":"Bar","latitude":45.86128,"longitude":7.15979,"c":1095},
+{"id":"osm-w87386063","name":"Mont Joux","categoria":"Caffè","latitude":45.8688,"longitude":7.1713,"c":1095},
+{"id":"ov-da4aedefc6cd4220","name":"Grand Golliat Ristorante E Chambres D'hotes","categoria":"Ristorante","address":"Località Arp Du Jeu 1","latitude":45.82785,"longitude":7.15819,"phone":"+390165780108","c":1095},
+{"id":"osm-n11730393007","name":"Arp du Jeu","categoria":"Ristorante","address":"Località Arp du Jeu, 3","latitude":45.82863,"longitude":7.15638,"facebook":"301859650287338","phone":"+390165780810","c":1095},
+{"id":"ov-5b13fce141804c91","name":"Le Nouveau Foyer","categoria":"Pizza","address":"Località, Rue De Flassin, 1","latitude":45.81966,"longitude":7.19476,"tags":["pizza"],"facebook":"1137965602899179","phone":"+39016578575","c":1095},
+{"id":"ov-51f6992203ae4c9a","name":"Praz d'Arc Chez Lugon","categoria":"Bar","address":"Ss27, 27","latitude":45.85546,"longitude":7.15083,"facebook":"1722415208041503","phone":"+393281279040","c":1095},
+{"id":"ov-aac4a2e548324214","name":"Chalet Sétzié Gressoney-Bar Bistrot e area pic nic","categoria":"Bar","address":"località Bieltschocke.","latitude":45.86122,"longitude":7.16008,"facebook":"132251123527688","phone":"+393356012847","c":1095}
+]

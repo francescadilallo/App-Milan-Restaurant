@@ -1,0 +1,19 @@
+[
+{"id":"osm-n2225248747","name":"Bar Gelateria Ruocco","categoria":"Gelateria","latitude":40.15106,"longitude":15.32301,"c":5319},
+{"id":"osm-n3072919926","name":"Ristorante Pizzeria La Baita","categoria":"Pizza","latitude":40.17347,"longitude":15.30817,"c":5314},
+{"id":"osm-w424377351","name":"Bar Red Lake","categoria":"Caffè","latitude":40.16086,"longitude":15.30812,"c":5314},
+{"id":"osm-w424377360","name":"KUMBAR","categoria":"Caffè","latitude":40.16171,"longitude":15.3079,"c":5314},
+{"id":"osm-w981846394","name":"Agriturismo Amaltea","categoria":"Ristorante","latitude":40.13134,"longitude":15.38979,"c":5335},
+{"id":"ov-9dec87b0b93a4ad0","name":"Bar/Ristorante/Pizzeria Valente da Assunta","categoria":"Pizza","latitude":40.13862,"longitude":15.3257,"tags":["pizza"],"facebook":"109440170874177","phone":"+393808940996","c":5335},
+{"id":"ov-24438fb178914c21","name":"Pizzeria Ante Elios","categoria":"Pizza","address":"Corso Giovanni Bovio, 182","latitude":40.16397,"longitude":15.3715,"tags":["pizza"],"facebook":"568153556621576","phone":"+393479914331","c":5335},
+{"id":"osm-n2225248727","name":"Bar Gelateria Pasticceria Rizzo","categoria":"Gelateria","address":"Corso Umberto I, 79","latitude":40.15237,"longitude":15.32194,"facebook":"789407664432490","phone":"+393336564852","c":5319},
+{"id":"ov-1065601f32f64505","name":"Zafferano Montanese","categoria":"Bar","address":"Corso Umberto I, 8","latitude":40.16167,"longitude":15.36092,"websiteURL":"http://www.montanese.it/","facebook":"548613242288210","phone":"+393779758347","c":5335},
+{"id":"ov-b12d04bf847543fe","name":"Ristorante Fattoria Del Gelso Bianco","categoria":"Ristorante","address":"Località Gelso","latitude":40.13532,"longitude":15.32136,"phone":"+393203056227","c":5335},
+{"id":"ov-b1b05848217744ce","name":"My Way Lounge Bar","categoria":"Bar","address":"Piazza Umberto I","latitude":40.16127,"longitude":15.30791,"facebook":"177454582875423","c":5314},
+{"id":"ov-021a2cc2305c46d7","name":"Bar Centrale da Pedro","categoria":"Bar","address":"Unnamed Road","latitude":40.14495,"longitude":15.35732,"facebook":"519007431775306","phone":"+393409671116","c":5335},
+{"id":"ov-ecb4862622d046a6","name":"La Baita Cuccaro Vetere","categoria":"Ristorante","address":"Via Caccia Volpe","latitude":40.15602,"longitude":15.36526,"facebook":"103113434756656","phone":"+393770919332","c":5335},
+{"id":"ov-014bc4eb681b415b","name":"Elixir 1001","categoria":"Bar","address":"Via Dante Alighieri, 7","latitude":40.15216,"longitude":15.32206,"facebook":"315455251643618","phone":"+393272371724","c":5319},
+{"id":"ov-88ba0450e1ab4d05","name":"Ristorante La Terrazza","categoria":"Ristorante","address":"Via Montauro 1","latitude":40.13862,"longitude":15.33016,"phone":"+393333260522","c":5335},
+{"id":"ov-2587d33f89384c61","name":"Sweet Fusion Gelateria Artigianale","categoria":"Gelateria","address":"Via di G. Ruocco","latitude":40.15105,"longitude":15.32079,"facebook":"206034210011913","phone":"+390974050144","c":5319},
+{"id":"ov-ec8aa617756c4780","name":"80 Voglia di Gelato","categoria":"Gelateria","address":"bivio, Via malandrini, 18","latitude":40.16229,"longitude":15.35841,"websiteURL":"https://giftcard.sumup.io/order/GXRWEJZ/gelateria-artigianale-80vogliadigelato-","facebook":"293744364061479","phone":"+393295690605","c":5335}
+]

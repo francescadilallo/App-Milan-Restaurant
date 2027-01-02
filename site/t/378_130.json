@@ -1,0 +1,14 @@
+[
+{"id":"osm-n10960318371","name":"Bar del Centro","categoria":"Pub","latitude":37.89807,"longitude":13.0959,"c":6561},
+{"id":"osm-w112395830","name":"Al Baglio","categoria":"Pizza","latitude":37.89722,"longitude":13.09579,"tags":["italiana","pizza"],"c":6561},
+{"id":"ov-5747c3da8e364021","name":"Bar del Certro","categoria":"Bar","latitude":37.89805,"longitude":13.09594,"facebook":"204036086747112","phone":"+393336092288","c":6561},
+{"id":"ov-68ad0ee9d4b045a8","name":"Fondovalle Sciacca Palermo","categoria":"Bar","latitude":37.81176,"longitude":13.05322,"facebook":"638059946253717","c":6533},
+{"id":"ov-3da0b1e78ebc4392","name":"Al Baretto","categoria":"Ristorante","address":"Atrio, 2, Via Principe, 13","latitude":37.89718,"longitude":13.09578,"facebook":"413818565879584","phone":"+393204627200","c":6561},
+{"id":"ov-c59c023eb34a4c6e","name":"L'arte dei Sapori","categoria":"Panetteria","address":"Via Badolato, 32","latitude":37.89749,"longitude":13.09421,"facebook":"102045204517461","phone":"+393273225409","c":6561},
+{"id":"ov-4ab1f3414b2643e2","name":"Royal","categoria":"Bar","address":"Via Calvario, 48","latitude":37.89977,"longitude":13.09821,"facebook":"110346326995836","phone":"+393404630723","c":6561},
+{"id":"ov-bb5b368f47fa497d","name":"Blu Bar","categoria":"Pub","address":"Via Eugenio Montale, 1","latitude":37.89011,"longitude":13.09806,"facebook":"1762525117319357","phone":"+393299664159","c":6561},
+{"id":"osm-n13071997992","name":"Fazio","categoria":"Panetteria","address":"Via Giovanni Pascoli 28","latitude":37.89511,"longitude":13.09461,"c":6561},
+{"id":"ov-90ae38b6604e48fc","name":"A Cannara Marino","categoria":"Pizza","address":"Via Principe di Camporeale, 82","latitude":37.89626,"longitude":13.09622,"tags":["pizza"],"facebook":"1116751052048685","phone":"+393886537642","c":6561},
+{"id":"ov-40a650fbf01a4aa8","name":"Terra e Putia","categoria":"Ristorante","address":"Via Roma, 18","latitude":37.89803,"longitude":13.09557,"instagramHandle":"terraeputiacamporeale","facebook":"241265439060817","phone":"+393773528124","c":6561},
+{"id":"ov-e5ff93ce70774722","name":"Baglio a Cannara Marino","categoria":"Pizza","address":"Via Vittorio Alfieri, 51","latitude":37.898,"longitude":13.09007,"tags":["pizza"],"websiteURL":"http://www.marinovini.com/#!/degustazioni","facebook":"331606434225269","phone":"+39092436755","c":6561}
+]

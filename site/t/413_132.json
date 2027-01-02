@@ -1,0 +1,16 @@
+[
+{"id":"osm-n675743370","name":"Trattoria pizzeria Cipolla","categoria":"Pizza","latitude":41.35773,"longitude":13.24006,"c":4778},
+{"id":"osm-w207617378","name":"Pizzeria la Valle","categoria":"Pizza","latitude":41.31363,"longitude":13.23567,"tags":["pizza"],"c":4781},
+{"id":"ov-8602578ff1d9409b","name":"Terrracina Torre Cannetto","categoria":"Ristorante","latitude":41.3053,"longitude":13.29382,"tags":["carne"],"facebook":"412808698755708","c":4756},
+{"id":"osm-n1362995367","name":"Hansel e Gretel","categoria":"Pizza","address":"20","latitude":41.35881,"longitude":13.29052,"tags":["pizza"],"facebook":"875101009221502","phone":"+390771551073","c":4764},
+{"id":"ov-8f20ed1133d64c97","name":"Ristorante Le Sorgenti","categoria":"Ristorante","address":"Ss7, 216","latitude":41.30825,"longitude":13.20285,"tags":["italiana"],"facebook":"1397509690575695","phone":"+390773772524","c":4781},
+{"id":"ov-752e6f3935204123","name":"Trattoria Campo Soriano","categoria":"Pizza","address":"Strada Campo Soriano","latitude":41.33889,"longitude":13.2575,"tags":["pizza"],"phone":"+390773709852","c":4781},
+{"id":"ov-e4d0207dc6064ece","name":"Trattoria Campo Soriano","categoria":"Osteria","address":"Strada Campo Soriano","latitude":41.35774,"longitude":13.24021,"tags":["griglia"],"phone":"+390773709852","c":4778},
+{"id":"ov-5e426ce375cc4d11","name":"97 Braceria Pizzeria by Pietro","categoria":"Pizza","address":"Via Appia Km 97.000","latitude":41.30152,"longitude":13.24374,"tags":["pizza"],"facebook":"179974445840952","phone":"+393401031263","c":4781},
+{"id":"ov-b05f87fc3a7f4b6d","name":"Bistrot Le Palme Village","categoria":"Ristorante","address":"Via Appia, 198","latitude":41.30166,"longitude":13.22113,"tags":["francese"],"instagramHandle":"lepalmevillage","websiteURL":"http://www.lepalmevillage.it/","facebook":"1581224475448844","phone":"+393473382978","c":4781},
+{"id":"ov-ecd93df7563d4b19","name":"Agriturismo Paradiso di Barchi","categoria":"Ristorante","address":"Via Appia, km 106","latitude":41.3064,"longitude":13.28636,"tags":["italiana"],"websiteURL":"http://www.paradisodibarchi.it/","facebook":"275898106238654","phone":"+390773721017","c":4781},
+{"id":"ov-d0a718002ca14a3b","name":"Agriturismo il colle","categoria":"Ristorante","address":"Via Appia, km 98","latitude":41.30336,"longitude":13.21598,"tags":["italiana"],"websiteURL":"http://agriturismoilcolle.com/","facebook":"107981911479958","phone":"+393473147023","c":4781},
+{"id":"ov-3920ccc96f124f3e","name":"La Valle","categoria":"Bar","address":"Via Croce Di San Silviano","latitude":41.31025,"longitude":13.24024,"facebook":"310094746585134","phone":"+390773703692","c":4781},
+{"id":"ov-c2e5e9cd2125461d","name":"La Valle","categoria":"Bar","address":"Via Croce Di San Silviano","latitude":41.30934,"longitude":13.2317,"facebook":"310094746585134","phone":"+390773703692","c":4781},
+{"id":"ov-bdfb3a2aa25f4839","name":"Il Bocciolo bar-pizzeria","categoria":"Pizza","address":"Via S.Antonio, 3749","latitude":41.30094,"longitude":13.29893,"tags":["pizza"],"facebook":"945464745473846","phone":"+393517812905","c":4756}
+]

@@ -1,0 +1,14 @@
+[
+{"id":"osm-n12879160442","name":"Sangre Rojo","categoria":"Ristorante","latitude":38.50391,"longitude":14.92785,"hours":["19:00-23:00","19:00-23:00",null,"19:00-23:00","19:00-23:00","19:00-23:00","19:00-23:00"],"c":6665},
+{"id":"osm-n12075827329","name":"Sangre Rojo","categoria":"Ristorante","address":"c/da Sangue rosso Quattropani","latitude":38.50389,"longitude":14.92783,"tags":["italiana"],"instagramHandle":"ristorantesangrerojo","websiteURL":"https://www.sangrerojo.it/","facebook":"1220043501462799","phone":"+393382909524","hours":["19:00-22:30","19:00-22:30","19:00-22:30","19:00-22:30","19:00-22:00","19:00-22:30","19:00-22:30"],"c":6665},
+{"id":"osm-n2320159594","name":"Auroria","categoria":"Ristorante","latitude":38.51929,"longitude":14.94593,"c":6665},
+{"id":"osm-n5277110322","name":"Alavanca","categoria":"Bar","latitude":38.51361,"longitude":14.91268,"c":6665},
+{"id":"osm-n9861087027","name":"Naghe cafè","categoria":"Bar","latitude":38.51922,"longitude":14.94377,"c":6665},
+{"id":"osm-n9874745546","name":"fancappero","categoria":"Ristorante","latitude":38.51779,"longitude":14.9596,"c":6665},
+{"id":"osm-w422986612","name":"À Zà Tonuzza","categoria":"Ristorante","latitude":38.51459,"longitude":14.91809,"c":6665},
+{"id":"ov-b2cf0093489d4b80","name":"Agriturismo \"Tivoli\"","categoria":"Ristorante","latitude":38.50642,"longitude":14.91109,"websiteURL":"http://www.agriturismolipari.com/","facebook":"156633044385813","phone":"+390909886031","c":6665},
+{"id":"ov-520dcf609172430b","name":"Aurora Beach Club Lipari","categoria":"Cocktail Bar","address":"Via Giuseppe Mazzini, 60","latitude":38.51933,"longitude":14.93993,"facebook":"101515035479652","phone":"+39090240440","c":6665},
+{"id":"osm-n9861052746","name":"Al tramonto","categoria":"Ristorante","address":"Via Giuseppe Mazzini, Località","latitude":38.51926,"longitude":14.94061,"tags":["italiana","local","pesce"],"websiteURL":"https://www.estateolie.net/isole-eolie/ristorante-al-tramonto-acquacalda/","facebook":"121666161815858","phone":"+390909821094","hoursText":"\"depends on the season\"","c":6665},
+{"id":"ov-1d15f22704bf4ae1","name":"Ristorante Da Lauro","categoria":"Ristorante","address":"Via Rocche","latitude":38.51959,"longitude":14.9494,"tags":["italiana"],"instagramHandle":"ristorantedalauro","websiteURL":"https://ristorantedalauro.com/","facebook":"112718812729512","phone":"+393392251884","c":6665},
+{"id":"ov-432e35bb645f475f","name":"Trattoria Pizzeria Lounge Bar “A Za Tonuzza”","categoria":"Pizza","address":"Via chiesa vecchia","latitude":38.51321,"longitude":14.91912,"facebook":"1048775841651173","phone":"+393665081062","c":6665}
+]

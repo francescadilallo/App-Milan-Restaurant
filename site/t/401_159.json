@@ -1,0 +1,13 @@
+[
+{"id":"ov-f9640175d29d4460","name":"Agriturismo Il Bel Vedere","categoria":"Ristorante","address":"Contrada Mazzarella 2","latitude":40.13034,"longitude":15.92901,"tags":["italiana"],"instagramHandle":"ilbelvederefrancavillainsinni","websiteURL":"http://www.agriturismoinbasilicata.com/index.html","phone":"+393275394813","c":6101,"hours":[null,"12:30-14:00,19:30-22:00","12:30-14:00,19:30-22:00","12:30-14:00,19:30-22:00","12:30-14:00,19:30-22:00","12:30-14:00,19:30-22:00","12:30-14:00,19:30-22:00"],"hoursFrom":"site"},
+{"id":"osm-n14175302201","name":"Bar del corte Blob","categoria":"Caffè","latitude":40.16327,"longitude":15.99117,"tags":["dehor"],"c":6084},
+{"id":"osm-n9920717061","name":"Da Federico","categoria":"Pizza","latitude":40.16106,"longitude":15.99631,"tags":["pizza"],"phone":"+390973832046","c":6084},
+{"id":"ov-fbb32bd3f4614c04","name":"Cogliandrino Di Lauria","categoria":"Bar","latitude":40.10951,"longitude":15.92302,"facebook":"202646179901619","c":6101},
+{"id":"ov-e40d07b6bb9645aa","name":"U'vizzarro","categoria":"Ristorante","address":"Contrada Miraldo 67","latitude":40.12973,"longitude":15.95246,"websiteURL":"https://uvizzarro.it/","phone":"+393206805461","c":6084},
+{"id":"ov-3df7812a6d1c4884","name":"U'Vizzarro","categoria":"Ristorante","address":"Strada Provinciale 19 Moliternese, 36","latitude":40.13519,"longitude":15.93873,"websiteURL":"https://uvizzarro.it/","facebook":"103196342053682","phone":"+393206805461","c":6084},
+{"id":"ov-606264b1c92243d5","name":"Lutipico","categoria":"Ristorante","address":"Via Alcide De Gasperi 18","latitude":40.16158,"longitude":15.99353,"instagramHandle":"lutipico","websiteURL":"http://www.lutipico.it/","phone":"+393498069566","c":6084},
+{"id":"ov-120d5ea1e04b48a9","name":"Bar Passion","categoria":"Bar","address":"Via Alcide de Gasperi, 24","latitude":40.16214,"longitude":15.9933,"facebook":"437866327010162","phone":"+393290941884","c":6084},
+{"id":"ov-ca08d50d750d47ab","name":"Drink & Smoke","categoria":"Cocktail Bar","address":"Via Roma 16","latitude":40.16134,"longitude":15.99215,"instagramHandle":"drinkesmoke","phone":"+390973447277","c":6084},
+{"id":"ov-9a3e830342c4478f","name":"Panificio Cirigliano","categoria":"Panetteria","address":"Via S. Antonio","latitude":40.16318,"longitude":15.99316,"facebook":"122415612608745","phone":"+390973832523","c":6084},
+{"id":"ov-cd28791f2d204d09","name":"Taverna Saracena","categoria":"Ristorante","address":"Via Sant'Antonio 3","latitude":40.16316,"longitude":15.99313,"phone":"+390973831035","c":6084}
+]

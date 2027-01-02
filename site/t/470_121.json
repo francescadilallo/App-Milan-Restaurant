@@ -1,0 +1,16 @@
+[
+{"id":"osm-n290995383","name":"Röt Alm","categoria":"Ristorante","latitude":47.04003,"longitude":12.14559,"c":2710},
+{"id":"osm-n4172751294","name":"IgnazStube","categoria":"Ristorante","latitude":47.04522,"longitude":12.12037,"c":2710},
+{"id":"osm-n4371609526","name":"Talschlusshütte Heilig Geist","categoria":"Ristorante","latitude":47.05482,"longitude":12.14103,"c":2710},
+{"id":"osm-n4371609532","name":"Jausenstation Prastmann","categoria":"Ristorante","latitude":47.05487,"longitude":12.14019,"c":2710},
+{"id":"osm-n9917671909","name":"Lenkjöchlhütte - Rifugio Giogo Lungo","categoria":"Ristorante","latitude":47.03912,"longitude":12.19088,"phone":"+390474838144","c":2710},
+{"id":"osm-w127228059","name":"Jagerhütte","categoria":"Ristorante","latitude":47.06166,"longitude":12.15271,"c":2710},
+{"id":"osm-w137127546","name":"Adler Alm","categoria":"Ristorante","latitude":47.06205,"longitude":12.15348,"c":2710},
+{"id":"osm-w25557841","name":"Tauernalm","categoria":"Ristorante","latitude":47.07039,"longitude":12.16521,"c":2710},
+{"id":"osm-w364728439","name":"Alprechtalm","categoria":"Ristorante","latitude":47.01881,"longitude":12.10038,"tags":["regionale","dehor"],"hoursText":"Jun-Oct","c":2710},
+{"id":"osm-w88074313","name":"Fuchsalm","categoria":"Ristorante","latitude":47.05943,"longitude":12.12989,"tags":["regionale","dehor"],"c":2710},
+{"id":"ov-2b5f45aabf0d4684","name":"Kehrer Alm","categoria":"Ristorante","latitude":47.07268,"longitude":12.18174,"facebook":"328576203982839","phone":"+393338160121","c":2710},
+{"id":"ov-eb46cfaedc0d4585","name":"Prastmann Alm","categoria":"Ristorante","address":"Heilig Geist","latitude":47.0547,"longitude":12.14021,"facebook":"2334856039914801","phone":"+393357837368","c":2710},
+{"id":"osm-n4371609408","name":"Viola's","categoria":"Bar","address":"Kirchdorf - Via della Chiesa","latitude":47.03858,"longitude":12.10326,"facebook":"2325593167467502","phone":"+3904441181919","c":2710},
+{"id":"ov-02a89674903d4889","name":"Burgi Moser","categoria":"Ristorante","address":"Prettau","latitude":47.04514,"longitude":12.11952,"facebook":"868591366568408","c":2710}
+]

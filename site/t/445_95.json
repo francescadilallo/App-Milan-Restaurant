@@ -1,0 +1,10 @@
+[
+{"id":"osm-n1416358813","name":"da Milietto","categoria":"Ristorante","latitude":44.59623,"longitude":9.58346,"c":3697},
+{"id":"osm-n4047528584","name":"Hostaria il mago dei vini","categoria":"Vineria","latitude":44.52644,"longitude":9.55987,"c":3698},
+{"id":"osm-n778194952","name":"Ristorante Lago Nero","categoria":"Ristorante","latitude":44.57788,"longitude":9.50138,"c":3668},
+{"id":"osm-n12982289594","name":"La Merenderia","categoria":"Ristorante","address":"Fontanachiosa","latitude":44.54673,"longitude":9.59609,"facebook":"787261074982744","c":3698},
+{"id":"osm-n1396785701","name":"Trattoria Chiappari","categoria":"Osteria","address":"Loc. Ponteceno","latitude":44.53798,"longitude":9.59675,"tags":["regionale"],"c":3698},
+{"id":"ov-5eaa5fdf9e364a21","name":"L'Osteria di Alpe","categoria":"Osteria","address":"Località Alpe","latitude":44.5963,"longitude":9.58343,"instagramHandle":"osteriadialpe","websiteURL":"https://www.osteriadialpe.it/","facebook":"168854343303552","phone":"+39052588125","c":3697},
+{"id":"osm-n4859792721","name":"Trattoria Cavanna","categoria":"Osteria","address":"Località Pertuso","latitude":44.59562,"longitude":9.50745,"tags":["regionale"],"facebook":"104063223460096","c":3668},
+{"id":"osm-n4362698422","name":"Bar Barilari","categoria":"Bar","address":"provinciale 81","latitude":44.52626,"longitude":9.55808,"c":3698}
+]

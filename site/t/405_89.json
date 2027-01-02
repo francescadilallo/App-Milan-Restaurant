@@ -1,0 +1,13 @@
+[
+{"id":"osm-n14024127854","name":"Agriturismo Sapori di Monte Zuighe","categoria":"Ristorante","latitude":40.55499,"longitude":8.94522,"c":7558},
+{"id":"osm-n5371413648","name":"Totoi","categoria":"Pasticceria","latitude":40.5858,"longitude":8.99897,"facebook":"450237842401557","phone":"+39079787854","c":7558},
+{"id":"osm-n5371413651","name":"Tandem","categoria":"Caffè","latitude":40.58694,"longitude":8.9999,"c":7558},
+{"id":"ov-62b4468770ed4f7e","name":"Old BIS 1981","categoria":"Bar","address":"Piazza Carlo Alberto, 25","latitude":40.5863,"longitude":8.99972,"facebook":"1657192161228429","phone":"+393495485292","c":7558},
+{"id":"ov-09cc4b4070824fd1","name":"Panificio Becciu","categoria":"Panetteria","address":"Via Alcide De Gasperi, 33","latitude":40.5418,"longitude":8.90253,"websiteURL":"https://www.sardiniaecommerce.it/it/shop/panificiobecciu/","facebook":"497762783964615","phone":"+39079767771","c":7544},
+{"id":"ov-8116abd70e314461","name":"L'Ottavo Nano","categoria":"Pizza","address":"Via Aldo Moro, 10","latitude":40.54494,"longitude":8.9042,"tags":["pizza"],"facebook":"1132220173469611","phone":"+39079767722","c":7544},
+{"id":"ov-8682ca43637543fb","name":"Cantina Shardana","categoria":"Bar","address":"Via Filippo Corridoni N 1, altezza, Via Vittorio Veneto, 80, 07014","latitude":40.586,"longitude":8.99898,"facebook":"611089439359319","phone":"+39079787342","c":7558},
+{"id":"ov-fe40bdc2cbd64c79","name":"Mille E Un'idea Di Anastasia","categoria":"Pasticceria","address":"Via John Fitzgerald Kennedy 3","latitude":40.58396,"longitude":8.99828,"websiteURL":"http://www.mille1idea.com/","phone":"+393921614894","c":7558},
+{"id":"ov-2001548a3b894586","name":"Pizzeria Sanna","categoria":"Pizza","address":"Via Roma, 53","latitude":40.58488,"longitude":8.99895,"tags":["pizza"],"facebook":"1345369402179542","phone":"+39079787394","c":7558},
+{"id":"ov-3a638fb553e84f96","name":"Taverna Rifugio Peccatorum","categoria":"Bar","address":"loc.monserrato","latitude":40.58311,"longitude":8.99517,"facebook":"649612335221330","c":7558},
+{"id":"ov-6037c7c2c9b040a1","name":"A.S.D Logudoro Boxe Ozieri di Gregorio Porcu","categoria":"Street Food","address":"via vittorio veneto","latitude":40.58702,"longitude":8.99911,"facebook":"2187217358190543","phone":"+393276956610","c":7558}
+]

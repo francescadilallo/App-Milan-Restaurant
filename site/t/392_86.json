@@ -1,0 +1,15 @@
+[
+{"id":"osm-w294626407","name":"Agriturismo Battaglia","categoria":"Ristorante","address":"Località Funtana Irgus","latitude":39.21658,"longitude":8.66519,"facebook":"227796321071228","phone":"+393480383484","c":7883},
+{"id":"ov-44c9f72d1cb84dc8","name":"Agriturismo Su Porceddu","categoria":"Ristorante","address":"Località Paucinu","latitude":39.27213,"longitude":8.69074,"facebook":"502399013615362","phone":"+393283342444","c":7893},
+{"id":"ov-86aea3bd2c9a491f","name":"Agriturismo S'Ortu Mannu","categoria":"Ristorante","address":"Località S'Ortu Mannu","latitude":39.26,"longitude":8.68509,"websiteURL":"http://www.agriturismosortumannu.com","facebook":"452441031630933","phone":"+393495620692","c":7893},
+{"id":"ov-dd1f2da5a4924e06","name":"Deja-Vù #DaTeuccio","categoria":"Bar","address":"Piazza IV Novembre","latitude":39.20372,"longitude":8.62677,"facebook":"102780124397316","phone":"+393491364245","c":7883},
+{"id":"ov-a079f75f748344e6","name":"Bar dello Sport","categoria":"Bar","address":"Piazza Pilar, 17","latitude":39.27625,"longitude":8.64072,"websiteURL":"http://www.sisal.com","facebook":"1648115121935822","phone":"+390781759021","c":7893},
+{"id":"ov-c288014b49b3484a","name":"Antichi sapori","categoria":"Panetteria","address":"Via Bellini, 36","latitude":39.29875,"longitude":8.6643,"facebook":"465582183842620","phone":"+39078171296","c":7882},
+{"id":"osm-n14320701990","name":"La Boutique dei Sapori","categoria":"Bar","address":"Via Iglesias 39","latitude":39.20327,"longitude":8.62615,"c":7883},
+{"id":"ov-300fa69b1741403b","name":"Pasticceria L'orchidea","categoria":"Pasticceria","address":"Via Parrocchia 43","latitude":39.27732,"longitude":8.64134,"phone":"+393701007621","c":7893},
+{"id":"ov-a9d8349d41c2447c","name":"Bar Pizzeria Jupiter","categoria":"Pizza","address":"Via Roma, 39","latitude":39.27681,"longitude":8.64186,"websiteURL":"http://www.sisal.com","facebook":"321696757939976","phone":"+39078174738","c":7893},
+{"id":"ov-b6c890a5b0b14e83","name":"Si Va Pizzeria al Taglio","categoria":"Pizza","address":"Via Roma, 58","latitude":39.27706,"longitude":8.64269,"tags":["pizza"],"facebook":"108856548741581","phone":"+393335780738","c":7893},
+{"id":"ov-038cb0701d5e4841","name":"Strange Bar & Ignorant Burger","categoria":"Hamburgheria","address":"Via Terraseo","latitude":39.27058,"longitude":8.64519,"tags":["burger"],"facebook":"148659119223118","phone":"+393409561751","c":7893},
+{"id":"ov-37958def06a3416c","name":"Chili Pepper Pizza-Restaurant & Music Pub","categoria":"Pub","address":"Villamassargia P.zza F.lli Cervi, Piazza Fratelli Cervi, 4","latitude":39.27735,"longitude":8.64304,"facebook":"1828726660700227","phone":"+393284144575","c":7893},
+{"id":"ov-ebc542329d8e4410","name":"Pizzeria Silvana","categoria":"Pizza","address":"via su matroxiu","latitude":39.2935,"longitude":8.66714,"tags":["pizza"],"websiteURL":"https://pizzeriasilvana.it/","facebook":"639148446107760","phone":"+39078170000","c":7882}
+]

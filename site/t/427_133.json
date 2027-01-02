@@ -1,0 +1,7 @@
+[
+{"id":"osm-n12523062975","name":"Bar Tabacchi Petrucci","categoria":"Caffè","latitude":42.77466,"longitude":13.31126,"tags":["dehor"],"c":4108},
+{"id":"osm-w438871431","name":"Agriturismo Valle del Chiarino","categoria":"Ristorante","latitude":42.73049,"longitude":13.30421,"c":4108},
+{"id":"ov-6ef0c060f2964326","name":"L'Antico Bar di Piedilama","categoria":"Bar","address":"Fraz. Piedilama Arquata del Tronto","latitude":42.79577,"longitude":13.30098,"facebook":"233851703152492","phone":"+393897975081","c":4108},
+{"id":"osm-n12344079314","name":"Il Ponticello - ristorante pizzeria","categoria":"Pizza","address":"Località Trisungo 166","latitude":42.7744,"longitude":13.31409,"websiteURL":"http://ristoranteilponticello.it/","facebook":"183358391682276","phone":"+390736809728","c":4108},
+{"id":"osm-n12344079315","name":"Blu Bar","categoria":"Caffè","address":"Via Salaria","latitude":42.77466,"longitude":13.30776,"c":4108}
+]

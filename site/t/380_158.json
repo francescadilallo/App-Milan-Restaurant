@@ -1,0 +1,10 @@
+[
+{"id":"ov-f8064e1c8dd64cb3","name":"Trattoria Nizio Paleo","categoria":"Osteria","latitude":38.01634,"longitude":15.88708,"facebook":"1313405822019195","phone":"+393465325400","c":6449},
+{"id":"ov-b557185a1c9b4d1c","name":"Bar Trinity College di Ercolani Federico e C.","categoria":"Caffè","address":"Contrada S. Antonio 28","latitude":38.01199,"longitude":15.83413,"phone":"+39096451447","c":6493},
+{"id":"ov-3d2aa083c7d74dc6","name":"Bar il bergamotto","categoria":"Bar","address":"Statale 106 jonica","latitude":38.00452,"longitude":15.85796,"facebook":"113701633380654","c":6449},
+{"id":"ov-76bf1c6c2fdc4f32","name":"Agriturismo La Valle Dei Tramonti","categoria":"Ristorante","address":"Strada Provinciale 10","latitude":38.01528,"longitude":15.83692,"tags":["italiana"],"instagramHandle":"agriturismo_valle_dei_tramonti","phone":"+393356511125","c":6493},
+{"id":"ov-ed919f2676bc46b3","name":"Ristorante La Lanterna","categoria":"Ristorante","address":"Via Gornelle, 27","latitude":38.0557,"longitude":15.80937,"facebook":"400579143662128","phone":"+390965724497","c":6426},
+{"id":"osm-n2714528805","name":"Porta del Parco di Bagaladi- Ristorante","categoria":"Ristorante","address":"Via torrente Zervo - Contrada Pambola","latitude":38.02578,"longitude":15.82443,"tags":["regionale"],"phone":"+390965724806","c":6426},
+{"id":"ov-baad5b36f0a94068","name":"Pizzeria Battaglia","categoria":"Pizza","address":"Viale Giacomo Matteotti 16","latitude":38.02459,"longitude":15.82026,"tags":["pizza"],"phone":"+390965724298","c":6426},
+{"id":"ov-5c825552dfd2456b","name":"Dolci Sapori","categoria":"Pasticceria","address":"Viale Giacomo Matteotti 19","latitude":38.02449,"longitude":15.82039,"phone":"+393271623814","c":6426}
+]

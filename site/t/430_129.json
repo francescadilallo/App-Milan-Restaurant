@@ -1,0 +1,7 @@
+[
+{"id":"osm-n11929081937","name":"Bar centrale","categoria":"Caffè","latitude":43.07205,"longitude":12.95227,"hours":["06:30-13:00,15:00-20:00","06:30-13:00,15:00-20:00","06:30-13:00,15:00-20:00","06:30-13:00,15:00-20:00","06:30-13:00,15:00-20:00","06:30-13:00,15:00-20:00",null],"c":4098},
+{"id":"ov-c0802787e3984493","name":"Dolce e Salato da Gabry - Forno Antichi Sapori - Forno a Legna","categoria":"Panetteria","address":"Contrada Casali 1","latitude":43.05286,"longitude":12.91996,"phone":"+393388461048","c":4098},
+{"id":"ov-67f7f3e870554932","name":"Gli Antichi Sapori Della Valle Verde","categoria":"Ristorante","address":"Frazione Cesi, 40","latitude":43.00138,"longitude":12.90174,"facebook":"111749388059856","phone":"+393403951140","c":4098},
+{"id":"osm-w718787837","name":"La piccola baita","categoria":"Ristorante","address":"Frazione Le Rote 33","latitude":43.03519,"longitude":12.97697,"tags":["regionale"],"phone":"+39073751313","c":4084},
+{"id":"ov-f217408facb24951","name":"Locanda Montigno","categoria":"Ristorante","address":"Largo Aldo Moro, 2","latitude":43.07319,"longitude":12.95458,"facebook":"106460382135282","phone":"+393349152751","c":4098}
+]

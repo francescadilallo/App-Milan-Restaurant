@@ -1,0 +1,21 @@
+[
+{"id":"osm-n1759808440","name":"Albergo Ristorante Priore","categoria":"Ristorante","latitude":40.38365,"longitude":16.0415,"phone":"+390971963032","c":6088},
+{"id":"ov-b3d0ee9238724ccd","name":"Bar Madame","categoria":"Bar","latitude":40.30765,"longitude":16.06543,"facebook":"381748358842658","phone":"+390971751062","c":6064},
+{"id":"ov-f45316b9e7eb4b03","name":"Bar the never ending story","categoria":"Bar","latitude":40.30704,"longitude":16.0654,"facebook":"776002475839597","phone":"+393791417142","c":6064},
+{"id":"ov-e2331178739e4161","name":"Osteria Dei Monaci","categoria":"Osteria","address":"Condrada Cornicelli","latitude":40.35876,"longitude":16.07364,"tags":["italiana"],"facebook":"1972757976283800","phone":"+393481148223","c":6097},
+{"id":"ov-bb62b6f7af8c4822","name":"Agriturismo Difesa d'Ischia","categoria":"Ristorante","address":"Contrada Difesa d'Ischia","latitude":40.35136,"longitude":16.06039,"facebook":"452169838148624","phone":"+393332650473","c":6097},
+{"id":"ov-bade3b947b144d5c","name":"Agriturismo \" La collina degli ulivi \"","categoria":"Ristorante","address":"Contrada Giacullo (Vagne)","latitude":40.39456,"longitude":16.04158,"websiteURL":"http://www.lacollinadegliulivi-corletoperticara.it/","facebook":"1310161335667934","phone":"+393466111653","c":6088},
+{"id":"ov-61a261e647d9443b","name":"M-bar","categoria":"Caffè","address":"Corso Pietro Lacava 15","latitude":40.38501,"longitude":16.04078,"phone":"+393473900311","c":6088},
+{"id":"ov-a492a75acf1b48a2","name":"Le Gourmet","categoria":"Ristorante","address":"Corso Pietro Lacava, 11","latitude":40.38453,"longitude":16.04108,"tags":["italiana"],"websiteURL":"https://www.menudigitale.io/vtxcy","facebook":"533095436743386","phone":"+390971963855","c":6088},
+{"id":"ov-73f9f4e9f12746db","name":"Bar Vecchia Fontana","categoria":"Bar","address":"Corso Pietro Lacava, 3/c","latitude":40.38428,"longitude":16.04128,"facebook":"133824286773083","phone":"+390971965288","c":6088},
+{"id":"ov-faa00d6c4e56470e","name":"EraOra Pub","categoria":"Pub","address":"Piazza Papa Giovanni XIII, 3","latitude":40.37917,"longitude":16.04016,"instagramHandle":"alba_logic","websiteURL":"https://www.albalogic.it/menu/eraora/","facebook":"2386266284726828","phone":"+393472434513","c":6088},
+{"id":"ov-e3eb0cd1381e4cb7","name":"Bar Del Ponte","categoria":"Bar","address":"Piazza Vittorio Veneto","latitude":40.36064,"longitude":16.09902,"facebook":"874933752577905","phone":"+393318466804","c":6097},
+{"id":"ov-c5b5e59b54414487","name":"Agriturismo da Zia Elena","categoria":"Ristorante","address":"Strada Provinciale Val d'Agri","latitude":40.31023,"longitude":16.06422,"websiteURL":"http://www.agriturismoziaelena.it/","facebook":"539016779815599","phone":"+390971751381","c":6064},
+{"id":"ov-83874252d92946b7","name":"Home Restaurant Sotto l'arco","categoria":"Ristorante","address":"Via Camillo Benso Conte di Cavour","latitude":40.3066,"longitude":16.06517,"facebook":"395297146991131","phone":"+393501558031","c":6064},
+{"id":"ov-f28bb8f432a24c9b","name":"Forno Antico","categoria":"Panetteria","address":"Via Garibaldi, 18","latitude":40.30641,"longitude":16.06579,"phone":"+393406968703","c":6064},
+{"id":"ov-e43cab55254d493d","name":"Forno Antico Guardia Perticara","categoria":"Panetteria","address":"Via Giuseppe Garibaldi, 18","latitude":40.36188,"longitude":16.09844,"facebook":"1923974477840302","c":6097},
+{"id":"ov-bb14b968d72342fa","name":"Il Terrazzo","categoria":"Pizza","address":"Via Nazionale, 70","latitude":40.38254,"longitude":16.04036,"tags":["pizza"],"facebook":"552086191521322","phone":"+390971963882","c":6088},
+{"id":"ov-a590b84a821b4656","name":"Bersagliere","categoria":"Ristorante","address":"Via Roma, 34","latitude":40.36018,"longitude":16.09971,"facebook":"540789139414867","phone":"+390971964144","c":6097},
+{"id":"ov-5c1d1c680ac94e90","name":"Il Repole","categoria":"Ristorante","address":"Via Tempa Pagliara, 17","latitude":40.38374,"longitude":16.04191,"websiteURL":"http://www.agriturismoilrepole.it/","facebook":"182320365173845","phone":"+393334934243","c":6088},
+{"id":"ov-e3c24e482c434c32","name":"Ristorante Pizzeria Da Sandro","categoria":"Pizza","address":"Via V.Emanuele, 2","latitude":40.38363,"longitude":16.04148,"tags":["italiana"],"facebook":"495888267146372","phone":"+390971963032","c":6088}
+]

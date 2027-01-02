@@ -1,0 +1,8 @@
+[
+{"id":"osm-w36165399","name":"Villa Cigolotti","categoria":"Ristorante","latitude":46.08821,"longitude":12.78738,"tags":["italiana"],"websiteURL":"https://www.villacigolotti.it/","c":6955},
+{"id":"osm-w36165576","name":"Gelindo dei Magredi","categoria":"Ristorante","latitude":46.08018,"longitude":12.78027,"tags":["italiana"],"c":6955},
+{"id":"osm-n9080498581","name":"Sport Café","categoria":"Caffè","address":"Piazza Umberto I","latitude":46.07802,"longitude":12.77642,"facebook":"101573111535058","phone":"+393771083867","c":6955},
+{"id":"ov-d3786378ff314dc4","name":"Bar Gelateria Sole Luna","categoria":"Gelateria","address":"Via Guglielmo Marconi 2","latitude":46.0874,"longitude":12.7873,"phone":"+390427976105","c":6955},
+{"id":"ov-d1497962066840e9","name":"Agriturismo Lupo Alberto","categoria":"Ristorante","address":"Via Macillis, 2","latitude":46.07852,"longitude":12.7742,"tags":["italiana"],"websiteURL":"https://agriturismolupoalberto.it/","facebook":"692228304199504","phone":"+390427976088","c":6955},
+{"id":"ov-4e981d55d2a14255","name":"Pizzeria Da Paolino","categoria":"Pizza","address":"Via Roma 4","latitude":46.07899,"longitude":12.77844,"tags":["pizza"],"phone":"+39042797147","c":6955}
+]

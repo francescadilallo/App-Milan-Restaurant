@@ -1,0 +1,13 @@
+[
+{"id":"osm-n1863542150","name":"Le Barricate","categoria":"Bar","latitude":44.3498,"longitude":7.0169,"c":645},
+{"id":"osm-n4342866642","name":"Arte in forno","categoria":"Panetteria","latitude":44.34356,"longitude":7.03233,"c":645},
+{"id":"osm-n8942479363","name":"Albergo Regina delle Alpi","categoria":"Ristorante","latitude":44.34376,"longitude":7.03462,"c":645},
+{"id":"ov-6cf44018a6594b32","name":"Passaggio Alpino","categoria":"Ristorante","address":"Argentera 21","latitude":44.34432,"longitude":7.03206,"websiteURL":"https://passaggioalpino.it/","facebook":"1030482116964901","phone":"+393333339678","c":645},
+{"id":"ov-c2ff98a73dba4168","name":"Loste Doc","categoria":"Ristorante","address":"Piazza Mario Bertone, 2","latitude":44.34345,"longitude":7.03249,"tags":["italiana","regionale","dehor"],"facebook":"290785094687600","phone":"+39017196679","c":645},
+{"id":"ov-917df8e431484768","name":"Apicoltura Biologica Fossati","categoria":"Ristorante","address":"Via Cuneo, 12","latitude":44.33493,"longitude":7.07919,"instagramHandle":"apicoltura.fossati","websiteURL":"http://www.apicolturafossati.com/","facebook":"268601453505017","phone":"+393489117823","c":682},
+{"id":"osm-n1363059750","name":"Ortiche Bistrot di montagna","categoria":"Ristorante","address":"Via Longa 2","latitude":44.35022,"longitude":7.01789,"tags":["italiana","regionale"],"instagramHandle":"ortiche_bistrot","phone":"+393319955247","c":645},
+{"id":"ov-90037e8c14a34e64","name":"Agri Bistrot Pecora Nera","categoria":"Ristorante","address":"Via Longa Frazione Pontebernardo","latitude":44.35017,"longitude":7.01809,"instagramHandle":"soliana_sailing","websiteURL":"http://www.soliana.it","facebook":"352604598716807","phone":"+393921936071","c":645},
+{"id":"osm-n4342866658","name":"Cento Sentieri","categoria":"Ristorante","address":"Via Nazionale 8","latitude":44.34489,"longitude":7.03117,"tags":["regionale","dehor"],"phone":"+39017196602","c":645},
+{"id":"osm-n494140177","name":"Osteria della Pace","categoria":"Osteria","address":"Via Umberto I 32","latitude":44.33803,"longitude":7.07622,"websiteURL":"http://www.albergodellapace.com/","facebook":"160897747343682","phone":"+39017196550","c":682},
+{"id":"osm-n2950310292","name":"La Meridiana","categoria":"Ristorante","address":"Via Umberto I 35","latitude":44.33805,"longitude":7.07646,"websiteURL":"http://www.ghironda.com/valstura/pages/96650.htm","facebook":"2016715168612137","phone":"+39017196650","c":682}
+]

@@ -1,0 +1,6 @@
+[
+{"id":"ov-7902ed412dd74b81","name":"Castel Manfrino","categoria":"Ristorante","address":"macchia da sole","latitude":42.74384,"longitude":13.57476,"websiteURL":"http://www.castelmanfrino.it/","facebook":"432495390293131","phone":"+393478113064","c":5577,"hours":["06:00-22:00","06:00-22:00","06:00-22:00","06:00-22:00","06:00-22:00","08:00-20:00","08:00-20:00"],"hoursFrom":"site"},
+{"id":"osm-n726562104","name":"Centro Servizi Tre Caciare","categoria":"Ristorante","latitude":42.78778,"longitude":13.58112,"c":5548},
+{"id":"osm-w439526122","name":"Da Dindi Sul Lago","categoria":"Ristorante","latitude":42.77328,"longitude":13.50649,"tags":["italiana","dehor"],"c":5577},
+{"id":"ov-a0486ef4401d479c","name":"Rifugio tre Caciare","categoria":"Bar","latitude":42.78775,"longitude":13.58123,"facebook":"370510406307488","phone":"+390861930154","c":5548}
+]

@@ -1,0 +1,8 @@
+[
+{"id":"osm-n8330309848","name":"Bar Rifugio Sapienza","categoria":"Caffè","latitude":37.70051,"longitude":14.99849,"tags":["dehor","asporto"],"hours":["08:30-20:00","08:30-20:00","08:30-20:00","08:30-20:00","08:30-20:00","08:30-20:00","08:30-20:00"],"c":6848},
+{"id":"osm-n4712485723","name":"Ristorante di Rifugio Sapienza","categoria":"Pizza","address":"Piazzale Nicolosi-Nord Piazzale Funivia","latitude":37.70052,"longitude":14.99833,"tags":["pizza","regionale","caffetteria","panini"],"hours":["08:00-22:00","08:00-22:00","08:00-22:00","08:00-22:00","08:00-22:00","08:00-22:00","08:00-22:00"],"c":6848},
+{"id":"osm-n5060443183","name":"Bar La Montagnola","categoria":"Street Food","latitude":37.71827,"longitude":14.99981,"c":6848},
+{"id":"ov-d460fd0b122742cb","name":"Crateri Silvestri","categoria":"Bar","address":"Crateri Silvestri, Via Silvestri, 7","latitude":37.70014,"longitude":14.99892,"facebook":"933689493413721","phone":"+393496436334","c":6848},
+{"id":"osm-w44177574","name":"Esagonal","categoria":"Ristorante","address":"Piazzale Nicolosi-Nord Piazzale Funivia","latitude":37.7001,"longitude":14.99924,"facebook":"1019824234703529","phone":"+390957807868","c":6848},
+{"id":"osm-w759078290","name":"Monte Gebel","categoria":"Ristorante","address":"Sp92, 19","latitude":37.70043,"longitude":14.99927,"tags":["vegetariano","dehor"],"facebook":"361162644458408","c":6848}
+]

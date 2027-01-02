@@ -1,0 +1,9 @@
+[
+{"id":"osm-w123034735","name":"Malga Preghena di Sotto","categoria":"Ristorante","latitude":46.42487,"longitude":10.90449,"hoursText":"Jun 01-12,Sep 16-30 Su 11:00-23:00; Jun 13-26 Sa,Su 11:00-23:00; Jun 27-Sep 15 11:00-23:00","c":2774},
+{"id":"osm-w123034782","name":"Terme di Bresimo","categoria":"Ristorante","latitude":46.41146,"longitude":10.95694,"phone":"+393892193440","c":2774},
+{"id":"osm-w209369169","name":"Londai Alm","categoria":"Ristorante","latitude":46.47167,"longitude":10.90024,"c":2744},
+{"id":"osm-w232322193","name":"Klapfberg Alm","categoria":"Ristorante","latitude":46.45635,"longitude":10.90549,"tags":["regionale"],"c":2744},
+{"id":"osm-w234779927","name":"Auerberg Alm - Malga di Monte d'Ora","categoria":"Ristorante","latitude":46.49314,"longitude":10.93648,"c":2744},
+{"id":"osm-n2301227534","name":"Stierbergalm - Malga Manzara","categoria":"Ristorante","address":"Höfeweg","latitude":46.48825,"longitude":10.99597,"tags":["regionale"],"facebook":"1505731156307581","phone":"+393485261134","c":2711},
+{"id":"ov-066aec4077324560","name":"Rifugio Maddalene","categoria":"Ristorante","address":"Località Val","latitude":46.47627,"longitude":10.98566,"facebook":"681717922017342","phone":"+393407807468","c":2861}
+]

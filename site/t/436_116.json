@@ -1,0 +1,14 @@
+[
+{"id":"osm-n6815695601","name":"Pan di legno","categoria":"Ristorante","address":"Località Trappola","latitude":43.61933,"longitude":11.65067,"websiteURL":"https://www.pandilegno.it","facebook":"101319669651159","phone":"+390550570977","hours":[null,null,null,null,"19:30-21:00","19:30-21:00","12:30-14:00"],"c":4322},
+{"id":"osm-n3090231885","name":"Fonte al Piano","categoria":"Ristorante","latitude":43.61113,"longitude":11.67792,"tags":["italiana"],"facebook":"61574756529488","phone":"+393319925490","c":4322},
+{"id":"osm-n6718317188","name":"osteria bar la Rocca","categoria":"Osteria","latitude":43.64873,"longitude":11.62602,"tags":["regionale"],"websiteURL":"https://mangiarebenearezzo.wordpress.com/2018/11/12/osteria-rocca-ricciarda-alimentari-e-forno-di-gorgiti-loro-ciuffena-ar/","phone":"+390559704100","c":4322},
+{"id":"osm-n9831548351","name":"La Bottega di Simo","categoria":"Ristorante","latitude":43.61915,"longitude":11.65064,"tags":["italiana","schiacciate","panini ripieni","taglieri","vini e bibite"],"phone":"+393208966250","c":4322},
+{"id":"osm-w229352665","name":"Albergo San Romolo","categoria":"Ristorante","latitude":43.6939,"longitude":11.62494,"tags":["italiana"],"c":4313},
+{"id":"ov-2a06d4256e4e4eec","name":"Bio Forno BioGiorno","categoria":"Pizza","latitude":43.65916,"longitude":11.6519,"tags":["pizza"],"facebook":"601158743352175","phone":"+393314332592","c":4313},
+{"id":"osm-n1410064697","name":"La Bottega di Chiassaia","categoria":"Ristorante","address":"Frazione Chiassaia 14","latitude":43.60385,"longitude":11.66644,"tags":["italiana"],"facebook":"1432421253751610","phone":"+390559173200","c":4322},
+{"id":"osm-n475180472","name":"Le tre fonti","categoria":"Ristorante","address":"Località Trappola, 49","latitude":43.62011,"longitude":11.65718,"websiteURL":"https://www.letrefonti.com/","facebook":"335113733285915","phone":"+390550942777","c":4322},
+{"id":"ov-186f929c8b8d4824","name":"Circolo Arci \"Pratomagno\"","categoria":"Ristorante","address":"Modine - Gorgiti","latitude":43.63287,"longitude":11.62373,"tags":["italiana"],"facebook":"217679091685724","c":4322},
+{"id":"ov-01d92380766444dd","name":"Osteria di Sàgona","categoria":"Osteria","address":"Via San Clemente in Valle","latitude":43.60314,"longitude":11.6325,"websiteURL":"https://sagona.it/","facebook":"108285218547344","phone":"+393938110260","c":4322},
+{"id":"osm-n5779671022","name":"Osteria Sàgona","categoria":"Osteria","address":"Via San Clemente in Valle 64, A","latitude":43.6104,"longitude":11.6363,"tags":["italiana","dehor"],"websiteURL":"http://www.sagona.it","facebook":"476267149085410","phone":"+393938110260","c":4322},
+{"id":"osm-w123862198","name":"Da Giocondo","categoria":"Ristorante","address":"localita` Le Ceraie","latitude":43.66957,"longitude":11.65469,"tags":["italiana"],"websiteURL":"http://www.dagiocondo.it/","facebook":"147287355336821","phone":"+39368469499","c":4313}
+]

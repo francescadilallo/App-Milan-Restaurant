@@ -1,0 +1,22 @@
+[
+{"id":"osm-n448941805","name":"Cà del vino","categoria":"Vineria","address":"Via Domodossola","latitude":46.20623,"longitude":8.24706,"tags":["accessibile"],"websiteURL":"http://www.valdivedro.it/hotel-ristorante-varzo/cadelvino/ca-del-vino","facebook":"520469444650101","phone":"+3903247007","hours":[null,null,"11:00-24:00","11:00-24:00","11:00-24:00","11:00-24:00","11:00-24:00"],"c":7406},
+{"id":"osm-n12117501500","name":"Pizzeria Sorriso","categoria":"Pizza","address":"Via Sempione 2","latitude":46.20665,"longitude":8.24672,"tags":["pizza","asporto"],"phone":"+39032472600","hours":["11:00-14:00,17:30-22:30",null,"11:00-14:00,17:30-22:30","11:00-14:00,17:30-22:30","11:00-14:00,17:30-22:30","11:00-14:00,17:30-22:30","11:00-14:00,17:30-22:30"],"c":7406},
+{"id":"osm-n13594051858","name":"Domi pizza","categoria":"Pizza","latitude":46.20648,"longitude":8.25644,"tags":["pizza"],"c":7406},
+{"id":"osm-n6728033955","name":"Agriturismo Cat Fausc","categoria":"Ristorante","latitude":46.27994,"longitude":8.28326,"tags":["regionale"],"phone":"+393475441405","c":7345},
+{"id":"osm-n7062960231","name":"Bar Campeggio Cistella","categoria":"Caffè","latitude":46.22879,"longitude":8.2994,"c":7364},
+{"id":"osm-n6687190119","name":"Pizzo del Frate","categoria":"Ristorante","address":"Foppiano - Pso. della Sciupa - Alpe Solcio 20","latitude":46.23279,"longitude":8.29005,"tags":["italiana"],"websiteURL":"https://www.pizzodelfrate.it/","phone":"+39032461233","c":7364},
+{"id":"ov-899d4d1aa67c4f56","name":"La Locanda della Pineta","categoria":"Pub","address":"Località La Sotta","latitude":46.21504,"longitude":8.21864,"phone":"+393472580463","c":7402},
+{"id":"osm-n448941813","name":"Trattoria Derna","categoria":"Osteria","address":"Piazza Agnesetta 4","latitude":46.20675,"longitude":8.2553,"facebook":"trattoriaderna","phone":"+3903247064","c":7406},
+{"id":"osm-n7717281379","name":"Bar Centro","categoria":"Caffè","address":"Piazza Pletti 6","latitude":46.20641,"longitude":8.25504,"websiteURL":"http://locator.sisal.com","phone":"+393466262252","c":7406},
+{"id":"osm-n7707134154","name":"Ristorante alpino Gerry e Romy","categoria":"Ristorante","address":"Via Alpi Lepontine 1","latitude":46.2132,"longitude":8.21363,"phone":"+393881029662","c":7402},
+{"id":"osm-n448941800","name":"Ristorante Pizzeria Al Pasque'","categoria":"Pizza","address":"Via Chiesa del Pasquè 16","latitude":46.2101,"longitude":8.24895,"phone":"+39032473173","c":7406},
+{"id":"ov-0bbe65adb33b45eb","name":"Il Negozio-ArcioliVini","categoria":"Ristorante","address":"Via Domodossola 23","latitude":46.20565,"longitude":8.24879,"websiteURL":"https://www.arciolivini.com","phone":"+393403654423","c":7406},
+{"id":"ov-1288dd29fd2b42cc","name":"Bar Serena","categoria":"Bar","address":"Via Domodossola, 19","latitude":46.20575,"longitude":8.24817,"facebook":"330882637576968","c":7406},
+{"id":"ov-05e3ed47854b4f4c","name":"Il Negozio Wine Restaurant","categoria":"Vineria","address":"Via Domodossola, 23","latitude":46.20557,"longitude":8.24873,"websiteURL":"http://www.arciolivini.com/","facebook":"411793892178210","phone":"+393291793707","c":7406},
+{"id":"osm-n3080254748","name":"Antica Osteria","categoria":"Osteria","address":"Via Galtarossa 54","latitude":46.20898,"longitude":8.23809,"facebook":"172319783706851","phone":"+393397784356","c":7406},
+{"id":"osm-n3080254749","name":"Route 33","categoria":"Ristorante","address":"Via Sempione 24","latitude":46.2075,"longitude":8.24371,"tags":["pizzeria pub bar vineria"],"facebook":"1811660042426995","phone":"+39032472297","c":7406},
+{"id":"osm-n448941809","name":"Baby Bar","categoria":"Pub","address":"Viale Castelli, 55","latitude":46.20618,"longitude":8.2509,"websiteURL":"https://comune.varzo.vb.it/it-it/vivere-il-comune/dove-mangiare/baby-bar-19565-1-4ad0a5a161e8b24e1308a55f93aef5dd","facebook":"1628128813917139","phone":"+393459372046","c":7406},
+{"id":"ov-1b676bc65761489a","name":"Bar Sempione Varzo","categoria":"Bar","address":"Viale Castelli, 70","latitude":46.20635,"longitude":8.24767,"facebook":"458340501389786","phone":"+393470793106","c":7406},
+{"id":"osm-w368508085","name":"Bar Stazione","categoria":"Caffè","address":"Viale Stazione 15","latitude":46.20636,"longitude":8.24577,"phone":"+3903247070","c":7406},
+{"id":"ov-3f4c25546fce46c4","name":"Agriturismo Alpe Esigo Cat Fausc","categoria":"Ristorante","address":"località Esigo, Valle Antigorio","latitude":46.28914,"longitude":8.27249,"facebook":"1249422628516721","phone":"+393475441405","c":7345}
+]

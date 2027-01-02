@@ -1,0 +1,15 @@
+[
+{"id":"osm-n1139832317","name":"Cicirillo","categoria":"Bar","latitude":41.62151,"longitude":14.87516,"c":5802},
+{"id":"ov-22b22b8d65c44196","name":"Agriturismo e Bed And Breakfast San Benedetto","categoria":"Ristorante","address":"Contrada San Benedetto","latitude":41.63307,"longitude":14.86701,"websiteURL":"https://agriturismo-e-bed-and-breakfast-san-benedetto.bellaitaliatrips.top","c":5802},
+{"id":"ov-39597336dc16493f","name":"Di Geronimo Mario & Raffaele Fratelli Panificio","categoria":"Panetteria","address":"Corso Umberto I 222","latitude":41.62031,"longitude":14.87623,"phone":"+39087481383","c":5802},
+{"id":"ov-d35b77d70d4642e3","name":"Mag Cafe","categoria":"Caffè","address":"Corso Umberto I 260","latitude":41.61912,"longitude":14.87778,"phone":"+393275678396","c":5802},
+{"id":"ov-14efaaf7a5f04d66","name":"Bar Caffetteria del Corso","categoria":"Caffè","address":"Corso Umberto I, 72","latitude":41.62153,"longitude":14.87533,"facebook":"155879965002051","phone":"+393271191208","c":5802},
+{"id":"ov-79be125be6814cf1","name":"Antico Forno Santeliano","categoria":"Panetteria","address":"Corso Vittorio Emanuele 51","latitude":41.62064,"longitude":14.87333,"phone":"+39087481230","c":5802},
+{"id":"ov-cc47f8f624aa4dc6","name":"Di Maio Panificio & Pasticceria per Passione","categoria":"Pasticceria","address":"Largo Chiesa, 17","latitude":41.62127,"longitude":14.87456,"websiteURL":"http://Www.panificiodimaio.com/","facebook":"111471188903252","phone":"+39087481217","c":5802},
+{"id":"osm-n12638442743","name":"Bar Centrale","categoria":"Caffè","address":"Piazza Marconi 9","latitude":41.68895,"longitude":14.80679,"facebook":"225870071510336","c":5786},
+{"id":"ov-6ee3639ef7774275","name":"New Bar","categoria":"Pizza","address":"Via Fontana Nuova, 8","latitude":41.62167,"longitude":14.87551,"tags":["pizza"],"facebook":"189084104556075","phone":"+39087481213","c":5802},
+{"id":"osm-n11155773419","name":"Pit Stop","categoria":"Pub","address":"Via Marconi","latitude":41.6109,"longitude":14.80839,"facebook":"458278500877333","c":5768},
+{"id":"ov-5412b78e36e84ba6","name":"Gallagher Irish Pub","categoria":"Pub","address":"Via Padre Pio, 15","latitude":41.61886,"longitude":14.87533,"websiteURL":"http://moli.se/","facebook":"1460593840908516","phone":"+3908741722192","c":5802},
+{"id":"ov-a702bfd137cf4f34","name":"Ex Novo Sant'elia a Pianisi","categoria":"Ristorante","address":"Via Padre Pio, 3","latitude":41.61853,"longitude":14.87777,"facebook":"374643142598471","phone":"+390874685731","c":5802},
+{"id":"ov-69acf00e08c24e88","name":"Bar Ristorante Pizzeria TWINS","categoria":"Pizza","address":"Viale della Madonnina, 8","latitude":41.62319,"longitude":14.87196,"tags":["pizza"],"facebook":"1433277930303031","phone":"+393277638272","c":5802}
+]

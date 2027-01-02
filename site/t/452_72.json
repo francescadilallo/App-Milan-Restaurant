@@ -1,0 +1,12 @@
+[
+{"id":"osm-n1895083081","name":"Trattoria Bar Val Servin","categoria":"Pizza","address":"76","latitude":45.29949,"longitude":7.21966,"tags":["regionale","pizza"],"phone":"+390123820067","c":17},
+{"id":"ov-defc2229522c4d85","name":"Il Caminetto","categoria":"Ristorante","address":"Via Candido Balma 4","latitude":45.22631,"longitude":7.26521,"tags":["italiana"],"websiteURL":"http://www.ilcaminettomargone.it/","phone":"+393478188856","c":129},
+{"id":"osm-n6326185002","name":"Panetteria Guglielmo","categoria":"Panetteria","address":"Via Lanzo 10","latitude":45.23238,"longitude":7.23418,"tags":["accessibile"],"phone":"+393490999720","c":276},
+{"id":"osm-n6326123150","name":"Albergo Ristorante Bar Grand'Usseglio","categoria":"Ristorante","address":"Via Roma 21","latitude":45.23272,"longitude":7.22267,"tags":["regionale","accessibile"],"websiteURL":"https://www.hotelgrandusseglio.com/","facebook":"Albergo-Grand-Usseglio-252588354811205","phone":"+39012383740","c":276},
+{"id":"osm-n3973927947","name":"Il Bivacco Matematico","categoria":"Ristorante","address":"Via Roma 6","latitude":45.23264,"longitude":7.21794,"websiteURL":"https://ilbivaccomatematico.it","facebook":"357331374974613","phone":"+393493826899","c":276},
+{"id":"ov-deb7fe9bf35240fe","name":"Piazzette","categoria":"Ristorante","address":"Via S Desiderio","latitude":45.22758,"longitude":7.24857,"tags":["italiana"],"facebook":"325729270831479","c":276},
+{"id":"ov-90a3df4a9d7d4c93","name":"Albergo Ristorante Villa Margherita","categoria":"Ristorante","address":"Via San Desiderio, 2","latitude":45.22783,"longitude":7.25214,"facebook":"875963575786437","c":276},
+{"id":"osm-n6326252983","name":"Costa Fiorita","categoria":"Caffè","address":"Via Torino 23","latitude":45.22554,"longitude":7.2486,"tags":["dehor","accessibile"],"facebook":"912113169130383","phone":"+393333333333","c":276},
+{"id":"ov-97aa009b9da54d83","name":"Albergo Ristorante Furnasa","categoria":"Ristorante","address":"Via XXIV Maggio, 16","latitude":45.2322,"longitude":7.2085,"websiteURL":"http://www.ristorantehotelfurnasa.com/","facebook":"900680240094987","phone":"+39012383788","c":276},
+{"id":"ov-050ff14828bf4e04","name":"Ti e Mi","categoria":"Ristorante","address":"centro","latitude":45.29087,"longitude":7.28501,"tags":["italiana"],"facebook":"499118986781623","c":2}
+]

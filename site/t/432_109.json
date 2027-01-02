@@ -1,0 +1,20 @@
+[
+{"id":"osm-n5869712050","name":"Il Punto","categoria":"Pizza","latitude":43.20978,"longitude":10.90497,"tags":["pizza"],"c":4277},
+{"id":"ov-1f485020e82b44dc","name":"Da Clara Ristorante","categoria":"Ristorante","latitude":43.265,"longitude":10.95688,"tags":["italiana"],"phone":"+393534503597","c":4277},
+{"id":"ov-e95d8389e9d24fa0","name":"Agriturismo San Carlo","categoria":"Ristorante","address":"GPS position: 43.285000, 10.899000 +43°, 17'6, +10°53'56, 40","latitude":43.28444,"longitude":10.90303,"tags":["italiana"],"instagramHandle":"agriturismosancarlo.pomarance","websiteURL":"https://sancarloagriturismo.it/","facebook":"68626146109","phone":"+393293544194","c":4290},
+{"id":"osm-n8084299612","name":"Circolo Arci","categoria":"Caffè","address":"Piazza 20 Settembre","latitude":43.20808,"longitude":10.90622,"c":4277},
+{"id":"osm-n8084299608","name":"Circolo Acli","categoria":"Caffè","address":"Piazza Matteotti 10","latitude":43.21044,"longitude":10.90439,"facebook":"687358558067776","phone":"+393517082022","c":4277},
+{"id":"osm-n5869050375","name":"Bar Sport","categoria":"Caffè","address":"Piazza Matteotti, 1","latitude":43.20972,"longitude":10.90497,"tags":["dehor"],"websiteURL":"http://www.winebarsportcastelnuovo.it/","facebook":"101512189377557","phone":"+393885742593","c":4277},
+{"id":"ov-6af1014f56f242e3","name":"Ristorante Tenuta Codirosso Agriturismo","categoria":"Ristorante","address":"Podere Appennini 79","latitude":43.21131,"longitude":10.90004,"phone":"+393484419031","c":4277},
+{"id":"ov-87e89a6133e344ad","name":"Castello di Bucignano","categoria":"Ristorante","address":"Strada Provinciale 27","latitude":43.2067,"longitude":10.90562,"phone":"+393881075717","c":4277},
+{"id":"ov-17986fb2118c4cdf","name":"Ci.Ri.Sò","categoria":"Street Food","address":"Strada Provinciale di Montecastelli, 27","latitude":43.26237,"longitude":10.92676,"facebook":"1871845926404799","phone":"+393468611636","c":4290},
+{"id":"ov-dcb75ccb310b4380","name":"Ristorante Pizzeria Il Tinaio","categoria":"Pizza","address":"Via Cavour 22","latitude":43.20797,"longitude":10.90751,"phone":"+390588247015","c":4277},
+{"id":"ov-5adbc56dc32a49a3","name":"Il Botteghino","categoria":"Pizza","address":"Via Costarella, 28","latitude":43.26496,"longitude":10.9571,"tags":["pizza"],"facebook":"106053640761091","phone":"+393711571662","c":4277},
+{"id":"osm-n8084324420","name":"La vecchia fonte","categoria":"Ristorante","address":"Via Repubblica","latitude":43.20806,"longitude":10.90572,"facebook":"111725350207324","phone":"+393248491532","c":4277},
+{"id":"ov-0c92a32fcfc34b06","name":"Panificio Pierini Piero","categoria":"Panetteria","address":"Via Repubblica, 32","latitude":43.20871,"longitude":10.90591,"facebook":"353483651683161","phone":"+39058820202","c":4277},
+{"id":"osm-n8084299611","name":"Panificio Pierini Franco & C","categoria":"Panetteria","address":"Via della Repubblica 32","latitude":43.20873,"longitude":10.90592,"c":4277},
+{"id":"ov-5c318edef99f4062","name":"Agriturismo / Ristorante \"Castello di Bucignano \"","categoria":"Ristorante","address":"ex Castello Medioevale","latitude":43.26598,"longitude":10.95862,"facebook":"1484710791582556","phone":"+393881075717","c":4277},
+{"id":"ov-f0849701d1d340e9","name":"Ristorante Castello di Bucignano","categoria":"Ristorante","address":"ex Castello Medioevale","latitude":43.24278,"longitude":10.96795,"websiteURL":"http://www.booking.com/searchresults.it.html?aid=311091","facebook":"105049317235","phone":"+393881075717","c":4277},
+{"id":"ov-b7f82f51b8224220","name":"Calaferne Agriristoro","categoria":"Ristorante","address":"podere calaferne, 44","latitude":43.20798,"longitude":10.91852,"facebook":"317598055242144","phone":"+393288181885","c":4277},
+{"id":"osm-n2754073331","name":"La Rocca","categoria":"Ristorante","address":"via Castello 212","latitude":43.2624,"longitude":10.92798,"phone":"+39058866002","c":4290}
+]

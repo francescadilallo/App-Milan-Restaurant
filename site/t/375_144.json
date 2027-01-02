@@ -1,0 +1,17 @@
+[
+{"id":"osm-n12870985614","name":"Bar Stazione Dittaino","categoria":"Caffè","latitude":37.5645,"longitude":14.46224,"c":6800},
+{"id":"osm-n2836777969","name":"Agrodolce","categoria":"Caffè","latitude":37.57366,"longitude":14.47862,"c":6798},
+{"id":"osm-n5713253926","name":"Synbio food","categoria":"Ristorante","latitude":37.57352,"longitude":14.4779,"tags":["italiana"],"instagramHandle":"synbiofood","websiteURL":"https://www.synbiofood.com/","c":6798},
+{"id":"osm-w279459991","name":"Break Coffee","categoria":"Caffè","latitude":37.5737,"longitude":14.47903,"c":6798},
+{"id":"osm-w279460009","name":"Con Più Gusto","categoria":"Caffè","latitude":37.57344,"longitude":14.48006,"c":6798},
+{"id":"osm-w279460003","name":"Caffè Vergnano","categoria":"Caffè","address":"A19 Palermo - Catania","latitude":37.57333,"longitude":14.48013,"instagramHandle":"caffevergnano1882","websiteURL":"https://www.caffevergnano.com","c":6798},
+{"id":"osm-w279460048","name":"La Bottega delle Cassatelle","categoria":"Panetteria","address":"A19 Palermo - Catania","latitude":37.57362,"longitude":14.47959,"websiteURL":"http://www.bottegadellecassatelle.it","phone":"+390935692399","c":6798},
+{"id":"ov-0f1e44076e584e7e","name":"Re Nero Caffe","categoria":"Caffè","address":"A19 Palermo - Catania","latitude":37.57338,"longitude":14.48027,"websiteURL":"http://renero.it/tksov.html","phone":"+390935546512","c":6798},
+{"id":"ov-44143e5f85f94cf9","name":"Sicilia's","categoria":"Ristorante","address":"A19 Palermo - Catania","latitude":37.5725,"longitude":14.48007,"websiteURL":"http://sicilias.it","phone":"+390935594112","c":6798},
+{"id":"ov-cabbe0db99c848dc","name":"Sicilia's Bar - Restaurant - Shop","categoria":"Bar","address":"Autostrada A19 Palermo – Catania uscita Dittaino","latitude":37.57367,"longitude":14.47863,"facebook":"1168712606636610","phone":"+39095345964","c":6798},
+{"id":"osm-w279460002","name":"Ca'Puccino","categoria":"Street Food","address":"Contrada Mandre Bianche","latitude":37.57194,"longitude":14.48191,"websiteURL":"http://www.siciliaoutletvillage.com/it/marchi/ca-puccino","facebook":"2180469082275817","phone":"+390935594169","c":6798},
+{"id":"ov-8c5f6e75d0694a69","name":"Agriturismo Sperone","categoria":"Ristorante","address":"c.da Piano dei Comuni","latitude":37.58757,"longitude":14.4019,"tags":["italiana"],"websiteURL":"http://www.speroneagriturismo.it/","facebook":"997603147000472","phone":"+393342020729","c":6800},
+{"id":"ov-b5b00208e67f4325","name":"Agriturismo Baglio Pollicarini Enna","categoria":"Ristorante","address":"c.da Pollicarini sn (SS 561 Km 7)","latitude":37.54695,"longitude":14.44183,"tags":["italiana"],"websiteURL":"http://www.bagliopollicarini.it/","facebook":"1623767251178566","phone":"+390935541982","c":6806},
+{"id":"osm-w279460026","name":"Fud Sud","categoria":"Street Food","address":"c/o SICILIA OUTLET VILLAGE","latitude":37.57393,"longitude":14.4793,"websiteURL":"http://www.fudsud.it/sito/it/","facebook":"385979388127953","phone":"+390935594044","c":6798},
+{"id":"ov-f206010e945146c2","name":"Lindt","categoria":"Pasticceria","address":"c/o Sicilia Fashion Village Contrada Mandrie Bianche Loc. Dittaino","latitude":37.57378,"longitude":14.47958,"facebook":"1918430501723483","phone":"+393458630971","c":6798}
+]

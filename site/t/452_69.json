@@ -1,0 +1,7 @@
+[
+{"id":"osm-n1177085695","name":"Chalet sul Lago","categoria":"Ristorante","latitude":45.20235,"longitude":6.9837,"c":153},
+{"id":"osm-n4344074916","name":"Osteria del Mulino","categoria":"Osteria","address":"Ruà Trento 9","latitude":45.2055,"longitude":6.9822,"tags":["asporto"],"phone":"+393475556888","c":153},
+{"id":"osm-n4344068311","name":"La Ramasse","categoria":"Ristorante","address":"Ruà Trieste 15","latitude":45.20394,"longitude":6.9853,"websiteURL":"http://polenterialaramasse.com/","c":153},
+{"id":"osm-n13428081779","name":"La locanda del Conte Verde","categoria":"Ristorante","address":"Ruà Trieste, 15","latitude":45.20531,"longitude":6.98283,"facebook":"422991360892514","phone":"+393201412915","c":153},
+{"id":"ov-8662a82bc1774367","name":"Polenteria La Ramasse","categoria":"Ristorante","address":"Via 4 Novembre, 1","latitude":45.20531,"longitude":6.98278,"websiteURL":"http://www.polenterialaramasse.com","facebook":"444245995626294","phone":"+390122675022","c":153}
+]

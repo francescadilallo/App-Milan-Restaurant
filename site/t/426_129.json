@@ -1,0 +1,11 @@
+[
+{"id":"ov-396aaed93ed84361","name":"Benzi Bar Di Rosati Giulio","categoria":"Bar","latitude":42.64804,"longitude":12.95608,"facebook":"212754115404371","phone":"+390743297832","c":4434},
+{"id":"ov-1625ba746d664acd","name":"Bar Del Borgo","categoria":"Caffè","address":"Corso Vittorio Emanuele, 21","latitude":42.65175,"longitude":12.95189,"facebook":"1613825678685133","phone":"+39074370430","c":4434},
+{"id":"ov-e993bc40538b46ae","name":"Colle del Capitano","categoria":"Ristorante","address":"Località Colle del Capitano","latitude":42.66774,"longitude":12.95091,"tags":["italiana"],"websiteURL":"http://www.agriturismomonteleonedispoleto.it","facebook":"461856341289002","phone":"+39074370277","c":4434},
+{"id":"ov-b6c5f24d90a648ca","name":"Osteria Al Casale","categoria":"Osteria","address":"Località Valle Jezze","latitude":42.68796,"longitude":12.98782,"tags":["italiana"],"phone":"+393396275637","c":4410},
+{"id":"ov-76f09f49514c4ba3","name":"Bartoccio - Monteleone di Spoleto","categoria":"Ristorante","address":"Monteleone di Spoleto, Umbria, Italia","latitude":42.65017,"longitude":12.95156,"tags":["italiana"],"facebook":"110530907046836","c":4434},
+{"id":"ov-52a5ef5be2b6438e","name":"Bar Da Gigetto","categoria":"Bar","address":"Ruscio SR 471 km 12.800","latitude":42.64198,"longitude":12.97058,"facebook":"261460411009090","phone":"+39074370384","c":4434},
+{"id":"ov-8bdb7f64aa184073","name":"Trattoria da Gigetto","categoria":"Osteria","address":"Strada Regionale 471","latitude":42.64295,"longitude":12.95412,"phone":"+39074370384","c":4434},
+{"id":"ov-bbd7112ef1c64d88","name":"La Mola","categoria":"Pizza","address":"Valle Fana, 3","latitude":42.60022,"longitude":12.96326,"tags":["pizza"],"facebook":"1593883744214975","phone":"+393493119721","c":4588},
+{"id":"ov-69c9931f325b4588","name":"ADOR","categoria":"Ristorante","address":"piazza garibaldi","latitude":42.64475,"longitude":12.95768,"websiteURL":"http://adoronline.it/","phone":"+393394073828","c":4434}
+]

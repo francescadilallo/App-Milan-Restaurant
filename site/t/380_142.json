@@ -1,0 +1,14 @@
+[
+{"id":"osm-n13816179377","name":"Mezzolimone","categoria":"Ristorante","latitude":38.00929,"longitude":14.2596,"instagramHandle":"lidomezzolimone","websiteURL":"https://www.lidomezzolimone.it","phone":"+393277961163","c":6725},
+{"id":"ov-793d92e363074179","name":"Al Mare","categoria":"Ristorante","address":"SS 113 Settentrionale Sicula, 130","latitude":38.00989,"longitude":14.24685,"tags":["italiana"],"facebook":"101102055003429","phone":"+390921997635","c":6725},
+{"id":"ov-e8bcfed6388c47c3","name":"Prandìa Restaurant","categoria":"Ristorante","address":"Via Cesare Battisti 19","latitude":38.01015,"longitude":14.25107,"websiteURL":"http://www.prandiarestaurant.it/","phone":"+393701351923","c":6725},
+{"id":"osm-n2303906766","name":"Le Lampare","categoria":"Ristorante","address":"Via Cesare Battisti 41","latitude":38.01087,"longitude":14.25081,"tags":["italiana"],"websiteURL":"http://www.castelditusa.it/","phone":"+390921334294","c":6725},
+{"id":"osm-n2303906773","name":"Grotta Marina","categoria":"Ristorante","address":"Via Cesare Battisti, 7","latitude":38.00948,"longitude":14.25107,"tags":["pesce"],"websiteURL":"http://www.lacasadelre.net","facebook":"1524422291154125","phone":"+390921334613","c":6725},
+{"id":"ov-b2e262e73e114e0b","name":"Bar Eucalyptus","categoria":"Caffè","address":"Via Medici, 4","latitude":38.0094,"longitude":14.25101,"facebook":"225385817898260","phone":"+393883842904","c":6725},
+{"id":"ov-21f15dd2a0df4941","name":"Onda Blu - Ristorante & Pizzeria","categoria":"Pizza","address":"Via Medici, 65","latitude":38.00922,"longitude":14.25096,"tags":["pesce"],"facebook":"168625324044417","phone":"+390921766375","c":6725},
+{"id":"ov-25608b2a1a914173","name":"KM Zero","categoria":"Bar","address":"Via Nazario Sauro, 39","latitude":38.00868,"longitude":14.25864,"websiteURL":"https://kmzerotusa.it/","facebook":"109502472122937","phone":"+393510185869","c":6725},
+{"id":"ov-2569ff7cef794296","name":"Nasone Food","categoria":"Ristorante","address":"Via Nazionale, 25/27","latitude":38.00763,"longitude":14.25885,"facebook":"657950614628503","phone":"+393889803943","c":6725},
+{"id":"osm-n2303906781","name":"Porto Marina","categoria":"Bar","address":"Via Nazionale, 61","latitude":38.00799,"longitude":14.25135,"facebook":"1670062369891113","phone":"+390921334429","c":6725},
+{"id":"ov-c6e82d254708423a","name":"DamaTusa","categoria":"Ristorante","address":"Via Stazione","latitude":38.0077,"longitude":14.25267,"tags":["italiana"],"websiteURL":"http://www.damatusa.com/","facebook":"111364239210398","phone":"+390921334510","c":6725},
+{"id":"ov-e1fe7662acd04189","name":"Al Punto","categoria":"Ristorante","address":"Viale Europa Unita 50","latitude":38.00915,"longitude":14.26065,"tags":["pesce"],"phone":"+393283641265","c":6725}
+]

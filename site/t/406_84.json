@@ -1,0 +1,15 @@
+[
+{"id":"ov-6623bd83505e40ec","name":"100 Watt Beer E More","categoria":"Pub","address":"Largo Vittorio Veneto 12","latitude":40.63443,"longitude":8.49003,"phone":"+393924711017","c":7580},
+{"id":"ov-53464f31d2b940f4","name":"Al 10 Bar","categoria":"Bar","address":"Piazza I Maggio","latitude":40.63646,"longitude":8.48777,"facebook":"1888164291420401","phone":"+393402123851","c":7580},
+{"id":"ov-338b2cafeb7c4043","name":"Agriturismo Rudas","categoria":"Ristorante","address":"Strada Provinciale 19 Alghero per Olmedo 7","latitude":40.69194,"longitude":8.40004,"phone":"+393894441519","c":7568},
+{"id":"osm-n6475161826","name":"Il Dolce Forno","categoria":"Pasticceria","address":"Via Civiltà Nuragica","latitude":40.6382,"longitude":8.48833,"c":7580},
+{"id":"ov-0a57255689c54256","name":"Locanda Uri","categoria":"Ristorante","address":"Via Civiltà Nuragica, 5","latitude":40.63838,"longitude":8.48786,"tags":["italiana"],"facebook":"105413072442397","phone":"+390796764495","c":7580},
+{"id":"ov-d4c61012fee74063","name":"Bar La Sosta","categoria":"Ristorante","address":"Via Guglielmo Marconi, 48","latitude":40.63869,"longitude":8.48842,"tags":["italiana"],"instagramHandle":"barlasostauri","facebook":"1229182573784893","c":7580},
+{"id":"ov-dd10c5f83d7f4abc","name":"Bar Tribe","categoria":"Bar","address":"Via Sassari","latitude":40.63842,"longitude":8.48562,"facebook":"1030735276978383","phone":"+393427312949","c":7580},
+{"id":"ov-b13cef6415a04646","name":"Bar Da Peppone","categoria":"Bar","address":"Via Sassari, 89","latitude":40.63728,"longitude":8.48704,"facebook":"2155452428019366","phone":"+393462123493","c":7580},
+{"id":"ov-6b9dceff49b04c9c","name":"Agriturismo Naturabio","categoria":"Ristorante","address":"Via Serraona, 11","latitude":40.63701,"longitude":8.49097,"websiteURL":"http://www.naturabio.it/","phone":"+393454543979","c":7580},
+{"id":"ov-4c9d55319c274408","name":"Pizzeria Gargamella","categoria":"Pizza","address":"Via Tempio, 14","latitude":40.63714,"longitude":8.48417,"tags":["pizza"],"facebook":"417168861744339","phone":"+39079419854","c":7580},
+{"id":"ov-fb7a7b0849af4f8c","name":"Caffetteria A.S.A","categoria":"Caffè","address":"Via Tempio, 7","latitude":40.63706,"longitude":8.48427,"facebook":"1662247930678493","phone":"+393409089832","c":7580},
+{"id":"ov-3732ff0c8b254734","name":"Bar Caffè Giorgia","categoria":"Bar","address":"Via Vittorio Emanuele, 12","latitude":40.63451,"longitude":8.49106,"facebook":"1393368400925276","phone":"+39079419696","c":7580},
+{"id":"ov-e9dc7dc3726c4143","name":"PAN ART panificio artigiano di Canu","categoria":"Panetteria","address":"via Partigiani","latitude":40.63595,"longitude":8.49316,"facebook":"PAN-ART-panificio-artigiano-di-Canu-513267068811540","phone":"+393298277584","c":7580}
+]

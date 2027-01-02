@@ -1,0 +1,23 @@
+[
+{"id":"osm-n2257866145","name":"La Porta del Delta","categoria":"Ristorante","latitude":44.97395,"longitude":12.04619,"tags":["italiana"],"c":3903},
+{"id":"osm-n2634945264","name":"Caruso - Ristorante Pizzeria Teatro","categoria":"Pizza","latitude":44.98797,"longitude":12.03052,"c":3466},
+{"id":"ov-dbb85f1c8e434e36","name":"Pizzagigi","categoria":"Pizza","address":"Piazza Giuseppe Mazzini 1 2","latitude":44.9676,"longitude":12.04446,"tags":["pizza"],"phone":"+390532834191","c":3903},
+{"id":"ov-14d72bb2c54a4984","name":"Pizzeria D'Asporto Me Gusta","categoria":"Pizza","address":"Piazza Giuseppe Mazzini, 2","latitude":44.96755,"longitude":12.04449,"tags":["pizza"],"facebook":"2117609235022165","phone":"+393246217895","c":3903},
+{"id":"ov-9e1b0125d2874247","name":"Bar Laura","categoria":"Bar","address":"Piazza Giuseppe Mazzini, 8","latitude":44.96751,"longitude":12.04472,"facebook":"1817615651810507","phone":"+390532834010","c":3903},
+{"id":"ov-ec53ea0d686a46f4","name":"Bar Greenstone","categoria":"Bar","address":"Piazza Vittorio Veneto, 15","latitude":44.90211,"longitude":12.09877,"facebook":"107488674080966","c":3887},
+{"id":"ov-3e8797d874da4112","name":"La Piazza","categoria":"Bar","address":"Piazza Vittorio Veneto, 25","latitude":44.90145,"longitude":12.09887,"instagramHandle":"lbarlapiazza","facebook":"681807605315598","phone":"+393404730187","c":3887},
+{"id":"ov-89f249bc2e2445eb","name":"Sapori di Mare di Andrea Smiderle","categoria":"Ristorante","address":"Piazza Vittorio Veneto, 52","latitude":44.90138,"longitude":12.09867,"facebook":"101359619241711","phone":"+393403836120","c":3887},
+{"id":"ov-c02116332cbf451f","name":"Home restaurant il Delfino","categoria":"Ristorante","address":"Strada Leona, 49","latitude":44.92209,"longitude":12.00472,"tags":["italiana"],"facebook":"104597137580598","phone":"+393935926818","c":3891},
+{"id":"ov-44c6d6ffdd4841a1","name":"Italtom","categoria":"Ristorante","address":"Via Antonio Dalle Vacche","latitude":44.96912,"longitude":12.04871,"websiteURL":"http://www.italtom.com/","facebook":"271870170183130","phone":"+390532318615","c":3903},
+{"id":"ov-bc96e04bd87c4d21","name":"Panificio Moderno di Scantamburlo Candido e C.","categoria":"Panetteria","address":"Via Bengasi 46 A","latitude":44.9002,"longitude":12.09873,"phone":"+39053395656","c":3887},
+{"id":"ov-422adad9059d4fde","name":"Gli Artisti del Pane","categoria":"Panetteria","address":"Via Bengasi, 46A","latitude":44.90028,"longitude":12.09883,"facebook":"1093043287402999","phone":"+393713110607","c":3887},
+{"id":"ov-199d810074f44c78","name":"Il Borgo 56","categoria":"Bar","address":"Via Borgo, 56","latitude":44.98602,"longitude":12.0199,"facebook":"885652231540224","phone":"+393488940086","c":3466},
+{"id":"ov-9c0e4a43dbb841a8","name":"Piva Gabriele","categoria":"Panetteria","address":"Via F. Pivanti, 24","latitude":44.96664,"longitude":12.04547,"facebook":"284441165413897","phone":"+390532834346","c":3903},
+{"id":"ov-9bd4317832a64aa7","name":"Kena's Cafe","categoria":"Bar","address":"Via Giacomo Matteotti, 45","latitude":44.98732,"longitude":12.03255,"facebook":"50766608225","phone":"+39042644468","c":3466},
+{"id":"ov-af75cef3671c457a","name":"Trattoria Il Girasole","categoria":"Osteria","address":"Via Nuova 1569","latitude":44.99379,"longitude":12.09724,"tags":["italiana"],"phone":"+390426950267","c":3450},
+{"id":"ov-2250189cd9cc4723","name":"Maudà Food & Beverage","categoria":"Ristorante","address":"Via Nuova, 670","latitude":44.99964,"longitude":12.08981,"facebook":"334310300835823","c":3450},
+{"id":"ov-29ea836e0edd43cd","name":"Nonsolopizzabyloggia","categoria":"Pizza","address":"Via Piave 25","latitude":44.90287,"longitude":12.09826,"tags":["pizza"],"phone":"+393296088469","c":3887},
+{"id":"ov-4ddb8fde59ac4ad7","name":"Max&Gio","categoria":"Pizza","address":"Via Piave, 2","latitude":44.90248,"longitude":12.09863,"tags":["pizza"],"facebook":"110448881723933","phone":"+393801369101","c":3887},
+{"id":"ov-a324440a46074d33","name":"Balutin - Food Music Chill","categoria":"Bar","address":"Via Po di Venezia","latitude":44.98539,"longitude":12.08847,"facebook":"125195100667405","c":3450},
+{"id":"osm-n2634991769","name":"Le Magnolie pizz. rist.","categoria":"Pizza","address":"via Braglia 3","latitude":44.98529,"longitude":12.02919,"tags":["pizza","italiana"],"websiteURL":"https://www.ristorantepizzerialemagnolie.com","facebook":"292763271117905","phone":"+39042644720","hoursText":"We-Su","c":3466}
+]

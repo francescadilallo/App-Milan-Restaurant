@@ -1,0 +1,12 @@
+[
+{"id":"osm-n13893425375","name":"Bar alla Posta","categoria":"Caffè","latitude":46.24792,"longitude":13.33984,"c":3593},
+{"id":"osm-n3079237520","name":"Trattoria alle Sorgenti","categoria":"Caffè","latitude":46.2722,"longitude":13.33779,"c":3593},
+{"id":"osm-n13893425336","name":"Locanda dell'Orso","categoria":"Ristorante","address":"184/A Ud It","latitude":46.2732,"longitude":13.30571,"tags":["regionale"],"facebook":"646168835845616","phone":"+393385755645","c":3593},
+{"id":"ov-86a8e301120f41d7","name":"B&B Casa Svetlana","categoria":"Ristorante","address":"Frazione Montemaggiore 22","latitude":46.26784,"longitude":13.36901,"websiteURL":"http://www.comune.taipana.ud.it/index.php?id=39949","phone":"+393406877879","c":3593},
+{"id":"ov-9949982e8714402d","name":"Bar Trattoria Montecarlo","categoria":"Osteria","address":"Frazione Montemaggiore 22","latitude":46.26728,"longitude":13.36929,"tags":["italiana"],"phone":"+393406877879","c":3593},
+{"id":"osm-w36051864","name":"Campo dei Bonis","categoria":"Ristorante","address":"Loc Campo Di Bonis","latitude":46.25518,"longitude":13.36975,"tags":["italiana"],"websiteURL":"https://www.campodibonis.it/","facebook":"215128978508796","phone":"+390432788136","c":3593},
+{"id":"ov-ab1eeadc29414c2c","name":"Agriturismo Brez Mej","categoria":"Ristorante","address":"Prossenicco di Taipana 3","latitude":46.24593,"longitude":13.33614,"websiteURL":"https://agriturismobrezmej.com/","phone":"+393397190406","c":3593},
+{"id":"osm-n10718515199","name":"Al Tiglio","categoria":"Bar","address":"Via Monte Canin 14","latitude":46.20713,"longitude":13.34388,"facebook":"105499501694296","phone":"+393277909901","c":3491},
+{"id":"ov-88e3ab66fda34bfc","name":"La dimora del bardo","categoria":"Ristorante","address":"Via Pecolle di Sopra, 12","latitude":46.21978,"longitude":13.32081,"websiteURL":"http://www.ladimoradelbardo.it/","facebook":"123881161147624","phone":"+393480043204","c":3546},
+{"id":"ov-b796614e536a4a27","name":"Osteria Al Torrente","categoria":"Osteria","address":"Via XII Dicembre, 44","latitude":46.2169,"longitude":13.32048,"tags":["italiana"],"facebook":"740210946089268","phone":"+390432790236","c":3546}
+]

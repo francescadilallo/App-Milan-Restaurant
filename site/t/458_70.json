@@ -1,0 +1,8 @@
+[
+{"id":"osm-n1874172884","name":"Restaurant Lavachey","categoria":"Ristorante","latitude":45.85002,"longitude":7.02172,"websiteURL":"https://www.lavachey.com/","phone":"+390165869723","c":1053},
+{"id":"osm-n4952246523","name":"Chalet Val Ferret","categoria":"Ristorante","latitude":45.87083,"longitude":7.05324,"tags":["italiana"],"c":1053},
+{"id":"ov-fe691daef2de4153","name":"Rifugio Elena","categoria":"Ristorante","address":"Courmayeur Localita Pre De Bard 1","latitude":45.88412,"longitude":7.06539,"websiteURL":"http://www.rifugioelena.it","facebook":"158174344203980","phone":"+390165844688","c":1053},
+{"id":"ov-3c4ae1affefa4d41","name":"Ristorante La Grandze","categoria":"Ristorante","address":"Frazione Pra Sec Dessous","latitude":45.84423,"longitude":7.01228,"tags":["italiana"],"facebook":"203136876874349","phone":"+39016589276","c":1053},
+{"id":"osm-w147536966","name":"Ristorante Chalet Mont Dolent","categoria":"Ristorante","address":"Località Lavachey 28","latitude":45.84976,"longitude":7.02159,"tags":["regionale","italiana"],"websiteURL":"http://www.lavachey.com/ristorante/","facebook":"550324702073237","phone":"+390165869724","c":1053},
+{"id":"ov-56c7e2a54a724e78","name":"Bar Ristorante Tronchey","categoria":"Ristorante","address":"loc. Val Ferret","latitude":45.83926,"longitude":7.00325,"facebook":"BarRistoranteTronchey","phone":"+39016589193","c":1053}
+]

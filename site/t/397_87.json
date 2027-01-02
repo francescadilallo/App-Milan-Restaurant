@@ -1,0 +1,15 @@
+[
+{"id":"osm-n13517361362","name":"Garden Bar","categoria":"Caffè","latitude":39.71234,"longitude":8.77558,"c":7732},
+{"id":"osm-n13522021601","name":"Saloon San Leonardo","categoria":"Pub","latitude":39.70188,"longitude":8.7837,"c":7694},
+{"id":"osm-n13522021605","name":"Bar Centrale","categoria":"Caffè","latitude":39.70114,"longitude":8.78413,"c":7694},
+{"id":"osm-n13522021606","name":"Panificio Muru","categoria":"Panetteria","latitude":39.70071,"longitude":8.78436,"c":7694},
+{"id":"osm-n13522021619","name":"Snack Bar La Curva da Ziu Nocenziu","categoria":"Caffè","latitude":39.70039,"longitude":8.78212,"c":7694},
+{"id":"osm-n2578703516","name":"Statzu Achille","categoria":"Caffè","latitude":39.74688,"longitude":8.77135,"c":7700},
+{"id":"osm-n4272341189","name":"Laboratorio Dolci Sardi Faedda Teresa","categoria":"Pasticceria","latitude":39.70363,"longitude":8.78295,"phone":"+390783990542","c":7694},
+{"id":"osm-w251690770","name":"Panificio Scano","categoria":"Panetteria","latitude":39.74579,"longitude":8.77266,"c":7700},
+{"id":"osm-w251621823","name":"Chiosco Su Griffoi Becciu","categoria":"Caffè","address":"Piazza su grifoi becciu","latitude":39.74419,"longitude":8.76712,"facebook":"669497996470986","phone":"+393898542131","c":7700},
+{"id":"osm-n2547288269","name":"Taraxi","categoria":"Ristorante","address":"S.S. 442 Km 42","latitude":39.70522,"longitude":8.73732,"tags":["italiana"],"facebook":"157750134305568","phone":"+393357420832","c":7694},
+{"id":"osm-n13522021620","name":"Panificio Fratelli Cocco","categoria":"Panetteria","address":"Via Nazionale, 26","latitude":39.70002,"longitude":8.7837,"facebook":"333526657032312","phone":"+390783990363","c":7694},
+{"id":"ov-01a45036efd44a7b","name":"La Dolcevita Caffè Pompu","categoria":"Caffè","address":"Via Regina Elena","latitude":39.72337,"longitude":8.79687,"facebook":"1810676185895773","c":7712},
+{"id":"ov-092444abe8a347f9","name":"Bar dello Sport","categoria":"Bar","address":"Via Vittorio Emanuele, 87","latitude":39.7469,"longitude":8.77139,"facebook":"1921708438084142","phone":"+393408788887","c":7700}
+]

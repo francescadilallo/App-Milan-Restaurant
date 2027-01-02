@@ -1,0 +1,15 @@
+[
+{"id":"osm-n4098125146","name":"Villa S. Elia","categoria":"Ristorante","latitude":41.17902,"longitude":16.36128,"c":7517},
+{"id":"osm-n4125252556","name":"Pizza e vino","categoria":"Pizza","latitude":41.14128,"longitude":16.39931,"tags":["pizza"],"c":5889},
+{"id":"ov-36782d48281741ba","name":"Masseria Scannagatta","categoria":"Ristorante","address":"Contrada Scannagatta snc","latitude":41.16258,"longitude":16.37926,"instagramHandle":"masseria_scannagatta","websiteURL":"http://www.masseriascannagatta.com/","facebook":"611896331998105","phone":"+390802400592","c":5889},
+{"id":"ov-e0c126e2ac0649de","name":"Granoro Dedicato","categoria":"Pasticceria","address":"Sp 231","latitude":41.18464,"longitude":16.36203,"websiteURL":"http://granorodedicato.it","c":7517},
+{"id":"ov-cdd60e2e029d4b26","name":"Madre Terra","categoria":"Ristorante","address":"Str.Statale 170direzione, Via Castel del Monte, km7","latitude":41.1356,"longitude":16.30449,"tags":["italiana"],"instagramHandle":"osteriamadreterra","websiteURL":"http://www.osteriamadreterra.it/","facebook":"1511739319144326","phone":"+393393002618","c":7509},
+{"id":"ov-9cc2d123c5924a19","name":"Agriturismo Zia Tina","categoria":"Ristorante","address":"Strada Esterna San Vittore","latitude":41.14941,"longitude":16.384,"tags":["italiana"],"websiteURL":"https://ziatina.it/","facebook":"915592995193896","phone":"+393480304921","c":5889},
+{"id":"ov-66283453d5f94712","name":"Bar Oasi","categoria":"Bar","address":"Via Castel del Monte, km 3","latitude":41.12786,"longitude":16.38214,"websiteURL":"https://wa.me/c/390803583331","facebook":"912474195283032","phone":"+390803583331","c":5889},
+{"id":"ov-05f8e515fab7476c","name":"Dolium White","categoria":"Pub","address":"Via La Botte Strada Provinciale 231 Coraro","latitude":41.152,"longitude":16.39829,"facebook":"163248837081835","c":5889},
+{"id":"ov-d29782a96a254305","name":"Ristorante Poggio delle Rose","categoria":"Street Food","address":"Via San Magno 50","latitude":41.13729,"longitude":16.39999,"phone":"+390808980757","c":5889},
+{"id":"ov-7f86064b1ae04343","name":"Pantheon Ricevimenti","categoria":"Ristorante","address":"Via San Magno, 34","latitude":41.13572,"longitude":16.39942,"websiteURL":"http://www.hotelparcoserrone.com","facebook":"165177127009498","phone":"+390808722032","c":5889},
+{"id":"ov-63820ae143704891","name":"Ricevimenti Poggio delle Rose","categoria":"Ristorante","address":"Via San Magno, 50","latitude":41.12618,"longitude":16.39028,"facebook":"102120021379285","phone":"+393291557974","c":5889},
+{"id":"ov-f2923c8a06d646b3","name":"Villa Bianca","categoria":"Ristorante","address":"Viale Monte Cotugno 9","latitude":41.11353,"longitude":16.38696,"websiteURL":"https://www.villabiancaricevimenti.it/?fbclid=IwAR2A2JFLsrPTgfcGwfzNqvvPKhkfNQ_q8-QeBEahC_TxCgGxQjGBysz_eTY","phone":"+393895150328","c":5889},
+{"id":"ov-8ea17ca3775b4776","name":"Agriturismo Il Pastore","categoria":"Ristorante","address":"contrada lamacupa","latitude":41.19152,"longitude":16.39771,"tags":["italiana"],"websiteURL":"http://agriturismoilpastore.placeweb.site/","facebook":"1007485319341987","phone":"+393478303688","c":7517}
+]

@@ -1,0 +1,14 @@
+[
+{"id":"osm-n3596775993","name":"Agriturismo Il Paradiso","categoria":"Ristorante","latitude":39.26178,"longitude":8.55996,"instagramHandle":"agriturismo_il_paradiso","websiteURL":"https://www.agriturismoilparadiso.com/","facebook":"165408256844869","phone":"+393394436104","c":7874},
+{"id":"ov-e2b902ca24984149","name":"Trattoria Fraschetta Campus","categoria":"Osteria","address":"Carbonia","latitude":39.2143,"longitude":8.5264,"facebook":"887308244655752","c":7874},
+{"id":"ov-fd9c1d8c7e3c4238","name":"Ristorante Sa Sippa","categoria":"Ristorante","address":"Loc rio anguiddas, Località rio anguiddas","latitude":39.24381,"longitude":8.56462,"facebook":"705781402831867","phone":"+393497548171","c":7880},
+{"id":"ov-1640f18f7e2b4d05","name":"Corte Rubja","categoria":"Pizza","address":"Località Girillu Spinosu","latitude":39.28644,"longitude":8.55711,"tags":["pizza"],"instagramHandle":"corte.rubja","websiteURL":"http://www.corterubja.it","phone":"+39078132543","c":7880},
+{"id":"ov-8d602ba0a6a043e8","name":"Mirage Ristorante Pizzeria","categoria":"Pizza","address":"PITZU AZIMU strada x villamassargia","latitude":39.28669,"longitude":8.59681,"tags":["pizza"],"facebook":"1676944699243223","phone":"+393466120776","c":7880},
+{"id":"ov-c98218089d7a4737","name":"Mirage Ristorante Pizzeria","categoria":"Pizza","address":"PITZU AZIMU strada x villamassargia","latitude":39.29037,"longitude":8.59321,"tags":["italiana"],"facebook":"1676944699243223","phone":"+393466120776","c":7880},
+{"id":"ov-d30b24b99e564777","name":"Doppio Malto","categoria":"Pub","address":"Via Andromeda ang. via Fenice Loc. Sa Stoia","latitude":39.29263,"longitude":8.57139,"instagramHandle":"doppiomalto_people","facebook":"102643757970154","phone":"+39025063696","c":7880},
+{"id":"ov-eb79d13a297e400c","name":"Corte Rubja","categoria":"Ristorante","address":"Via Barega","latitude":39.29711,"longitude":8.55459,"instagramHandle":"corte.rubja","websiteURL":"https://www.CorteRubja.it/","facebook":"186401704712915","phone":"+39078132543","c":7880},
+{"id":"ov-b8fd78fafa63442a","name":"Pizzeria Speedy Pizza","categoria":"Pizza","address":"Via Santa Caterina 151","latitude":39.20653,"longitude":8.51014,"tags":["pizza"],"phone":"+39078163283","c":7874},
+{"id":"ov-d6a67df6bd3c4920","name":"Panificio F.lli Piras","categoria":"Panetteria","address":"Via Santa Maria delle Grazie, 55","latitude":39.20041,"longitude":8.50628,"facebook":"564921967278896","phone":"+390781698264","c":7874},
+{"id":"ov-1604e2fa40654657","name":"Caffé Cossu","categoria":"Caffè","address":"Via Scorpione 12","latitude":39.29214,"longitude":8.58477,"phone":"+39078121071","c":7880},
+{"id":"ov-2933dcf43871478d","name":"Bar 4 mori","categoria":"Bar","address":"corongiu","latitude":39.23785,"longitude":8.56158,"facebook":"612428805577147","phone":"+393667297966","c":7880}
+]

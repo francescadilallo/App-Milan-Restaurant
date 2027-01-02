@@ -1,0 +1,7 @@
+[
+{"id":"osm-n1983996777","name":"Agriturismo \"Sorgente Refalzafi\"","categoria":"Ristorante","latitude":37.69189,"longitude":13.56036,"tags":["regionale"],"phone":"+390918217369","c":6567},
+{"id":"osm-w413981304","name":"Agriturismo Artistico Lorenzo Reina","categoria":"Ristorante","latitude":37.62682,"longitude":13.50192,"tags":["carne"],"c":6772},
+{"id":"osm-w1368127127","name":"Vecchio Filici","categoria":"Ristorante","address":"Contrada Filici","latitude":37.63833,"longitude":13.59704,"websiteURL":"https://vecchiofilici.plateform.app/welcome","facebook":"262926347780877","phone":"+393319205861","c":6741},
+{"id":"ov-c030fea29a8a4be6","name":"Agriturismo Serra Moneta","categoria":"Ristorante","address":"Contrada Margimuto","latitude":37.61283,"longitude":13.5166,"tags":["italiana"],"websiteURL":"http://agriturismoserramoneta.it/","facebook":"443467399168915","phone":"+393714726070","c":6772},
+{"id":"ov-48be5c1f71374439","name":"Ristorante Pizzeria Belvedere","categoria":"Pizza","address":"c/da margimuto","latitude":37.61659,"longitude":13.50709,"facebook":"218390848532292","phone":"+393339275217","c":6772}
+]

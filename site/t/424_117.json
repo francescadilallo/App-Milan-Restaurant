@@ -1,0 +1,20 @@
+[
+{"id":"ov-6ed377fdb37f4afe","name":"La Cantina","categoria":"Vineria","latitude":42.46543,"longitude":11.74962,"facebook":"691008734329058","phone":"+39066892574","c":4507},
+{"id":"ov-b30fc7cbda1e4472","name":"Panificio","categoria":"Panetteria","latitude":42.46335,"longitude":11.75168,"facebook":"1223342661061246","phone":"+390761776381","c":4507},
+{"id":"ov-b30eb9888bbc49b8","name":"Bar gelateria Al Giardino di Emiliano e Luigi","categoria":"Gelateria","address":"Corso Giacomo Matteotti, 3","latitude":42.46607,"longitude":11.75057,"facebook":"103416301897966","phone":"+390761439152","c":4507},
+{"id":"ov-23d2bb35bf844f70","name":"Forno Onori","categoria":"Panetteria","address":"Largo Bonaparte","latitude":42.46266,"longitude":11.74882,"facebook":"1680070855549083","phone":"+393773968119","c":4507},
+{"id":"ov-27bd61917bcd4c9b","name":"Ristorante da Isolina Gaia","categoria":"Ristorante","address":"Località Roggi","latitude":42.46503,"longitude":11.75218,"phone":"+390761437162","c":4507},
+{"id":"ov-2dc5dd7c35f74651","name":"Bar Serena","categoria":"Pub","address":"Piazza Costantino De Andreis 19","latitude":42.46648,"longitude":11.74974,"phone":"+393275771120","c":4507},
+{"id":"ov-bf2033be5a0e4d09","name":"Chiosco Joe Bar","categoria":"Bar","address":"Pineta Comunale Girolamo Meassi, SR312, 01011","latitude":42.47456,"longitude":11.75995,"websiteURL":"https://twitter.com/joe_baralf","facebook":"157886854367295","phone":"+390761438083","c":4507},
+{"id":"ov-f6d979ea37ce4dae","name":"Nuovo Cerrosughero","categoria":"Ristorante","address":"S.S. 312 km 22,6","latitude":42.49432,"longitude":11.77429,"tags":["italiana"],"websiteURL":"http://www.agriturismo.It/","facebook":"353745688330080","phone":"+3907611767681","c":4507},
+{"id":"ov-f935524cac9c49bb","name":"Nuovo Cerrosughero","categoria":"Ristorante","address":"S.S. 312 km 22,6","latitude":42.49244,"longitude":11.76751,"tags":["italiana"],"websiteURL":"http://www.agriturismo.It/","facebook":"353745688330080","phone":"+3907611767681","c":4507},
+{"id":"ov-161b8e451ac74cee","name":"Ga Caffè Capsule e Cialde Castellamonte","categoria":"Caffè","address":"Via 25 Aprile, 9","latitude":42.46637,"longitude":11.75086,"websiteURL":"https://www.gacaffe.com/","facebook":"107273998465650","phone":"+390124243850","c":4507},
+{"id":"ov-49f7786f11494fb8","name":"Ristorante La Bruschetteria di Arturo","categoria":"Ristorante","address":"Via Boschetto, 3","latitude":42.4592,"longitude":11.74757,"facebook":"166750240004281","phone":"+390761437202","c":4507},
+{"id":"ov-eca96e300e1643ee","name":"L'Altro Bar","categoria":"Caffè","address":"Via Don Minzoni, 1","latitude":42.46287,"longitude":11.74901,"facebook":"103965581271202","phone":"+390761439145","c":4507},
+{"id":"ov-dcb6139b4dae46d1","name":"Il Forno","categoria":"Panetteria","address":"Via Luciano Bonaparte 45","latitude":42.46405,"longitude":11.74956,"phone":"+390761437009","c":4507},
+{"id":"ov-c762b147d9d64d26","name":"Trattoria Gasperini","categoria":"Osteria","address":"Via Regina Margherita, 42","latitude":42.46582,"longitude":11.74931,"tags":["italiana"],"facebook":"1422677221329388","phone":"+393737624879","c":4507},
+{"id":"ov-ae9e6734de204ab4","name":"Bar Del Cacciatore","categoria":"Bar","address":"Via di Tarquinia","latitude":42.46344,"longitude":11.74936,"facebook":"1692680767476199","phone":"+393773916260","c":4507},
+{"id":"ov-8e24eed560a84583","name":"Battaglioni Domenico","categoria":"Panetteria","address":"Viale G. Garibaldi 16","latitude":42.46551,"longitude":11.7502,"phone":"+390761437084","c":4507},
+{"id":"ov-bacc726eb6484d5b","name":"Pizzeria Era Ora","categoria":"Pizza","address":"Viale Giuseppe Garibaldi 91","latitude":42.46827,"longitude":11.75234,"tags":["pizza"],"phone":"+393315829665","c":4507},
+{"id":"ov-b81a42a9899944a3","name":"Bar Mauro","categoria":"Bar","address":"Viale Giuseppe Garibaldi, 76","latitude":42.46949,"longitude":11.75365,"facebook":"860433233977628","phone":"+390761419983","c":4507}
+]

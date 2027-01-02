@@ -1,0 +1,14 @@
+[
+{"id":"osm-n13737423718","name":"La Taverna degli Esposti","categoria":"Ristorante","latitude":42.12613,"longitude":13.70045,"phone":"+393332666105","hours":[null,"12:00-14:45","12:00-14:45","12:00-14:45","12:30-14:45,19:30-22:30","12:30-14:45,19:30-22:30","12:00-14:45"],"c":5468},
+{"id":"osm-n5244732810","name":"Caffè di Centro","categoria":"Bar","address":"Piazza Luigi Sturzo","latitude":42.18245,"longitude":13.76942,"tags":["dehor"],"hours":["06:30-20:00","06:30-20:00",null,"06:30-20:00","06:30-20:00","06:30-20:00","06:30-20:00"],"c":5509},
+{"id":"osm-n13378468121","name":"Bar Ristorante Da Lisa","categoria":"Ristorante","address":"Via Nazionale 18","latitude":42.11466,"longitude":13.74119,"tags":["accessibile"],"phone":"+393662792439","hours":["07:30-15:00","07:30-22:00","07:30-22:00","07:30-22:00","07:30-22:00","07:30-22:00","07:30-22:00"],"c":5450},
+{"id":"osm-n6726159165","name":"1° Maggio","categoria":"Pizza","latitude":42.1309,"longitude":13.72995,"tags":["pizza"],"c":5454},
+{"id":"osm-n6616167355","name":"Bar Komodo","categoria":"Bar","address":"P.zza V. Emanuele II, 5","latitude":42.13072,"longitude":13.7311,"facebook":"110816907901286","phone":"+39086479202","c":5454},
+{"id":"ov-6f322fa09e504190","name":"Un Sorso di Vino","categoria":"Vineria","address":"Via Duca degli Abruzzi","latitude":42.19199,"longitude":13.72909,"phone":"+393406248501","c":5424},
+{"id":"ov-3998ad5b6e4f4fac","name":"Bar Alkafhè","categoria":"Bar","address":"Via Nazionale, 76","latitude":42.1305,"longitude":13.73057,"facebook":"747348255387749","phone":"+390864950500","c":5454},
+{"id":"ov-2a9e02ab33a14158","name":"Pizzeria Mordi e fuggi","categoria":"Pizza","address":"Via Roma, 34","latitude":42.13096,"longitude":13.72983,"tags":["pizza"],"facebook":"103856235728022","phone":"+393511960273","c":5454},
+{"id":"ov-e5a3395a4e674d64","name":"Carpe Diem","categoria":"Bar","address":"Via San Nicola, 21","latitude":42.1469,"longitude":13.73405,"facebook":"981166098679475","phone":"+393333174726","c":5478},
+{"id":"ov-6fdc5767c4d249ba","name":"Fabrizi - Forno Artigiano","categoria":"Ristorante","address":"Via Sanguineto, 33","latitude":42.11521,"longitude":13.74086,"facebook":"846629305403318","phone":"+39086479464","c":5450},
+{"id":"ov-8b51e6435be34143","name":"Bar della Stazione","categoria":"Bar","address":"Via della Stazione 12","latitude":42.14608,"longitude":13.73619,"phone":"+39086479185","c":5478},
+{"id":"osm-n11511965412","name":"La Stazione","categoria":"Bar","address":"via stazione","latitude":42.14298,"longitude":13.74141,"tags":["dehor"],"facebook":"618030594931123","c":5478}
+]

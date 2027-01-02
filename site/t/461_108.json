@@ -1,0 +1,9 @@
+[
+{"id":"osm-n299927723","name":"Rifugio Ghedina","categoria":"Ristorante","latitude":46.11586,"longitude":10.80852,"phone":"+390465321808","c":2898},
+{"id":"ov-7629e068c9ca429f","name":"Rifugio Casinei","categoria":"Ristorante","latitude":46.19971,"longitude":10.85805,"websiteURL":"https://rifugiocasinei.com/","facebook":"731792116900494","phone":"+390465442708","c":2917},
+{"id":"ov-138225ff2c0948ee","name":"Snowfood.it - Rifugi Dos del Sabion","categoria":"Ristorante","address":"In Cima Al Dosso Del Sabion","latitude":46.16705,"longitude":10.80633,"websiteURL":"http://www.snowfood.it/","facebook":"103647789700984","phone":"+390465502500","c":2815},
+{"id":"osm-n9524677473","name":"Doss del Sabion","categoria":"Ristorante","address":"In cima al Dosso del Sabion, m.2101","latitude":46.16709,"longitude":10.80639,"tags":["dehor"],"facebook":"294451677270265","phone":"+390465290101","c":2815},
+{"id":"osm-w162602634","name":"Malga Cioca","categoria":"Ristorante","address":"Localita' Prarodonte","latitude":46.17448,"longitude":10.80038,"websiteURL":"http://www.snowfood.it/","facebook":"139631759460543","phone":"+393486558712","c":2849},
+{"id":"osm-n4742370821","name":"Malga Nambi","categoria":"Ristorante","address":"Via Val Algone 1","latitude":46.13608,"longitude":10.80921,"facebook":"737916776417850","phone":"+393463551530","c":2898},
+{"id":"ov-500abc73f1034e2f","name":"Malga Nambi","categoria":"Ristorante","address":"Via Val Algone, 1","latitude":46.11117,"longitude":10.81012,"websiteURL":"http://www.agritur-malga-nambi.webnode.it","facebook":"283240755952326","phone":"+393463551530","c":2876}
+]

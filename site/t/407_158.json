@@ -1,0 +1,19 @@
+[
+{"id":"ov-c1817bd11dbf4ee2","name":"Bar Gelateria Austin","categoria":"Gelateria","address":"Contrada San Nicola 24","latitude":40.73321,"longitude":15.80325,"phone":"+39097164087","c":6066},
+{"id":"ov-aa0a37d317374a47","name":"Un Dolce Pensiero","categoria":"Panetteria","address":"Corso Italia","latitude":40.7381,"longitude":15.80962,"facebook":"338797256191911","phone":"+390971281163","c":6119},
+{"id":"ov-357a9d21ac094be4","name":"Austin - Bar Gelateria","categoria":"Gelateria","address":"Corso Italia, 10, 85016 Pietragalla PZ, Italia","latitude":40.73706,"longitude":15.80921,"websiteURL":"http://www.arcasensa.com/","facebook":"967013206759954","phone":"+39097164087","c":6119},
+{"id":"ov-0f6202943ad0469e","name":"Kairos Kaffe","categoria":"Bar","address":"Corso Italia, 98","latitude":40.73434,"longitude":15.80611,"facebook":"595087067229311","phone":"+393482590317","c":6119},
+{"id":"ov-b3a10d6813e54f77","name":"Lounge Caffè Umberto I","categoria":"Caffè","address":"Piazza Umberto 18","latitude":40.74721,"longitude":15.88105,"phone":"+393517506179","c":6119},
+{"id":"ov-f9b1fcd2cadf4fa2","name":"L'Officina del Caffe","categoria":"Bar","address":"S.s.93 Km 115+494","latitude":40.73188,"longitude":15.80687,"facebook":"101655678116064","phone":"+393403861681","c":6122},
+{"id":"ov-aa7b884523b54d59","name":"Il Pianeta bar di Rocco Marmo","categoria":"Bar","address":"V.le Generale Carlo Alberto Dalla Chiesa, 28 A","latitude":40.74617,"longitude":15.87468,"facebook":"690384884417143","phone":"+3909711934884","c":6119},
+{"id":"ov-80415dd15b8546e5","name":"Bar Potenza Angela","categoria":"Bar","address":"Via Cadorna 22 B","latitude":40.7487,"longitude":15.88204,"phone":"+390971946114","c":6119},
+{"id":"ov-fc6b385e2b204693","name":"Wine Bar di Claps Luigi","categoria":"Vineria","address":"Via Diaz 1 B","latitude":40.74628,"longitude":15.8753,"phone":"+39338624025","c":6119},
+{"id":"ov-ff4d9d2e344145da","name":"BAR Pizzeria Gelateria \"monetta\"","categoria":"Gelateria","address":"Via Generale Luigi Cadorna, 22","latitude":40.74853,"longitude":15.8822,"websiteURL":"http://locator.sisal.com","facebook":"1053013911487102","phone":"+390971946114","c":6119},
+{"id":"ov-e59a07ac3a56444a","name":"Santo Ginepro - Food Space","categoria":"Ristorante","address":"Via Germania, 7 85016","latitude":40.74143,"longitude":15.81097,"facebook":"101227802860064","phone":"+393513575555","c":6119},
+{"id":"ov-245fffe9e89843fa","name":"Don Pablo caffè","categoria":"Caffè","address":"Via Spagna, 3","latitude":40.7374,"longitude":15.80837,"facebook":"1189040521235979","phone":"+393773726912","c":6119},
+{"id":"ov-f846b8bc8fa0404a","name":"Bar Centrale","categoria":"Bar","address":"Via Vittorio Emanuele III, 53","latitude":40.74698,"longitude":15.88153,"facebook":"250844599185157","phone":"+390971946048","c":6119},
+{"id":"ov-3f6ed1640f6b4d25","name":"Pizzeria Arcadia","categoria":"Pizza","address":"Viale Mario Zotta","latitude":40.74892,"longitude":15.88069,"facebook":"1705410476438034","phone":"+393392351726","c":6119},
+{"id":"osm-n3945846715","name":"Pizzeria \"La Posada\"","categoria":"Pizza","address":"Viale Mario Zotta, 37","latitude":40.74809,"longitude":15.8788,"tags":["pizza"],"facebook":"709986582691223","phone":"+393389803805","c":6119},
+{"id":"ov-7e32b69991f345eb","name":"Bar Romaniello","categoria":"Bar","address":"Viale Mario Zotta, 49","latitude":40.74851,"longitude":15.87949,"facebook":"106878074582149","phone":"+390971944196","c":6119},
+{"id":"ov-5d2355c22a6c4cd6","name":"Bar Full House","categoria":"Bar","address":"Viale Mario Zotta, s.n","latitude":40.74829,"longitude":15.87818,"facebook":"226706061014742","phone":"+390971946490","c":6119}
+]

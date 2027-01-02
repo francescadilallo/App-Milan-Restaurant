@@ -1,0 +1,10 @@
+[
+{"id":"osm-n6421076483","name":"Lo Limino","categoria":"Ristorante","latitude":40.58779,"longitude":8.16714,"hours":["09:00-16:00,19:00-23:00","09:00-16:00,19:00-23:00","09:00-16:00,19:00-23:00","09:00-16:00,19:00-23:00","09:00-16:00,19:00-23:00","09:00-16:00,19:00-23:00","09:00-16:00,19:00-23:00"],"c":7519},
+{"id":"osm-n596583602","name":"Dragunara","categoria":"Pub","latitude":40.57598,"longitude":8.16082,"c":7519},
+{"id":"osm-n6822205485","name":"Tramariglio Beach Bar","categoria":"Bar","latitude":40.58974,"longitude":8.16909,"c":7519},
+{"id":"ov-71712fbb7c5a40fe","name":"Tidale Host House b&b","categoria":"Bar","latitude":40.56346,"longitude":8.16331,"websiteURL":"https://www.airbnb.it/hosting/listings/editor/1475940865576242111/details/photo-tour","facebook":"402824599864135","phone":"+393486452001","c":7519},
+{"id":"osm-w279262958","name":"Snack Bar Grotte di Nettuno","categoria":"Caffè","address":"Loc. Capo Caccia","latitude":40.56364,"longitude":8.16334,"websiteURL":"http://www.grottenettunobar.wix.com/alghero","phone":"+393394827576","c":7519},
+{"id":"ov-e021e70da9404341","name":"Ristorante Bar Lo Zimino","categoria":"Ristorante","address":"Località Pischina Salida","latitude":40.58781,"longitude":8.16706,"websiteURL":"http://www.ristorantelozimino.com/","phone":"+39079945020","c":7519},
+{"id":"osm-w279271003","name":"La Nuvola","categoria":"Ristorante","address":"Località Tramariglio","latitude":40.59391,"longitude":8.16536,"facebook":"182693578469733","phone":"+39079946533","c":7519},
+{"id":"ov-880faa5bf8914f73","name":"Ristorante Emporio del Parco","categoria":"Ristorante","address":"Strada Provinciale 55, 39","latitude":40.5939,"longitude":8.16603,"tags":["pesce"],"phone":"+393938375771","c":7519}
+]

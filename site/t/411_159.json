@@ -1,0 +1,6 @@
+[
+{"id":"ov-c66d305bfa6b4c02","name":"Cucina Cefalicchio","categoria":"Ristorante","address":"Contrada Cefalicchio 3","latitude":41.16536,"longitude":15.97127,"websiteURL":"http://www.cefalicchio.it/","phone":"+393896472852","c":7512},
+{"id":"ov-e875df48f69e4ef3","name":"Tenuta Leone","categoria":"Ristorante","address":"Contrada Cefalicchio 4","latitude":41.16444,"longitude":15.97022,"c":7512},
+{"id":"ov-a36033d2bedf4b9c","name":"Agriturismo La Real","categoria":"Ristorante","address":"Contrada Socialisti 104","latitude":41.1662,"longitude":15.93061,"tags":["italiana"],"facebook":"439544036177321","phone":"+393881552431","c":7512},
+{"id":"osm-n712711788","name":"Bar Loconia","categoria":"Caffè","address":"Piazza Roma","latitude":41.15927,"longitude":15.93834,"facebook":"1042654172494113","phone":"+393886313886","c":7512}
+]

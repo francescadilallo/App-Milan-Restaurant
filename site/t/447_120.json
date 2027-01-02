@@ -1,0 +1,11 @@
+[
+{"id":"ov-d5538ad35e1e474f","name":"Corte Dossello","categoria":"Ristorante","address":"Via Briccola 7","latitude":44.77855,"longitude":12.04395,"websiteURL":"http://cortedossello.it/","phone":"+390533486164","c":3901,"hours":["07:30-24:00","07:30-24:00","07:30-24:00","07:30-24:00","07:30-24:00","07:30-24:00","07:30-24:00"],"hoursFrom":"site"},
+{"id":"osm-w187230785","name":"La Nuova Cavallara","categoria":"Ristorante","latitude":44.71969,"longitude":12.08357,"tags":["italiana"],"c":3895},
+{"id":"ov-772677dcf49e4482","name":"Sayonara Lido Degli Estensi","categoria":"Ristorante","latitude":44.72939,"longitude":12.06563,"facebook":"138755396277094","c":3895},
+{"id":"osm-n11747899135","name":"Baracon","categoria":"Ristorante","address":"Str. Luisa, 2","latitude":44.73933,"longitude":12.01647,"facebook":"110372330563344","phone":"+39053357517","c":3895},
+{"id":"ov-65d3b2fc20434204","name":"Bar Le Iene","categoria":"Caffè","address":"Via Giambattista Tiepolo 3c","latitude":44.74224,"longitude":12.03588,"phone":"+393240795413","c":3895},
+{"id":"ov-e1f215d412c84db5","name":"Liquida Birrificio Indipendente","categoria":"Pub","address":"Via Giotto di Bondone 12","latitude":44.73771,"longitude":12.04236,"instagramHandle":"liquida_birrificioindipendente","websiteURL":"http://Www.birrificioliquida.it/","phone":"+393792162286","c":3895},
+{"id":"ov-e99a24ddd0df4984","name":"Bar Atomica","categoria":"Bar","address":"Via Lidi Ferraresi 115","latitude":44.72854,"longitude":12.04522,"phone":"+39053357127","c":3895},
+{"id":"ov-7ff4cf43a65b4368","name":"Pizzeria Trattoria Stella D'oro","categoria":"Pizza","address":"Via Lidi Ferraresi 197","latitude":44.72718,"longitude":12.04814,"tags":["pizza"],"phone":"+39053357136","c":3895},
+{"id":"ov-40d0fa3e8dcc40a9","name":"PLN&E","categoria":"Pizza","address":"Via Lidi Ferraresi, 123","latitude":44.72863,"longitude":12.04552,"tags":["pizza"],"facebook":"322328644597254","phone":"+393396519994","c":3895}
+]

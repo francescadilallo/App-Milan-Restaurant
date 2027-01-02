@@ -1,0 +1,9 @@
+[
+{"id":"osm-n3656589961","name":"Osteria del Tempo Perso","categoria":"Osteria","latitude":43.24142,"longitude":12.22289,"c":4459},
+{"id":"osm-n3656703119","name":"La Castagna","categoria":"Ristorante","latitude":43.24245,"longitude":12.22298,"c":4459},
+{"id":"ov-026f38cad5f74027","name":"Le Capannine di Sommavilla","categoria":"Ristorante","latitude":43.29383,"longitude":12.21551,"facebook":"104270448641127","phone":"+390575638112","c":4320},
+{"id":"ov-e96736accf2f4f74","name":"Torre Morgana","categoria":"Ristorante","address":"Frazione Preggio 297","latitude":43.2715,"longitude":12.24814,"tags":["vegetariano"],"instagramHandle":"agriturismo.veg.torre.morgana","websiteURL":"http://www.torremorgana.com/","facebook":"185069258249917","phone":"+393393925875","c":4459},
+{"id":"osm-w504452330","name":"Calagrana Agriturismo","categoria":"Ristorante","address":"Loc. Spedalicchio 277","latitude":43.2973,"longitude":12.24048,"tags":["regionale","dehor"],"websiteURL":"http://www.calagrana.com/","facebook":"42798797269","phone":"+393386216577","hoursText":"Tu-Sa 19:30+; Su \"lunch\"","c":4459},
+{"id":"osm-n1339919086","name":"La Cantina di Nunzio","categoria":"Ristorante","address":"Strada Provinciale 142 di Castel Rigone","latitude":43.2626,"longitude":12.28585,"tags":["regionale"],"c":4459},
+{"id":"ov-623c8bbfbb814512","name":"La Pineta - Wild Nest Umbria","categoria":"Ristorante","address":"Strada Provinciale di Castel Rigone","latitude":43.2224,"longitude":12.25099,"tags":["italiana"],"websiteURL":"https://www.la-pineta.com/","facebook":"739736946038086","phone":"+39075845111","c":4441}
+]

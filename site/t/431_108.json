@@ -1,0 +1,17 @@
+[
+{"id":"ov-5a222e9118de46cc","name":"Enoteca degli Eretici","categoria":"Vineria","address":"Piazza Mario Cheli, 6","latitude":43.14717,"longitude":10.85608,"websiteURL":"http://enotecadeglieretici.wixsite.com/enotecadeglieretici","facebook":"110559213634691","phone":"+390566916287","c":4402,"hours":[null,"11:00-02:00","11:00-02:00","11:00-02:00","11:00-02:00","11:00-02:00","11:00-02:00"],"hoursFrom":"site"},
+{"id":"ov-453895999ed24341","name":"Chalet il Madonnino","categoria":"Pub","address":"località il madonnino","latitude":43.16649,"longitude":10.86857,"instagramHandle":"chalet_il_madonnino","websiteURL":"http://WWW.CHALETILMADONNINO.IT/","facebook":"1491701651070620","phone":"+393281391047","c":4277,"hours":["18:00-24:00","11:00-15:00,18:00-24:00","11:00-15:00,18:00-24:00","11:00-15:00,18:00-24:00","11:00-15:00,18:00-24:00","11:00-15:00,18:00-24:00","18:00-24:00"],"hoursFrom":"site"},
+{"id":"osm-n1374636796","name":"il Chicco","categoria":"Panetteria","latitude":43.14593,"longitude":10.85654,"c":4402},
+{"id":"osm-n7702460288","name":"Bar Trattoria Che c'è c'è...","categoria":"Caffè","latitude":43.14722,"longitude":10.85599,"c":4402},
+{"id":"osm-n8837239964","name":"Panificio Montomoli","categoria":"Panetteria","latitude":43.14733,"longitude":10.85586,"c":4402},
+{"id":"ov-4a1d615d9ca7415f","name":"Agriturismo Podere Risecco","categoria":"Ristorante","address":"Località Risecco 14","latitude":43.13621,"longitude":10.87183,"tags":["italiana"],"phone":"+3905661966001","c":4402},
+{"id":"ov-6e04482bc90e4998","name":"Campagnelli Agriturismo","categoria":"Ristorante","address":"Monterotondo Marittimo","latitude":43.12508,"longitude":10.80586,"websiteURL":"http://www.campagnelli.it/","facebook":"1566112046779109","phone":"+390566916402","c":4402},
+{"id":"osm-n1327208301","name":"Osteria Bar Le Logge","categoria":"Osteria","address":"Piazza Casalini 4","latitude":43.14546,"longitude":10.85579,"tags":["regionale"],"c":4402},
+{"id":"osm-n5471780584","name":"Il tinaio","categoria":"Pizza","address":"Via Cavour 22","latitude":43.16664,"longitude":10.86471,"tags":["italiana","pizza"],"facebook":"444920929385665","phone":"+393926602511","c":4277},
+{"id":"ov-47098cba03f54828","name":"Barcollo","categoria":"Bar","address":"Via Cavour, 44","latitude":43.16717,"longitude":10.86431,"facebook":"100680337132998","phone":"+39058826108","c":4277},
+{"id":"ov-2161b7a6bd264649","name":"Vapori Di Birra","categoria":"Pub","address":"Via Lagoni 19","latitude":43.16848,"longitude":10.85991,"websiteURL":"http://www.vaporidibirra.it","phone":"+39058826156","c":4277},
+{"id":"osm-n8837249725","name":"Civico 77 bistrot","categoria":"Bar","address":"Via Licurgo Bardelloni, 77","latitude":43.14594,"longitude":10.85575,"tags":["dehor"],"websiteURL":"https://www.youtube.com/@Civico77","facebook":"103430084806579","phone":"+3905661904388","c":4402},
+{"id":"ov-4d67f09ef54a4cce","name":"Panificio Marchi Daniele","categoria":"Panetteria","address":"Via Magenta, 30","latitude":43.14595,"longitude":10.85659,"facebook":"480225272443258","phone":"+390566916626","c":4402},
+{"id":"osm-w209012381","name":"Vapori di birra","categoria":"Pub","address":"Via dei Lagoni 25","latitude":43.17214,"longitude":10.85839,"tags":["dehor"],"websiteURL":"http://www.vaporidibirra.it","facebook":"1157351577625532","phone":"+39058826156","c":4277},
+{"id":"osm-n4989131158","name":"Acli Lustignano","categoria":"Caffè","address":"Via del Castello","latitude":43.18566,"longitude":10.80305,"tags":["caffetteria","dessert","tea"],"c":4290}
+]

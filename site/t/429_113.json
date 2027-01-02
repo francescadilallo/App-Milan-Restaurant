@@ -1,0 +1,11 @@
+[
+{"id":"osm-n13304487984","name":"Bar Tavola Calda Santa Rita","categoria":"Caffè","latitude":42.95755,"longitude":11.38312,"c":4382},
+{"id":"osm-n2554499673","name":"Il Villaggio","categoria":"Caffè","latitude":42.95805,"longitude":11.38531,"c":4382},
+{"id":"ov-369a66385f3c420e","name":"La Sala dei Grappoli","categoria":"Ristorante","address":"Castello, di","latitude":42.98011,"longitude":11.39882,"tags":["italiana"],"facebook":"154585351781655","phone":"+390577877505","c":4375},
+{"id":"ov-cfab1254bfe9410f","name":"Il Selvatico Agriturismo Ristorante","categoria":"Ristorante","address":"Località Casa Brogi - Poggi del Sasso","latitude":42.91212,"longitude":11.32858,"tags":["italiana"],"websiteURL":"http://www.ilselvatico.it/","facebook":"734069649954410","phone":"+393934875260","c":4382},
+{"id":"osm-n5138021224","name":"Taverna Banfi","categoria":"Ristorante","address":"Poggio alle Mura","latitude":42.98063,"longitude":11.39883,"instagramHandle":"banfiofficial","websiteURL":"http://castellobanfiilborgo.com/it/ristoranti/la-taverna.php","facebook":"666539233393879","phone":"+390577877700","c":4375},
+{"id":"osm-n11931660569","name":"La Taverna di Campagna","categoria":"Ristorante","address":"Via Firenze 12","latitude":42.98321,"longitude":11.3637,"websiteURL":"https://www.latavernadimonteantico.it/","facebook":"205357782929880","phone":"+390564991030","c":4383},
+{"id":"ov-469e2a56afed4e4e","name":"I Granai","categoria":"Ristorante","address":"Via Montecucco, 3","latitude":42.90879,"longitude":11.32288,"instagramHandle":"collemassari_hospitality","websiteURL":"https://www.collemassarihospitality.it/restaurant-i-granai/","facebook":"105944381173931","phone":"+39056499929","c":4382},
+{"id":"ov-9563a59d37034ada","name":"Bar Tabaccheria Market L'angolo Dei Sapori","categoria":"Bar","address":"Via Trieste 27","latitude":42.93235,"longitude":11.3252,"phone":"+390564990517","c":4382},
+{"id":"ov-f14d9f43754c4188","name":"Bar Ristorante Il Cinghiale","categoria":"Ristorante","address":"Via Vicarello 1","latitude":42.90688,"longitude":11.3225,"phone":"+390564990428","c":4382}
+]

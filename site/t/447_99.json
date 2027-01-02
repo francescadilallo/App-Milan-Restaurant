@@ -1,0 +1,14 @@
+[
+{"id":"ov-e1a1433bef9d45e5","name":"Contignaco City","categoria":"Bar","address":"Località Contignaco","latitude":44.77472,"longitude":9.96046,"facebook":"128811693957478","c":3725},
+{"id":"ov-272c083e4d594f63","name":"Contignaco City","categoria":"Bar","address":"Località contignaco","latitude":44.77682,"longitude":9.94337,"facebook":"128811693957478","c":3725},
+{"id":"ov-8716061b3af74f1f","name":"Lusignani Fratelli di Lusignani G.& E.","categoria":"Panetteria","address":"Piazza Mazzini 4","latitude":44.73418,"longitude":9.92558,"websiteURL":"http://www.lusignani.it","phone":"+39052464126","c":3722},
+{"id":"ov-ca16e7afe57f42e4","name":"Ristorante la Baita","categoria":"Ristorante","address":"Str. Salsomaggiore, 45","latitude":44.76384,"longitude":9.93834,"facebook":"688133101370505","phone":"+390524689226","c":3722},
+{"id":"ov-39e97a09d6cf41ab","name":"Al Boccolo","categoria":"Ristorante","address":"Strada Boccolo, 7","latitude":44.70867,"longitude":9.99254,"websiteURL":"http://www.boccolo.it","facebook":"269157806443703","phone":"+390525550118","c":3735},
+{"id":"ov-ca345979d69744a9","name":"Bar Ristorante Sole","categoria":"Ristorante","address":"Via Giuseppe Garibaldi, 12","latitude":44.73117,"longitude":9.92949,"facebook":"811348988962400","phone":"+39052464304","c":3722},
+{"id":"ov-532d5354e2ad47e5","name":"La Vecchia Caserma","categoria":"Pizza","address":"Via Roma 19","latitude":44.73375,"longitude":9.9268,"tags":["pizza"],"websiteURL":"http://www.lavecchiacaserma.it/","phone":"+390524594945","c":3722},
+{"id":"osm-n4766630816","name":"Vecchia Caserma","categoria":"Pizza","address":"Via Roma 37","latitude":44.73256,"longitude":9.92775,"tags":["pizza","regionale"],"phone":"+390524594945","c":3722},
+{"id":"osm-n4766634526","name":"Bar Appennino","categoria":"Bar","address":"Via Roma 51","latitude":44.73201,"longitude":9.92833,"facebook":"114233476992124","phone":"+393240962069","c":3722},
+{"id":"osm-n4766630778","name":"Panificio Lusignani","categoria":"Panetteria","address":"Via Roma 7","latitude":44.73421,"longitude":9.92628,"c":3722},
+{"id":"osm-n2823041942","name":"Madonna Del Monte","categoria":"Ristorante","address":"Via Varani, 80","latitude":44.76247,"longitude":9.97993,"tags":["tipica romana"],"facebook":"407582919406242","phone":"+390524573328","c":3725},
+{"id":"ov-f63572fd07a547f3","name":"Ilcoloredelgrano Agriturismo","categoria":"Ristorante","address":"loc. San Vittore 44","latitude":44.76468,"longitude":9.98146,"websiteURL":"http://www.ilcoloredelgrano.it/","facebook":"645963115503854","phone":"+390524579476","c":3725}
+]

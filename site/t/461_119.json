@@ -1,0 +1,9 @@
+[
+{"id":"osm-n1998370789","name":"Pro Loco Sagron Mis","categoria":"Pub","latitude":46.19481,"longitude":11.94335,"c":2862},
+{"id":"osm-n4987069721","name":"AZ. Agrituristica Sass de Mura","categoria":"Ristorante","latitude":46.10389,"longitude":11.94233,"tags":["italiana"],"c":3144},
+{"id":"osm-w175498756","name":"Malga Fossetta","categoria":"Ristorante","latitude":46.18806,"longitude":11.90442,"c":2915},
+{"id":"osm-w180141464","name":"Osteria Albergo Alpino Boz","categoria":"Osteria","latitude":46.12841,"longitude":11.94424,"c":3144},
+{"id":"osm-n1952320243","name":"Agriturismo Broch","categoria":"Ristorante","address":"Località Passo Cereda 53","latitude":46.19346,"longitude":11.90683,"tags":["regionale"],"instagramHandle":"agriturbroch","websiteURL":"https://www.agriturbroch.it","phone":"+393890276413","c":2915},
+{"id":"ov-2845e8317812439a","name":"Lo Sky Cafè","categoria":"Bar","address":"Passo Rolle, 32","latitude":46.19429,"longitude":11.90439,"facebook":"114753914956206","phone":"+393453120568","c":2915},
+{"id":"osm-n4218204666","name":"Orsera","categoria":"Ristorante","address":"Sentiero Orsera","latitude":46.10722,"longitude":11.93764,"facebook":"1166672593195067","phone":"+393793946262","c":3144}
+]

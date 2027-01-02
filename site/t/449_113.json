@@ -1,0 +1,15 @@
+[
+{"id":"osm-n3055008118","name":"Bar First Stop","categoria":"Bar","latitude":44.98238,"longitude":11.35336,"c":2632},
+{"id":"osm-n3055022137","name":"Bar Banana","categoria":"Bar","latitude":44.98206,"longitude":11.35382,"c":2632},
+{"id":"ov-c1ab9c74498e4fa0","name":"bar Quadrifoglio","categoria":"Pub","address":"Piazza IV Novembre","latitude":44.99174,"longitude":11.35704,"websiteURL":"http://locator.sisal.com","phone":"+393478311831","c":3442},
+{"id":"osm-n3056816948","name":"Pizzeria OASI","categoria":"Pizza","address":"Via Argine Valle, 50","latitude":44.97672,"longitude":11.34213,"facebook":"979716398758736","phone":"+393293990351","c":2632},
+{"id":"osm-n2977729359","name":"Trattoria Il Calesse","categoria":"Osteria","address":"Via Ferrarese 140","latitude":44.95238,"longitude":11.37973,"phone":"+390532885593","c":3885},
+{"id":"osm-n3055021818","name":"Chiosco ZAPAZ","categoria":"Bar","address":"Via Garibaldi 4a","latitude":44.98296,"longitude":11.35215,"tags":["dehor","accessibile"],"facebook":"661203680636666","phone":"+393404008987","c":2632},
+{"id":"osm-n13830177148","name":"La Capannina","categoria":"Caffè","address":"Via Industria 83","latitude":44.99501,"longitude":11.36609,"facebook":"807810845996248","phone":"+393474649315","c":3442},
+{"id":"ov-d56066e79d0a4713","name":"Osteria La Cucaracha","categoria":"Osteria","address":"Via Pole, 35","latitude":44.99182,"longitude":11.32088,"tags":["italiana"],"websiteURL":"http://www.osterialacucaracha.it/","facebook":"569428293078059","phone":"+393387607142","c":2632},
+{"id":"osm-n8946538307","name":"Osteria 4 passi sul PO","categoria":"Osteria","address":"Via San Giovanni 139","latitude":44.99222,"longitude":11.31442,"tags":["regionale"],"phone":"+39038662631","c":2632},
+{"id":"ov-2fe89c8e03a8428f","name":"Ristorante Dogana","categoria":"Ristorante","address":"Via Virgiliana 1","latitude":44.91453,"longitude":11.35083,"instagramHandle":"ristorantedoganapilastri","websiteURL":"https://www.ristorantedogana.com/","phone":"+390532883569","c":3885},
+{"id":"ov-fa58ef1ca16640fd","name":"Profumo di Pane di Mantovani Cinzia","categoria":"Panetteria","address":"Via Virgiliana 295","latitude":44.94478,"longitude":11.30979,"phone":"+390532883237","c":3885},
+{"id":"ov-80053152c95c411d","name":"Aida Cucina Contemporanea","categoria":"Ristorante","address":"Via Virgiliana 71","latitude":44.91534,"longitude":11.35096,"instagramHandle":"aida_cucina_contemporanea","websiteURL":"http://www.aidacucinacontemporanea.it/","phone":"+393332684829","c":3885},
+{"id":"osm-w165959809","name":"Osteria degli amici miei","categoria":"Osteria","address":"Via per Zerbinate 124","latitude":44.92383,"longitude":11.39029,"tags":["regionale"],"c":3885}
+]

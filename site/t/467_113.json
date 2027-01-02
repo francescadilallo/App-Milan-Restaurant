@@ -1,0 +1,13 @@
+[
+{"id":"osm-n2844118119","name":"Restaurant Feldrand","categoria":"Ristorante","address":"Weissenbach 55","latitude":46.74612,"longitude":11.35874,"tags":["regional italian international","accessibile"],"websiteURL":"https://www.feldrand.com/","phone":"+390471627101","hours":["07:00-21:00","07:00-21:00","07:00-21:00","07:00-21:00","07:00-21:00","07:00-21:00","07:00-21:00"],"c":2727},
+{"id":"osm-n3950185540","name":"Murrerhof","categoria":"Ristorante","latitude":46.77035,"longitude":11.37241,"c":2727},
+{"id":"osm-n886193146","name":"Gentersberg Alm","categoria":"Ristorante","latitude":46.70046,"longitude":11.37356,"c":2727},
+{"id":"osm-w168176071","name":"Pramstallötz","categoria":"Ristorante","latitude":46.71881,"longitude":11.30268,"c":2727},
+{"id":"osm-w169130777","name":"Rabensteinerhof","categoria":"Ristorante","latitude":46.74224,"longitude":11.35367,"tags":["italiana"],"phone":"+390471627147","c":2727},
+{"id":"osm-w169736936","name":"Bar Anni","categoria":"Bar","latitude":46.77038,"longitude":11.36731,"c":2727},
+{"id":"osm-w170245799","name":"Ebenbergalm","categoria":"Ristorante","latitude":46.77279,"longitude":11.32591,"instagramHandle":"oanfoch_natuerlich","websiteURL":"https://www.oanfoch-natuerlich.it/","c":2727},
+{"id":"osm-n2755959872","name":"Hotel Restaurant Pizzeria Alpenrose","categoria":"Pizza","address":"28","latitude":46.73337,"longitude":11.34682,"c":2727},
+{"id":"osm-w1113006061","name":"Durr Alm","categoria":"Ristorante","address":"Aberstückl 44","latitude":46.71444,"longitude":11.3081,"facebook":"113238474347698","phone":"+393331120381","c":2727},
+{"id":"osm-w166265325","name":"Gasthaus Trappmann Hüttl","categoria":"Ristorante","address":"Essenberg 1","latitude":46.70265,"longitude":11.34071,"tags":["regionale"],"phone":"+390471628000","c":2727},
+{"id":"osm-w169736945","name":"Gasthaus Edelweiss","categoria":"Bar","address":"Frazione Riobianco 48","latitude":46.77086,"longitude":11.36811,"phone":"+393202958013","c":2727}
+]

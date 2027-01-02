@@ -1,0 +1,23 @@
+[
+{"id":"osm-n1607577375","name":"Al tavolato","categoria":"Bar","latitude":38.57628,"longitude":16.21244,"c":7305},
+{"id":"osm-n1607577378","name":"Bar Schiavello Francesco","categoria":"Bar","latitude":38.5877,"longitude":16.21779,"c":7305},
+{"id":"osm-n2794618038","name":"Ciccio sul fiume","categoria":"Pizza","latitude":38.58709,"longitude":16.22017,"tags":["pizza"],"c":7305},
+{"id":"ov-a047b275bc344e82","name":"Stuzzicomania di Papallo Nazzareno","categoria":"Ristorante","latitude":38.56089,"longitude":16.23552,"tags":["italiana"],"websiteURL":"https://ristorantepizzeriastuzzicomania.framer.ai/","facebook":"1532161940405925","phone":"+390963355917","c":7305},
+{"id":"ov-6602cc6747014857","name":"Ristorante Pizzeria la Messicana","categoria":"Pizza","address":"Contrada Budellara","latitude":38.52365,"longitude":16.21206,"tags":["pizza"],"facebook":"536770243042807","phone":"+390963355423","c":7290},
+{"id":"ov-babb7430d01d40be","name":"Ristorante Pizzeria San Lorenzo","categoria":"Pizza","address":"Località San Lorenzo, Strada Provinciale","latitude":38.56694,"longitude":16.20227,"tags":["italiana"],"facebook":"1603446926604635","phone":"+3909631940416","c":7291},
+{"id":"ov-b7331b8764b448f8","name":"Pasticceria Giurlanda","categoria":"Pasticceria","address":"Ss182, 85","latitude":38.59839,"longitude":16.2264,"facebook":"244039719050845","c":7329},
+{"id":"ov-515cf648f1864ef0","name":"bar pasticceria trattoria ERAMO","categoria":"Pasticceria","address":"Via Collina degli Angeli, 10","latitude":38.59668,"longitude":16.23602,"facebook":"1388192231502127","phone":"+390963351550","c":7328},
+{"id":"ov-7fe002dd7d67477f","name":"Bar trattoria Eramo da Nonna Pina","categoria":"Osteria","address":"Via Collina degli Angeli, 10","latitude":38.59479,"longitude":16.2315,"facebook":"1460759464194672","phone":"+390963351550","c":7328},
+{"id":"ov-8ccb488849da4123","name":"Pasticceria Chantilly","categoria":"Pasticceria","address":"Via Cutura, 2","latitude":38.59629,"longitude":16.25186,"facebook":"726792414194346","phone":"+393298520973","c":7328},
+{"id":"ov-7972bc8556d3450d","name":"Il Ritrovo","categoria":"Bar","address":"Via Generale Filardo, 50","latitude":38.56248,"longitude":16.21055,"facebook":"115164380243617","phone":"+3909631976775","c":7291},
+{"id":"ov-1361df5ce56e47cd","name":"Da Nonna Mariangela","categoria":"Pizza","address":"Via Giorpo, 28","latitude":38.59107,"longitude":16.26219,"tags":["pizza"],"instagramHandle":"pizzeria_da_nonna_mariangela","websiteURL":"https://nonnamariangelap.wixsite.com/da-nonna-mariangela","facebook":"467119167084594","phone":"+390963352382","c":7328},
+{"id":"ov-c174058d22df4755","name":"Panificio Di Orecchio Giuseppe","categoria":"Panetteria","address":"Via Giuseppe Garibaldi, 9","latitude":38.59793,"longitude":16.22942,"facebook":"1324212500785807","phone":"+390963341074","c":7329},
+{"id":"osm-n2793149154","name":"Bar Infinito","categoria":"Bar","address":"Via Michele Bianchi 25","latitude":38.58785,"longitude":16.21984,"websiteURL":"http://locator.sisal.com","phone":"+390963350823","c":7305},
+{"id":"ov-2289bb2b62a14e42","name":"Bar Centrale","categoria":"Bar","address":"Via Michele Bianchi, 1","latitude":38.58737,"longitude":16.21954,"facebook":"107806244361375","c":7305},
+{"id":"ov-7bf74d3a33e54b62","name":"Dolciaria Monardo","categoria":"Pasticceria","address":"Via Primo Maggio","latitude":38.59698,"longitude":16.23059,"instagramHandle":"monardodolciaria","websiteURL":"http://www.dolciariamonardo.com","phone":"+390963352920","c":7329},
+{"id":"ov-76975bdebe6c4fcd","name":"Bar San Domenico","categoria":"Bar","address":"Via Roma","latitude":38.59729,"longitude":16.23008,"facebook":"175952109935451","phone":"+393271720177","c":7329},
+{"id":"ov-359bc1c7a3fe4cda","name":"Bar Roma","categoria":"Bar","address":"Via Roma, 13/15","latitude":38.59688,"longitude":16.23011,"facebook":"1054166724670604","phone":"+393271720177","c":7329},
+{"id":"ov-b2612815fe604b11","name":"Bar Pizzeria Nardo","categoria":"Pizza","address":"Via Roma, 22","latitude":38.59739,"longitude":16.22999,"tags":["pizza"],"facebook":"506280149709492","phone":"+393289706060","c":7329},
+{"id":"ov-ef4ecb951b764a1d","name":"Luxury enoteca","categoria":"Vineria","address":"Via Tenente Pisani","latitude":38.59697,"longitude":16.23008,"facebook":"301250910479330","phone":"+393282430296","c":7329},
+{"id":"ov-1149ca88c1784415","name":"Bar Pasticceria Golden","categoria":"Pasticceria","address":"via giardinieri","latitude":38.59953,"longitude":16.22484,"facebook":"111260663660243","phone":"+390963543342","c":7329}
+]

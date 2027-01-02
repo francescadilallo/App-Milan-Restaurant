@@ -1,0 +1,10 @@
+[
+{"id":"osm-n11564670677","name":"La Conchiglia","categoria":"Ristorante","address":"Via Duca degli Abruzzi, 4","latitude":37.57538,"longitude":12.6563,"websiteURL":"https://laconchigliatorrettagranitola.webnode.it/","facebook":"1705976863061545","phone":"+393701534310","c":6521,"hours":[null,"06:00-24:00","06:00-24:00","06:00-24:00","06:00-24:00","06:00-24:00","06:00-24:00"],"hoursFrom":"site"},
+{"id":"osm-n2989075067","name":"Il Faro","categoria":"Panetteria","latitude":37.57548,"longitude":12.65642,"c":6521},
+{"id":"ov-01f7d040eea146a9","name":"Lido Costanza","categoria":"Ristorante","address":"Lungomare Torretta Granitola","latitude":37.58145,"longitude":12.64813,"facebook":"Costanza-104252198023766","phone":"+393464941444","c":6529},
+{"id":"ov-8d3dd42e12eb456a","name":"Sunset Club Sicily","categoria":"Bar","address":"Lungomare capo Granitola","latitude":37.58099,"longitude":12.6476,"facebook":"337158483079686","phone":"+393355418228","c":6529},
+{"id":"osm-n4676544489","name":"Casa Azul","categoria":"Caffè","address":"Piazza Mercato","latitude":37.5757,"longitude":12.6556,"tags":["dehor","accessibile"],"facebook":"100733242173747","phone":"+393279673095","c":6521},
+{"id":"ov-a499fc7e38464d35","name":"Ola Ola bar","categoria":"Bar","address":"Torretta Granitola","latitude":37.57558,"longitude":12.65621,"facebook":"334803610242031","phone":"+393204481711","c":6521},
+{"id":"ov-0ef9a7ba5d234a8a","name":"Torretta Home Restaurant","categoria":"Ristorante","address":"Via Ciccio Rizzo, 1","latitude":37.57652,"longitude":12.65435,"tags":["italiana"],"websiteURL":"http://gnammo.com/Torretta%20Granitola","facebook":"970951502916650","phone":"+393208053225","c":6529},
+{"id":"ov-d3a1ce1048c64d33","name":"Eni Café Mazara","categoria":"Bar","address":"Via Gorghi Tondi, 51","latitude":37.59604,"longitude":12.64166,"facebook":"1504458373004077","phone":"+390923909041","c":6529}
+]

@@ -1,0 +1,7 @@
+[
+{"id":"osm-n4440485890","name":"Torre del Campo 34","categoria":"Ristorante","latitude":40.32483,"longitude":17.89126,"c":6014},
+{"id":"osm-w320118333","name":"Castello Monaci","categoria":"Ristorante","latitude":40.38922,"longitude":17.87832,"instagramHandle":"castellomonaci","websiteURL":"https://www.castellomonaci.com/","phone":"+390831666071","c":6026},
+{"id":"ov-8bad7a4f65124a1f","name":"Tenuta Donna Sandra","categoria":"Ristorante","address":"Sp 111","latitude":40.35888,"longitude":17.86432,"tags":["italiana"],"instagramHandle":"tenutadonnasandra","websiteURL":"https://salaricevimentidonnasandra.it/","facebook":"1503081433326143","phone":"+393282199816","c":6053},
+{"id":"ov-6994b166987342e0","name":"Arneo Club Ristorante","categoria":"Ristorante","address":"Via San Pancrazio, 3 Boncore","latitude":40.35465,"longitude":17.84394,"tags":["pesce"],"facebook":"1724988341048249","phone":"+39330857722","c":6053},
+{"id":"ov-a479e0241f814d48","name":"Agriturismo Torre del Cardo","categoria":"Ristorante","address":"sp. veglie-torre lapillo","latitude":40.32614,"longitude":17.8921,"tags":["italiana"],"instagramHandle":"agriturismotorredelcardo","websiteURL":"http://www.torredelcardo.it/","facebook":"1639125679652975","phone":"+393391654489","c":6014}
+]

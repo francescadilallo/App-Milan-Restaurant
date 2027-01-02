@@ -1,0 +1,23 @@
+[
+{"id":"osm-n12062863591","name":"Saccargia's bar","categoria":"Caffè","latitude":40.67009,"longitude":8.68969,"instagramHandle":"bar_saccargia_","hours":["09:30-16:30","09:30-16:30","09:30-16:30","09:30-16:30","09:30-16:30","09:30-16:30",null],"c":7537},
+{"id":"osm-w188564761","name":"Ristorante Saccargia","categoria":"Ristorante","address":"Località Saccargia, Snc","latitude":40.66947,"longitude":8.68628,"tags":["regionale"],"websiteURL":"https://www.ristorantesaccargia.com/","facebook":"RistoranteSaccargiaCodrongianos","phone":"+393408383771","hours":[null,"10:30-23:30","10:30-23:30","10:30-23:30","10:30-23:30","10:30-23:30","10:30-23:30"],"c":7537},
+{"id":"ov-22c043c3804d4645","name":"La Roccia Muros - Pizzeria Creativa","categoria":"Pizza","latitude":40.68823,"longitude":8.6232,"tags":["pizza"],"instagramHandle":"laroccia_sassari","websiteURL":"https://qrco.de/RocciaWeb","facebook":"108197448904011","phone":"+393294814858","c":7551},
+{"id":"ov-7fc38214038c4a6b","name":"Crema & Cioccolato Ploaghe","categoria":"Gelateria","address":"Corso Giovanni Spano, 95","latitude":40.68376,"longitude":8.60264,"facebook":"109635135013965","c":7557},
+{"id":"ov-85e04415ca664ae2","name":"Pizzeria Santiago","categoria":"Pizza","address":"Piazza 4 Novembre 3","latitude":40.65827,"longitude":8.68029,"tags":["pizza"],"phone":"+393273965551","c":7537},
+{"id":"ov-a6650401a3454d17","name":"Agriturismo da Piero","categoria":"Ristorante","address":"Sp97, 87","latitude":40.63754,"longitude":8.60782,"facebook":"1452348698349250","phone":"+393683511495","c":7557},
+{"id":"osm-n11002138405","name":"Ristornate Buena Vista","categoria":"Ristorante","address":"Strada Provinciale 97 Ossi - Santa Maria di Cea","latitude":40.65731,"longitude":8.60008,"facebook":"772552879476877","phone":"+393492509371","c":7557},
+{"id":"ov-ad3cfd45714b45cd","name":"Pizzeria Dolce Mangiare","categoria":"Pizza","address":"Via Brigata Sassari 45","latitude":40.6701,"longitude":8.61425,"tags":["pizza"],"facebook":"1650666098374556","phone":"+39079345805","c":7533},
+{"id":"ov-9cd96dd3350d4a46","name":"Pizzeria Pasticceria Dolcemangiare","categoria":"Pasticceria","address":"Via Brigata Sassari, 45","latitude":40.67584,"longitude":8.61742,"tags":["pizza"],"facebook":"2070657876289293","phone":"+39079345805","c":7551},
+{"id":"osm-n2623837793","name":"Pizzeria Burnout di Paolo Piga","categoria":"Pizza","address":"Via Cagliari 19","latitude":40.65082,"longitude":8.66632,"tags":["pizza"],"phone":"+39079438052","c":7541},
+{"id":"osm-n3424064273","name":"Moskito","categoria":"Caffè","address":"Via Carta Mantiglia 12","latitude":40.67697,"longitude":8.60229,"tags":["regionale"],"c":7557},
+{"id":"osm-n13258091694","name":"Ristorante pizzeria Santa Rughe","categoria":"Pizza","address":"Via Giovanni Paolo II","latitude":40.65841,"longitude":8.67958,"facebook":"1465287913519452","phone":"+393898742455","c":7537},
+{"id":"ov-1d6bf0caa4094780","name":"Bar Cossu Giuseppe","categoria":"Bar","address":"Via Regina Elena 2","latitude":40.64969,"longitude":8.66643,"phone":"+39079438133","c":7541},
+{"id":"ov-3cbe54708a2d461f","name":"Bar Da Pera","categoria":"Caffè","address":"Via Regina Elena 7","latitude":40.6492,"longitude":8.66668,"phone":"+39079438108","c":7541},
+{"id":"ov-0bc83bfed18c4176","name":"Bar Eleonora di Tore Pittui","categoria":"Bar","address":"Via Roma, 3","latitude":40.65818,"longitude":8.67993,"facebook":"1957400511208405","phone":"+393471959214","c":7537},
+{"id":"ov-4a9591a667654251","name":"Circolo asd muros VACCA LADRA","categoria":"Bar","address":"Via Roma, 4","latitude":40.67885,"longitude":8.61638,"facebook":"264630063889831","phone":"+393271891665","c":7551},
+{"id":"ov-9e8c6197c9584106","name":"Antico Caffè Barra","categoria":"Caffè","address":"Via Sanna Tolu, 25","latitude":40.65837,"longitude":8.68002,"facebook":"173015425053","phone":"+39079434038","c":7537},
+{"id":"ov-f46f5660884447be","name":"Cafe Carla","categoria":"Caffè","address":"Via Sassari, 19","latitude":40.64997,"longitude":8.6654,"facebook":"100439398987659","phone":"+393441361701","c":7541},
+{"id":"ov-c93deda0217a4e7c","name":"Bar Sport","categoria":"Bar","address":"Via Sassari, 2","latitude":40.65028,"longitude":8.6661,"facebook":"1716207608624701","phone":"+393405956860","c":7541},
+{"id":"ov-9da3f30c0e1245fc","name":"Desideria Ristobar","categoria":"Pizza","address":"Via Velio Spano 1","latitude":40.65557,"longitude":8.68191,"tags":["pizza"],"phone":"+39079902100","c":7537},
+{"id":"ov-f1f2c5df38244499","name":"Pasticceria Artigianale Millevoglie","categoria":"Pasticceria","address":"Viale Europa, 1","latitude":40.65447,"longitude":8.68097,"facebook":"353939975393837","phone":"+393403967782","c":7537}
+]

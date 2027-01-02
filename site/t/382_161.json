@@ -1,0 +1,16 @@
+[
+{"id":"osm-n10576288650","name":"Agriturismo A Sena Runcatini","categoria":"Ristorante","latitude":38.23617,"longitude":16.15163,"tags":["regionale","italiana"],"facebook":"863447463751970","phone":"+393496463812","c":6446},
+{"id":"ov-1dab811536e94b83","name":"La Valle del Tre Pizzi","categoria":"Pizza","latitude":38.24614,"longitude":16.13994,"tags":["pizza"],"facebook":"108963998271023","phone":"+393405776781","c":6446},
+{"id":"ov-f47ecd4ea8d34f1a","name":"Panificio Giannarèna","categoria":"Panetteria","address":"C/Da Giannarena","latitude":38.29355,"longitude":16.19809,"facebook":"524719274387406","phone":"+390964356808","c":6440},
+{"id":"ov-0f02f4796fce43cd","name":"Ristorante Il Vulcano","categoria":"Ristorante","address":"Contrada Barbaro","latitude":38.2687,"longitude":16.15085,"tags":["italiana"],"facebook":"303279178980","phone":"+393463695982","c":6446},
+{"id":"ov-50a7da1c91144acf","name":"Ristorante/pizzeria \"La baita sulla roccia\"","categoria":"Pizza","address":"Località Passo zita c/da giannarena","latitude":38.29203,"longitude":16.18959,"tags":["pizza"],"facebook":"773297159418777","phone":"+393462465319","c":6440},
+{"id":"ov-953b8e2f16c64d1b","name":"Do Priuri","categoria":"Ristorante","address":"Via Consalvo, 8","latitude":38.27194,"longitude":16.14857,"tags":["italiana"],"facebook":"110958685916608","phone":"+393200431811","c":6424},
+{"id":"ov-1228e42748074ec9","name":"ArangaraBar","categoria":"Pub","address":"Via Idomineo, 16","latitude":38.21068,"longitude":16.19488,"facebook":"923223954390398","phone":"+393922947696","c":6502},
+{"id":"ov-eb7345c3b1f744b3","name":"Gròmu","categoria":"Ristorante","address":"Via Idomineo, 16","latitude":38.21047,"longitude":16.19517,"facebook":"490405761038800","phone":"+393466154396","c":6502},
+{"id":"ov-73f5a07597f742bc","name":"Bar Tabacchi Caffetteria di Pelle Maria Caterina","categoria":"Caffè","address":"Via Littorio, 50/b","latitude":38.27188,"longitude":16.14935,"facebook":"938233782978461","phone":"+390964368233","c":6424},
+{"id":"ov-cd9d63a140ff4b99","name":"Panificio 2P","categoria":"Panetteria","address":"Via Provinciale, 6","latitude":38.25692,"longitude":16.19286,"websiteURL":"http://www.panificio2p.it/","facebook":"526646027438697","phone":"+390964312444","c":6424},
+{"id":"ov-f45a17fe178c479c","name":"Ristorante pizzeria da Mimmo","categoria":"Pizza","address":"Via Str. Vechia, 17","latitude":38.217,"longitude":16.1981,"tags":["italiana"],"facebook":"166056086915047","phone":"+393488572529","c":6502},
+{"id":"ov-aba04c1fb7644017","name":"Anna Maria Condelli","categoria":"Ristorante","address":"Via Vittorio Emanuele III, 18","latitude":38.24675,"longitude":16.14006,"facebook":"243315206206758","phone":"+393464109250","c":6446},
+{"id":"ov-f59e2b333b4f4438","name":"Glams Bar Pizzeria Rosticceria Gelateria","categoria":"Gelateria","address":"Via santa domenica 2","latitude":38.21724,"longitude":16.19559,"tags":["pizza"],"phone":"+393282588262","c":6502},
+{"id":"ov-eb511c279f4c4e71","name":"Lido Pentagono","categoria":"Pizza","address":"via Marina","latitude":38.21669,"longitude":16.2,"tags":["pizza"],"facebook":"480074832080973","phone":"+390964000000","c":6502}
+]

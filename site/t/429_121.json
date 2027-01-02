@@ -1,0 +1,8 @@
+[
+{"id":"ov-ac54942dcbd44d25","name":"La Bottega di Memmo e Gilda","categoria":"Vineria","address":"Fraz. Montegiove","latitude":42.91651,"longitude":12.14357,"facebook":"129153710824769","phone":"+393388612024","c":4482},
+{"id":"ov-aafd923555294749","name":"BarGrondici","categoria":"Bar","address":"Santuario Madonna delle Grondici","latitude":42.98843,"longitude":12.14164,"facebook":"107037995335864","c":4440},
+{"id":"ov-61472b5d4fe04ba6","name":"La Baita di Montarale","categoria":"Ristorante","address":"Via Montarale, 92 C","latitude":42.94428,"longitude":12.11823,"facebook":"374902926452383","phone":"+393497245755","c":4443},
+{"id":"ov-47ea758bf77d4464","name":"Bar & Ristoro - Parco Acquatico Tavernelle","categoria":"Ristorante","address":"Via Pievaiola, 26","latitude":42.99566,"longitude":12.12094,"facebook":"494988660592584","phone":"+39075832056","c":4443},
+{"id":"ov-1cdcdd401507469b","name":"Eno Fuscus Pub","categoria":"Bar","address":"Via della Torre","latitude":42.97929,"longitude":12.17123,"facebook":"1628087397462263","c":4443},
+{"id":"ov-99f7bcdbb0ab44b0","name":"Insidepark - cittadellapieve","categoria":"Bar","address":"via vanni giardino pubblico","latitude":42.96518,"longitude":12.1312,"facebook":"103061292330173","phone":"+393929923010","c":4443}
+]

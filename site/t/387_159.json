@@ -1,0 +1,13 @@
+[
+{"id":"ov-ea1be189875d4241","name":"La Giara - Hotel, Ristorante E Pizzeria","categoria":"Pizza","address":"Via del Mare 23","latitude":38.70844,"longitude":15.97341,"instagramHandle":"lagiara_hotel","websiteURL":"https://www.lagiarahotel.com","phone":"+390963392711","c":7338,"hours":["09:30-14:00,19:00-24:00","09:30-14:00,19:00-24:00","09:30-14:00,19:00-24:00","09:30-14:00,19:00-24:00","09:30-14:00,19:00-24:00","09:30-14:00,19:00-24:00","09:30-14:00,19:00-24:00"],"hoursFrom":"site"},
+{"id":"osm-n11333214382","name":"Bar Tabacchi Cerere","categoria":"Caffè","latitude":38.71184,"longitude":15.97655,"tags":["dehor"],"c":7338},
+{"id":"ov-1405e69072964263","name":"BiDreams Bar","categoria":"Caffè","latitude":38.70758,"longitude":15.96787,"facebook":"464012460628564","c":7338},
+{"id":"osm-w1203506642","name":"San Carlo","categoria":"Ristorante","address":"C/da Deranza","latitude":38.70826,"longitude":15.97591,"tags":["dehor"],"websiteURL":"http://www.ilsancarlo.it/","facebook":"295146737229982","phone":"+390963392342","c":7338},
+{"id":"osm-n11701223839","name":"La Campagnola","categoria":"Pizza","address":"Contrada Conturella","latitude":38.71613,"longitude":15.98746,"tags":["regionale","italiana","pizza"],"facebook":"723832387669536","phone":"+390963392283","c":7338},
+{"id":"osm-n790502661","name":"Bar Gelateria La Marinella","categoria":"Gelateria","address":"Ss522","latitude":38.71272,"longitude":15.97631,"tags":["gelato","dehor"],"facebook":"107662687624281","phone":"+393456461131","c":7338},
+{"id":"ov-a045f0a61c02491f","name":"Bar La Marinella","categoria":"Bar","address":"Stazione Di Zambrone","latitude":38.70431,"longitude":15.96826,"facebook":"303828890431873","c":7338},
+{"id":"ov-3cb859da74c24a43","name":"Il Vascello","categoria":"Ristorante","address":"Via Marina, 7","latitude":38.70876,"longitude":15.97432,"facebook":"796221740412006","phone":"+393474759718","c":7338},
+{"id":"ov-66e9e258157b4898","name":"Blu Shine Restaurant","categoria":"Ristorante","address":"Via del Mare, 24","latitude":38.70957,"longitude":15.96951,"instagramHandle":"blutropical","websiteURL":"http://www.blutropical.it/","facebook":"162956991171306","phone":"+390963392898","c":7338},
+{"id":"ov-584f937724774495","name":"Lungomare","categoria":"Ristorante","address":"Via del Mare, 45","latitude":38.70359,"longitude":15.96427,"facebook":"247473785279383","phone":"+390963051029","c":7338},
+{"id":"osm-n11716759529","name":"La Valle Verde Ristorante Pizzeria","categoria":"Pizza","address":"contrada crita","latitude":38.70928,"longitude":15.9761,"websiteURL":"http://www.bblavalleverde.com/","facebook":"908762852543568","phone":"+390963394036","c":7338}
+]

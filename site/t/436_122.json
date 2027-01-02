@@ -1,0 +1,18 @@
+[
+{"id":"osm-n10660526742","name":"Osteria della Massa Trabaria","categoria":"Osteria","address":"Via Ubaldi 44","latitude":43.62271,"longitude":12.2543,"tags":["local","asporto"],"facebook":"112611062127061","phone":"+393473902517","hours":[null,"06:30-19:00","06:30-19:00","06:30-19:00","06:30-23:00","06:30-23:00","06:30-23:00"],"c":3956},
+{"id":"osm-n12163300148","name":"Agriturismo Il Ginepro","categoria":"Ristorante","latitude":43.66502,"longitude":12.25657,"c":3956},
+{"id":"osm-n12231512898","name":"Osteria Parchiule","categoria":"Osteria","latitude":43.65467,"longitude":12.24653,"c":3956},
+{"id":"ov-ee9e948467874962","name":"Agriturismo dei Giuli","categoria":"Ristorante","latitude":43.65801,"longitude":12.29389,"facebook":"453402874713124","c":3956},
+{"id":"ov-f5d01600f51349a9","name":"Borgo Pace 61040 Pesaro Urbino","categoria":"Ristorante","latitude":43.65972,"longitude":12.29258,"facebook":"1224914977523919","phone":"+39072289952","c":3956},
+{"id":"ov-d1d181ab6b9b4b9a","name":"Chiosco Forte Apache","categoria":"Bar","address":"Loc. Campitelli","latitude":43.6553,"longitude":12.29206,"facebook":"880689808626335","phone":"+390722800118","c":3956},
+{"id":"ov-fd67ec8f4ca845c4","name":"Locanda Dal Tedesco","categoria":"Ristorante","address":"Località Figgiano 12","latitude":43.66589,"longitude":12.25692,"tags":["italiana"],"websiteURL":"http://www.locandadaltedesco.com/","phone":"+39072289952","c":3956},
+{"id":"ov-e48993864df54ccf","name":"Valdericarte","categoria":"Ristorante","address":"Località Val D'Erica 3","latitude":43.61362,"longitude":12.25275,"websiteURL":"http://www.valdericarte.com","phone":"+393283380906","c":3956},
+{"id":"osm-n7489235009","name":"La Diligenza","categoria":"Ristorante","address":"Piazza del Pino 9","latitude":43.65776,"longitude":12.29462,"websiteURL":"http://www.anticalocandaladiligenza.it","phone":"+390722800100","c":3956},
+{"id":"ov-9b36862e523e461a","name":"Caffe Del Borgo","categoria":"Caffè","address":"Piazza del Pino, 2","latitude":43.6581,"longitude":12.29448,"facebook":"352895411921280","phone":"+390722800118","c":3956},
+{"id":"osm-n7838283644","name":"Locanda del Tedesco","categoria":"Ristorante","address":"Via Ca' I Savi","latitude":43.64568,"longitude":12.28336,"websiteURL":"http://www.locandadaltedesco.com/","facebook":"126832114626739","phone":"+39072289952","c":3956},
+{"id":"osm-n2435234055","name":"Osteria del Boscaiolo","categoria":"Osteria","address":"Via Lame, 16","latitude":43.65186,"longitude":12.23814,"facebook":"933671266696751","phone":"+390722816016","c":3956},
+{"id":"ov-47e726a9c56c4375","name":"Al Vecchio Forno","categoria":"Ristorante","address":"Via Meta, 16","latitude":43.65802,"longitude":12.29389,"tags":["italiana"],"facebook":"1610429199234233","phone":"+39072289173","c":3956},
+{"id":"ov-d702be3474f349a6","name":"Jostaria","categoria":"Ristorante","address":"Via Palazzo Mucci","latitude":43.65499,"longitude":12.25022,"facebook":"2157302507722363","phone":"+393286153026","c":3956},
+{"id":"ov-0d2051a0989e4af3","name":"Fuori Limite","categoria":"Bar","address":"Via Taramone 2","latitude":43.66038,"longitude":12.29446,"instagramHandle":"fuori_limite","websiteURL":"https://www.golfalpedellaluna.it/fuori-limite-bar","phone":"+393468206498","c":3956},
+{"id":"osm-n925512122","name":"Oasi San Benedetto","categoria":"Ristorante","address":"Via dell'Abbazia 7","latitude":43.62243,"longitude":12.25666,"tags":["italiana"],"websiteURL":"https://www.oasisanbenedetto.it/","phone":"+39072280133","c":3956}
+]

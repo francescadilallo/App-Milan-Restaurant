@@ -1,0 +1,22 @@
+[
+{"id":"osm-n9014410293","name":"Locanda della Minier","categoria":"Pizza","address":"Frazione Les Rey 11","latitude":45.85336,"longitude":7.30421,"tags":["pizza","regionale","italiana"],"phone":"+3901651890722","hours":["07:30-22:00",null,"07:30-22:00","07:30-22:00","07:30-22:00","07:30-22:00","07:30-22:00"],"c":1077},
+{"id":"osm-n1353685368","name":"Bar ristorante La Tour","categoria":"Ristorante","latitude":45.85108,"longitude":7.38264,"c":1078},
+{"id":"osm-n9014286102","name":"Bar Alimentari Da Olga","categoria":"Pizza","latitude":45.84951,"longitude":7.30981,"tags":["caffetteria","panini","pizza","dehor"],"facebook":"daolgabar","phone":"+39016573229","hoursText":"Mo-Su 07:00-20:00 \"during summer\"","c":1077},
+{"id":"osm-w137857006","name":"Bar","categoria":"Bar","latitude":45.85495,"longitude":7.30539,"c":1077},
+{"id":"ov-943f9ed42b604907","name":"Bar Ollomont","categoria":"Bar","latitude":45.84956,"longitude":7.30985,"facebook":"106009491184590","phone":"+393923614666","c":1077},
+{"id":"ov-a1b6f29488cc45c4","name":"Centro Sportivo DOUES - Ristorante Pizzeria","categoria":"Pizza","address":"Fraz. la Cretaz","latitude":45.8175,"longitude":7.30698,"facebook":"211127912375689","phone":"+393333803168","c":1055},
+{"id":"osm-n4397545488","name":"Café du Moulin","categoria":"Bar","address":"Frazione Capoluogo, 9","latitude":45.82444,"longitude":7.32457,"facebook":"1560977314218299","phone":"+393395359195","c":1100},
+{"id":"ov-e9cabe83e136470f","name":"BAR 21 - Ollomont","categoria":"Bar","address":"Frazione Fontane","latitude":45.85568,"longitude":7.30548,"facebook":"105316331838486","c":1077},
+{"id":"osm-n5307980421","name":"Ristorante Lac Lexert","categoria":"Pizza","address":"Frazione Lexert, 14","latitude":45.86355,"longitude":7.39595,"tags":["pizza"],"websiteURL":"http://www.campinglaclexert.it/","facebook":"832317913622095","phone":"+390165730109","c":1041},
+{"id":"ov-68f4d103360b44e9","name":"Nanoo Pub","categoria":"Ristorante","address":"Frazione Prailles, 13","latitude":45.8233,"longitude":7.33452,"facebook":"102219502542247","phone":"+393349469720","c":1100},
+{"id":"ov-0bd32df36eb14efb","name":"Al Sazio Pub","categoria":"Pub","address":"Frazione Prailles, 13D","latitude":45.82408,"longitude":7.3291,"websiteURL":"http://www.alsazio.com/","facebook":"109599301356230","phone":"+393356012847","c":1100},
+{"id":"ov-6867b7e460794e97","name":"Locanda delle Miniere Ollomont","categoria":"Ristorante","address":"Frazione Rey, 11","latitude":45.85338,"longitude":7.30428,"facebook":"776961732500948","phone":"+393420986687","c":1077},
+{"id":"ov-4b8b091af4d74103","name":"Cafe Du Centre","categoria":"Bar","address":"Frazione le Capoluogo, 56","latitude":45.82449,"longitude":7.32505,"facebook":"714792168631015","phone":"+393331075018","c":1100},
+{"id":"osm-n5307971622","name":"Des Ami","categoria":"Ristorante","address":"Frazione, Lexert, 7","latitude":45.86556,"longitude":7.39965,"facebook":"1547450418611394","phone":"+393408020031","c":1041},
+{"id":"osm-n6584767627","name":"Le Relais de la Grandze","categoria":"Ristorante","address":"La Cretaz 27","latitude":45.81866,"longitude":7.30507,"c":1055},
+{"id":"ov-4cbd0079d482410d","name":"Ristorante La Taverne","categoria":"Ristorante","address":"Localita' Voneces, 21","latitude":45.858,"longitude":7.30295,"facebook":"1490643944405318","phone":"+393454544650","c":1077},
+{"id":"ov-a626b24d23564130","name":"La Grandze di Pei","categoria":"Ristorante","address":"Località La Cretaz 29","latitude":45.81863,"longitude":7.30513,"websiteURL":"http://www.lovevda.it/it/banca-dati/16/ristorante/doues/la-grandze-di-pei/3027","phone":"+390165738031","c":1055},
+{"id":"osm-n9019030826","name":"Ski Bar","categoria":"Bar","address":"Strada comunale","latitude":45.85494,"longitude":7.30539,"hoursText":"Dec-Apr: Mo-Su,PH 08:00-18:00","c":1077},
+{"id":"ov-72f95c567bec479a","name":"Pizzeria Vecchio Suisse","categoria":"Pizza","address":"Valpelline","latitude":45.82462,"longitude":7.3301,"tags":["pizza"],"facebook":"744296152578083","phone":"+393925452393","c":1100},
+{"id":"osm-n4396920281","name":"Lou Chalet","categoria":"Ristorante","address":"Via Pailles 13","latitude":45.82327,"longitude":7.33459,"tags":["italiana","asporto"],"c":1100}
+]

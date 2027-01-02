@@ -1,0 +1,12 @@
+[
+{"id":"osm-n3587786994","name":"Mura","categoria":"Ristorante","latitude":39.68198,"longitude":9.44102,"c":7764},
+{"id":"osm-n3587787194","name":"Il Capriccio","categoria":"Caffè","latitude":39.6792,"longitude":9.44117,"c":7764},
+{"id":"ov-5264973d0ace40a6","name":"Pizzeria dal Micio","categoria":"Pizza","address":"Corso Vittorio Emanuele, 116","latitude":39.67915,"longitude":9.44107,"facebook":"227319990997209","phone":"+393472775978","c":7764},
+{"id":"ov-145c128c642f4d46","name":"Sa Brecca","categoria":"Bar","address":"Località Santa Barbara","latitude":39.68795,"longitude":9.42735,"instagramHandle":"sa_brecca_","facebook":"104365038969094","phone":"+393272879658","c":7764},
+{"id":"ov-5295ec2e1d634df4","name":"Materia Sarda","categoria":"Ristorante","address":"Via Amerigo Vespucci, 14","latitude":39.67689,"longitude":9.4413,"tags":["italiana"],"facebook":"263121420883175","phone":"+393476938935","c":7764},
+{"id":"osm-n3587725394","name":"Oasi","categoria":"Caffè","address":"Via C. Colombo, 5","latitude":39.6791,"longitude":9.4413,"facebook":"1008278119315478","phone":"+393384750046","c":7764},
+{"id":"ov-408427bda5a8425b","name":"Bar Civico 10 Perdas","categoria":"Bar","address":"Via Cristoforo Colombo, 10","latitude":39.67775,"longitude":9.44259,"facebook":"105278605095732","c":7764},
+{"id":"ov-285b695136914d60","name":"La Ruota","categoria":"Ristorante","address":"Via Ottone Baccaredda, 7","latitude":39.68022,"longitude":9.44132,"facebook":"457465030960592","phone":"+39078294683","c":7764},
+{"id":"ov-b6eede9685744a4a","name":"Brecca Chiosco Bar SA","categoria":"Bar","address":"Via S'Orgioledda 11","latitude":39.68205,"longitude":9.44247,"phone":"+393272879658","c":7764},
+{"id":"osm-n13346180834","name":"La Delizia Pasticceria","categoria":"Pasticceria","address":"Via Sebastiano Satta 16","latitude":39.67959,"longitude":9.43965,"facebook":"2169287003343849","phone":"+393478047973","c":7764}
+]

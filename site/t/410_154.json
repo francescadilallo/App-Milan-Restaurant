@@ -1,0 +1,10 @@
+[
+{"id":"ov-704ce1a0d9b94b6a","name":"Agriturismo I Due Ponti di Maggese Marzia","categoria":"Ristorante","address":"Contrada Roveto","latitude":41.05126,"longitude":15.4402,"phone":"+393459877555","c":5188},
+{"id":"ov-2723aa3c728d4313","name":"Agriturismo \"I Due Ponti\" Lacedonia","categoria":"Ristorante","address":"Contrada roveto","latitude":41.04932,"longitude":15.42075,"facebook":"173188449976996","phone":"+393483693177","c":5188},
+{"id":"ov-a56b1501cca3423d","name":"Bar Vi2","categoria":"Bar","address":"Corso Augustale, 159","latitude":41.05045,"longitude":15.42156,"facebook":"2085817954840089","c":5188},
+{"id":"ov-99b0a7f5453749e2","name":"Le Delizie Del Pane","categoria":"Panetteria","address":"Corso Augustale, 203","latitude":41.05143,"longitude":15.42215,"facebook":"108451773895484","phone":"+393348265128","c":5188},
+{"id":"ov-34e4fc8ea3e94ffe","name":"Non Solo Pane","categoria":"Panetteria","address":"Corso Giambattista Vico, 65","latitude":41.04987,"longitude":15.42269,"facebook":"239956039191618","phone":"+39082785711","c":5188},
+{"id":"ov-84db6235b9c1498f","name":"La Cicogna Bistrot","categoria":"Ristorante","address":"Piazza De Sanctis, 3","latitude":41.05148,"longitude":15.42369,"facebook":"112274888540411","phone":"+393664258439","c":5188},
+{"id":"ov-e57548c9484742dc","name":"Pizzeria Pappone La Taverna","categoria":"Pizza","address":"Piazzetta Duomo, 4","latitude":41.04993,"longitude":15.42348,"tags":["pizza"],"instagramHandle":"pizzeria_pappone","facebook":"265935443264615","phone":"+39082784333","c":5188},
+{"id":"ov-8ac8d5885f0e4b76","name":"Officine 171","categoria":"Bar","address":"Via Tribuni, 75","latitude":41.05151,"longitude":15.42326,"facebook":"656481861219557","c":5188}
+]

@@ -1,0 +1,8 @@
+[
+{"id":"ov-eabebf1f7ffa4370","name":"Pizzeria Il Leccio","categoria":"Pizza","address":"Loc leccio Pari (Gr)","latitude":43.06434,"longitude":11.30762,"facebook":"273147459405313","phone":"+393335499867","c":4383},
+{"id":"ov-af6522ad2091423f","name":"Italfiori","categoria":"Ristorante","address":"Località Fruscola","latitude":43.06362,"longitude":11.32069,"tags":["griglia"],"instagramHandle":"italfiori_e_co","websiteURL":"http://www.italfiori.it","phone":"+39055965622","c":4383},
+{"id":"ov-f0e5b8e4c603475d","name":"Agriturismo Ristorante Val di Farma","categoria":"Ristorante","address":"Località Podere Sant'Antonio, 11","latitude":43.08835,"longitude":11.33428,"websiteURL":"http://www.agriturismovaldifarma.it/","facebook":"292088677479989","phone":"+390564908900","c":4383},
+{"id":"osm-n4493940493","name":"Bar Ristorante da Sandra e Barbara","categoria":"Caffè","address":"Piazza Castelfidardo, 1","latitude":43.06328,"longitude":11.32127,"tags":["tuscan"],"facebook":"1582770315298525","phone":"+3905641768218","c":4383},
+{"id":"ov-d4807c07e3f94ad6","name":"Paradise Disco Club Restaurant Vip Room","categoria":"Pizza","address":"Strada provinciale di Petriolo","latitude":43.09826,"longitude":11.30697,"tags":["pizza"],"facebook":"110694354625468","phone":"+393668973860","c":4357},
+{"id":"ov-54ea4e29b0754a0c","name":"Trattoria Il Cacciatore","categoria":"Osteria","address":"V. della Chiesa, 16","latitude":43.06381,"longitude":11.32033,"tags":["italiana"],"websiteURL":"http://ristadvisor.it/Province_of_Florence_Tuscany/Il-Cacciatore_Pari.html#nbb","facebook":"453017805506737","phone":"+390564908887","c":4383}
+]

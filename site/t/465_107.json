@@ -1,0 +1,19 @@
+[
+{"id":"osm-n1492566237","name":"Soyalm - Malga Soi","categoria":"Ristorante","latitude":46.53481,"longitude":10.78779,"c":2691},
+{"id":"osm-n1492566250","name":"Untere Flimalm","categoria":"Ristorante","latitude":46.55152,"longitude":10.79931,"c":2691},
+{"id":"osm-n2399550428","name":"Steinwandhof","categoria":"Ristorante","latitude":46.579,"longitude":10.79736,"c":2691},
+{"id":"osm-n298467485","name":"Lyfialm - Malga Lifi","categoria":"Ristorante","latitude":46.5038,"longitude":10.70299,"c":2691},
+{"id":"osm-w211632630","name":"Berggasthaus Stallwies","categoria":"Ristorante","address":"1","latitude":46.5403,"longitude":10.74658,"tags":["regionale"],"websiteURL":"https://www.stallwies.com/","phone":"+390473744552","hoursText":"Jan 01-May 31: Mo,Tu,We,Fr,Sa,Su 10:00+; Th off; Jun 01-Dec 31: Mo-Su 10:00+","c":2691},
+{"id":"osm-w210598882","name":"Ortlerhof","categoria":"Ristorante","address":"174","latitude":46.5659,"longitude":10.79061,"tags":["italiana"],"websiteURL":"https://www.ortlerhof.com/","phone":"+390473744518","c":2691},
+{"id":"osm-n2496306036","name":"Bäckerei Fuchs","categoria":"Panetteria","address":"219","latitude":46.55564,"longitude":10.78197,"phone":"+390473744524","c":2691},
+{"id":"osm-n2496306042","name":"Jägerheim","categoria":"Bar","address":"88","latitude":46.56483,"longitude":10.78262,"phone":"+390473744529","c":2691},
+{"id":"osm-n6695598147","name":"Café Bar Trattla","categoria":"Caffè","address":"Ennewasser, 242","latitude":46.57121,"longitude":10.79448,"tags":["dehor"],"facebook":"463750720409683","phone":"+393343022002","c":2691},
+{"id":"ov-12a9c3f23b334bca","name":"Hotel Restaurant Martellerhof","categoria":"Ristorante","address":"Frazione Ganda, 39","latitude":46.5546,"longitude":10.78124,"instagramHandle":"rona_ranch_martell","websiteURL":"https://martellerhof.com/","facebook":"494997180661934","phone":"+390473744528","c":2691},
+{"id":"osm-w299405778","name":"Lyfialm","categoria":"Ristorante","address":"Hintermartell 204","latitude":46.504,"longitude":10.70338,"tags":["regionale","dehor"],"websiteURL":"http://www.lyfialm.it","facebook":"257495621043095","phone":"+390473744708","c":2691},
+{"id":"ov-d1dc37bcd3f845f8","name":"Groggalm","categoria":"Bar","address":"Hintermartell, 292","latitude":46.51672,"longitude":10.72653,"facebook":"321635058442631","phone":"+390473860830","c":2691},
+{"id":"osm-w210598832","name":"Cafe Hölderle","categoria":"Gelateria","address":"Hölderle 17","latitude":46.53958,"longitude":10.7663,"tags":["cake","gelato"],"facebook":"269999019725314","phone":"+390473744642","c":2691},
+{"id":"osm-n1303466611","name":"Haslhof","categoria":"Ristorante","address":"Localita Via Monte Tramontana, 25","latitude":46.5962,"longitude":10.77969,"tags":["regionale"],"instagramHandle":"gasthaushaslhof","websiteURL":"http://www.haslhof.net/","facebook":"169174300296965","phone":"+3904731910651","c":2733},
+{"id":"osm-w294583272","name":"Göflaner Alm","categoria":"Ristorante","address":"Nörderberg","latitude":46.58858,"longitude":10.73764,"tags":["regionale"],"facebook":"2053125114717689","phone":"+393357669967","c":2733},
+{"id":"osm-w210598950","name":"Waldheim","categoria":"Ristorante","address":"St. Maria in der Schmelz 16","latitude":46.53418,"longitude":10.75062,"tags":["regionale"],"instagramHandle":"hotelwaldheimmartell","websiteURL":"https://www.waldheim.info/","facebook":"Waldheim16","phone":"+390473744545","c":2691},
+{"id":"osm-w211632648","name":"Gasthof Premstl","categoria":"Ristorante","address":"Valdene 228","latitude":46.56076,"longitude":10.77195,"tags":["regionale"],"websiteURL":"https://www.premstl.com/","phone":"+390473744766","hoursText":"We off","c":2691}
+]

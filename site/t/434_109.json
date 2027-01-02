@@ -1,0 +1,11 @@
+[
+{"id":"ov-7fd1b9e9fe7147ee","name":"Ristorante Casalchino","categoria":"Ristorante","address":"Camporbiano","latitude":43.48574,"longitude":10.96049,"facebook":"171586266253676","phone":"+390577946095","c":4367},
+{"id":"ov-1ab8d64527b9431b","name":"Bistrot Stella - Tenuta Quadrifoglio","categoria":"Ristorante","address":"Località Camporbiano, 17","latitude":43.4895,"longitude":10.93433,"instagramHandle":"tenutaquadrifoglio","websiteURL":"https://tenutaquadrifoglio.it/","facebook":"106655247782164","phone":"+390571678050","c":4223},
+{"id":"ov-c4303e0221bd4a0e","name":"Ristorante Casalchino","categoria":"Ristorante","address":"Località Larniano 22","latitude":43.49316,"longitude":10.98498,"tags":["italiana"],"facebook":"171586266253676","phone":"+390577946044","c":4367},
+{"id":"ov-3706c3ad54204b39","name":"Agriturismo Natura e Salute","categoria":"Ristorante","address":"Località Libbiano, 14","latitude":43.46078,"longitude":10.97386,"tags":["italiana"],"websiteURL":"http://www.naturaesalute.it/","facebook":"1840049562887480","phone":"+390577946025","c":4367},
+{"id":"ov-bc15fc82e5db46b8","name":"Villa Pignano Restaurant","categoria":"Ristorante","address":"Località Pignano 6","latitude":43.41614,"longitude":10.96374,"tags":["italiana"],"phone":"+393958835032","c":4302},
+{"id":"ov-7b5c9ed0e5014a44","name":"Osteria Il Cipresso","categoria":"Osteria","address":"Località Sensano Podere S. Antonio 5","latitude":43.43607,"longitude":10.949,"tags":["italiana"],"facebook":"2230225973948327","phone":"+393384908251","c":4302},
+{"id":"osm-n12109776386","name":"Podere La Fontaccia B&B","categoria":"Ristorante","address":"Strada Provinciale del Cornocchio 55","latitude":43.41416,"longitude":10.97949,"tags":["italiana"],"c":4367},
+{"id":"ov-c002e146ee174868","name":"Poggio a Issi","categoria":"Ristorante","address":"Via Martiri di Citerna, 37","latitude":43.4878,"longitude":10.97774,"tags":["italiana"],"facebook":"105107596686490","phone":"+393356659215","c":4367},
+{"id":"osm-n766462663","name":"Il Castagno","categoria":"Ristorante","address":"Via Volterrana 2","latitude":43.49264,"longitude":10.92807,"tags":["regionale"],"facebook":"303863679972805","phone":"+390571638506","c":4223}
+]

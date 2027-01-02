@@ -1,0 +1,8 @@
+[
+{"id":"ov-2c870203e5c44e44","name":"Aalts Dorf","categoria":"Ristorante","latitude":46.41933,"longitude":8.41662,"websiteURL":"http://www.aaltsdorf.com/","facebook":"41396871582","phone":"+393291257417","c":7367,"hours":["08:00-24:00","08:00-24:00","08:00-24:00","08:00-24:00","08:00-24:00","08:00-24:00","08:00-24:00"],"hoursFrom":"site"},
+{"id":"osm-n9844674726","name":"Bärulussa","categoria":"Caffè","latitude":46.42316,"longitude":8.4162,"c":7367},
+{"id":"ov-f691f3160cf944bb","name":"Walser Schtuba","categoria":"Ristorante","latitude":46.4227,"longitude":8.4168,"tags":["italiana"],"instagramHandle":"walser_schtuba","websiteURL":"https://www.locandawalser.it/","facebook":"574310942703201","phone":"+393393663330","c":7367},
+{"id":"ov-f659597bbb644ea1","name":"BAR Souvenir DA VANNA","categoria":"Bar","address":"Cascata del Toce","latitude":46.40886,"longitude":8.41285,"facebook":"203409886687527","phone":"+39032463228","c":7367},
+{"id":"osm-n7746665853","name":"Bar Ristorante delle Alpi","categoria":"Ristorante","address":"Frazione Cascata","latitude":46.41184,"longitude":8.41028,"tags":["local"],"facebook":"721457237983224","phone":"+393383448489","c":7367},
+{"id":"osm-n1870260848","name":"Bar Ristorante Cascata del Toce","categoria":"Ristorante","address":"Frazione Cascata del Toce","latitude":46.40878,"longitude":8.41309,"tags":["italiana"],"websiteURL":"http://www.cascatadeltoce.com/","facebook":"306029116226610","phone":"+393357682841","c":7367}
+]

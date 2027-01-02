@@ -1,0 +1,6 @@
+[
+{"id":"osm-n12118154337","name":"Jamaican Beach","categoria":"Caffè","address":"Parcheggio dune Is Solinas","latitude":39.02434,"longitude":8.57794,"tags":["dehor"],"facebook":"2111223582308323","phone":"+393428364419","hours":["08:00-20:00","08:00-20:00","08:00-20:00","08:00-20:00","08:00-20:00","08:00-20:00","08:00-20:00"],"c":7881},
+{"id":"osm-w271124229","name":"Locanda Monserrat","categoria":"Ristorante","latitude":39.09775,"longitude":8.57175,"c":7892},
+{"id":"ov-70bc0dffe25942bd","name":"RistoPizza GalloNero","categoria":"Ristorante","address":"Piazza Chiesa Vecchio Centro","latitude":39.09762,"longitude":8.57221,"facebook":"1617757188465993","phone":"+390781697003","c":7892},
+{"id":"ov-516491a4850c43d1","name":"La Playa Del Amor","categoria":"Bar","address":"località Porto Botte","latitude":39.03953,"longitude":8.57092,"facebook":"502318063234759","phone":"+393515356542","c":7878}
+]

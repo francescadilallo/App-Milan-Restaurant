@@ -1,0 +1,11 @@
+[
+{"id":"ov-ab554f22052746b1","name":"La Vecchia Scuola","categoria":"Ristorante","address":"Contrada Campanaro","latitude":41.42278,"longitude":14.91836,"websiteURL":"https://www.lavecchiascuola.blogspot.com","facebook":"832784080186652","phone":"+393338445304","c":4997},
+{"id":"ov-c7368ba53a9a4b83","name":"La Vecchia Scuola","categoria":"Ristorante","address":"Contrada Campanaro","latitude":41.44279,"longitude":14.9357,"websiteURL":"https://www.lavecchiascuola.blogspot.com","facebook":"832784080186652","phone":"+393338445304","c":4997},
+{"id":"ov-acb8efe6856a4bd2","name":"Magna Grecia","categoria":"Ristorante","address":"Contrada Pianella","latitude":41.45318,"longitude":14.91312,"facebook":"321755497686918","phone":"+393898469901","c":5810},
+{"id":"ov-52a3b7fddab54401","name":"Miramonti","categoria":"Bar","address":"Corso Vittorio Emanuele III, 60","latitude":41.44275,"longitude":14.93537,"facebook":"209631899171936","phone":"+390824933089","c":4997},
+{"id":"ov-769b02ddf6834fd1","name":"Pegaso","categoria":"Pub","address":"Piazza Dante Alighieri, 14","latitude":41.44187,"longitude":14.93993,"facebook":"248477855502956","phone":"+393391023589","c":4997},
+{"id":"ov-0ca9d2b5639b4669","name":"Bar pasticceria U Pupill","categoria":"Pasticceria","address":"Piazza Orsini 6","latitude":41.44294,"longitude":14.93585,"phone":"+390824932010","c":4997},
+{"id":"ov-fd29e4c9c737455e","name":"n.6 Urban Lounge","categoria":"Bar","address":"Piazza dei Martiri, 7","latitude":41.44286,"longitude":14.93645,"facebook":"343269665545428","phone":"+393407017812","c":4997},
+{"id":"ov-3e627165d1ab436f","name":"Bar pasticceria U Pupill","categoria":"Pasticceria","address":"Piazzetta Orsini, 6","latitude":41.44206,"longitude":14.94103,"facebook":"1779721988924437","phone":"+390824932010","c":4997},
+{"id":"ov-9668099acf324b33","name":"Pizzeria da Libero","categoria":"Pizza","address":"Via Alessandro Manzoni 74","latitude":41.48156,"longitude":14.94503,"phone":"+390874447216","c":5810}
+]

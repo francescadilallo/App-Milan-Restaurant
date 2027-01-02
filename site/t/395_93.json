@@ -1,0 +1,12 @@
+[
+{"id":"osm-n5986763748","name":"Locanda I 4 venti","categoria":"Ristorante","latitude":39.52102,"longitude":9.37702,"tags":["italiana","dehor"],"hours":[null,"12:00-14:00,19:00-22:30","12:00-14:00,19:00-22:30","12:00-14:00,19:00-22:30","12:00-14:00,19:00-22:30","12:00-14:00,19:00-22:30","12:00-14:00,19:00-22:30"],"c":7802},
+{"id":"osm-n13634249066","name":"Da Luigi","categoria":"Caffè","latitude":39.52248,"longitude":9.38133,"c":7802},
+{"id":"ov-25455726d03f47e7","name":"Panificio Gli Antichi Forni A Legna","categoria":"Panetteria","address":"Via Antonio Gramsci","latitude":39.55041,"longitude":9.35922,"facebook":"104580337903366","c":7804},
+{"id":"osm-n13650210278","name":"Bar Stella Blu","categoria":"Pizza","address":"Via Cagliari 20","latitude":39.54945,"longitude":9.36162,"tags":["pizza"],"phone":"+393407740351","c":7804},
+{"id":"ov-3211e3ba31c644a7","name":"Bar Da Zio Lallo","categoria":"Bar","address":"Via Cagliari, 24","latitude":39.54933,"longitude":9.36086,"facebook":"586032348225501","phone":"+39070959082","c":7804},
+{"id":"ov-eb2be97777e64a5d","name":"Casa Gidela-Home Restaurant","categoria":"Ristorante","address":"Via Cesare Battisti, 23","latitude":39.52219,"longitude":9.38232,"instagramHandle":"casagidela","facebook":"630935020106273","phone":"+393931418886","c":7802},
+{"id":"ov-c2316fa864354525","name":"Panificio Artigiano Fratelli Agus S.D.F.","categoria":"Panetteria","address":"Via Eleonora d'Arborea","latitude":39.52278,"longitude":9.38077,"phone":"+39070950262","c":7802},
+{"id":"osm-n5986763749","name":"Su Stentu","categoria":"Caffè","address":"Via Emiliio Lussu 53","latitude":39.52148,"longitude":9.37938,"facebook":"107751380710672","phone":"+393406918375","c":7802},
+{"id":"ov-e8920dcb3336434a","name":"Stones Armungia","categoria":"Caffè","address":"Via Emilio Lussu, 51","latitude":39.52129,"longitude":9.37939,"facebook":"1067388849782240","phone":"+393297303184","c":7802},
+{"id":"osm-n13650210279","name":"Coffee Sound","categoria":"Caffè","address":"Via Sulis, 4","latitude":39.54792,"longitude":9.35956,"facebook":"115700334033071","phone":"+393482787328","c":7804}
+]

@@ -1,0 +1,7 @@
+[
+{"id":"osm-n4360297189","name":"Punto Ristoro Baracconi","categoria":"Caffè","latitude":41.81967,"longitude":16.00008,"c":5844},
+{"id":"osm-w406353472","name":"Agriturismo Fara del Falco","categoria":"Ristorante","latitude":41.89001,"longitude":16.07354,"tags":["regionale"],"c":5869},
+{"id":"osm-n4360297190","name":"Trattoria Foresta Umbra","categoria":"Osteria","address":"Foresta Umbra. Loc","latitude":41.81958,"longitude":16.00017,"tags":["regionale"],"facebook":"228618127270132","phone":"+393476925346","c":5844},
+{"id":"ov-14baaf7560cf4248","name":"Agriturismo Azzarone","categoria":"Ristorante","address":"Località Piano Grande, 48","latitude":41.89897,"longitude":16.09464,"instagramHandle":"agriturismoazzaronevieste","websiteURL":"http://www.agriturismoazzarone.it/","facebook":"879647748807808","phone":"+393487990195","c":5869},
+{"id":"osm-w407004407","name":"Rifugio Sfilzi Ristorante B&B","categoria":"Ristorante","address":"Località Sfilzi","latitude":41.85102,"longitude":16.00356,"tags":["regionale","accessibile"],"websiteURL":"https://rifugiosfilzi.com/","phone":"+393383345544","c":5868}
+]

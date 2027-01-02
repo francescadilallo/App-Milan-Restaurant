@@ -1,0 +1,16 @@
+[
+{"id":"osm-n5589344039","name":"Pit Stop","categoria":"Ristorante","latitude":45.16491,"longitude":8.81543,"tags":["dehor","accessibile"],"c":2380},
+{"id":"ov-8affeb1526f44b7d","name":"Pizzeria Naveka","categoria":"Pizza","latitude":45.11482,"longitude":8.86379,"tags":["pizza"],"facebook":"108886586456324","phone":"+390382998966","c":2337},
+{"id":"osm-n11724867953","name":"Il Baretto","categoria":"Caffè","address":"Corso della Repubblica, 19","latitude":45.11426,"longitude":8.8662,"facebook":"100484051658608","phone":"+393270446539","c":2337},
+{"id":"osm-n11724867959","name":"Pizzeria Naveka","categoria":"Pizza","address":"Corso della Repubblica, 66","latitude":45.11078,"longitude":8.86165,"tags":["pizza"],"facebook":"1960297320709763","phone":"+390382998966","c":2337},
+{"id":"osm-n11724867942","name":"La Giasera","categoria":"Pub","address":"Corso della Repubblica, 87","latitude":45.115,"longitude":8.86239,"instagramHandle":"lagiasera","facebook":"829581320474641","phone":"+393387008838","c":2337},
+{"id":"ov-b2bd6bdebd684d4e","name":"Regal Cafe","categoria":"Caffè","address":"Piazza Italia, 2","latitude":45.1532,"longitude":8.82976,"facebook":"100993711604478","phone":"+393756725613","c":2380},
+{"id":"osm-n11724867952","name":"Il Caminetto","categoria":"Caffè","address":"Piazza San Giovanni 5","latitude":45.11472,"longitude":8.86345,"phone":"+390382403581","c":2337},
+{"id":"ov-e11386e149894d07","name":"Ottobiano Motorsport","categoria":"Ristorante","address":"Strada Provinciale 16","latitude":45.16479,"longitude":8.81541,"instagramHandle":"ottobianomotorsport","websiteURL":"https://www.southmilanokarting.com","phone":"+390384496099","c":2380},
+{"id":"ov-c2d12a88799a46b7","name":"Ristorante La Verandina","categoria":"Ristorante","address":"Via Alessandria, 19","latitude":45.10648,"longitude":8.89355,"facebook":"320661722043395","phone":"+393391103367","c":2411},
+{"id":"ov-fb5f074152cb4ff4","name":"Asso","categoria":"Ristorante","address":"Via Cairoli, 36","latitude":45.15445,"longitude":8.83221,"tags":["italiana"],"facebook":"BAR-ASSO-464645040358335","phone":"+393897978891","c":2380},
+{"id":"ov-bd85bdaf8c0e4679","name":"Sara - Magie Ad Ogni Morso","categoria":"Panetteria","address":"Via Circonvallazione Est, 1c","latitude":45.11357,"longitude":8.86777,"instagramHandle":"dolcinmente83","facebook":"1826975240905528","phone":"+393932842370","c":2337},
+{"id":"ov-4810ec1a993a4621","name":"Circolo Eni Club","categoria":"Bar","address":"Via Enrico Mattei, 67","latitude":45.10333,"longitude":8.89969,"facebook":"195187740333883","phone":"+3903821470472","c":2411},
+{"id":"ov-1c3feb2d4e334502","name":"Bar Popa Tabaccheria Lotto di Ferro","categoria":"Bar","address":"Via Giacomo Matteotti 2","latitude":45.16918,"longitude":8.88932,"phone":"+390382818308","c":2281},
+{"id":"ov-6cac1cd052c243bb","name":"Bar Incontro Cafè Valeggio (Pv)","categoria":"Caffè","address":"Via Roma, 13","latitude":45.1507,"longitude":8.86179,"facebook":"116075288452696","phone":"+393317449761","c":2440}
+]

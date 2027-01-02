@@ -1,0 +1,20 @@
+[
+{"id":"ov-4f0daac75c3c4ded","name":"Principato di Loto","categoria":"Bar","latitude":44.30752,"longitude":9.41557,"facebook":"1170359393061052","c":1299},
+{"id":"ov-76114373d8c14290","name":"Agriturismo Il Mulino","categoria":"Ristorante","address":"Loc. Villa Azaro","latitude":44.31008,"longitude":9.41894,"facebook":"402038306655881","phone":"+393398086820","c":1299},
+{"id":"ov-3eee838caf484f39","name":"Agripizzeria villa rosa","categoria":"Pizza","address":"Loc.arzeno","latitude":44.365,"longitude":9.46478,"tags":["italiana"],"facebook":"217066138885639","phone":"+393703144740","c":1280},
+{"id":"ov-5be4588bba9745aa","name":"Agriturismo Chiara","categoria":"Ristorante","address":"Via Arzeno, 41","latitude":44.36543,"longitude":9.46622,"websiteURL":"http://www.agriturismochiara.com/","facebook":"282244155184097","phone":"+393337850253","c":1280},
+{"id":"ov-d3ce5cd21b064932","name":"Villa Rosa, Agriturismo","categoria":"Ristorante","address":"Via Arzeno, 55","latitude":44.36503,"longitude":9.46482,"tags":["italiana"],"facebook":"1008129792550787","phone":"+393395889453","c":1280},
+{"id":"ov-ada309f704074d93","name":"Agriturismo I Due Somari","categoria":"Ristorante","address":"Via Botasi 105","latitude":44.37037,"longitude":9.45602,"phone":"+393355392428","c":1280},
+{"id":"ov-9127e0ced12b426a","name":"Ou Grumallu","categoria":"Ristorante","address":"Via Casesoprane, 81","latitude":44.3732,"longitude":9.46739,"tags":["italiana"],"facebook":"107416168350216","phone":"+393334898136","c":1280},
+{"id":"ov-d1f7b3d9395647f6","name":"Agriturismo Ca da Nonna","categoria":"Ristorante","address":"Via Cassagna, 22","latitude":44.33991,"longitude":9.46902,"facebook":"2309050662711795","phone":"+390185339202","c":1280},
+{"id":"ov-19eb7419e7a64d49","name":"Pizzeria Gianluca di Bianchi Thea Ristorante Pizzeria Bar","categoria":"Pizza","address":"Via Gandolfi 49","latitude":44.38082,"longitude":9.40359,"tags":["pizza"],"phone":"+390185335008","c":1274},
+{"id":"ov-f700fd1499c34cad","name":"Agriturismo La Marpea","categoria":"Ristorante","address":"Via Pontori 136","latitude":44.36455,"longitude":9.42245,"websiteURL":"http://www.lamarpea.it","phone":"+393401224239","c":1280},
+{"id":"ov-09dafc1ac4a54f52","name":"Agriturismo La Marpea","categoria":"Ristorante","address":"Via Pontori, 134","latitude":44.36784,"longitude":9.43315,"facebook":"613820038738347","phone":"+393401224239","c":1280},
+{"id":"ov-658d82e31a3647e3","name":"Agriturismo I Pinin","categoria":"Ristorante","address":"Via S. Michele, 32","latitude":44.35273,"longitude":9.42257,"tags":["italiana"],"websiteURL":"http://www.agriturismoipinin.it/","facebook":"1748434178806452","phone":"+393465239055","c":1280},
+{"id":"ov-10bbff201d2d4b33","name":"Agriturismo A Pria de l’Orto","categoria":"Ristorante","address":"Via Sambuceto, 39","latitude":44.33014,"longitude":9.41248,"facebook":"848597525324460","phone":"+393496885468","c":1280},
+{"id":"osm-w204606556","name":"Trattoria Paganini","categoria":"Osteria","address":"Via Statale 21","latitude":44.34932,"longitude":9.48183,"phone":"+390185339416","c":1280},
+{"id":"ov-4ecc1b383e6441f8","name":"Agriturismo Costa De Zerli","categoria":"Ristorante","address":"Via Zerli 106","latitude":44.34128,"longitude":9.43947,"tags":["italiana"],"phone":"+393492240576","c":1280},
+{"id":"osm-n5570073212","name":"Ca' di Gosita","categoria":"Ristorante","address":"Via Zerli 57","latitude":44.34594,"longitude":9.44066,"facebook":"529277253752686","phone":"+390185339298","c":1280},
+{"id":"ov-34616c611e874cf3","name":"Le Sorgenti del Gromolo - Agriturismo","categoria":"Ristorante","address":"via Case Gromolo","latitude":44.30011,"longitude":9.44511,"websiteURL":"http://www.sorgentigromolo.com/","facebook":"129881890413638","phone":"+393890066579","c":1299},
+{"id":"ov-f4350d1caa044ead","name":"Le Sorgenti del Gromolo - Agriturismo","categoria":"Ristorante","address":"via Case Gromolo","latitude":44.30063,"longitude":9.46266,"websiteURL":"http://www.sorgentigromolo.com/","facebook":"129881890413638","phone":"+393890066579","c":1251}
+]

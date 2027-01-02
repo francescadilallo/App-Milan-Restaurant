@@ -1,0 +1,14 @@
+[
+{"id":"osm-n4260094790","name":"Bar Pertosa","categoria":"Bar","latitude":41.92432,"longitude":15.6121,"facebook":"927904950739104","c":5859},
+{"id":"osm-n6518292929","name":"Ristorante Quo Vadis","categoria":"Ristorante","latitude":41.91199,"longitude":15.67643,"tags":["pesce"],"c":5820},
+{"id":"ov-05df7dcde72e4c1a","name":"Fuori Rotta","categoria":"Bar","latitude":41.92488,"longitude":15.61205,"facebook":"278031392320717","phone":"+393485299019","c":5839},
+{"id":"ov-3f8c64ad7fe54b1e","name":"Bar Lido Centrale","categoria":"Bar","latitude":41.92635,"longitude":15.61612,"facebook":"223677034692369","phone":"+393385365338","c":5859},
+{"id":"ov-14673a1c45c64e2b","name":"L'Attracco","categoria":"Ristorante","address":"Molo di Capojale","latitude":41.91484,"longitude":15.67381,"tags":["pesce"],"facebook":"604663676557326","phone":"+393283085106","c":5820},
+{"id":"ov-299bc623ac4d4e60","name":"LesAmì","categoria":"Bar","address":"S.P. 41, Località Capoiale","latitude":41.90981,"longitude":15.69215,"facebook":"114805748306274","phone":"+393501267486","c":5820},
+{"id":"ov-e7d34fe960e34938","name":"LesAmì","categoria":"Bar","address":"S.P. 41, Località Capoiale","latitude":41.91148,"longitude":15.675,"facebook":"114805748306274","phone":"+393501267486","c":5820},
+{"id":"ov-3c37856ab0724e46","name":"Mare Torre Mileto :)","categoria":"Ristorante","address":"Via Torre Mileto","latitude":41.92458,"longitude":15.60871,"tags":["italiana"],"facebook":"155586751182052","c":5839},
+{"id":"ov-2f64d582c5ef430f","name":"Bakery Cafè","categoria":"Bar","address":"Via Torre Mileto, 71015 San Nicandro Garganico FG, Italia","latitude":41.91983,"longitude":15.60293,"facebook":"105669608761344","phone":"+393284536203","c":5859},
+{"id":"ov-b997ea6884724180","name":"Ristorante pizzeria La Riva del Sole","categoria":"Pizza","address":"Via delle More","latitude":41.91159,"longitude":15.6827,"tags":["pizza"],"facebook":"831126903939259","phone":"+393384508869","c":5820},
+{"id":"ov-e8c5c64160f7476d","name":"Ristorante pizzeria La Riva del Sole","categoria":"Pizza","address":"Via delle More","latitude":41.91214,"longitude":15.67657,"tags":["pizza"],"facebook":"831126903939259","phone":"+393384508869","c":5820},
+{"id":"ov-5c569966f8604d18","name":"Ristorante La Gardenia - Torre Mileto","categoria":"Ristorante","address":"lido di torre Mileto","latitude":41.9237,"longitude":15.60918,"tags":["italiana"],"facebook":"378965682190350","c":5839}
+]

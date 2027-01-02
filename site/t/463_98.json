@@ -1,0 +1,8 @@
+[
+{"id":"osm-w174674152","name":"Rifugio Barchi","categoria":"Ristorante","latitude":46.3005,"longitude":9.85261,"tags":["regionale"],"phone":"+390342452080","c":1641},
+{"id":"osm-w390579135","name":"Bar Isola","categoria":"Bar","latitude":46.30609,"longitude":9.83093,"tags":["dehor"],"c":1641},
+{"id":"ov-e77398e048a34638","name":"Rifugio Lago Palu","categoria":"Ristorante","latitude":46.30384,"longitude":9.86881,"facebook":"656373641115929","phone":"+390342452201","c":1641},
+{"id":"ov-8d734842205b435d","name":"Agriturismo Suntimunt","categoria":"Ristorante","address":"Località Braciascia","latitude":46.30982,"longitude":9.84073,"facebook":"110705711404388","c":1641},
+{"id":"ov-ea0bb11d62a340cc","name":"Taragna e Champagne","categoria":"Cocktail Bar","address":"Località Prati Predana,","latitude":46.30052,"longitude":9.84075,"instagramHandle":"taragnaechampagne","websiteURL":"http://www.taragnaechampagne.com/","facebook":"106483105421030","phone":"+393349451575","c":1641},
+{"id":"osm-n9008592674","name":"Al Braciasco","categoria":"Ristorante","address":"Località San Giuseppe","latitude":46.30126,"longitude":9.83537,"facebook":"1967880453504517","phone":"+390342452052","c":1641}
+]

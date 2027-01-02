@@ -1,0 +1,9 @@
+[
+{"id":"ov-1f846a97356c4991","name":"Rifugio Capanna","categoria":"Ristorante","address":"Alpe Arera","latitude":45.92633,"longitude":9.80421,"websiteURL":"http://www.valbrembanaweb.com/","facebook":"894857870560609","phone":"+393396986367","c":1972},
+{"id":"osm-n4716294393","name":"Ristoro cinque laghi","categoria":"Ristorante","address":"Località Bortolotti, 3","latitude":45.98068,"longitude":9.89396,"tags":["local","italiana"],"facebook":"1072543676113914","phone":"+39034647972","c":2049},
+{"id":"ov-63df7212be154609","name":"Bar Otzi","categoria":"Bar","address":"Mezzeno","latitude":45.96505,"longitude":9.80011,"facebook":"323306904193022","phone":"+393662700907","c":2009},
+{"id":"ov-ca70aeb80487454d","name":"Chiosco laghetto di Valcanale","categoria":"Ristorante","address":"Via Alpe Corte","latitude":45.95326,"longitude":9.83927,"facebook":"100877179327795","c":1844},
+{"id":"ov-c6bc4807245b4093","name":"Fuorimano Cafè","categoria":"Caffè","address":"Via Valcanale 16","latitude":45.95103,"longitude":9.86337,"phone":"+39034635031","c":1844},
+{"id":"ov-7815d7018ea54236","name":"Bar Astoria Tabacchi Valcanale 987","categoria":"Bar","address":"Via Valcanale, 6","latitude":45.95047,"longitude":9.86004,"facebook":"113230440240654","phone":"+390346922915","c":1844},
+{"id":"osm-w518412138","name":"FUORIMANO bar - paninoteca","categoria":"Bar","address":"Via valcanale 6","latitude":45.95028,"longitude":9.85925,"c":1844}
+]

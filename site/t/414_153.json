@@ -1,0 +1,14 @@
+[
+{"id":"ov-e1480940c5c642c5","name":"Agriturismo Posta di Colle","categoria":"Ristorante","address":"Contrada Posta di Colle, SS. 17 - Km. 327.500","latitude":41.49889,"longitude":15.39766,"instagramHandle":"agriturismo_posta_di_colle","facebook":"976435258876320","phone":"+393278188541","c":5840},
+{"id":"osm-n4841214679","name":"Masseria Ristorante Montaratro","categoria":"Ristorante","address":"S.P. 109 di Lucera KM. 32","latitude":41.41834,"longitude":15.32129,"tags":["italiana","asporto"],"websiteURL":"https://www.masseriamontaratro.it/","facebook":"156258921391425","phone":"+390881542885","c":5840},
+{"id":"ov-57cbfafa91404054","name":"Galleria delle Rose","categoria":"Bar","address":"Ss160 per Troia","latitude":41.49834,"longitude":15.33174,"facebook":"1435934293107125","phone":"+393345905117","c":5840},
+{"id":"ov-fd23a29331a04b3f","name":"Le Cruste - Dimora storica","categoria":"Ristorante","address":"Strada Vicinale Crusto","latitude":41.47918,"longitude":15.31839,"websiteURL":"https://www.airbnb.it/","phone":"+39335323235","c":5840},
+{"id":"ov-94608b9083ac423d","name":"Anama Complex Eventi Ristorante Camere e Suite","categoria":"Ristorante","address":"Strada statale 17","latitude":41.49358,"longitude":15.32604,"websiteURL":"https://anamacomplex.it","phone":"+390881520203","c":5840},
+{"id":"ov-0bc76c364bae4134","name":"Tenuta Tre Torri","categoria":"Ristorante","address":"Via Biccari, 215","latitude":41.4832,"longitude":15.30713,"facebook":"1566328386744021","phone":"+393332402902","c":5840},
+{"id":"ov-91d8df50fea04239","name":"Pizza Mania","categoria":"Pizza","address":"Via Carmine Vecchio 11","latitude":41.49943,"longitude":15.34691,"tags":["pizza"],"phone":"+393382669404","c":5840},
+{"id":"ov-df8266cf00364113","name":"Anima & Core Ristorante Pizzeria Lucera","categoria":"Pizza","address":"Via Carmine Vecchio, 19","latitude":41.49961,"longitude":15.3478,"facebook":"112062163661206","phone":"+393200986172","c":5840},
+{"id":"ov-91c8a3ce462345d4","name":"Panificio Pane & Fantasia","categoria":"Panetteria","address":"Via Carmine Vecchio, 42/44","latitude":41.49977,"longitude":15.34794,"facebook":"1422479997764355","phone":"+390881540440","c":5840},
+{"id":"ov-84c33d78a51046a1","name":"Crystal Bar","categoria":"Bar","address":"Via Montello, 13","latitude":41.49953,"longitude":15.33269,"facebook":"185870488129835","phone":"+390881548188","c":5840},
+{"id":"ov-2d3962febe254b8f","name":"Ciccio passami il sale...","categoria":"Ristorante","address":"Viale Avv. Vincenzo Scarano","latitude":41.49952,"longitude":15.34361,"facebook":"221120211642841","phone":"+393209017705","c":5840},
+{"id":"ov-dbdf6a474b824efe","name":"Posta nicastro azienda agricola zootecnica","categoria":"Pizza","address":"contrada ripatetta","latitude":41.44852,"longitude":15.39957,"tags":["pizza"],"facebook":"828267543855087","phone":"+393917675780","c":5840}
+]

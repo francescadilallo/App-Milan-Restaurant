@@ -1,0 +1,13 @@
+[
+{"id":"osm-n14119373197","name":"Pizzeria Arcobaleno Da Rocco","categoria":"Pizza","latitude":40.10892,"longitude":16.38888,"tags":["pizza"],"c":6184},
+{"id":"osm-n14119409834","name":"Meeting Bar","categoria":"Caffè","latitude":40.1106,"longitude":16.38813,"c":6184},
+{"id":"osm-n14127629498","name":"Osteria","categoria":"Osteria","latitude":40.11072,"longitude":16.38774,"c":6184},
+{"id":"ov-23a1e8278b674428","name":"Tre Querce","categoria":"Ristorante","address":"Contrada pantano","latitude":40.10721,"longitude":16.35448,"tags":["italiana"],"facebook":"LeTreQuerce2020","phone":"+393444222452","c":6114},
+{"id":"osm-w1178324895","name":"Tenuta Fortunato","categoria":"Ristorante","address":"Contrada, Galleria Serra della Pietra","latitude":40.18997,"longitude":16.35162,"tags":["regionale","italiana"],"instagramHandle":"tenutafortunato","websiteURL":"https://www.tenutafortunato.com/","facebook":"365551553484442","phone":"+393391825956","c":6144},
+{"id":"osm-n14010511708","name":"Caffè Moderno","categoria":"Caffè","address":"Piazza Carmine, 16","latitude":40.11091,"longitude":16.38793,"facebook":"109460569556559","phone":"+393383198834","c":6184},
+{"id":"osm-n14119378001","name":"Why Not","categoria":"Caffè","address":"Piazza Carmine, 6","latitude":40.11068,"longitude":16.38778,"facebook":"1343795522309619","phone":"+393421863233","c":6184},
+{"id":"osm-n3127534930","name":"Bar Primo Pino","categoria":"Bar","address":"Strada St, 92","latitude":40.13539,"longitude":16.30447,"facebook":"1191920074170026","phone":"+390973686588","c":6144},
+{"id":"osm-n14130783201","name":"Bar Pasticceria Gelateria Ventimiglia","categoria":"Gelateria","address":"Via Caramola 22","latitude":40.10983,"longitude":16.38744,"facebook":"pasticceriaVentimiglia","phone":"+393463349235","c":6184},
+{"id":"ov-0fe2e1aab5fd43e0","name":"Il Caminetto","categoria":"Ristorante","address":"Via Piemonte, 2","latitude":40.11,"longitude":16.3896,"facebook":"285156544973362","phone":"+393475349941","c":6184},
+{"id":"ov-b9c5b1862f3d4a6a","name":"BAR tabacchi EGASO","categoria":"Bar","address":"Viale Principe Umberto, 3","latitude":40.11519,"longitude":16.39126,"facebook":"108919421739023","phone":"+393511230138","c":6184}
+]

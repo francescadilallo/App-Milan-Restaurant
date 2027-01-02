@@ -1,0 +1,9 @@
+[
+{"id":"ov-c4465c3a3c774592","name":"Pub pizzeria ristorante Al tempio libante di Stella Domenico","categoria":"Pizza","address":"Corso C Colombo","latitude":39.44862,"longitude":16.61012,"facebook":"125139924239988","phone":"+393207287953","c":6256},
+{"id":"ov-71ab3a211ba04ffe","name":"Bar Flotta Costantino Antonio","categoria":"Bar","address":"Corso Cristoforo Colombo, 23","latitude":39.44919,"longitude":16.61102,"facebook":"1764441510255433","phone":"+393331687506","c":6256},
+{"id":"ov-05d03bdca7494af9","name":"Pizzeria L'Arco da Zio Ca","categoria":"Pizza","address":"Ss177, 259","latitude":39.48913,"longitude":16.69688,"tags":["pizza"],"facebook":"1895272053864936","phone":"+393342578909","c":6256},
+{"id":"ov-23985f4514804034","name":"Trattoria Il Parco Della Sila","categoria":"Osteria","address":"Via Fosso","latitude":39.44953,"longitude":16.61118,"tags":["italiana"],"facebook":"1702171113410932","phone":"+393384590010","c":6256},
+{"id":"ov-e7f807470c934e82","name":"Pizzeria L'arco Da Zio Ca","categoria":"Pizza","address":"Via Nazionale 253","latitude":39.45076,"longitude":16.61075,"tags":["pizza"],"phone":"+393342578909","c":6256},
+{"id":"ov-95a9bed0de1841cd","name":"Il Ritrovo Cocktail Bar","categoria":"Vineria","address":"Via Nazionale, 126","latitude":39.44948,"longitude":16.61059,"facebook":"114311595273431","c":6256},
+{"id":"ov-52146ab1d1f64fb1","name":"Panificio Di Montagna","categoria":"Panetteria","address":"Via Nazionale, 187","latitude":39.48801,"longitude":16.69478,"facebook":"215434778913806","phone":"+393331689221","c":6256}
+]

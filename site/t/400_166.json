@@ -1,0 +1,18 @@
+[
+{"id":"ov-cc80add8aa69412e","name":"Seven Kings (DiscoBar)","categoria":"Bar","address":"Lungomare Foretano","latitude":40.03169,"longitude":16.60189,"instagramHandle":"sevenkingsreal","websiteURL":"https://www.sevenkings.it","facebook":"109796899162845","phone":"+393806817324","c":6270,"hours":["08:30-03:00","08:30-03:00","08:30-03:00","08:30-03:00","08:30-03:00","08:30-03:00","08:30-03:00"],"hoursFrom":"site"},
+{"id":"osm-n11412126560","name":"Villhour","categoria":"Ristorante","latitude":40.08697,"longitude":16.60455,"c":6290},
+{"id":"osm-n12094786462","name":"Lillo","categoria":"Pasticceria","latitude":40.09879,"longitude":16.61257,"c":6290},
+{"id":"ov-2af3d1623aad4441","name":"Agriturismo La Pagnotta","categoria":"Ristorante","address":"Contrada S. Venere 31","latitude":40.06085,"longitude":16.60156,"tags":["italiana"],"facebook":"605403309487397","phone":"+393470779346","c":6290},
+{"id":"osm-n11412237733","name":"Due Scogli","categoria":"Ristorante","address":"Contrada S.Venere, 21","latitude":40.06165,"longitude":16.602,"websiteURL":"http://duevolti.placeweb.site","facebook":"290176607759189","phone":"+390981935234","c":6290},
+{"id":"ov-a3126c959b2148e8","name":"Agriturismo La Pagnotta","categoria":"Ristorante","address":"Contrada Santa Venere 31","latitude":40.08876,"longitude":16.60074,"tags":["italiana"],"phone":"+393470779346","c":6290},
+{"id":"ov-34d701e882154849","name":"Ristorante La Volpe Pino","categoria":"Ristorante","address":"Corso della Vittoria, 234","latitude":40.02967,"longitude":16.60061,"tags":["pesce"],"websiteURL":"http://ristorantelavolpe.oneminutesite.it/","facebook":"1482773268654456","phone":"+390981935015","c":6270},
+{"id":"ov-adefce01dece4d4e","name":"Bar Black and White","categoria":"Bar","address":"Lungomare G. Liguori","latitude":40.03288,"longitude":16.60059,"facebook":"1571393643073114","phone":"+393207767588","c":6270},
+{"id":"ov-0137df1f2e4444de","name":"L'Insonnia Cafè","categoria":"Caffè","address":"P.za Giovanni","latitude":40.09832,"longitude":16.61395,"facebook":"106079141596402","phone":"+393283874907","c":6290},
+{"id":"ov-a7065f44c77d47d8","name":"Il Ragno Ristorante Pizzeria Braceria","categoria":"Pizza","address":"Piazza Arena 10","latitude":40.09961,"longitude":16.61463,"phone":"+393408467569","c":6290},
+{"id":"ov-d8d46b9c9eea4390","name":"Blackjack Bar","categoria":"Bar","address":"Via Arena, 14","latitude":40.09966,"longitude":16.61452,"facebook":"421534898040481","phone":"+393299713282","c":6290},
+{"id":"ov-3d16ecf3bba140d8","name":"frontemare beach","categoria":"Bar","address":"Via Lungomare","latitude":40.09579,"longitude":16.61788,"facebook":"450678655403385","phone":"+393484377570","c":6290},
+{"id":"ov-4f96a133ad1249cd","name":"Lido Pagoda beach pizza & coffee","categoria":"Pizza","address":"Via Lungomare","latitude":40.098,"longitude":16.61963,"tags":["pizza"],"websiteURL":"https://www.leggimenu.it/menu/lidopagoda","facebook":"587712517908733","phone":"+3909811987060","c":6290},
+{"id":"ov-3f81fd9a894a40f3","name":"Ristorante Pizzeria La Baia","categoria":"Pizza","address":"Via Lungomare, 4","latitude":40.09682,"longitude":16.6185,"tags":["italiana"],"facebook":"124261480917710","phone":"+3909811900096","c":6290},
+{"id":"ov-65634da0e75348cb","name":"Bar Napoli dal 1970","categoria":"Bar","address":"Via Nazionale","latitude":40.00972,"longitude":16.60924,"facebook":"106953234207984","c":6294},
+{"id":"ov-28fb93871c0d4d84","name":"Mimino Bistrò","categoria":"Caffè","address":"Via Taranto, 3","latitude":40.09973,"longitude":16.61507,"facebook":"100044819396553","phone":"+390981933529","c":6290}
+]

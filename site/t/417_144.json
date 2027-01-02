@@ -1,0 +1,13 @@
+[
+{"id":"osm-n2415933583","name":"Calice Rosso","categoria":"Ristorante","address":"Variante Esterna, snc","latitude":41.70263,"longitude":14.46477,"tags":["italiana"],"instagramHandle":"calice_rosso","websiteURL":"https://www.calicerosso.it/","facebook":"171148402987146","phone":"+390874870993","hours":["12:00-14:30,19:30-23:00","12:00-14:30,19:30-23:00","12:00-14:30,19:30-23:00","12:00-14:30,19:30-23:00","12:00-14:30,19:30-23:00","12:00-14:30,19:30-23:00","12:00-14:30,19:30-23:00"],"c":6961},
+{"id":"osm-n13098686285","name":"Meo Paolino","categoria":"Caffè","latitude":41.79162,"longitude":14.47915,"c":5712},
+{"id":"osm-n13907238172","name":"Panetteria Spiga d'Oro","categoria":"Panetteria","latitude":41.78312,"longitude":14.41602,"websiteURL":"https://www.panetteriaspigadoro.it/","phone":"+3908651946005","c":6995},
+{"id":"osm-n13959868423","name":"Bar Blue Moon","categoria":"Caffè","latitude":41.77828,"longitude":14.41316,"c":6995},
+{"id":"ov-644ccec6fbef411b","name":"Roast & Bar Sharon","categoria":"Ristorante","address":"Piazza Umberto ì 10","latitude":41.70269,"longitude":14.45728,"phone":"+393384372931","c":6961},
+{"id":"ov-3e0913089b874b20","name":"Domus Area","categoria":"Ristorante","address":"Variante Esterna","latitude":41.70294,"longitude":14.46456,"websiteURL":"http://www.domusareabagnoli.it/","facebook":"125609307539013","c":6961},
+{"id":"ov-b2c5ece996c84fa9","name":"New Niagara","categoria":"Bar","address":"Via Roma","latitude":41.78154,"longitude":14.41535,"facebook":"1889397367991703","phone":"+393491919475","c":6995},
+{"id":"osm-n13907238189","name":"Ristopub Niagara","categoria":"Ristorante","address":"Via Roma 53","latitude":41.78323,"longitude":14.41631,"websiteURL":"https://www.ristopubniagara.it/","phone":"+3908651998360","c":6995},
+{"id":"ov-4ddf6c2b20ce42f2","name":"La Boutique Del Caffe","categoria":"Caffè","address":"Via Trignina, 39","latitude":41.70639,"longitude":14.45996,"facebook":"2106816372908049","phone":"+393314444253","c":6961},
+{"id":"osm-w277926749","name":"Bar Vitullo","categoria":"Caffè","address":"Vicinanze Statale 650","latitude":41.7184,"longitude":14.42561,"facebook":"244577649550109","c":6974},
+{"id":"ov-b9093107aa654bbe","name":"Bar Bizzarro","categoria":"Bar","address":"Vicolo Frumentario, 20","latitude":41.70303,"longitude":14.45718,"facebook":"156854521045966","c":6961}
+]

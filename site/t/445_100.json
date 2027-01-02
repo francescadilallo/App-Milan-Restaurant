@@ -1,0 +1,12 @@
+[
+{"id":"osm-n8118949003","name":"Le Spine B&B","categoria":"Bar","address":"Strada Statale 62 della Cisa 73","latitude":44.56165,"longitude":10.01492,"tags":["accessibile"],"instagramHandle":"lespineberceto","websiteURL":"https://lespineberceto.it/","phone":"+393519956678","hours":[null,"11:00-21:00","11:00-21:00","11:00-21:00","11:00-21:00","11:00-21:00","11:00-21:00"],"c":3699},
+{"id":"osm-n886460021","name":"Bar Trattoria Iones","categoria":"Osteria","latitude":44.54892,"longitude":10.03734,"tags":["regionale"],"c":3699},
+{"id":"ov-80f8f8efeb4d49e1","name":"I Salti Del Diavolo","categoria":"Bar","address":"Frazione Cassio, 153","latitude":44.56765,"longitude":10.02692,"facebook":"522947741089634","phone":"+390525526178","c":3729},
+{"id":"ov-1cb61f90b038469f","name":"Locanda Cà Mari","categoria":"Ristorante","address":"Frazione Valbona Centro 21","latitude":44.5494,"longitude":10.00583,"phone":"+39052564764","c":3699},
+{"id":"osm-n1213968862","name":"Ca' dal Brass","categoria":"Ristorante","address":"Località Castellonchio, 46","latitude":44.54589,"longitude":10.00487,"tags":["italiana"],"websiteURL":"http://www.cadalbrass.com","facebook":"299473000196613","phone":"+39052566505","c":3699},
+{"id":"ov-c64f889daff445e6","name":"I Due Coltelli","categoria":"Ristorante","address":"Strada Provinciale, 65","latitude":44.54969,"longitude":10.03762,"facebook":"102064615496554","phone":"+393470215398","c":3699},
+{"id":"osm-n4766651594","name":"Salti del Diavolo","categoria":"Pizza","address":"Strada della Cisa 88","latitude":44.58653,"longitude":10.0344,"tags":["pizza","italiana","regionale"],"facebook":"377836956346900","phone":"+393284160996","c":3729},
+{"id":"osm-n4365535156","name":"Dal Vecio","categoria":"Bar","address":"Strada della Cisa 98","latitude":44.58615,"longitude":10.03423,"facebook":"2275963606016901","phone":"+393355366230","c":3729},
+{"id":"ov-d69e172bd69c4da0","name":"La Baita Di Chiastre","categoria":"Bar","address":"Via Chiastre, 20","latitude":44.56663,"longitude":10.05319,"websiteURL":"https://labaitadichiastre.blogspot.al","facebook":"105726404552069","phone":"+393311944951","c":3703},
+{"id":"osm-n558245366","name":"Osteria Ca' d'Angel","categoria":"Bar","address":"Via Ravarano 52","latitude":44.57727,"longitude":10.07701,"facebook":"946979408728654","phone":"+393397953649","c":3703}
+]

@@ -1,0 +1,15 @@
+[
+{"id":"osm-n760717386","name":"Bar Number One","categoria":"Bar","latitude":41.66393,"longitude":14.97007,"c":5749},
+{"id":"osm-n8267175089","name":"Bar del Corso","categoria":"Bar","latitude":41.66397,"longitude":14.97029,"c":5749},
+{"id":"ov-4c84f578a3c5440c","name":"Ristorante pizzeria Miraky","categoria":"Pizza","address":"Borgo Alberto Pozzo, 25","latitude":41.68632,"longitude":14.96216,"tags":["italiana"],"facebook":"1498873447077148","phone":"+393397612227","c":5796},
+{"id":"osm-w1183446687","name":"Agriturismo Occhito","categoria":"Ristorante","address":"Cda Fosso Giuriachi","latitude":41.61143,"longitude":14.93341,"tags":["regionale","italiana"],"websiteURL":"https://www.tripadvisor.it/Hotel_Review-g3346479-d7092018-Reviews-Agriturismo_Occhito-Macchia_Valfortore_Province_of_Campobasso_Molise.html","c":5763},
+{"id":"osm-w1183459078","name":"Agriturismo Aia Della Foresta","categoria":"Ristorante","address":"Contrada Foresta","latitude":41.60169,"longitude":14.93643,"websiteURL":"https://www.tripadvisor.it/Restaurant_Review-g3346479-d4020849-Reviews-Aia_della_Foresta-Macchia_Valfortore_Province_of_Campobasso_Molise.html","c":5763},
+{"id":"ov-2478b38a03494a17","name":"Piegatina Molisana","categoria":"Pizza","address":"Contrada Santa Maria","latitude":41.66471,"longitude":14.97344,"tags":["pizza"],"facebook":"1582413658652962","phone":"+390874730831","c":5749},
+{"id":"ov-f3d3060a628a42a2","name":"Birrificio Le Tre Torri","categoria":"Pub","address":"Corso Vittorio Emanuele, 140","latitude":41.68556,"longitude":14.96379,"facebook":"369806400225743","phone":"+393494105689","c":5796},
+{"id":"ov-18b2d48d55e7472d","name":"La Cassiomania","categoria":"Bar","address":"Corso Vittorio Emanuele, 63","latitude":41.66397,"longitude":14.97017,"facebook":"1218348311543681","phone":"+393289657423","c":5749},
+{"id":"ov-6ee2cafe563e4f67","name":"Bar Koln","categoria":"Pizza","address":"Largo Romolo Campanelli, 15","latitude":41.66378,"longitude":14.96849,"tags":["pizza"],"facebook":"482347471946591","phone":"+393281672597","c":5749},
+{"id":"ov-1111fda939ff40e6","name":"Hotel Pizzeria Ristorante PEDA","categoria":"Pizza","address":"Via Carlo Alberto Dalla Chiesa, 11/17","latitude":41.66426,"longitude":14.96783,"tags":["italiana"],"facebook":"139465209743772","phone":"+390874730229","c":5749},
+{"id":"ov-cdf3022621d0459f","name":"La Civetta 204","categoria":"Ristorante","address":"Via Guglielmo Marconi, 204","latitude":41.66542,"longitude":14.97086,"facebook":"103007091485738","phone":"+393517648181","c":5749},
+{"id":"ov-f45fc00ee9a64bf9","name":"Pizzeria l'Arte, da Ilde","categoria":"Pizza","address":"Vico Marchese Rota 4","latitude":41.66343,"longitude":14.97103,"phone":"+393891686713","c":5749},
+{"id":"osm-w695860471","name":"Agriturismo Horse's Ranch","categoria":"Ristorante","address":"ctr. Foresta","latitude":41.6035,"longitude":14.93862,"websiteURL":"https://www.tripadvisor.it/Restaurant_Review-g3346479-d6828329-Reviews-Ristorante_dell_Agriturismo_Horse_s_Ranch-Macchia_Valfortore_Province_of_Campoba.html","c":5763}
+]

@@ -1,0 +1,9 @@
+[
+{"id":"ov-a80a24a320ab4403","name":"Don Fernandos Caffè","categoria":"Caffè","address":"SS93 KM56.000 n.21","latitude":41.06284,"longitude":15.8085,"instagramHandle":"donfernandoscaffe","websiteURL":"https://donfernandos.it/","facebook":"132729350198612","phone":"+39097283077","c":6102,"hours":["08:00-12:30,14:00-16:30","08:00-12:30,14:00-16:30","08:00-12:30,14:00-16:30","08:00-12:30,14:00-16:30","08:00-12:30,14:00-16:30","08:00-13:00",null],"hoursFrom":"site"},
+{"id":"ov-2cdb18253e8846e4","name":"Agriturismo Carpe Diem - Venosa (pz)","categoria":"Ristorante","address":"Contrada Boreano","latitude":41.01288,"longitude":15.87412,"websiteURL":"http://www.agriturismocarpediem.com/","facebook":"274620055183","phone":"+393513445222","c":6154},
+{"id":"ov-2e351d44c6c54936","name":"Chic disco dinner","categoria":"Ristorante","address":"Contrada Finocchiaro, Lavello, PZ 85024","latitude":41.02169,"longitude":15.81491,"facebook":"102083163554079","phone":"+393209079993","c":6102},
+{"id":"ov-a3b3a70164064e8b","name":"Forentum","categoria":"Ristorante","address":"Piazza Plebiscito, 16","latitude":41.04871,"longitude":15.80057,"tags":["italiana"],"websiteURL":"https://forentum.it/","facebook":"158824890811573","phone":"+39097285147","c":6102},
+{"id":"ov-e1a3c974fa4243c4","name":"Risto Bar","categoria":"Bar","address":"Ss655, Km 65,400","latitude":41.00504,"longitude":15.85144,"facebook":"561461867330463","phone":"+393773439888","c":6154},
+{"id":"ov-548b6568e3c04677","name":"Il Sapore di Casa","categoria":"Ristorante","address":"Via Camillo Benso di Cavour, 3","latitude":41.04887,"longitude":15.80066,"phone":"+393266292346","c":6102},
+{"id":"ov-ff9e4a7d82cc4588","name":"Vulcano Wines","categoria":"Vineria","address":"contrada Finocchiaro","latitude":41.02977,"longitude":15.81233,"facebook":"1393652607556677","phone":"+393247464686","c":6102}
+]

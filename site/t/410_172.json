@@ -1,0 +1,6 @@
+[
+{"id":"osm-n783318851","name":"Da Tuccino","categoria":"Ristorante","address":"Contrada Santa Caterina, 69/f","latitude":41.00272,"longitude":17.20245,"tags":["pesce"],"instagramHandle":"ristorantedatuccino","websiteURL":"http://www.tuccino.it","facebook":"217794571566426","phone":"+390804241560","c":5903,"hours":["12:30-15:30,20:00-23:30",null,null,null,null,null,null],"hoursFrom":"site"},
+{"id":"osm-n725314415","name":"Cozze Nere","categoria":"Ristorante","latitude":41.00376,"longitude":17.20146,"c":5903},
+{"id":"osm-n13160550682","name":"Mood Bay Cafe & SHop","categoria":"Caffè","address":"Via S. Vito","latitude":41.00566,"longitude":17.20013,"facebook":"2275546869337079","phone":"+393467119587","c":5903},
+{"id":"ov-a23a2b4085dc4157","name":"Ristorante Cala Ponte","categoria":"Ristorante","address":"Via San Vito, Contrada Cala Ponte","latitude":41.00655,"longitude":17.2019,"tags":["italiana"],"facebook":"1374445456217247","phone":"+393491500260","c":5903}
+]

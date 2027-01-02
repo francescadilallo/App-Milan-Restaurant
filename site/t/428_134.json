@@ -1,0 +1,23 @@
+[
+{"id":"osm-n7882167293","name":"Panetteria Pasticceria Mariotti","categoria":"Pasticceria","address":"Viale della Resistenza 70","latitude":42.85745,"longitude":13.47822,"phone":"+390736365224","hours":[null,"06:00-13:00","06:00-13:00","06:00-13:00","06:00-13:00,16:00-19:00","06:00-13:00,16:00-19:00","06:00-13:00"],"c":4133},
+{"id":"osm-n13149064330","name":"Pizzeria Pierluca","categoria":"Pizza","address":"Viale della Resistenza, 20","latitude":42.86033,"longitude":13.47614,"tags":["pizza"],"websiteURL":"http://www.pizzeriapierluca.it/","facebook":"102498482530117","phone":"+393715360564","c":4133,"hours":["11:00-14:00,16:30-21:30",null,"11:00-14:00,16:30-21:30","11:00-14:00,16:30-21:30","11:00-14:00,16:30-21:30","11:00-14:00,16:30-21:30","11:00-14:00,16:30-21:30"],"hoursFrom":"site"},
+{"id":"osm-n13149091051","name":"Hotel Ristorante Donnarosa","categoria":"Ristorante","latitude":42.86114,"longitude":13.47565,"c":4133},
+{"id":"osm-n14008601552","name":"Forno delle Delizie","categoria":"Pasticceria","latitude":42.88214,"longitude":13.49206,"c":4137},
+{"id":"osm-n1403760194","name":"Bar Sport","categoria":"Bar","latitude":42.88169,"longitude":13.49498,"c":4137},
+{"id":"osm-n7882167291","name":"Bar Gelateria Tre Fonti","categoria":"Gelateria","latitude":42.85558,"longitude":13.48054,"phone":"+390736369173","c":4133},
+{"id":"ov-a7cbd17aa2974849","name":"Ristorante La Diga","categoria":"Ristorante","address":"Frazione Casale","latitude":42.89635,"longitude":13.43482,"facebook":"517723598763947","phone":"+390736858124","c":4115},
+{"id":"ov-c3a5f27095cd4802","name":"ALMA Bar-Pasticceria-Gelateria","categoria":"Gelateria","address":"Piazza Spalvieri","latitude":42.8836,"longitude":13.49207,"facebook":"131896170586620","phone":"+393288777827","c":4137},
+{"id":"osm-n12833223609","name":"Cooperativa La Cometa - Bar del Circolo","categoria":"Bar","address":"Piazza Umberto I","latitude":42.89948,"longitude":13.45849,"c":4131},
+{"id":"ov-9ce26439a8124062","name":"Bar Tre Fonti","categoria":"Bar","address":"Roccafluvione (AP), V.le della Restistenza","latitude":42.85749,"longitude":13.47846,"facebook":"133390187448235","phone":"+390736369173","c":4133},
+{"id":"osm-n13149010495","name":"Il Vecchio Mulino","categoria":"Ristorante","address":"Sp237","latitude":42.86665,"longitude":13.46949,"facebook":"705048912970161","phone":"+390736365470","c":4133},
+{"id":"osm-n14008160693","name":"La Giusta","categoria":"Pizza","address":"Strada Provinciale 12","latitude":42.88111,"longitude":13.49365,"tags":["pizza"],"facebook":"172376640276593","phone":"+393398479402","c":4137},
+{"id":"osm-n13148998495","name":"Bar Il Grottino","categoria":"Bar","address":"Strada Provinciale 78 Picena, 3","latitude":42.86112,"longitude":13.47555,"facebook":"1754272918136609","phone":"+390736365777","c":4133},
+{"id":"ov-44cd3fbf79fa4b47","name":"Alma Pasticceria Bar Gelateria","categoria":"Gelateria","address":"V. Cona, 8","latitude":42.88073,"longitude":13.49323,"facebook":"131896170586620","phone":"+393288777827","c":4137},
+{"id":"ov-57ee481d51804a36","name":"Il Casolare Ristorante","categoria":"Ristorante","address":"Via Case Sparse, 31","latitude":42.88631,"longitude":13.49155,"tags":["italiana"],"facebook":"513930125453213","phone":"+390736362162","c":4137},
+{"id":"ov-70a52a79d6be4c96","name":"Pizzeria Royal","categoria":"Pizza","address":"Via Don Giovanni Minzoni 1","latitude":42.8593,"longitude":13.47764,"tags":["pizza"],"phone":"+390736365459","c":4133},
+{"id":"osm-n1403760216","name":"Pizzeria Arcobaleno","categoria":"Pizza","address":"Via Euste Nardi 30","latitude":42.8819,"longitude":13.49511,"tags":["pizza"],"phone":"+390736362227","c":4137},
+{"id":"osm-w440450881","name":"La Loggia","categoria":"Ristorante","address":"Via della Resistenza","latitude":42.85915,"longitude":13.4773,"websiteURL":"http://Www.locandalaloggia.it/","facebook":"166050846769146","phone":"+390736369076","c":4133},
+{"id":"ov-06bc37c3f1b04e1a","name":"Ristorante Ruspante","categoria":"Ristorante","address":"Via della Resistenza, 28","latitude":42.85997,"longitude":13.47625,"facebook":"1111068648957147","phone":"+390736365129","c":4133},
+{"id":"ov-d7eda3191bf24c84","name":"Bar Marilena di Cavucci Maddalena","categoria":"Bar","address":"Viale della Resistenza 20","latitude":42.86024,"longitude":13.47613,"phone":"+390736365493","c":4133},
+{"id":"ov-cadbbab168244a1c","name":"Pizzamania","categoria":"Pizza","address":"Viale della Resistenza 9","latitude":42.85956,"longitude":13.4768,"tags":["pizza"],"phone":"+393343895933","c":4133}
+]

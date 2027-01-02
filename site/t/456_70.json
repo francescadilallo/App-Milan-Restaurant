@@ -1,0 +1,8 @@
+[
+{"id":"osm-w676230712","name":"Bistrot La Luge","categoria":"Caffè","address":"Fraz Chez Carral sn","latitude":45.63716,"longitude":7.06809,"facebook":"107463774364755","phone":"+393456146253","hours":["07:30-20:00","07:30-20:00",null,"07:30-20:00","07:30-20:00","07:30-20:00","07:30-20:00"],"c":1099},
+{"id":"osm-n10016745280","name":"Restaurant Perret","categoria":"Ristorante","latitude":45.62261,"longitude":7.0585,"c":1099},
+{"id":"ov-affa82011aa5485d","name":"Rifugio Chalet de l'Epée","categoria":"Ristorante","address":"Epee de plontain","latitude":45.62962,"longitude":7.06387,"websiteURL":"http://www.rifugioepee.com/index.php?l=ITA","facebook":"349878751785967","phone":"+39016597215","c":1099},
+{"id":"ov-7b7275a7db0b4ca2","name":"Hotel Ristorante Perret","categoria":"Ristorante","address":"Frazione Bonne 2","latitude":45.62261,"longitude":7.05841,"websiteURL":"https://www.hotelperret.com/","phone":"+393756810901","c":1099},
+{"id":"osm-n9039023769","name":"Pizza la Barma","categoria":"Pizza","address":"Frazione la Bethaz","latitude":45.64342,"longitude":7.06665,"tags":["pizza"],"facebook":"100954788858554","phone":"+393483137503","c":1099},
+{"id":"osm-n860564522","name":"Bar de Aouille","categoria":"Caffè","address":"SR25 Località Capoluogo, 1","latitude":45.63078,"longitude":7.06437,"facebook":"103266931286786","phone":"+393403467845","c":1099}
+]

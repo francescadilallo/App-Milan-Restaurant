@@ -1,0 +1,12 @@
+[
+{"id":"ov-739645dfbe484a6d","name":"Masseria Capo Iazzo","categoria":"Ristorante","latitude":40.74225,"longitude":16.81199,"instagramHandle":"agriturismo_masseria_capoiazzo","websiteURL":"http://www.masseriacapoiazzo.it/","facebook":"322111441796055","phone":"+393465232016","c":5890},
+{"id":"ov-f47a7bb48de24ded","name":"Ristorante Gallo Trani","categoria":"Ristorante","address":"Porto","latitude":40.73772,"longitude":16.86622,"facebook":"614230969016662","c":5890},
+{"id":"ov-cc76d738466c4cb5","name":"Pizzeria Dongiovanni","categoria":"Pizza","address":"Sp15, 10112","latitude":40.72608,"longitude":16.83646,"tags":["pizza"],"facebook":"549871125067971","phone":"+393200413411","c":5890},
+{"id":"ov-f20b44c5c8fe4bd6","name":"Agriturismo Regno di Marzagaglia","categoria":"Ristorante","address":"Str. Vicinale Marzagalia, 9011","latitude":40.72429,"longitude":16.89208,"tags":["italiana"],"websiteURL":"http://www.regnodimarzagaglia.it/","facebook":"142926132398762","phone":"+390803499326","c":5890},
+{"id":"ov-08c6ceb6f964474a","name":"I Sassini","categoria":"Ristorante","address":"Via Corvello, 4185","latitude":40.77121,"longitude":16.83649,"websiteURL":"http://isassini1.placeweb.site","facebook":"612539385424806","phone":"+393331125348","c":5890},
+{"id":"ov-a51368bac0294972","name":"Agriturismo La Masseria De Palma","categoria":"Ristorante","address":"Via Corvello, 5634","latitude":40.77877,"longitude":16.85116,"tags":["italiana"],"facebook":"215186153274","phone":"+393401750017","c":5890},
+{"id":"ov-38b3d41b7d1a486c","name":"La Sosta Perfetta","categoria":"Bar","address":"Via Paolo Cassano km 25.904 SN","latitude":40.79895,"longitude":16.88986,"facebook":"105154036919840","phone":"+393791297988","c":5890},
+{"id":"ov-2f1b6755ea56441c","name":"Country CLUB Gioia","categoria":"Ristorante","address":"Via Vecchia Matera N.1931","latitude":40.74049,"longitude":16.80931,"facebook":"1554823424770689","phone":"+393298269756","c":5890},
+{"id":"ov-e2d00947548946e1","name":"Country CLUB Gioia","categoria":"Ristorante","address":"Via Vecchia Matera N.1931","latitude":40.78447,"longitude":16.89317,"facebook":"1554823424770689","phone":"+393298269756","c":5890},
+{"id":"ov-51ab267a236b48c3","name":"La Dimora dei Peuceti","categoria":"Ristorante","address":"Via Vecchia Matera, 312/A","latitude":40.70987,"longitude":16.8227,"tags":["italiana"],"websiteURL":"http://ladimoradeipeuceti.it/","facebook":"798831006853263","phone":"+393881623629","c":5890}
+]

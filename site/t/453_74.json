@@ -1,0 +1,10 @@
+[
+{"id":"osm-n9672814675","name":"Mulìn Turcìn","categoria":"Ristorante","latitude":45.3064,"longitude":7.47188,"tags":["regionale"],"phone":"+39011595556","hours":[null,null,null,null,null,"19:30-22:30","12:30-15:30"],"c":86},
+{"id":"osm-n8318889123","name":"Berta Alessandro","categoria":"Panetteria","address":"Via Capoluogo 201","latitude":45.30096,"longitude":7.46049,"hours":[null,"08:30-12:30","08:30-12:30","08:30-12:30","08:30-12:30","08:30-12:30","08:30-12:30"],"c":86},
+{"id":"osm-n13202369894","name":"Trattoria Castiun","categoria":"Osteria","latitude":45.30058,"longitude":7.46578,"tags":["italiana"],"phone":"+39012345492","c":86},
+{"id":"osm-n2908898888","name":"Bar Carolina","categoria":"Caffè","latitude":45.30074,"longitude":7.42612,"c":151},
+{"id":"osm-n2908898903","name":"Ristorante Sistina","categoria":"Ristorante","latitude":45.30659,"longitude":7.42834,"c":151},
+{"id":"ov-93ee8995d88f49b4","name":"Rifugio Agrituristico Salvin","categoria":"Ristorante","address":"Monastero di Lanzo, Frazione Capoluogo, 24","latitude":45.34895,"longitude":7.43254,"websiteURL":"http://www.rifugiosalvin.it/","facebook":"875104982525556","phone":"+393355481419","c":151},
+{"id":"osm-n8610117916","name":"Colorado","categoria":"Caffè","address":"Via Capoluogo 201","latitude":45.30098,"longitude":7.46056,"facebook":"1402342526670407","phone":"+39012345462","c":86},
+{"id":"osm-n8509732844","name":"Il Bric","categoria":"Ristorante","address":"Via Monastero di Sotto 44","latitude":45.30041,"longitude":7.44949,"tags":["regionale"],"phone":"+393466864014","c":151}
+]

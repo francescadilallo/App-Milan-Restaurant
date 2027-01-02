@@ -1,0 +1,16 @@
+[
+{"id":"osm-n13142424351","name":"La Deliziosa","categoria":"Pasticceria","latitude":40.12396,"longitude":16.14981,"c":6146},
+{"id":"osm-n13256228378","name":"Panificio","categoria":"Panetteria","latitude":40.12679,"longitude":16.15393,"c":6146},
+{"id":"osm-n14143761417","name":"Café de nuit","categoria":"Bar","latitude":40.11375,"longitude":16.16803,"c":6090},
+{"id":"ov-57ff3e1efdd6429d","name":"Antica Tabaccheria Del Corso Bar Ricevitoria","categoria":"Bar","latitude":40.11371,"longitude":16.16794,"facebook":"108358868917638","phone":"+390973572081","c":6090},
+{"id":"ov-be628c1a74ee4673","name":"Bar Collo","categoria":"Bar","latitude":40.1888,"longitude":16.18642,"facebook":"185469438467736","c":6085},
+{"id":"ov-69140b8001054d3a","name":"La Casetta Dei Raskatielli","categoria":"Ristorante","address":"Contrada San Vito 4","latitude":40.1161,"longitude":16.18232,"websiteURL":"http://www.fardellahomerestaurant.com/","phone":"+393334495842","c":6090},
+{"id":"ov-3e4b435515134751","name":"Confetture di Sirio","categoria":"Ristorante","address":"Contrada Spadarea s.n.c","latitude":40.19014,"longitude":16.18428,"phone":"+393291177199","c":6085},
+{"id":"ov-5b82fa0d28574cf3","name":"Novecento","categoria":"Ristorante","address":"Corso Vittorio Emanuele, 64","latitude":40.11353,"longitude":16.16895,"tags":["italiana"],"websiteURL":"https://www.visitfardella.it/il-novecento-lounge-bar-e-pizzeria","facebook":"1465360500444045","phone":"+390973572192","c":6090},
+{"id":"osm-n13256199275","name":"Bar Falcone","categoria":"Caffè","address":"Piazza Umberto I","latitude":40.12649,"longitude":16.15404,"facebook":"110464557161581","phone":"+393474759405","c":6146},
+{"id":"ov-87c5232c16cc4e9b","name":"Ristorante Mulino Corona Longa","categoria":"Ristorante","address":"Strada Provinciale 42","latitude":40.18928,"longitude":16.18566,"phone":"+393773855400","c":6085},
+{"id":"ov-f8f2bd349e3742da","name":"Bar Arbia","categoria":"Bar","address":"Strada Provinciale della Sella del Titolo, 43","latitude":40.14936,"longitude":16.14485,"facebook":"1216769278334912","c":6075},
+{"id":"ov-0dcc2471335e47e0","name":"Bar Agorà","categoria":"Bar","address":"Via Guglielmo Marconi, 1","latitude":40.14796,"longitude":16.14394,"facebook":"122870017883459","phone":"+390973573152","c":6075},
+{"id":"osm-n13142424352","name":"Castel Bar","categoria":"Caffè","address":"Via Santa Sofia, 6","latitude":40.12583,"longitude":16.15381,"facebook":"154460301883443","phone":"+390973572264","c":6146},
+{"id":"osm-n13142490887","name":"Il Mercantello","categoria":"Ristorante","address":"via Antonio Lauria","latitude":40.12792,"longitude":16.15498,"websiteURL":"http://www.ilmercantello.it/","facebook":"496296283729626","phone":"+393911476208","c":6146}
+]

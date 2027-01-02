@@ -1,0 +1,16 @@
+[
+{"id":"osm-n12015872638","name":"Ristorante Pizzeria Lago Argentato","categoria":"Pizza","latitude":42.37987,"longitude":13.008,"tags":["italiana"],"c":4570},
+{"id":"osm-n1488281265","name":"Albergo Ristorante i tre Orsacchiotti","categoria":"Ristorante","latitude":42.37693,"longitude":13.00308,"tags":["italiana"],"c":4570},
+{"id":"ov-9c322bebef134de1","name":"Pizzeria Hostaria Rugantino","categoria":"Pizza","address":"Piazza Guglielmo Marconi 16","latitude":42.39304,"longitude":13.03013,"tags":["pizza"],"websiteURL":"https://urlsand.esvalabs.com/?u=https%3A%2F%2Fwww.osteriarugantino.it%2F&e=e5844e71&h=b40272f1&f=y&p=y","phone":"+390746200011","c":4570},
+{"id":"ov-18551453fded4fed","name":"Bar Paciotti","categoria":"Bar","address":"Piazza Vittorio Emanuele","latitude":42.32901,"longitude":13.02414,"facebook":"458691801246243","c":4605},
+{"id":"osm-w725173596","name":"Agriturismo Cliternia","categoria":"Ristorante","address":"Piazza Vittorio Emanuele, 8","latitude":42.32709,"longitude":13.02675,"facebook":"102415038883768","phone":"+393288006731","c":4605},
+{"id":"ov-1b7b8b362a0e4aa6","name":"Agriturismo Villa Janula","categoria":"Ristorante","address":"Strada Ville-Ponte","latitude":42.39455,"longitude":13.02253,"facebook":"110156881373308","phone":"+393201832161","c":4570},
+{"id":"ov-aa55916c9b0a4264","name":"La Locanda delle Fonti","categoria":"Ristorante","address":"Terme di Cotilia Castel Sant'Angelo RI","latitude":42.38035,"longitude":13.01755,"tags":["italiana"],"facebook":"301708350231730","phone":"+393295335017","c":4570},
+{"id":"osm-n11089088591","name":"da Maria - Bar Pizzeria Trattoria","categoria":"Pizza","address":"Via Nazionale, 68","latitude":42.39495,"longitude":13.03025,"facebook":"300685700035683","phone":"+390746698588","c":4570},
+{"id":"ov-a98c7c4083a346dd","name":"Barcollo di Gianluca","categoria":"Bar","address":"Via Nazionale, 94","latitude":42.39359,"longitude":13.02803,"websiteURL":"http://locator.sisal.com","facebook":"442105355922417","phone":"+393713911521","c":4570},
+{"id":"ov-7b3d00278b6d40cc","name":"Lago Argentato","categoria":"Ristorante","address":"Via Salaria Km 102","latitude":42.39349,"longitude":13.02789,"phone":"+393806856555","c":4570},
+{"id":"ov-1af5c94f55354f93","name":"La Locanda Delle Fonti","categoria":"Ristorante","address":"Via Salaria per l'Aquila, 1","latitude":42.3768,"longitude":13.00124,"tags":["italiana"],"instagramHandle":"locandadellefonti","facebook":"104685944836981","phone":"+390746763100","c":4570},
+{"id":"ov-b21b80c722a34f04","name":"Agriturismo Sant'Erasmo","categoria":"Ristorante","address":"Via Sant'Erasmo 1","latitude":42.38786,"longitude":13.02968,"phone":"+390746698093","c":4570},
+{"id":"ov-0bf73aa7d71344bc","name":"Lago Argentato","categoria":"Ristorante","address":"Via Seconda Nazionale, 54","latitude":42.37984,"longitude":13.01685,"facebook":"586829678464738","phone":"+393245832692","c":4570},
+{"id":"ov-49fe48a8db9a4ab9","name":"Bar Luigi","categoria":"Bar","address":"Via nazionale III , Terme di Cotilia","latitude":42.37935,"longitude":13.01537,"facebook":"2311135165882449","phone":"+393389994389","c":4570}
+]

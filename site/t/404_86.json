@@ -1,0 +1,8 @@
+[
+{"id":"osm-w163130231","name":"Bonu Ighinu Eden B","categoria":"Ristorante","address":"Località Bonuighinu","latitude":40.44666,"longitude":8.64659,"tags":["italiana"],"facebook":"bonuighinueden","phone":"+39079805234","c":7547},
+{"id":"osm-n9494772368","name":"Caffé della piazza","categoria":"Caffè","address":"Piazza Guglielmo Marconi 5","latitude":40.41072,"longitude":8.6354,"facebook":"1425829874382593","phone":"+39079805234","c":7547},
+{"id":"osm-n12459443407","name":"La Roccia","categoria":"Pizza","address":"Via Bonaria 29d","latitude":40.40077,"longitude":8.65552,"tags":["pizza","asporto"],"websiteURL":"https://www.booking.com/hotel/it/domus-la-roccia.it.html","facebook":"La-Roccia-pizzeria-sala-ricevimenti-478231752280541","phone":"+393471726434","c":7564},
+{"id":"ov-3b2ee343b4584904","name":"For You - bar caffè pizzeria","categoria":"Pizza","address":"Via Gramsci","latitude":40.41089,"longitude":8.63803,"facebook":"190405430827783","phone":"+393802880818","c":7547},
+{"id":"osm-n4367749448","name":"Panificio Artigianale","categoria":"Panetteria","address":"Via Grazia Deledda 10b","latitude":40.40223,"longitude":8.65742,"phone":"+393407962832","c":7564},
+{"id":"osm-n3802331756","name":"Panetteria Paba","categoria":"Panetteria","address":"Via Ulumos 9","latitude":40.40059,"longitude":8.65946,"c":7564}
+]

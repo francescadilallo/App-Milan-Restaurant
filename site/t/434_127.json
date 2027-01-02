@@ -1,0 +1,14 @@
+[
+{"id":"osm-n12192914418","name":"Fronte Del Parco","categoria":"Bar","latitude":43.43302,"longitude":12.73992,"hours":["17:00-20:00","17:00-20:00","17:00-20:00","17:00-20:00","17:00-20:00","17:00-20:00","17:00-20:00"],"c":4449},
+{"id":"osm-w75614892","name":"Ristoro Bar Fonte Avellana","categoria":"Caffè","latitude":43.4715,"longitude":12.72607,"tags":["panini","caffetteria"],"phone":"+393514668559","c":3994},
+{"id":"osm-n12430455503","name":"Pizzeria Da Bubu","categoria":"Pizza","address":"Corso Dante Alighieri 10","latitude":43.49166,"longitude":12.77248,"tags":["pizza"],"phone":"+393288050172","c":3994},
+{"id":"osm-w939531008","name":"Le Ginestre","categoria":"Pizza","address":"Frazione Montelago 18","latitude":43.43444,"longitude":12.7849,"tags":["regionale","pizza"],"facebook":"731052023602319","phone":"+390732959727","c":4043},
+{"id":"ov-691aa0e528354e9e","name":"Lago Rio Freddo","categoria":"Bar","address":"Frazione Perticano, 21","latitude":43.401,"longitude":12.77244,"facebook":"104378712372063","phone":"+39073297834","c":4043},
+{"id":"ov-7915ca566e6a43bb","name":"Oasi del Gusto - Avellana - Cucina Tipica","categoria":"Ristorante","address":"Località Fonte Avellana, 2","latitude":43.4712,"longitude":12.72689,"facebook":"235327322994550","phone":"+393881978166","c":3994},
+{"id":"osm-n1126277841","name":"Ristorante Le Cafanne","categoria":"Ristorante","address":"Via Fonte Avellana 11","latitude":43.47343,"longitude":12.76094,"tags":["italiana"],"phone":"+390721730706","c":3994},
+{"id":"osm-n3706163434","name":"Agriturismo Il Paradiso","categoria":"Ristorante","address":"Via Fonte Avellana 9","latitude":43.48441,"longitude":12.7733,"tags":["italiana","dehor","asporto"],"facebook":"223273801539177","phone":"+393338863234","c":3994},
+{"id":"ov-4f2cac1e96dd4549","name":"Ristorante Le Cafanne - Baita con ristoro","categoria":"Ristorante","address":"Via Fonte Avellana, 11","latitude":43.48555,"longitude":12.77385,"facebook":"303952332801502","phone":"+390721730706","c":3994},
+{"id":"osm-n12430469128","name":"Bar Gelateria Crisma","categoria":"Gelateria","address":"Via Gioacchino Rossini 6","latitude":43.4917,"longitude":12.77401,"phone":"+390721730670","c":3994},
+{"id":"osm-n12430444968","name":"Il Gelato di Mario","categoria":"Gelateria","address":"Via V. Viscera 7","latitude":43.49168,"longitude":12.77389,"c":3994},
+{"id":"osm-n13247761077","name":"Bro Pub","categoria":"Pub","address":"Viale Verdi 17","latitude":43.49082,"longitude":12.77244,"c":3994}
+]

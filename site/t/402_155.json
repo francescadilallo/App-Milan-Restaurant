@@ -1,0 +1,18 @@
+[
+{"id":"osm-n13814307281","name":"Pizzeria da Saro","categoria":"Pizza","latitude":40.24532,"longitude":15.55186,"tags":["pizza"],"phone":"+393476480858","c":5398},
+{"id":"osm-n13814310423","name":"Murlo","categoria":"Pizza","latitude":40.24611,"longitude":15.55646,"tags":["pizza","asporto"],"c":5398},
+{"id":"ov-377a9c91afc148d9","name":"Tenuta Bianca Agriresort","categoria":"Ristorante","address":"Contrada Sgambarda","latitude":40.25498,"longitude":15.58876,"facebook":"389475507573248","phone":"+393701263143","c":5398},
+{"id":"osm-n9964624650","name":"Casa Del Peraino ospitalità rurale","categoria":"Ristorante","address":"Località Vallicelli","latitude":40.29477,"longitude":15.5023,"phone":"+393207710591","c":5340},
+{"id":"ov-99990278b348469d","name":"Ustaria Rosella","categoria":"Ristorante","address":"Piazza Umberto I 16","latitude":40.2411,"longitude":15.55271,"tags":["italiana"],"phone":"+393334935467","c":5398},
+{"id":"ov-e5ea14f02a034fb7","name":"Dolce Tentazione","categoria":"Pasticceria","address":"Via Caporra","latitude":40.20235,"longitude":15.5127,"facebook":"987742624591363","phone":"+393342513143","c":5294},
+{"id":"osm-n1713498559","name":"Bar Napoli","categoria":"Pub","address":"Via Lungo Piaggio","latitude":40.24423,"longitude":15.55245,"facebook":"1671564473112572","phone":"+393472971665","c":5398},
+{"id":"ov-56cad66600314f36","name":"Crazy Life","categoria":"Caffè","address":"Via Roma","latitude":40.24299,"longitude":15.55024,"facebook":"2042891735924276","c":5398},
+{"id":"ov-d053e4d25c8a4da2","name":"Center Bar","categoria":"Bar","address":"Via Roma, 19","latitude":40.24253,"longitude":15.54998,"facebook":"343352892393048","phone":"+393473064798","c":5398},
+{"id":"ov-1d826dd7c60748bc","name":"Ristorante S. Vito di Peluso Agostino","categoria":"Ristorante","address":"Via S. Vito","latitude":40.24571,"longitude":15.55747,"phone":"+390975322803","c":5398},
+{"id":"ov-7ebe72ba717241f5","name":"Pasticciando","categoria":"Panetteria","address":"Via S. Vito, 44","latitude":40.24492,"longitude":15.55372,"facebook":"1926567057657552","phone":"+393479608261","c":5398},
+{"id":"osm-n12895368501","name":"Bella 'Mbriana","categoria":"Ristorante","address":"Via San Nicola snc","latitude":40.24166,"longitude":15.55155,"facebook":"1099314313446659","phone":"+393496299518","c":5398},
+{"id":"osm-n1713498612","name":"Caffè Pineta","categoria":"Caffè","address":"Via Val D'Agri 63","latitude":40.24487,"longitude":15.55293,"c":5398},
+{"id":"ov-fde1dcdf938e4efe","name":"Ammore E Brace","categoria":"Ristorante","address":"Via Val D'Agri Traversa 4 8","latitude":40.23979,"longitude":15.53427,"phone":"+390899955013","c":5398},
+{"id":"ov-5df20d4fd27b466f","name":"Magia di Grano","categoria":"Panetteria","address":"Via Val d'Agri, 24","latitude":40.24406,"longitude":15.54982,"facebook":"252714385198728","phone":"+393520585394","c":5398},
+{"id":"ov-5cafdc6991b84361","name":"Ristorante Pizzeria Da Saro","categoria":"Pizza","address":"Via val d'agri, 10 (2^ traversa)","latitude":40.24098,"longitude":15.54724,"tags":["italiana"],"phone":"+393476480858","c":5398}
+]

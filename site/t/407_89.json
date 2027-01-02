@@ -1,0 +1,9 @@
+[
+{"id":"ov-e4639ae862c04e50","name":"Bar Pizzeria Il Capriccio Società Cooperativa A.r.l.","categoria":"Pizza","address":"Corso Repubblica 43","latitude":40.73219,"longitude":8.9848,"tags":["pizza"],"websiteURL":"http://barpizzeriadelcorsotula.eatbu.com","phone":"+39079718543","c":7579,"hours":["06:00-22:00","06:00-22:00","06:00-22:00","06:00-22:00","06:00-22:00","06:00-22:00","06:00-22:00"],"hoursFrom":"site"},
+{"id":"ov-78882bb3fcc14adc","name":"Bar Pizzeria del Corso","categoria":"Pizza","address":"Corso Repubblica, 47","latitude":40.73237,"longitude":8.98509,"tags":["pizza"],"facebook":"108465383313904","phone":"+39079718543","c":7579},
+{"id":"ov-c15270aad3b34b5e","name":"Riva Coghinas","categoria":"Bar","address":"Loc. Giaga","latitude":40.73241,"longitude":8.98528,"instagramHandle":"rivacoghinas","websiteURL":"https://www.rivacoghinas.it/","facebook":"735571556295589","phone":"+393501223804","c":7579},
+{"id":"ov-20f47b25dd1a47ce","name":"Su Bar De Andrea","categoria":"Bar","address":"Sp2, 93","latitude":40.72944,"longitude":8.98345,"facebook":"1616828375299932","c":7579},
+{"id":"ov-f4391ec8529d4e0e","name":"Il Pasticcino","categoria":"Ristorante","address":"Via Amnsicora 25","latitude":40.73466,"longitude":8.98343,"phone":"+390709245536","c":7579},
+{"id":"ov-6774d700357c4633","name":"Trattoria Vineria Margiu","categoria":"Vineria","address":"Via XXIV Maggio, 21","latitude":40.73434,"longitude":8.98361,"tags":["italiana"],"facebook":"316124915244061","phone":"+39079718548","c":7579},
+{"id":"ov-b1c9ca3a108b4619","name":"Caffe'","categoria":"Caffè","address":"piazza IV Novembre","latitude":40.73418,"longitude":8.98452,"facebook":"498538627021395","phone":"+39079718021","c":7579}
+]

@@ -1,0 +1,18 @@
+[
+{"id":"osm-n12565822530","name":"La locanda del meno3","categoria":"Ristorante","latitude":42.95907,"longitude":12.8608,"c":4421},
+{"id":"osm-n5106858392","name":"vicino alla fonte","categoria":"Caffè","latitude":42.9593,"longitude":12.85976,"tags":["dehor"],"c":4421},
+{"id":"osm-n6384092459","name":"Osteria piccolo Parigi","categoria":"Caffè","latitude":42.95948,"longitude":12.86037,"tags":["dehor"],"c":4421},
+{"id":"osm-n7959513977","name":"Osteria dei Carbonari","categoria":"Osteria","latitude":42.94722,"longitude":12.88283,"phone":"+390742718357","c":4421},
+{"id":"osm-n9019853306","name":"La Locanda dei due apostoli","categoria":"Ristorante","address":"Frazione Cancelli 5","latitude":42.94049,"longitude":12.8026,"phone":"+393899985426","c":4421},
+{"id":"ov-a80a02f707c84581","name":"La Fojateria","categoria":"Ristorante","address":"Località Soglio, snc","latitude":42.9049,"longitude":12.89637,"tags":["italiana"],"facebook":"164710700056265","phone":"+390743677100","c":4451},
+{"id":"ov-6be00a4b6a5a4c5a","name":"Ristorante Da Paola","categoria":"Ristorante","address":"Località Vionica 4","latitude":42.95886,"longitude":12.87484,"phone":"+390742632801","c":4421},
+{"id":"osm-n10864965853","name":"Bar Circolo Acli Volperino","categoria":"Bar","address":"Strada provinciale di Volperino SNC","latitude":42.97787,"longitude":12.86483,"phone":"+393343666520","c":4421},
+{"id":"osm-n10865013935","name":"Volperino Punto Ristoro Acli","categoria":"Ristorante","address":"Strada provinciale di Volperino SNC","latitude":42.97782,"longitude":12.86484,"websiteURL":"https://www.google.com/maps/place/Volperino+Punto+Ristoro+Acli/@42.9781112,12.8645384,15z/data=!4m6!3m5!1s0x132e7d4f37f33393:0xf98f4df9541abbfe!8m2!3d42.9781112!4d12.8645384!16s%2Fg%2F11f6511kdd?hl=it","phone":"+393271940704","c":4421},
+{"id":"ov-b19c5fcf4c784c17","name":"Il Caffé del Castello","categoria":"Caffè","address":"Via Capovena, 2","latitude":42.95933,"longitude":12.86106,"facebook":"108984488390937","phone":"+393339653887","c":4421},
+{"id":"ov-59769eca0d044fbf","name":"Zona Cesarini.Rasiglia","categoria":"Ristorante","address":"Via Marco da Rasiglia, 5","latitude":42.95927,"longitude":12.85936,"facebook":"523963050806053","c":4421},
+{"id":"ov-598db6b2b3304229","name":"Osteria Antichi Sapori","categoria":"Osteria","address":"Via Marco da Rasiglia, 8","latitude":42.95935,"longitude":12.86008,"tags":["italiana"],"facebook":"121385437604577","phone":"+390742267159","c":4421},
+{"id":"ov-32ba111effb24e37","name":"Museo Del Cioccolato Rasiglia","categoria":"Pasticceria","address":"Via dei Ponticelli 1","latitude":42.9592,"longitude":12.86017,"websiteURL":"https://museocioccolatorasiglia.company.site/","phone":"+393701336782","c":4421},
+{"id":"ov-d8b56715a3f045f4","name":"Daisy Blu","categoria":"Bar","address":"Viale Roma","latitude":42.95903,"longitude":12.86082,"facebook":"103713072426084","c":4421},
+{"id":"ov-fa9b07d62ac14e57","name":"Loch Ness Risto Pizza Pesca Sportiva","categoria":"Pub","address":"località fiume Vigi voc. Molino,06030 Sellano (PG)","latitude":42.91728,"longitude":12.86118,"websiteURL":"http://ristorantelochnesspescasportiva.com/","facebook":"111501965136518","phone":"+390743926637","c":4451},
+{"id":"osm-w1204236077","name":"Cocò Bistrò","categoria":"Ristorante","address":"strada vicinale da ceritello","latitude":42.95919,"longitude":12.86098,"tags":["regionale","dehor","asporto","accessibile"],"websiteURL":"https://cocobistro.it","phone":"+393315793465","c":4421}
+]

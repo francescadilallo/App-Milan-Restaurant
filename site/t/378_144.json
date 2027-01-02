@@ -1,0 +1,9 @@
+[
+{"id":"ov-87b37be76dc349e7","name":"Agriturismo Monte Soprano","categoria":"Ristorante","address":"Contrada Cipolluzzi, snc","latitude":37.8449,"longitude":14.45371,"instagramHandle":"montesoprano","websiteURL":"https://montesoprano.it/shop","facebook":"701818643293447","c":6805,"hours":["12:00-15:00,19:00-24:00","12:00-15:00,19:00-24:00","12:00-15:00,19:00-24:00","12:00-15:00,19:00-24:00","12:00-15:00,19:00-24:00","12:00-15:00,19:00-24:00","12:00-15:00,19:00-23:00"],"hoursFrom":"site"},
+{"id":"ov-f8fdc65c6110442c","name":"Fasolo Bennardo Pietro","categoria":"Bar","address":"Piazza Umberto I, 23","latitude":37.84896,"longitude":14.47813,"facebook":"1158160774218252","phone":"+390935933777","c":6632},
+{"id":"ov-c756303cc3994a7b","name":"Bar Panineria Fazio","categoria":"Bar","address":"V. Roma, 11","latitude":37.85069,"longitude":14.48366,"facebook":"649207891900220","phone":"+393386221091","c":6632},
+{"id":"ov-2d3f48a9e1a94a4c","name":"Bar Roma","categoria":"Bar","address":"V. Roma, 45","latitude":37.85037,"longitude":14.48228,"facebook":"471182469633532","phone":"+390935934169","c":6632},
+{"id":"ov-fbc4fd6774714c56","name":"Antichi Sapori","categoria":"Ristorante","address":"Via Aldo Moro, 15","latitude":37.85005,"longitude":14.48058,"tags":["italiana"],"facebook":"302832619811392","phone":"+393333729421","c":6632},
+{"id":"ov-9f2d6a8aa49f415d","name":"Bar Millenium di Merletto Maria Giacoma","categoria":"Bar","address":"Via Roma 61","latitude":37.84998,"longitude":14.48146,"phone":"+390935933146","c":6632},
+{"id":"ov-9449954e0ca341b5","name":"IPub","categoria":"Bar","address":"Via Roma, 5B","latitude":37.85152,"longitude":14.4844,"facebook":"545213135873606","c":6632}
+]

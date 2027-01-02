@@ -1,0 +1,10 @@
+[
+{"id":"osm-n597642282","name":"Malga Buson","categoria":"Ristorante","latitude":45.96821,"longitude":11.57802,"c":3031},
+{"id":"osm-n605970341","name":"Rifugio Campomulo","categoria":"Ristorante","latitude":45.93938,"longitude":11.55173,"c":3060},
+{"id":"osm-n806402339","name":"Relax&Gourmet","categoria":"Ristorante","latitude":45.92449,"longitude":11.57403,"phone":"+393925300957","c":3060},
+{"id":"osm-n8865726135","name":"Malga Zebio","categoria":"Ristorante","latitude":45.92737,"longitude":11.50995,"tags":["regionale"],"phone":"+390424463958","c":3031},
+{"id":"osm-n1265828680","name":"Sport&Gourmet","categoria":"Ristorante","address":"Località Busa Fonda, 36032 Gallio VI","latitude":45.92002,"longitude":11.56198,"facebook":"107490945398540","phone":"+393922004552","c":3060},
+{"id":"ov-72bb96c679624a23","name":"Rifugio Campomuletto","categoria":"Ristorante","address":"Località Campomuletto","latitude":45.94879,"longitude":11.55648,"instagramHandle":"rifugio_campomuletto","websiteURL":"https://bit.ly/menu-campomuletto","facebook":"197604083623720","phone":"+3904241945807","c":3060},
+{"id":"ov-dca454f7344e4517","name":"LeMelette","categoria":"Ristorante","address":"Località Melette","latitude":45.9114,"longitude":11.56767,"facebook":"528615627639930","c":3060},
+{"id":"ov-2130ce8bdebf45a1","name":"Agriturismo Busa Fonda","categoria":"Ristorante","address":"Via Strada Melette 36032","latitude":45.93145,"longitude":11.56122,"facebook":"2171070226514831","phone":"+393403652722","c":3060}
+]

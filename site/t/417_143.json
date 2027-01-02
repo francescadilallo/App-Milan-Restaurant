@@ -1,0 +1,14 @@
+[
+{"id":"osm-n13945511428","name":"Il Rifugio","categoria":"Caffè","latitude":41.75572,"longitude":14.31541,"tags":["panini","dehor"],"facebook":"369461813793395","c":6960},
+{"id":"osm-n2425685010","name":"La Scell","categoria":"Bar","latitude":41.70942,"longitude":14.30044,"c":6965},
+{"id":"osm-w377498248","name":"Staffoli Horses","categoria":"Ristorante","latitude":41.75704,"longitude":14.3133,"websiteURL":"https://www.staffoli.it/","phone":"+39086577177","c":6960},
+{"id":"osm-n11818107435","name":"Bistrot Altavia","categoria":"Ristorante","address":"Coll´Arso","latitude":41.71997,"longitude":14.31595,"tags":["regionale","italiana"],"instagramHandle":"bistrotaltavia","websiteURL":"https://altaviahorses.com/","facebook":"119335978991893","phone":"+3908651998036","c":6965},
+{"id":"ov-589f83a642e649ae","name":"Bar L'Espresso.","categoria":"Bar","address":"Contrada Fontecianella, 11","latitude":41.70853,"longitude":14.30144,"facebook":"221693408274824","phone":"+390865838328","c":6965},
+{"id":"ov-4bc6b687ea7d445b","name":"Di Pinto Giuseppe","categoria":"Bar","address":"Corso Sannitico 13","latitude":41.74758,"longitude":14.38418,"websiteURL":"http://dshibuyaekimae.favy.jp","phone":"+39086576133","c":6993},
+{"id":"ov-7f1276d08ae14588","name":"Bar Di Paolo Amedeo","categoria":"Bar","address":"Corso Sannitico, 72","latitude":41.74787,"longitude":14.38548,"facebook":"112809299156107","phone":"+39086576672","c":6993},
+{"id":"ov-0c2923e06e114a17","name":"La Taverna dei Sanniti","categoria":"Ristorante","address":"Strada Provinciale Trignina Secondo Tratto","latitude":41.72081,"longitude":14.38068,"tags":["italiana"],"facebook":"1911225629201390","phone":"+390865769007","c":6993},
+{"id":"ov-ea2014e661a5497a","name":"Bar Loca People","categoria":"Bar","address":"Via Roma, 16","latitude":41.74674,"longitude":14.383,"facebook":"344754718951024","phone":"+39086576115","c":6993},
+{"id":"osm-w659960121","name":"La Sorpresa","categoria":"Ristorante","address":"Via San Rocco 1","latitude":41.76758,"longitude":14.39819,"tags":["italiana"],"facebook":"lasorpresa.barristorante","phone":"+393391516581","c":6971},
+{"id":"osm-w928491071","name":"I Quattro Archi","categoria":"Ristorante","address":"localita Tagliamento, Carovilli, Italia, SS86","latitude":41.71713,"longitude":14.31372,"facebook":"455373884592689","phone":"+393383008318","c":6965},
+{"id":"ov-1e9b4560733f41ae","name":"La Sorpresa BarRistorante","categoria":"Bar","address":"strada provinciale castelverrino pietrabbondante","latitude":41.77423,"longitude":14.38978,"facebook":"1586365805023460","phone":"+393391516581","c":6971}
+]

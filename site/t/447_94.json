@@ -1,0 +1,10 @@
+[
+{"id":"osm-n6857114763","name":"Ristorante bar pineta","categoria":"Caffè","latitude":44.7555,"longitude":9.41614,"c":3664},
+{"id":"ov-dc200ba93eb14f4a","name":"Albergo Del Pino","categoria":"Ristorante","address":"Località Fontana, 22","latitude":44.75514,"longitude":9.41595,"websiteURL":"http://www.hotelalbergodelpino.it/","facebook":"106790168216070","c":3664},
+{"id":"osm-w184668983","name":"Agriturismo La Torre","categoria":"Ristorante","address":"Località Gavi","latitude":44.77572,"longitude":9.45468,"tags":["italiana"],"facebook":"1083701804984547","phone":"+390523931091","c":3664},
+{"id":"ov-464b368f8d754b2f","name":"La Rocca di Bisga","categoria":"Bar","address":"Località Poggiolo, 120","latitude":44.74826,"longitude":9.42005,"facebook":"101294121699903","phone":"+393463521268","c":3664},
+{"id":"ov-a17d3a88893e405c","name":"Pizzeria Camilla","categoria":"Pizza","address":"Località Pradella 6","latitude":44.79927,"longitude":9.42487,"tags":["pizza"],"phone":"+393487271309","c":3664},
+{"id":"ov-6dd4bb04ec8644ca","name":"Pizzeria l’Undici Pradella","categoria":"Pizza","address":"Località Pradella, 6","latitude":44.79903,"longitude":9.42458,"facebook":"459997514738870","phone":"+393713913268","c":3664},
+{"id":"ov-be22c8fd0e654aee","name":"Bar Osteria Antichi Sapori","categoria":"Bar","address":"Piazza Aldo Moro 8","latitude":44.74502,"longitude":9.4145,"phone":"+390523931066","c":3664},
+{"id":"ov-1ad142bcc6f34d25","name":"AIES Delta del Po - Ferrara","categoria":"Ristorante","address":"Strada Ferrari, 45","latitude":44.76015,"longitude":9.41328,"instagramHandle":"accademiasommeliers","websiteURL":"https://www.accademiasommeliers.it/index.php?q=delegazione%2F7","facebook":"301898217264201","phone":"+393475877447","c":3664}
+]

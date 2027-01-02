@@ -1,0 +1,13 @@
+[
+{"id":"osm-n8195092985","name":"Terrae Madre","categoria":"Ristorante","address":"Piazza Grande 8","latitude":42.13526,"longitude":13.12922,"tags":["local","regionale"],"facebook":"Terraemadre2015","phone":"+3908631858185","hours":[null,null,null,null,"11:00-24:00","11:00-24:00","11:00-15:00"],"c":5448},
+{"id":"osm-n13698339201","name":"Da Rossella","categoria":"Ristorante","latitude":42.15264,"longitude":13.1152,"c":5448},
+{"id":"ov-c2635dc0a19b45d9","name":"Bar Del Duca","categoria":"Bar","address":"Piazza Grande","latitude":42.13497,"longitude":13.12901,"facebook":"415550998867758","phone":"+393476429847","c":5448},
+{"id":"ov-10e92cabab9d4680","name":"Agriturismo La Fonte Dell' Acero","categoria":"Ristorante","address":"Val De' Varri","latitude":42.18166,"longitude":13.15054,"facebook":"332748853553458","phone":"+393482636691","c":4604},
+{"id":"osm-n8195106404","name":"Pinseria il terzo posto","categoria":"Ristorante","address":"Via Alessandro Volta 20","latitude":42.13438,"longitude":13.12915,"facebook":"281257652518031","phone":"+393457852846","c":5448},
+{"id":"ov-ee97a729146e4c4d","name":"Panificio da Mascagnino","categoria":"Panetteria","address":"Via Cicolana","latitude":42.15557,"longitude":13.11171,"phone":"+390863990183","c":5448},
+{"id":"ov-126b5e9ea3a84ddf","name":"Villa Rosa Ristorante Pizzeria","categoria":"Pizza","address":"Via Luppa 27","latitude":42.13427,"longitude":13.13172,"tags":["italiana"],"phone":"+393457832797","c":5448},
+{"id":"ov-98174b0ee483406d","name":"Cose Buone","categoria":"Pizza","address":"Via Luppa 27","latitude":42.13452,"longitude":13.13184,"tags":["pizza"],"websiteURL":"http://www.comune.carsoli.aq.it/","phone":"+390863990458","c":5448},
+{"id":"ov-7a04a65f9b9c49c6","name":"La Taverna Dell'angelo","categoria":"Ristorante","address":"Via della Vittoria 32","latitude":42.15395,"longitude":13.1131,"phone":"+393391486653","c":5448},
+{"id":"ov-5141a3ba0f494f67","name":"Elemento Pizza, Brace, Cucina","categoria":"Pizza","address":"Via della Vittoria, 32","latitude":42.15313,"longitude":13.11368,"tags":["pizza"],"instagramHandle":"elemento_pizza_brace_cucina","websiteURL":"http://www.pizzeriaelemento.it/","facebook":"1036732372860980","phone":"+393492963937","c":5448},
+{"id":"ov-2f05c5ec7a824b52","name":"Bar Giuliana","categoria":"Bar","address":"Via della Vittoria, 60","latitude":42.15306,"longitude":13.11281,"facebook":"167244623689069","phone":"+393270348156","c":5448}
+]

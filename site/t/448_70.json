@@ -1,0 +1,14 @@
+[
+{"id":"osm-n1839770751","name":"Caffetteria delle Alpi","categoria":"Bar","latitude":44.8888,"longitude":7.04871,"c":197},
+{"id":"osm-n1839770753","name":"Carlie","categoria":"Bar","latitude":44.88931,"longitude":7.04938,"c":197},
+{"id":"osm-w173210734","name":"La Capannina","categoria":"Ristorante","address":"Borgata Malzat, 16","latitude":44.87378,"longitude":7.06202,"websiteURL":"http://www.nuova13laghi.com/","facebook":"927581973928739","phone":"+393932209983","c":197},
+{"id":"ov-d6a2bb0c8aaa493e","name":"Agriturismo Edelweiss","categoria":"Ristorante","address":"Borgata Pomieri 13","latitude":44.87865,"longitude":7.03739,"websiteURL":"http://www.agriturismo-edelweiss-prali.jimdosite.com/","phone":"+393494403552","c":197},
+{"id":"ov-4f24bb3f8e904eb1","name":"Salei Bistrot","categoria":"Ristorante","address":"Frazione Ghigo, 19","latitude":44.88878,"longitude":7.04966,"facebook":"349849331548707","phone":"+393534671598","c":197},
+{"id":"ov-f997bc4ea46f4509","name":"Chagbhal Amrtulye","categoria":"Ristorante","address":"Frazione Ghigo, 21","latitude":44.88924,"longitude":7.04967,"facebook":"511711908683650","phone":"+919579760418","c":197},
+{"id":"ov-717f8fe07db24cbf","name":"Il ristoro del minatore","categoria":"Ristorante","address":"Loc. Paola c/o ScopriMiniera/ScopriAlpi","latitude":44.88924,"longitude":7.04967,"tags":["italiana"],"facebook":"104608397793984","phone":"+393468859201","c":197},
+{"id":"ov-a1ab3b31f05b4f74","name":"Nido dell'orso Prali","categoria":"Ristorante","address":"Località Goutagliò, 1","latitude":44.89023,"longitude":7.04976,"tags":["italiana"],"instagramHandle":"praly.it","websiteURL":"http://Praly.it/","facebook":"516007761910731","phone":"+393478730552","c":197},
+{"id":"osm-w1304852264","name":"Freespirit Ristopub","categoria":"Pub","address":"Località Goutagliò, 7bis","latitude":44.89191,"longitude":7.05009,"tags":["dehor"],"websiteURL":"https://disv.it/Freespirit","facebook":"277045392996357","phone":"+393474068287","c":197},
+{"id":"ov-fa2a136bdb6a4842","name":"Agriturismo Le Miandette","categoria":"Ristorante","address":"Località Miandette","latitude":44.87479,"longitude":7.04542,"facebook":"224158007678798","c":197},
+{"id":"ov-3076228e790e46df","name":"Mirage Prali","categoria":"Bar","address":"Via Malzat, 21","latitude":44.88314,"longitude":7.04304,"facebook":"104710937695290","phone":"+393477033287","c":197},
+{"id":"osm-n12110711339","name":"Bardour","categoria":"Caffè","address":"via Richard Edwin, 14","latitude":44.88726,"longitude":7.0469,"instagramHandle":"bardour.prali","websiteURL":"http://www.bardour.com/","facebook":"179495402391290","phone":"+393890976397","c":197}
+]

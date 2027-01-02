@@ -1,0 +1,7 @@
+[
+{"id":"osm-n12280015184","name":"Osteria La Colombara","categoria":"Osteria","latitude":45.25509,"longitude":8.1674,"tags":["italiana","dehor"],"c":351},
+{"id":"osm-n3644636556","name":"Ristorante da Balin","categoria":"Ristorante","address":"10","latitude":45.24356,"longitude":8.17803,"instagramHandle":"ristorantedabalin","websiteURL":"https://www.balinrist.it","phone":"+39016147121","c":351},
+{"id":"osm-n3120357855","name":"Bar Babi","categoria":"Caffè","address":"Frazione Castell'apertole, 6","latitude":45.24157,"longitude":8.1805,"instagramHandle":"parco_il_babi","websiteURL":"https://www.insportsrl.it/crescentino/babiland/","facebook":"885218188210981","phone":"+393313842653","c":351},
+{"id":"ov-ee3ad6f6c2de4dcf","name":"La Colombara","categoria":"Ristorante","address":"Frazione Colombara","latitude":45.25712,"longitude":8.17059,"tags":["italiana"],"facebook":"857604570964623","phone":"+390161421087","c":351},
+{"id":"ov-ea31bded99e44699","name":"Pizzeria Ristorante Mare a Quadretti","categoria":"Pizza","address":"Incrocio SP1, SP7","latitude":45.24159,"longitude":8.18049,"tags":["italiana"],"websiteURL":"http://www.parcodelbabi.net/","facebook":"1070039993049949","phone":"+393355735139","c":351}
+]

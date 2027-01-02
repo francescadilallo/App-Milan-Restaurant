@@ -1,0 +1,13 @@
+[
+{"id":"osm-n1941793689","name":"Ristorante Pratella","categoria":"Ristorante","latitude":43.12378,"longitude":10.72155,"c":4284},
+{"id":"osm-n13062375002","name":"Al Bivio","categoria":"Ristorante","address":"Località Frassine - SS398","latitude":43.12182,"longitude":10.76607,"tags":["italiana"],"facebook":"103099158998703","phone":"+390566468854","c":4402},
+{"id":"ov-e28cb9c266ab477c","name":"Ristorante Da Pietro","categoria":"Pizza","address":"Località Podere Vigna Dante, 47","latitude":43.19888,"longitude":10.78817,"tags":["pizza"],"facebook":"280925385737796","phone":"+39058860268","c":4290},
+{"id":"ov-d4e405025c124a04","name":"Agriturismo Podere Risecco","categoria":"Ristorante","address":"Località Risecco, 14","latitude":43.13573,"longitude":10.78405,"facebook":"1024171060973501","phone":"+3905661966001","c":4402},
+{"id":"osm-w191123954","name":"Infood","categoria":"Bar","address":"Monteverdi Marittimo 56040","latitude":43.17772,"longitude":10.7154,"tags":["regionale","gelato","crepe","tea","cake","local"],"facebook":"infood.org","phone":"+393501051230","c":4284},
+{"id":"osm-n1419576041","name":"Bar Sport","categoria":"Caffè","address":"Piazzetta Della Torre, 1","latitude":43.17681,"longitude":10.71519,"tags":["dehor"],"facebook":"729396124105962","phone":"+390565784221","c":4284},
+{"id":"ov-bd32a95382f142da","name":"La Vecchia Osteria di Catoni Stefania & C.","categoria":"Osteria","address":"Via IV Novembre 3","latitude":43.17715,"longitude":10.71469,"phone":"+390565784904","c":4284},
+{"id":"osm-n1419576024","name":"Trattoria del Pettirosso","categoria":"Pizza","address":"Via San Martino, 1","latitude":43.17726,"longitude":10.71502,"tags":["regionale","pizza","dehor"],"facebook":"397516293679702","phone":"+393386778161","c":4284},
+{"id":"osm-n1419576039","name":"L'Osteria del Ghiotto","categoria":"Osteria","address":"Via de Larderel, 34","latitude":43.19848,"longitude":10.73801,"facebook":"102620358141437","phone":"+393924885033","c":4284},
+{"id":"ov-6effb2fcbd2f416b","name":"Griglieria La Gratella","categoria":"Ristorante","address":"c/o Agriturismo San Ottaviano","latitude":43.14086,"longitude":10.75631,"tags":["italiana"],"instagramHandle":"sanottaviano","websiteURL":"http://www.sanottaviano.it","phone":"+393935351530","c":4402},
+{"id":"ov-9299dab0911f4fe2","name":"Birrificio de' Neri","categoria":"Bar","address":"loc. massoni snc","latitude":43.141,"longitude":10.75641,"websiteURL":"http://www.birradeneri.com/","facebook":"181157345302986","phone":"+390566910104","c":4402}
+]

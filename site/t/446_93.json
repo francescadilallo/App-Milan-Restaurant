@@ -1,0 +1,19 @@
+[
+{"id":"osm-n3486632992","name":"La Fragolina","categoria":"Bar","address":"Casa ponte Trebbia","latitude":44.68763,"longitude":9.30708,"websiteURL":"http://www.lafragolina.it","facebook":"116438238456250","phone":"+393477640648","c":3663},
+{"id":"osm-n2419944034","name":"Ristorante Albergo da Gianni","categoria":"Ristorante","address":"Frazione Rocca Corvi, 2, SS45","latitude":44.61084,"longitude":9.31747,"tags":["regionale","dehor"],"facebook":"108294279299908","phone":"+390523930152","c":3677},
+{"id":"ov-4101682bf9a34f07","name":"La Valle","categoria":"Ristorante","address":"Loc. Ottone Soprano, 27","latitude":44.63331,"longitude":9.3501,"tags":["italiana"],"facebook":"562965843856899","phone":"+390523930106","c":3677},
+{"id":"ov-cb9f73ef16fd4a34","name":"Agriturismo Campi","categoria":"Ristorante","address":"Località Campi - Via Costa, 13","latitude":44.62057,"longitude":9.31172,"facebook":"503262526433722","phone":"+393495254824","c":3677},
+{"id":"ov-272f60c278b94ff1","name":"Pizzeria Mandy","categoria":"Pizza","address":"Località Fabbrica, 23","latitude":44.61716,"longitude":9.3546,"tags":["pizza"],"facebook":"255255137921614","phone":"+390523930180","c":3677},
+{"id":"ov-b7e2fc8de8c747a4","name":"Ristorante Rocca Di Ozzola","categoria":"Ristorante","address":"Località Lupi D Ozzola 15","latitude":44.69783,"longitude":9.36597,"phone":"+390523934177","c":3665},
+{"id":"ov-d91f0bee38b54b0a","name":"Trattoria della Rosa","categoria":"Osteria","address":"Località Ponte Organasco 8","latitude":44.68517,"longitude":9.3062,"tags":["italiana"],"phone":"+390523939203","c":3663},
+{"id":"osm-n8741083659","name":"Bar Chiara","categoria":"Bar","address":"Località Rovaiola, 7","latitude":44.69033,"longitude":9.33113,"facebook":"438213540281257","phone":"+393356537975","c":3665},
+{"id":"osm-n11939573518","name":"Le Piane","categoria":"Ristorante","address":"SP 52 Località le Piane","latitude":44.67121,"longitude":9.36222,"tags":["italiana"],"websiteURL":"https://www.campinglepiane.it/","phone":"+390523939345","c":3663},
+{"id":"ov-767a315498ef4913","name":"Locanda Rosa","categoria":"Ristorante","address":"Strada statale 45, Località Ponte Organasco, 32","latitude":44.68341,"longitude":9.30851,"tags":["italiana"],"facebook":"789068764758960","phone":"+393881879352","c":3663},
+{"id":"osm-n8566492744","name":"Bar Italia","categoria":"Bar","address":"Via Ligure 1","latitude":44.62307,"longitude":9.33347,"websiteURL":"http://www.sisal.com","facebook":"761040144075558","phone":"+390523930119","c":3677},
+{"id":"osm-n4305160302","name":"Bar Ristopizzeria Il Genova","categoria":"Pizza","address":"Via Piacenza 8","latitude":44.6236,"longitude":9.33385,"tags":["pizza"],"facebook":"1577811169129027","phone":"+393393096097","c":3677},
+{"id":"ov-2327c9e4196c4b1b","name":"Bar Biasotti","categoria":"Caffè","address":"Via Roma 16","latitude":44.6238,"longitude":9.3331,"phone":"+393271077937","c":3677},
+{"id":"ov-ef92d8a009e642d2","name":"Panetteria Pasticceria Valla Rosanna","categoria":"Pasticceria","address":"Via Roma 18","latitude":44.62385,"longitude":9.33297,"phone":"+390523930169","c":3677},
+{"id":"ov-29c397a319b54525","name":"Solo per te","categoria":"Bar","address":"Via Roma, 14","latitude":44.62382,"longitude":9.33323,"instagramHandle":"solopertediottone","websiteURL":"http://www.anticomulinodiottone.it/","facebook":"448119692260341","phone":"+390523930279","c":3677},
+{"id":"ov-8ab14823809945a1","name":"Albergo Ristorante del Pino","categoria":"Ristorante","address":"Via della Fontana 22","latitude":44.67732,"longitude":9.35008,"websiteURL":"http://www.hotelalbergodelpino.it","phone":"+390523939215","c":3663},
+{"id":"ov-7d0753eb8b614693","name":"Locanda Belvedere Pey","categoria":"Ristorante","address":"Vie Interne Frazione Tassara, 24","latitude":44.61171,"longitude":9.34701,"facebook":"174433359676694","phone":"+390523935106","c":3677}
+]

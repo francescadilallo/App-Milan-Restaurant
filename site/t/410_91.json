@@ -1,0 +1,14 @@
+[
+{"id":"ov-6e42127d124147bb","name":"Ristorante Pizzeria Petri Marini by Maury","categoria":"Pizza","address":"Circonvallazione Vignola Mare","latitude":41.07909,"longitude":9.11289,"tags":["pizza"],"facebook":"199714710429454","phone":"+393479845308","c":7586},
+{"id":"ov-e66a00a655774c6d","name":"Chiosco Piscina Mirice","categoria":"Bar","address":"Loc. Lu Lamoni","latitude":41.0784,"longitude":9.11343,"facebook":"1901424946803185","phone":"+393519052632","c":7586},
+{"id":"ov-b01808af91404f63","name":"Ristorante santa maria","categoria":"Ristorante","address":"Loc. larinzeddu","latitude":41.07899,"longitude":9.11336,"facebook":"1013850015294317","phone":"+39079603021","c":7586},
+{"id":"ov-f236fc9de44b4ee9","name":"Ristorante santa maria","categoria":"Ristorante","address":"Loc. larinzeddu","latitude":41.05703,"longitude":9.12137,"facebook":"1013850015294317","phone":"+39079603021","c":7586},
+{"id":"ov-f1e366b214434836","name":"Bar Sport","categoria":"Caffè","address":"Piazza Alivia","latitude":41.07804,"longitude":9.11331,"facebook":"1022413517793430","phone":"+393383244106","c":7586},
+{"id":"ov-5699779d541946da","name":"S'historia","categoria":"Pizza","address":"Piazza Sirenella","latitude":41.07812,"longitude":9.11258,"tags":["pizza"],"websiteURL":"https://www.shistoria.it","phone":"+393979655005","c":7586},
+{"id":"osm-n7141862754","name":"Bar Ricciu","categoria":"Caffè","address":"Strada Statale 133 di Palau, snc","latitude":41.05387,"longitude":9.1951,"facebook":"254095691970818","phone":"+39079652582","c":7598},
+{"id":"ov-3be228f395db4780","name":"Ristorante La Nassa","categoria":"Ristorante","address":"Via Mare 13","latitude":41.07867,"longitude":9.11272,"phone":"+390565531403","c":7586},
+{"id":"ov-4d1d397f0ed24f8e","name":"JAGA","categoria":"Cocktail Bar","address":"Via Mare, 2","latitude":41.0784,"longitude":9.11285,"facebook":"618971061308439","c":7586},
+{"id":"ov-60555b9573764a6d","name":"Da Piera","categoria":"Ristorante","address":"Via Trentino 11","latitude":41.07892,"longitude":9.11322,"phone":"+39079654387","c":7586},
+{"id":"ov-7d3fed220a2440d1","name":"Li Castidducci","categoria":"Ristorante","address":"località piriccu","latitude":41.0784,"longitude":9.11343,"tags":["italiana"],"facebook":"1693794977552505","phone":"+393391160736","c":7586},
+{"id":"ov-b70ac167a00541b7","name":"Li Castidducci","categoria":"Ristorante","address":"località piriccu","latitude":41.08448,"longitude":9.1305,"tags":["italiana"],"facebook":"1693794977552505","phone":"+393391160736","c":7586}
+]

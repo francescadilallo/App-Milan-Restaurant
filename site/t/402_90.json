@@ -1,0 +1,12 @@
+[
+{"id":"ov-ddc5af5ff72d4479","name":"DopoLavoro Ottana","categoria":"Pub","address":"Ottana 88","latitude":40.23407,"longitude":9.04208,"facebook":"1035576986614329","c":7651},
+{"id":"ov-e6fc37e9ca424dcb","name":"Greg Pizza Chef","categoria":"Pizza","address":"Via Giuseppe Mazzini, 24","latitude":40.23433,"longitude":9.041,"tags":["pizza"],"facebook":"1424974237766759","phone":"+393713225327","c":7651},
+{"id":"ov-fdc9715df61d476a","name":"Bar Dancing Di Zoncheddu Roberto","categoria":"Caffè","address":"Via Italia 61","latitude":40.23445,"longitude":9.03868,"phone":"+393459548886","c":7651},
+{"id":"ov-3173dd72cf924051","name":"Ristorante Trattoria da Antoniangela","categoria":"Osteria","address":"Via Libertà, 117","latitude":40.23566,"longitude":9.05128,"tags":["italiana"],"facebook":"1687374238221252","phone":"+39078475696","c":7651},
+{"id":"ov-2260e8444363499b","name":"Bar Centrale Ottana","categoria":"Bar","address":"Via Libertà, 17","latitude":40.23389,"longitude":9.0418,"facebook":"879758375438150","c":7651},
+{"id":"ov-f3e613d4315f4557","name":"Il Platano di SEA","categoria":"Ristorante","address":"Via Pietro Ghitti, 79","latitude":40.2337,"longitude":9.04137,"facebook":"884729478534366","phone":"+39078475564","c":7651},
+{"id":"ov-1454f021700a45fc","name":"Pizzeria Sant'Antonio","categoria":"Pizza","address":"Via Sant'Antonio, 7","latitude":40.23437,"longitude":9.04222,"tags":["pizza"],"facebook":"466481933524171","phone":"+393293850416","c":7651},
+{"id":"ov-63ed1be860ed412c","name":"Caffe Macinera","categoria":"Caffè","address":"Via Umberto, 1","latitude":40.23441,"longitude":9.04294,"websiteURL":"http://www.caffemacinera.it/","facebook":"107872241733708","phone":"+393208122575","c":7651},
+{"id":"ov-69aea5e59a51442c","name":"Metropizzeria DA Danilo","categoria":"Pizza","address":"Viale Ghitti, 11","latitude":40.23376,"longitude":9.03954,"tags":["pizza"],"facebook":"metropizzeriadadanilo","phone":"+39078475727","c":7651},
+{"id":"osm-n13190893205","name":"La Rotonda","categoria":"Caffè","address":"Viale Ghitti, 12","latitude":40.23435,"longitude":9.0363,"facebook":"114345421714811","phone":"+393313954680","c":7651}
+]

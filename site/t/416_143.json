@@ -1,0 +1,20 @@
+[
+{"id":"osm-n13119348331","name":"Chalet della Fondovalle","categoria":"Ristorante","latitude":41.62581,"longitude":14.31304,"hours":["05:30-21:00","05:30-21:00","05:30-21:00","05:30-21:00","05:30-21:00","05:30-21:00","05:30-21:00"],"c":7007},
+{"id":"ov-b8ded1042b644314","name":"La Fucina - Birrificio Artigianale","categoria":"Pub","address":"Via Cairoli, 96","latitude":41.67846,"longitude":14.33563,"instagramHandle":"birrificiolafucina","websiteURL":"http://www.birrificiolafucina.it/","facebook":"265019906986231","phone":"+393515275384","c":6990,"hours":["10:00-13:00,16:30-20:00","10:00-13:00,16:30-20:00","10:00-13:00,16:30-20:00","10:00-13:00,16:30-20:00","10:00-13:00,16:30-20:00","10:00-13:00,16:30-20:00",null],"hoursFrom":"site"},
+{"id":"osm-n517883613","name":"Bar Padula","categoria":"Bar","latitude":41.67845,"longitude":14.33754,"c":6990},
+{"id":"osm-n8377134224","name":"Bar del Corso","categoria":"Bar","latitude":41.67793,"longitude":14.33832,"c":6990},
+{"id":"osm-n8382351956","name":"L'Antico Mulino","categoria":"Panetteria","latitude":41.67784,"longitude":14.33764,"c":6990},
+{"id":"ov-f6ee9797da5242f1","name":"Petrol Volo","categoria":"Ristorante","address":"C. da Vicenne La Donna Fondo Valle Trignina S. S. 650","latitude":41.63937,"longitude":14.32787,"facebook":"287287075316212","phone":"+393396323539","c":7007},
+{"id":"ov-947c74b379e648f0","name":"NoStrano Pizzaristopub Pescolanciano","categoria":"Pizza","address":"Contrada Campaglioni","latitude":41.67194,"longitude":14.34428,"tags":["pizza"],"facebook":"387755171672916","phone":"+393668741727","c":6990},
+{"id":"ov-a05422150aa04682","name":"Panificio di Altieri Stefania","categoria":"Panetteria","address":"Contrada Pantaniello 186","latitude":41.63992,"longitude":14.32318,"phone":"+390865930044","c":7007},
+{"id":"osm-w330593270","name":"Locanda del Parco","categoria":"Ristorante","address":"Località Il Parco","latitude":41.69476,"longitude":14.32695,"tags":["italiana"],"facebook":"121818205038190","phone":"+390865832146","c":6965},
+{"id":"ov-613daac817314605","name":"La Cona Pescolanciano","categoria":"Ristorante","address":"Pescolanciano","latitude":41.68129,"longitude":14.3306,"websiteURL":"https://www.lacona.info","facebook":"687780538008279","c":6990},
+{"id":"ov-9526b0d6317c4e02","name":"La Baraonda","categoria":"Bar","address":"Strada Statale 650 km 10 Fondovalle del Trigno","latitude":41.64954,"longitude":14.33263,"facebook":"1560771397313663","phone":"+390865930313","c":7007},
+{"id":"ov-1687a610bf8044a6","name":"Zanzibar","categoria":"Ristorante","address":"Via Aquilonia 42","latitude":41.64069,"longitude":14.32972,"phone":"+393351057449","c":7007},
+{"id":"ov-de6d7428271b43c2","name":"Cona","categoria":"Ristorante","address":"Via Garibaldi","latitude":41.67947,"longitude":14.33453,"facebook":"1281631445345853","phone":"+390865832241","c":6990},
+{"id":"ov-72e58be2dfec4c63","name":"La Volpe, Chiauci","categoria":"Pizza","address":"Via Giuseppe Diamante Mascia, 12","latitude":41.6771,"longitude":14.38326,"tags":["pizza"],"websiteURL":"http://pizzerialavolpe.placeweb.site","facebook":"130633886996846","phone":"+390865833011","c":6973},
+{"id":"ov-3ab8613a86d940ed","name":"Sacco Rosina","categoria":"Panetteria","address":"Via Milazzo 11","latitude":41.67813,"longitude":14.33574,"facebook":"160462327312720","phone":"+390865832158","c":6990},
+{"id":"ov-ea5cd880d1fc4278","name":"L'Inferno di Dante","categoria":"Pizza","address":"Via S.S. N.1 Pescolanciano (IS)","latitude":41.68691,"longitude":14.33418,"tags":["pizza"],"facebook":"289862481423069","phone":"+393342396651","c":6990},
+{"id":"ov-7a7b5fbdd2b1429c","name":"Pizzeria Ristorante L'inferno Di Dante, Pescolanciano","categoria":"Pizza","address":"Via Strada Statale 651 Km. 2","latitude":41.6785,"longitude":14.34101,"tags":["pizza"],"facebook":"716480945046423","phone":"+390865832510","c":6990},
+{"id":"osm-n8892664121","name":"Caffè della Villa","categoria":"Caffè","address":"Viale della Rimembranza","latitude":41.63763,"longitude":14.33238,"c":7007}
+]

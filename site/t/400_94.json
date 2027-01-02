@@ -1,0 +1,6 @@
+[
+{"id":"osm-n2931365518","name":"Bar Sa Carrera","categoria":"Caffè","latitude":40.0414,"longitude":9.49648,"tags":["dehor"],"c":7765},
+{"id":"osm-n7383038580","name":"Bar Ginevra","categoria":"Caffè","latitude":40.04133,"longitude":9.49566,"tags":["snackbar","dehor"],"c":7765},
+{"id":"ov-18c9663a152f497a","name":"Panificio Demurtas","categoria":"Panetteria","address":"Via Dante Alighieri, 140","latitude":40.04166,"longitude":9.4953,"websiteURL":"http://www.panificiodemurtas.it","phone":"+39078232124","c":7765},
+{"id":"ov-ca3ebfc854f14c66","name":"Alkimia Bistrot","categoria":"Street Food","address":"Via Nazario Sauro 36","latitude":40.03998,"longitude":9.49532,"tags":["panini"],"instagramHandle":"alkimiabistrot","phone":"+393206052902","c":7765}
+]

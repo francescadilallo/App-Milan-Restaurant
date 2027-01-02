@@ -1,0 +1,6 @@
+[
+{"id":"osm-w519153353","name":"Hotel Ristorante L'Agnata","categoria":"Ristorante","latitude":40.85114,"longitude":9.06648,"c":7609},
+{"id":"ov-8ec2d8f1bfef4594","name":"Ristorante Golden Gate","categoria":"Ristorante","address":"Località La Fumosa","latitude":40.88157,"longitude":9.05312,"tags":["italiana"],"instagramHandle":"golden.gate_official","websiteURL":"http://www.hotelgoldengate.it","facebook":"2398530403753467","phone":"+39079627174","c":7591},
+{"id":"ov-bb7324d159a74500","name":"Ristorante - Pizzeria \"Li Tre Funtani\"","categoria":"Pizza","address":"Località Milizzana","latitude":40.89999,"longitude":9.1,"tags":["pizza"],"facebook":"196148740548559","phone":"+393402151702","c":7609},
+{"id":"ov-f26231b51a6a45c4","name":"Hotel Ristorante Golden Gate","categoria":"Ristorante","address":"Strada Statale 127 Km 53.100","latitude":40.89091,"longitude":9.04233,"instagramHandle":"golden.gate_official","websiteURL":"http://www.hotelgoldengate.it","phone":"+39079627174","c":7591}
+]

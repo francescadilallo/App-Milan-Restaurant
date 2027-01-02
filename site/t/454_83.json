@@ -1,0 +1,22 @@
+[
+{"id":"osm-n10172618318","name":"Locanda Delle Lame","categoria":"Ristorante","latitude":45.42628,"longitude":8.382,"c":313},
+{"id":"osm-n12209108876","name":"Panificio Durioli","categoria":"Panetteria","latitude":45.49646,"longitude":8.3892,"c":315},
+{"id":"osm-n4823110655","name":"Cafè Giardino","categoria":"Caffè","latitude":45.4249,"longitude":8.37992,"c":313},
+{"id":"osm-n9831375593","name":"Bar Gelateria Artico","categoria":"Gelateria","latitude":45.49505,"longitude":8.38935,"facebook":"2395952277357891","c":315},
+{"id":"osm-w287088935","name":"Lago Azzurro","categoria":"Ristorante","latitude":45.42323,"longitude":8.30353,"c":343},
+{"id":"ov-983b79603cd54078","name":"Autostrada A4 direzione Torino","categoria":"Ristorante","latitude":45.45325,"longitude":8.30923,"websiteURL":"https://it.wikipedia.org/wiki/Autostrada_A4_(Italia)","facebook":"200886603267809","c":389},
+{"id":"ov-c4c5384b2226467b","name":"bar_ilcalice","categoria":"Bar","latitude":45.40286,"longitude":8.37886,"facebook":"100836831986708","phone":"+393400722442","c":357},
+{"id":"ov-0dcb115895744ade","name":"Chef Express","categoria":"Ristorante","address":"A4 Torino - Trieste km 64,200","latitude":45.45374,"longitude":8.32656,"instagramHandle":"chefexpress4u","websiteURL":"http://www.chefexpress.it/","facebook":"517948001877700","phone":"+390161854150","c":389},
+{"id":"osm-w1311520576","name":"Autogrill","categoria":"Ristorante","address":"AdS Villarboit Nord, A4 Torino - Trieste","latitude":45.45758,"longitude":8.34608,"tags":["italiana","regionale","asporto","accessibile"],"facebook":"172458396140348","phone":"+390161854197","c":389},
+{"id":"osm-n11898825742","name":"Chef Express","categoria":"Caffè","address":"AdS Villarboit Sud","latitude":45.4553,"longitude":8.34708,"instagramHandle":"chefexpress4u","websiteURL":"https://www.chefexpress.it/poi/villanova-nord/","facebook":"ChefExpressItalia","phone":"+390161854150","c":389},
+{"id":"ov-f5fad08505f342b7","name":"Ristorante Aquila Nera","categoria":"Ristorante","address":"Corso Umberto I 177","latitude":45.49809,"longitude":8.38984,"websiteURL":"http://www.ristoranteaquilanera.net","c":315},
+{"id":"osm-n14079101583","name":"Café Route 40","categoria":"Caffè","address":"Corso Umberto I 40","latitude":45.49493,"longitude":8.38982,"phone":"+393482328875","c":315},
+{"id":"osm-n8145720632","name":"Il Baret","categoria":"Bar","address":"Corso Umberto Primo 93","latitude":45.49674,"longitude":8.38925,"facebook":"1959459430949861","phone":"+393393528717","c":315},
+{"id":"ov-4b738970ed194f9b","name":"Ristobar OGNI VOLTA - Tamoil Greggio","categoria":"Bar","address":"Strada provinciale destra Sesia","latitude":45.45394,"longitude":8.38495,"facebook":"2207461692664025","c":346},
+{"id":"ov-732edf8219c1413a","name":"Trattoria Del Castello","categoria":"Osteria","address":"Via Castello, 20","latitude":45.49594,"longitude":8.39053,"facebook":"130964396954027","phone":"+390161869013","c":315},
+{"id":"osm-w234079790","name":"La Piccola California","categoria":"Pizza","address":"Via Cervo 10","latitude":45.40182,"longitude":8.35014,"tags":["italiana","pizza"],"phone":"+390161274312","c":335},
+{"id":"osm-n8250163170","name":"Il bar","categoria":"Caffè","address":"Via Roma 4","latitude":45.4522,"longitude":8.3852,"tags":["dehor"],"facebook":"1442363569340408","phone":"+393520595691","c":346},
+{"id":"osm-n8229150012","name":"Bar Coral","categoria":"Bar","address":"Via Roma 5","latitude":45.49724,"longitude":8.32576,"c":331},
+{"id":"ov-70aead775206457a","name":"Al Solito Posto Bar Pizzeria Tavola Calda","categoria":"Pizza","address":"Via XX Settembre","latitude":45.43585,"longitude":8.33845,"phone":"+393420539212","c":389},
+{"id":"ov-341937a7cd674474","name":"Autostrada A4 direzione Torino","categoria":"Ristorante","address":"Villarboit 21","latitude":45.45543,"longitude":8.34699,"websiteURL":"https://it.wikipedia.org/wiki/Autostrada_A4_(Italia)","facebook":"200886603267809","c":389}
+]

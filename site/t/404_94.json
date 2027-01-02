@@ -1,0 +1,12 @@
+[
+{"id":"ov-77df15980644407c","name":"BeachBar San Teodoro","categoria":"Ristorante","address":"La Cinta","latitude":40.46589,"longitude":9.4857,"websiteURL":"https://beachbar-la-cinta.eatbu.com/","facebook":"215079735880001","phone":"+393313900368","c":7632,"hours":["08:00-24:00","08:00-24:00","08:00-24:00","08:00-24:00","08:00-24:00","08:00-24:00","08:00-24:00"],"hoursFrom":"site"},
+{"id":"osm-n2544163331","name":"Bar Antonella","categoria":"Caffè","latitude":40.4858,"longitude":9.44199,"c":7641},
+{"id":"osm-n2544215195","name":"Bar Edicola Sanguinetti","categoria":"Caffè","latitude":40.4846,"longitude":9.44092,"c":7641},
+{"id":"osm-n2544248834","name":"Mulinu de Tzio Natalinu","categoria":"Panetteria","latitude":40.48392,"longitude":9.44138,"c":7641},
+{"id":"osm-n5230894216","name":"Agriturismo Montalbo","categoria":"Ristorante","latitude":40.46897,"longitude":9.49076,"websiteURL":"http://web.tiscali.it/","phone":"+390784416635","c":7632},
+{"id":"ov-14eca0055c87456a","name":"La Tana dell'orso Lula","categoria":"Ristorante","address":"Corso Antonio Gramsci, 108","latitude":40.47102,"longitude":9.49159,"facebook":"136180137063198","phone":"+393807912884","c":7632},
+{"id":"osm-n2258462860","name":"S'Apposentu","categoria":"Ristorante","address":"SS 131 Diramazione Centrale Nuorese","latitude":40.40505,"longitude":9.49502,"instagramHandle":"sapposentusardegna","websiteURL":"https://www.sapposentusardegna.it/","facebook":"1800990883515007","phone":"+393405706659","c":7632},
+{"id":"ov-b0e4e6efcd124523","name":"S'Apposentu","categoria":"Caffè","address":"Ss131 Bis Dcn Km 71 Sn Lula","latitude":40.46595,"longitude":9.48582,"instagramHandle":"sapposentusardegna","websiteURL":"http://www.sapposentusardegna.it","phone":"+393405706659","c":7632},
+{"id":"ov-e57c2027b89248fa","name":"Pizzeria Sa Rocca","categoria":"Pizza","address":"Via Patrice Lumumba 2","latitude":40.47091,"longitude":9.48014,"tags":["pizza"],"websiteURL":"http://saroccapizzeria.jimdo.com/","phone":"+393298538027","c":7632},
+{"id":"ov-a2c1cc4e654947f8","name":"Il Cavallino","categoria":"Bar","address":"via giovanni maria angioy","latitude":40.47002,"longitude":9.48565,"facebook":"230390977164426","phone":"+393335851407","c":7632}
+]

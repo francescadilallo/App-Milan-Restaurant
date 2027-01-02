@@ -1,0 +1,6 @@
+[
+{"id":"osm-n3057815550","name":"Bar Roma","categoria":"Caffè","latitude":40.48444,"longitude":8.586,"c":7566},
+{"id":"osm-n5062184604","name":"Locanda Minerva","categoria":"Ristorante","latitude":40.44229,"longitude":8.52934,"instagramHandle":"locanda_minerva","websiteURL":"https://www.monteminervaexperience.com/","facebook":"locandaminerva","phone":"+393289226392","c":7584},
+{"id":"osm-n2517682756","name":"Bar Sport Pizzeria","categoria":"Pizza","address":"Piazza Chiesa 19","latitude":40.4843,"longitude":8.58468,"tags":["pizza"],"facebook":"101371028126330","phone":"+39079925022","hoursText":"We off","c":7566},
+{"id":"ov-6952a768bfad43c0","name":"Il Rustichello","categoria":"Pizza","address":"Strada Provinciale 28","latitude":40.48448,"longitude":8.58554,"tags":["pizza"],"instagramHandle":"rustichello_pinseria","websiteURL":"http://www.rustichellopinseria.com","phone":"+390571294048","c":7566}
+]

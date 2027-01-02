@@ -1,0 +1,20 @@
+[
+{"id":"osm-n4699065890","name":"Mex Pub","categoria":"Pub","latitude":42.42745,"longitude":13.30608,"c":5495},
+{"id":"osm-w329955911","name":"I due ladroni","categoria":"Ristorante","latitude":42.40189,"longitude":13.30842,"c":5472},
+{"id":"osm-n11366337695","name":"Pane e dolci","categoria":"Panetteria","address":"Corso Sallustio","latitude":42.43573,"longitude":13.30287,"c":5495},
+{"id":"ov-deeb88fd94d04ef1","name":"Ristorante La Mimosa","categoria":"Ristorante","address":"Corso Sallustio 30","latitude":42.43504,"longitude":13.30381,"tags":["pesce"],"phone":"+390862977921","c":5495},
+{"id":"ov-6414dbfa00fe4a3d","name":"Caffè Del Corso","categoria":"Caffè","address":"Corso Sallustio, 105","latitude":42.43586,"longitude":13.30131,"facebook":"104576574405188","phone":"+390862976558","c":5495},
+{"id":"ov-16afbade609a4f0e","name":"Ristorante La Mimosa","categoria":"Ristorante","address":"Corso Sallustio, 16","latitude":42.43133,"longitude":13.30607,"tags":["italiana"],"facebook":"341534995993277","phone":"+390862977921","c":5495},
+{"id":"ov-ee799ac937494d2b","name":"L'Antica Maniera","categoria":"Ristorante","address":"Corso Sallustio, 3","latitude":42.43064,"longitude":13.30585,"tags":["italiana"],"facebook":"133721276685738","phone":"+390862976011","c":5495},
+{"id":"ov-19c2b32460b744a4","name":"Bar Rosella Cucchiella","categoria":"Bar","address":"Corso Sallustio, 43","latitude":42.43473,"longitude":13.30376,"facebook":"197989897233288","phone":"+390862977924","c":5495},
+{"id":"ov-eb7d585b27974311","name":"Square Food and Drink","categoria":"Pizza","address":"Piazza del Municipio, 6","latitude":42.43619,"longitude":13.30137,"tags":["pizza"],"instagramHandle":"square_pizzoli","websiteURL":"http://Www.square18.it/","facebook":"242739076352014","phone":"+390862693082","c":5495},
+{"id":"ov-6eea124eaba946b3","name":"I.C.A Arrosticini","categoria":"Ristorante","address":"SS260, km 1, 300","latitude":42.4214,"longitude":13.30076,"tags":["italiana"],"websiteURL":"https://icaarrosticini.it/","facebook":"663683307391403","phone":"+390862977982","c":5495},
+{"id":"ov-38f6f030fcc14caf","name":"99 Piatti","categoria":"Ristorante","address":"Ss17 29b","latitude":42.41753,"longitude":13.3412,"tags":["italiana"],"instagramHandle":"99piatti","phone":"+393406559030","c":5472},
+{"id":"ov-606149e1c3064dc2","name":"BBONA Pizzeria romana","categoria":"Pizza","address":"Ss80, 14","latitude":42.41678,"longitude":13.34115,"tags":["pizza"],"websiteURL":"http://www.bbona.it/","facebook":"855934337607296","phone":"+3908621956991","c":5472},
+{"id":"ov-82aabf597c98435f","name":"Ristorante- Pizzeria Valle","categoria":"Pizza","address":"Strada Statale 80","latitude":42.40665,"longitude":13.30621,"tags":["italiana"],"phone":"+393383337894","c":5472},
+{"id":"ov-5ee18574fde74de6","name":"Pizzeria Tavola Calda Il Papero Giallo","categoria":"Pizza","address":"Strada Statale 80 1","latitude":42.41388,"longitude":13.33845,"tags":["pizza"],"phone":"+390862461254","c":5472},
+{"id":"ov-c6a20f84897b4a8c","name":"Bar Gelateria Del DuomoDa Lino","categoria":"Gelateria","address":"Via Amedeo Miconi","latitude":42.41946,"longitude":13.33994,"facebook":"2032369160412168","phone":"+393490591474","c":5472},
+{"id":"ov-ea1b0bc211db44f4","name":"Cervo Bianco","categoria":"Ristorante","address":"Via Dell'Aringo 86","latitude":42.4224,"longitude":13.32292,"tags":["italiana"],"phone":"+393922238256","c":5495},
+{"id":"ov-56ed5e62709a49d3","name":"Bar Marronaro","categoria":"Bar","address":"Via S. Pietro Villa, 85","latitude":42.4314,"longitude":13.31467,"websiteURL":"http://www.sisal.com","facebook":"1524443617869204","phone":"+390862977524","c":5495},
+{"id":"ov-73ce63d312e04d21","name":"Birrificio La Monna","categoria":"Pub","address":"Zona Industriale, 126","latitude":42.42372,"longitude":13.30014,"websiteURL":"http://www.birrificiolamonna.it/","facebook":"117748118801424","phone":"+393403604963","c":5495}
+]

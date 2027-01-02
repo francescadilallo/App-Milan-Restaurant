@@ -1,0 +1,9 @@
+[
+{"id":"osm-n4486660196","name":"Panificio Moretti","categoria":"Panetteria","latitude":43.97056,"longitude":12.07835,"c":3948},
+{"id":"ov-21251249c6774fe9","name":"Ristorante Mucciolini","categoria":"Ristorante","address":"Cà Seguno, 3","latitude":43.98888,"longitude":12.02618,"tags":["italiana"],"facebook":"1058753370905737","phone":"+390543980523","c":3929},
+{"id":"osm-w241931365","name":"Agriturismo Il Mulino D'Ortano","categoria":"Ristorante","address":"Località Mulino d'Ortano","latitude":43.98385,"longitude":12.09576,"instagramHandle":"ilmulinodortano","websiteURL":"http://www.ilmulinodortano.it/","facebook":"114179748592582","phone":"+39054790195","c":3938},
+{"id":"ov-ca4376ccfb15474c","name":"Ristorante Civorio","categoria":"Ristorante","address":"Via Cà Rocca, 49","latitude":43.94762,"longitude":12.03516,"tags":["italiana"],"facebook":"581345805269169","phone":"+393487693324","c":3929},
+{"id":"ov-496a3a7fe435489a","name":"Bar Romagna","categoria":"Bar","address":"Via Kennedy, 39","latitude":43.97013,"longitude":12.07745,"facebook":"390203821709205","phone":"+393272012508","c":3948},
+{"id":"ov-2581ab25d8a641b2","name":"Agriturismo A Ca' Nostra","categoria":"Ristorante","address":"Via Monte della Croce, 30","latitude":43.97374,"longitude":12.07909,"websiteURL":"http://www.agriturismoacanostra.it","facebook":"274330799338129","phone":"+390547692028","c":3948},
+{"id":"osm-n9476835728","name":"Ristorante Pizzeria Bar Da Beniamino","categoria":"Pizza","address":"Via Rocca 49","latitude":43.9476,"longitude":12.0352,"tags":["senza glutine"],"facebook":"Bar-Ristorante-Civorio-581345805269169","phone":"+390543980524","c":3929}
+]

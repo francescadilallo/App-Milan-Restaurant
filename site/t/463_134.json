@@ -1,0 +1,13 @@
+[
+{"id":"osm-w36051520","name":"Hotel Canin","categoria":"Ristorante","latitude":46.38816,"longitude":13.47371,"tags":["accessibile"],"instagramHandle":"hotelcanin","websiteURL":"http://www.hotelcanin.it","phone":"+39043354019","c":3508},
+{"id":"osm-w36051533","name":"Hotel Club Nevea","categoria":"Ristorante","latitude":46.3897,"longitude":13.47494,"tags":["accessibile"],"phone":"+39043354140","c":3508},
+{"id":"osm-w36051550","name":"Sport Hotel Forte","categoria":"Ristorante","latitude":46.38891,"longitude":13.47224,"tags":["accessibile"],"phone":"+390433544202","c":3508},
+{"id":"osm-w422961477","name":"Sončni Kanin","categoria":"Ristorante","latitude":46.35834,"longitude":13.47681,"c":3508},
+{"id":"osm-n11072672079","name":"Trattoria Al Fontanon di Goriuda","categoria":"Osteria","address":"2","latitude":46.39563,"longitude":13.43579,"tags":["regionale"],"websiteURL":"https://trattoriaalfontanon.it/","phone":"+393386750580","c":3508},
+{"id":"osm-n7953888883","name":"Bar Funivia","categoria":"Bar","address":"Piazzale Slovenia, 1","latitude":46.38705,"longitude":13.47307,"facebook":"103597645612991","phone":"+393483552037","c":3508},
+{"id":"ov-c547eab916e34169","name":"Ristorante Pizzeria Bucaneve","categoria":"Pizza","address":"Residence Bucaneve, Via Friuli, 4","latitude":46.39048,"longitude":13.47313,"tags":["italiana"],"facebook":"806745876342354","phone":"+393491634894","c":3508},
+{"id":"ov-3f91d80a88da47f3","name":"Al Poli - Sella Nevea","categoria":"Bar","address":"Sella Nevea Centro Polifunzionale","latitude":46.39038,"longitude":13.47471,"facebook":"493006734805596","phone":"+393202440711","c":3508},
+{"id":"osm-n7953888884","name":"Ai Poli","categoria":"Bar","address":"Via Carinzia","latitude":46.38908,"longitude":13.4735,"c":3508},
+{"id":"osm-n2475476740","name":"Pizzeria Montasio","categoria":"Pizza","address":"Via Friuli","latitude":46.39076,"longitude":13.47252,"tags":["pizza"],"facebook":"719813124774412","phone":"+39043354004","c":3508},
+{"id":"osm-w36051519","name":"Rifugio Divisione Julia","categoria":"Ristorante","address":"Via Friuli","latitude":46.38984,"longitude":13.47339,"c":3508}
+]

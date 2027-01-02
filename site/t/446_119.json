@@ -1,0 +1,5 @@
+[
+{"id":"ov-0a80827462f24d2e","name":"Cavallino Bianco","categoria":"Ristorante","address":"Strada Lodigiana, 19A","latitude":44.61289,"longitude":11.9352,"tags":["italiana"],"facebook":"105697236119637","phone":"+393930464495","c":3884},
+{"id":"ov-700d86fd2b0d4c34","name":"Forno Caffetteria La Fiorana","categoria":"Panetteria","address":"Via Fiorana 78 B","latitude":44.63324,"longitude":11.90401,"phone":"+390532855114","c":3884},
+{"id":"ov-ed71c7dae27143bf","name":"Bar di Bando","categoria":"Bar","address":"Via Morona","latitude":44.61306,"longitude":11.90705,"facebook":"117015302285626","c":3884}
+]

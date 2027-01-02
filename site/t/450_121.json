@@ -1,0 +1,22 @@
+[
+{"id":"osm-n13078087279","name":"Roberta","categoria":"Pizza","latitude":45.0927,"longitude":12.16909,"tags":["pizza","italiana"],"c":3462},
+{"id":"osm-n13969313397","name":"Bar Raffaello","categoria":"Caffè","latitude":45.0609,"longitude":12.18959,"c":3462},
+{"id":"osm-n13969313399","name":"Enosteria Naviglio","categoria":"Bar","latitude":45.06213,"longitude":12.18792,"c":3462},
+{"id":"osm-n13969313400","name":"Ultimo spicchio","categoria":"Pizza","latitude":45.06234,"longitude":12.18656,"tags":["pizza"],"c":3462},
+{"id":"osm-n13969341901","name":"Punto Pizza","categoria":"Pizza","latitude":45.06219,"longitude":12.18905,"tags":["pizza"],"c":3462},
+{"id":"osm-n13969341902","name":"Ottica Perin","categoria":"Caffè","latitude":45.06229,"longitude":12.18684,"c":3462},
+{"id":"osm-n13969341903","name":"Caffè Storico","categoria":"Caffè","latitude":45.06202,"longitude":12.18935,"c":3462},
+{"id":"osm-n2290230937","name":"Ristorantino ai Scalini","categoria":"Ristorante","latitude":45.03058,"longitude":12.15511,"c":3462},
+{"id":"osm-w221044041","name":"Ca' Scirocco","categoria":"Ristorante","latitude":45.04784,"longitude":12.10596,"c":3435},
+{"id":"osm-n13969313398","name":"Caffè Commercio","categoria":"Bar","address":"Piazza Matteotti, 1","latitude":45.06215,"longitude":12.18875,"facebook":"1397786056926063","phone":"+390426669232","c":3462},
+{"id":"ov-ab109457c61e4d67","name":"Ostaria La Vidara","categoria":"Ristorante","address":"Piazza San Giorgio 13","latitude":45.02179,"longitude":12.12374,"phone":"+390426312246","c":3435},
+{"id":"osm-n2290227982","name":"Trattoria la Svolta","categoria":"Osteria","address":"Riviera Giuseppe Verdi, 3","latitude":45.03047,"longitude":12.15449,"facebook":"208322822701036","phone":"+393297664438","c":3435},
+{"id":"ov-5876108f984d4b51","name":"Bar Acli","categoria":"Bar","address":"Via Gesù Crepaldi, 21","latitude":45.01773,"longitude":12.10811,"facebook":"246451472361713","phone":"+39042645470","c":3478},
+{"id":"ov-ef4563e829b6454d","name":"L'Ultimo Spicchio pizza export","categoria":"Pizza","address":"Via Groppo","latitude":45.06141,"longitude":12.18113,"tags":["pizza"],"facebook":"346760055391915","phone":"+393516190876","c":3462},
+{"id":"ov-ae9729b190c342ef","name":"Cama Caffe","categoria":"Caffè","address":"Via I Maggio, 3","latitude":45.06153,"longitude":12.19314,"facebook":"1454975157861002","phone":"+393894268395","c":3462},
+{"id":"ov-5b85472f097c4bd2","name":"Pasticceria F.lli Grandis","categoria":"Pasticceria","address":"Via Riviera Marconi, 40","latitude":45.06287,"longitude":12.18877,"facebook":"546667532148579","phone":"+390426334770","c":3462},
+{"id":"ov-37c2576927d4446c","name":"Panificio Domeneghetti dal 1957","categoria":"Panetteria","address":"Via Riviera Marconi, 42","latitude":45.06276,"longitude":12.18883,"instagramHandle":"panificio_domeneghetti","websiteURL":"https://lnk.bio/panificiodomeneghetti","facebook":"247092038757536","phone":"+390426669408","c":3462},
+{"id":"osm-n7594495279","name":"Antica Trattoria Graziella","categoria":"Osteria","address":"Via Tornova","latitude":45.09562,"longitude":12.19597,"tags":["asporto","accessibile"],"facebook":"trattoriagraziellaloreo","phone":"+390426336942","c":3462},
+{"id":"ov-593caa91cbcb4c2b","name":"La Busa da Marisa","categoria":"Ristorante","address":"Via Voltascirocco, 30","latitude":45.05197,"longitude":12.12626,"tags":["italiana"],"facebook":"1137759679689564","phone":"+390426908126","c":3435},
+{"id":"ov-f2fab6dd444440b2","name":"Ristorante Alloggio Ca Scirocco","categoria":"Ristorante","address":"Voltascirocco 10","latitude":45.04872,"longitude":12.10804,"instagramHandle":"ristorantealloggiocascirocco","websiteURL":"http://www.cascirocco.it/","phone":"+39042622417","c":3435}
+]

@@ -1,0 +1,10 @@
+[
+{"id":"osm-n4352417731","name":"Fratelli Salini","categoria":"Ristorante","address":"viale Europa 46","latitude":44.69511,"longitude":9.59705,"tags":["regionale"],"websiteURL":"https://fratellisalini.it/","facebook":"236472226822527","phone":"+390523916104","c":3667,"hours":["08:30-12:30,15:30-17:30","08:30-12:30,15:30-17:30","08:30-12:30,15:30-17:30","08:30-12:30,15:30-17:30","08:30-12:30,15:30-17:30","08:30-12:30,15:30-17:30",null],"hoursFrom":"site"},
+{"id":"osm-n4406464468","name":"Osteria Dallavalle","categoria":"Osteria","address":"Loc Cassimoreno","latitude":44.63531,"longitude":9.57609,"phone":"+390523922264","c":3668},
+{"id":"ov-8fb8bcd407b74887","name":"Agriturismo Alta Val Nure Poggio Dei Boeri","categoria":"Ristorante","address":"Località Boeri, 10a","latitude":44.64875,"longitude":9.50482,"facebook":"104003824814706","c":3668},
+{"id":"ov-7ed618f633b44597","name":"Cassimoreno","categoria":"Bar","address":"Località Cassimoreno","latitude":44.63511,"longitude":9.57566,"facebook":"415264891879139","c":3668},
+{"id":"ov-17fd19ae3fd34deb","name":"Osteria Italia da Masnantin","categoria":"Osteria","address":"Località Perotti, 22","latitude":44.65468,"longitude":9.53,"tags":["italiana"],"facebook":"310814139065604","phone":"+393475081094","c":3668},
+{"id":"ov-797117c645e44acd","name":"Chalet Rocca dei Folli","categoria":"Pizza","address":"Località Rocca dei Folli","latitude":44.64975,"longitude":9.53878,"tags":["pizza"],"websiteURL":"http://www.roccadeifolli.com","phone":"+390523924011","c":3668},
+{"id":"ov-3498fe8dedf341ab","name":"Locanda Le Querce di Rocca","categoria":"Ristorante","address":"Str. Rocca, 5","latitude":44.64996,"longitude":9.53834,"facebook":"297584891125505","phone":"+390523922425","c":3668},
+{"id":"osm-n4352417756","name":"Ristorante Italia","categoria":"Ristorante","address":"Viale Europa 82-84","latitude":44.69559,"longitude":9.59881,"instagramHandle":"albergoristoranteitalia","websiteURL":"https://albergoristoranteitalia.pc.it/","facebook":"982951828761665","phone":"+390523916119","c":3667}
+]

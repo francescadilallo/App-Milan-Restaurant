@@ -1,0 +1,7 @@
+[
+{"id":"ov-00bea44cb6cf4872","name":"Agriturismo Cambuca","categoria":"Ristorante","address":"Contrada Cambuca","latitude":37.96614,"longitude":13.08836,"facebook":"574883659270554","phone":"+393484042816","c":6591},
+{"id":"osm-n2823021707","name":"Agriturismo Tarantola","categoria":"Ristorante","address":"Contrada Tarantola 140/b","latitude":37.90747,"longitude":13.01844,"tags":["regionale","accessibile"],"websiteURL":"http://www.gorgodeldrago.it/","facebook":"529609557079124","phone":"+393473396481","c":6518},
+{"id":"ov-10c0134723e04eea","name":"Krysos Pizzeria Ristorante","categoria":"Pizza","address":"Via Sacro Cuore di Gesù","latitude":37.94987,"longitude":13.09091,"facebook":"661709973922070","phone":"+390918785286","c":6591},
+{"id":"ov-f8b10c8288e24d7d","name":"Scalia Mario","categoria":"Bar","address":"Via Vittorio Emanuele in Grisì, 17","latitude":37.95264,"longitude":13.09247,"facebook":"348542556091020","phone":"+390918905176","c":6591},
+{"id":"ov-26a1d40725cb4d14","name":"Dolce Vista Ristorante Alcamo","categoria":"Ristorante","address":"contrada piano marrano","latitude":37.97587,"longitude":13.00342,"facebook":"128560313679659","phone":"+393336365087","c":6518}
+]

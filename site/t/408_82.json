@@ -1,0 +1,17 @@
+[
+{"id":"osm-n3605338199","name":"I Fenicotteri","categoria":"Caffè","latitude":40.87752,"longitude":8.26457,"c":7574},
+{"id":"osm-n6327564644","name":"La Perla del Golfo","categoria":"Ristorante","latitude":40.8687,"longitude":8.23651,"c":7574},
+{"id":"osm-n9920413534","name":"Sa Pintadera","categoria":"Ristorante","latitude":40.88085,"longitude":8.23678,"c":7574},
+{"id":"osm-w279144210","name":"Trattoria da Antonio e Margherita","categoria":"Osteria","latitude":40.83761,"longitude":8.24552,"c":7574},
+{"id":"ov-3a66df0388f44cf4","name":"Sa Braja","categoria":"Ristorante","address":"Località, Via Ezzi Mannu","latitude":40.85973,"longitude":8.26283,"tags":["italiana"],"facebook":"460112804789936","phone":"+393464747555","c":7574},
+{"id":"osm-n6340619586","name":"Bar Mercurio","categoria":"Caffè","address":"Piazza Leonardo da Vinci 5","latitude":40.83687,"longitude":8.24456,"c":7574},
+{"id":"osm-n7965302786","name":"Il Kiosco Beach","categoria":"Caffè","address":"Sp34","latitude":40.89308,"longitude":8.24721,"instagramHandle":"il_kiosco_beach_stintino","websiteURL":"https://www.sardiniaexperience.com/","facebook":"160593310723723","phone":"+393389242585","c":7574},
+{"id":"osm-w279143511","name":"Ristorante da Franco","categoria":"Ristorante","address":"Sp34, 4","latitude":40.83717,"longitude":8.24548,"facebook":"110294668755040","phone":"+390796763199","c":7574},
+{"id":"ov-e11b12eb9dd14c85","name":"Fiume Santo Beach Club","categoria":"Ristorante","address":"Spiaggia Fiume Santo (stagno di pilo)","latitude":40.85861,"longitude":8.28857,"facebook":"105422255954815","phone":"+393513163444","c":7568},
+{"id":"ov-ab950380f87e4897","name":"Sapores Antigos","categoria":"Ristorante","address":"Via Enrico Fermi, 4","latitude":40.83664,"longitude":8.24382,"tags":["italiana"],"facebook":"100113448386708","phone":"+39079534076","c":7574},
+{"id":"ov-9076438ba69842f3","name":"Albanella Beach Club","categoria":"Ristorante","address":"Via Ezzi Mannu","latitude":40.86717,"longitude":8.27758,"facebook":"105062791670173","phone":"+393669563441","c":7568},
+{"id":"osm-n13058189391","name":"Biscottificio Demelas","categoria":"Pasticceria","address":"Via Guglielmo Marconi, 3","latitude":40.83758,"longitude":8.24552,"websiteURL":"https://www.biscottificiodemelas.it/","facebook":"459979210814949","phone":"+39079534016","c":7574},
+{"id":"ov-3bf6901188dc45aa","name":"Trattoria da Antonio e Margherita","categoria":"Osteria","address":"Via Guglielmo Marconi, 7","latitude":40.85304,"longitude":8.29014,"tags":["italiana"],"facebook":"278944899513747","phone":"+393932762344","c":7568},
+{"id":"ov-47fee004552d4cfd","name":"Agriturismo Depalmas","categoria":"Ristorante","address":"località Preddu Nieddu","latitude":40.89312,"longitude":8.2473,"websiteURL":"http://www.agriturismodepalmas.com/","facebook":"269996716832775","phone":"+39079523129","c":7574},
+{"id":"ov-8cbed68b7d4b41d4","name":"Agriturismo Depalmas","categoria":"Ristorante","address":"località Preddu Nieddu","latitude":40.89739,"longitude":8.24373,"websiteURL":"http://www.agriturismodepalmas.com/","facebook":"269996716832775","phone":"+39079523129","c":7574}
+]

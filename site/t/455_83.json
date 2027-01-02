@@ -1,0 +1,15 @@
+[
+{"id":"osm-n7904495381","name":"Red Iris Cafè","categoria":"Caffè","address":"Via Circonvallazione 1","latitude":45.53508,"longitude":8.31246,"facebook":"1407794099504511","phone":"+390161879051","hours":["06:30-14:00","06:30-20:30","06:30-20:30","06:30-20:30","06:30-24:00","06:30-24:00","07:00-14:30"],"c":373},
+{"id":"osm-n8232635237","name":"La sosta","categoria":"Caffè","latitude":45.52904,"longitude":8.38638,"c":345},
+{"id":"osm-w248214941","name":"Agriturismo Samarcanda","categoria":"Ristorante","latitude":45.54789,"longitude":8.36751,"tags":["italiana"],"c":349},
+{"id":"ov-251e02f49d45405c","name":"Antichi Sapori","categoria":"Ristorante","address":"Corso 25 Luglio, 21","latitude":45.55542,"longitude":8.3844,"facebook":"881434701912533","phone":"+393285332555","c":349},
+{"id":"ov-f2e92d74b46a435b","name":"Ristorante Aquila Nera","categoria":"Ristorante","address":"Corso Umberto I 172","latitude":45.5057,"longitude":8.39023,"websiteURL":"http://www.ristoranteaquilanera.net/","phone":"+390161869014","c":315},
+{"id":"osm-w227123344","name":"Ristorante Aquila Nera","categoria":"Ristorante","address":"Corso Umberto Ⅰ, 177","latitude":45.50983,"longitude":8.38729,"tags":["regionale"],"websiteURL":"http://www.ristoranteaquilanera.net/","facebook":"609719489094556","phone":"+393314507211","c":315},
+{"id":"ov-d43df57b9326491b","name":"Vietri’s bar","categoria":"Ristorante","address":"Corso XXV Luglio, 22","latitude":45.55541,"longitude":8.38452,"facebook":"145344131991483","phone":"+393792522803","c":349},
+{"id":"ov-4513eb03e4204388","name":"Bar \"TiroVino\"","categoria":"Ristorante","address":"Piazza Pierino Pignolo, 5","latitude":45.55479,"longitude":8.38531,"facebook":"959041724177303","phone":"+39016388237","c":349},
+{"id":"ov-8b31a87b3839478f","name":"Magrega Padel Club","categoria":"Bar","address":"Piazza Vittime di Bologna","latitude":45.52992,"longitude":8.38331,"websiteURL":"https://tpra.fitp.it/ITA/altro/Scheda_torneo.fit?IdTorneo=112400","facebook":"101888599635679","phone":"+3901611744277","c":345},
+{"id":"osm-n12949345345","name":"Ristobar La casetta","categoria":"Ristorante","address":"Via Roma, 75","latitude":45.52072,"longitude":8.38716,"facebook":"814457885297264","phone":"+393382455232","c":345},
+{"id":"osm-w288472050","name":"Ristorante Nazionale","categoria":"Ristorante","address":"Via Roma, 9","latitude":45.55622,"longitude":8.38379,"tags":["regionale"],"facebook":"120443824678958","phone":"+393385059085","c":349},
+{"id":"ov-b0eeedb82d204b86","name":"Ristorante Aquila Nera","categoria":"Caffè","address":"Via Umberto Ceva, 161","latitude":45.502,"longitude":8.38919,"websiteURL":"http://www.ristoranteaquilanera.net/","facebook":"103555809129573","c":315},
+{"id":"ov-945fa8b4ef6f4019","name":"Osteria Le Due Canaglie","categoria":"Osteria","address":"Via Umberto I 31","latitude":45.53793,"longitude":8.31413,"phone":"+39336745438","c":373}
+]

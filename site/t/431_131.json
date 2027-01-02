@@ -1,0 +1,12 @@
+[
+{"id":"osm-n1388701894","name":"Circolo A.C.L.I.","categoria":"Caffè","latitude":43.13996,"longitude":13.19495,"c":4054},
+{"id":"osm-n715859307","name":"Trattoria","categoria":"Osteria","latitude":43.14119,"longitude":13.19108,"c":4054},
+{"id":"osm-n6105879130","name":"L'Eremo","categoria":"Ristorante","address":"Località Bistocco 3","latitude":43.13735,"longitude":13.16137,"tags":["italiana"],"facebook":"103719932129561","phone":"+393298026667","c":4054},
+{"id":"ov-d8d1138ce1c04b67","name":"Forno a Legna Frinconi","categoria":"Panetteria","address":"Località Sfercia, 8","latitude":43.11046,"longitude":13.12707,"facebook":"429891440431154","phone":"+393895398130","c":4055},
+{"id":"ov-7a48c470c2f84e6b","name":"Valleverde","categoria":"Ristorante","address":"Località Valleverde","latitude":43.14117,"longitude":13.19097,"websiteURL":"http://www.trattoriacasavacanzecaldarola.it/la_trattoria.html","facebook":"368514626534839","phone":"+390733905573","c":4054},
+{"id":"osm-n3178674471","name":"Bar trattoria La cantinella","categoria":"Osteria","address":"Piazza Santa Maria 1","latitude":43.17567,"longitude":13.18886,"tags":["italiana"],"websiteURL":"http://serrapetrona.infoisinfo.it/cerca/decorazioni-per-bagno-e-cucina","facebook":"312577825554861","phone":"+390733908112","c":4097},
+{"id":"osm-n3538734432","name":"Clemi's Bar","categoria":"Caffè","address":"Strada Statale 77 della Val di Chienti","latitude":43.11167,"longitude":13.13076,"facebook":"405634666215774","phone":"+393356298174","c":4055},
+{"id":"ov-e50ba7487a504731","name":"Petronius","categoria":"Ristorante","address":"Via A. Moro, 1","latitude":43.17493,"longitude":13.19309,"tags":["italiana"],"facebook":"360803074390","phone":"+390733908291","c":4097},
+{"id":"ov-0d1ba61cd4234452","name":"Osteria Da Remo","categoria":"Osteria","address":"Via Umberto I 28","latitude":43.17555,"longitude":13.19011,"phone":"+393337445319","c":4097},
+{"id":"osm-n715859299","name":"Chiosco Bar","categoria":"Bar","address":"Via Valleverde","latitude":43.14123,"longitude":13.19099,"phone":"+390733905573","c":4054}
+]

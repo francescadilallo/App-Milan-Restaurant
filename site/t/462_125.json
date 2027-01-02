@@ -1,0 +1,11 @@
+[
+{"id":"osm-n2163663183","name":"Osteria Cellina","categoria":"Bar","latitude":46.26696,"longitude":12.51575,"c":6922},
+{"id":"osm-n2163702822","name":"Bar Mario","categoria":"Bar","latitude":46.26755,"longitude":12.51783,"c":6922},
+{"id":"osm-n2163756068","name":"Bar K2","categoria":"Bar","latitude":46.26913,"longitude":12.51127,"c":6922},
+{"id":"osm-w36023223","name":"Casera Casavento","categoria":"Ristorante","latitude":46.26822,"longitude":12.59857,"c":6922},
+{"id":"osm-n2163660760","name":"Gelateria Bar da Criss","categoria":"Gelateria","address":"Piazza S. Giorgio, 14","latitude":46.26657,"longitude":12.51562,"facebook":"333900293835491","phone":"+390427878244","c":6922},
+{"id":"osm-n2163747009","name":"Panificio Caffetteria Giuseppe","categoria":"Caffè","address":"Via A. Giordani, 24","latitude":46.26867,"longitude":12.51479,"facebook":"846414348887628","phone":"+390427878172","c":6922},
+{"id":"ov-1374c4a004074363","name":"panetteria da giuseppe","categoria":"Panetteria","address":"Via A. Giordani, 24","latitude":46.26799,"longitude":12.51423,"phone":"+390427878172","c":6922},
+{"id":"osm-n2163660765","name":"Panificio De Giusti","categoria":"Panetteria","address":"Via Roma, 19","latitude":46.26681,"longitude":12.51504,"facebook":"108810278454801","phone":"+390427878071","c":6922},
+{"id":"ov-eda2ba231af746e0","name":"New Tre Pini","categoria":"Bar","address":"via despolei, 2","latitude":46.26461,"longitude":12.5011,"facebook":"1884269335139747","phone":"+393472268327","c":6922}
+]

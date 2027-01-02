@@ -1,0 +1,12 @@
+[
+{"id":"osm-n13946133780","name":"Circolo ACLI","categoria":"Caffè","latitude":42.64456,"longitude":12.34463,"hours":["10:00-15:00","10:00-15:00","10:00-15:00","10:00-15:00","10:00-15:00","10:00-15:00","10:00-15:00"],"c":4495},
+{"id":"osm-w554885361","name":"Ristorante Il Castagneto","categoria":"Ristorante","address":"Via Guglielmo Marconi 26","latitude":42.65748,"longitude":12.34786,"tags":["italiana","regionale"],"facebook":"ristoranteaviglianoumbro","phone":"+3907441991122","hours":[null,"12:00-15:00,18:00-23:00","12:00-15:00,18:00-23:00","12:00-15:00,18:00-23:00","12:00-15:00,18:00-23:00","12:00-15:00,18:00-23:00","12:00-15:00,18:00-23:00"],"c":4495},
+{"id":"osm-n3202779775","name":"Ristorante Semiramide","categoria":"Pizza","address":"Via Pian dell'Ara 1","latitude":42.66957,"longitude":12.33599,"tags":["italiana","pizza","regionale","vegano","vegetariano","dehor"],"instagramHandle":"ristorante_semiramide","websiteURL":"https://www.ristorantesemiramide.it/","facebook":"243461682446975","phone":"+390744951008","hours":["12:00-14:30,19:30-23:00",null,"12:00-14:30,19:30-23:00","12:00-14:30,19:30-23:00","12:00-14:30,19:30-23:00","12:00-14:30,19:30-23:00","12:00-14:30,19:30-23:00"],"c":4480},
+{"id":"osm-n10807037805","name":"Circolo di Toscolano","categoria":"Caffè","latitude":42.65839,"longitude":12.35053,"c":4495},
+{"id":"osm-n3202755490","name":"Bar Della Porta","categoria":"Bar","latitude":42.66862,"longitude":12.33782,"c":4480},
+{"id":"osm-w450876285","name":"Parco Aiola","categoria":"Bar","latitude":42.63199,"longitude":12.30376,"c":4477},
+{"id":"ov-2b8b7fe51e904613","name":"Bistrot Del Borgo Caffè Cucina Vini","categoria":"Vineria","address":"Via Umberto I 39","latitude":42.68333,"longitude":12.31667,"tags":["italiana"],"phone":"+3907441923220","c":4480},
+{"id":"osm-w843688148","name":"Pasticceria Caiello","categoria":"Pasticceria","address":"Via Vittorio Emanuele 1d","latitude":42.62085,"longitude":12.30479,"c":4477},
+{"id":"ov-cdca62929e314fbe","name":"Nonna Vera Home Restaurant","categoria":"Ristorante","address":"Via delle Torri 8","latitude":42.65823,"longitude":12.34978,"phone":"+393483825054","c":4495},
+{"id":"ov-a0d5a502920344d5","name":"Agriturismo Cerqueti","categoria":"Ristorante","address":"Vocabolo cerqueti","latitude":42.69891,"longitude":12.33834,"tags":["italiana"],"websiteURL":"https://www.cerqueti.it/","facebook":"666487263399596","phone":"+393391767922","c":4469}
+]

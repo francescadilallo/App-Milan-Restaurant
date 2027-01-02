@@ -1,0 +1,14 @@
+[
+{"id":"osm-n12028877725","name":"Albergo Ristorante Wulfenia da Livio","categoria":"Ristorante","address":"8","latitude":46.55744,"longitude":13.27853,"tags":["italiana","vegetariano","senza glutine","dehor"],"websiteURL":"http://www.livio.at/","facebook":"290017071050059","phone":"+436766606280","hours":["11:30-20:30","11:30-20:30","11:30-20:30","11:30-20:30","11:30-20:30","11:30-20:30","11:30-20:30"],"holidayHours":"11:30-20:30","c":3557},
+{"id":"osm-w150014472","name":"NIVIS Restaurant & Bar","categoria":"Hamburgheria","address":"Sonnenalpe Naßfeld 106","latitude":46.56249,"longitude":13.27445,"tags":["regionale","asiatica","messicana","german","ramen","burger"],"instagramHandle":"nivis_restaurant_apresski","websiteURL":"https://www.restaurant-nivis.at","phone":"+4366499487214","hours":["10:30-21:30","10:30-21:30","10:30-21:30","10:30-21:30","10:30-21:30","10:30-21:30","10:30-21:30"],"c":3557},
+{"id":"osm-n1351410452","name":"Dal Biondo","categoria":"Bar","latitude":46.50808,"longitude":13.27731,"c":3557},
+{"id":"osm-n1878086368","name":"Kofelalm","categoria":"Ristorante","latitude":46.56119,"longitude":13.25244,"tags":["regionale"],"c":3557},
+{"id":"osm-n455523076","name":"Berghof","categoria":"Ristorante","latitude":46.56033,"longitude":13.27598,"c":3557},
+{"id":"osm-w36012729","name":"Casera Rio Secco","categoria":"Ristorante","latitude":46.54452,"longitude":13.20505,"c":3540},
+{"id":"osm-w36012739","name":"Agriturismo Malga Tratten","categoria":"Ristorante","latitude":46.54604,"longitude":13.29997,"tags":["accessibile"],"c":3557},
+{"id":"osm-w36008937","name":"Kabrio","categoria":"Ristorante","address":"13","latitude":46.55973,"longitude":13.2761,"tags":["italiana"],"websiteURL":"http://www.kabrio.at","facebook":"283748805080568","phone":"+436766606280","c":3557},
+{"id":"ov-189548dc91504dc0","name":"Settepicche Ristobar","categoria":"Ristorante","address":"Frazione Aupa, 3","latitude":46.50663,"longitude":13.26008,"facebook":"100671385821906","phone":"+393516717549","c":3557},
+{"id":"osm-w36013224","name":"Agriturismo La Vecchia Latteria","categoria":"Ristorante","address":"Frazione Studena Bassa 37","latitude":46.52113,"longitude":13.27278,"tags":["regionale"],"facebook":"116158881729943","phone":"+3903939635591","c":3557},
+{"id":"ov-7784a00205334df6","name":"Malga Glazzat","categoria":"Ristorante","address":"Glazzat Alto","latitude":46.51728,"longitude":13.24919,"instagramHandle":"malgaglazzat","websiteURL":"http://www.malgaglazzat.it/","facebook":"871088249746715","phone":"+393771892939","c":3557},
+{"id":"ov-ce9297120b1b4127","name":"Rifugio Laugiane","categoria":"Ristorante","address":"Monte Zoncolan","latitude":46.52957,"longitude":13.21761,"tags":["italiana"],"websiteURL":"http://www.laugiane.it/","facebook":"750626568297576","phone":"+393286081160","c":3557}
+]

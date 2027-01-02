@@ -1,0 +1,18 @@
+[
+{"id":"osm-n2599764357","name":"Al Centro Bar & Sport","categoria":"Bar","latitude":46.46423,"longitude":12.69289,"c":3587},
+{"id":"osm-w35985968","name":"Speck Stube","categoria":"Ristorante","latitude":46.46815,"longitude":12.68418,"tags":["regionale","dehor"],"c":3587},
+{"id":"osm-w35985971","name":"Malga Malins","categoria":"Ristorante","latitude":46.49423,"longitude":12.69499,"c":3562},
+{"id":"osm-w35985973","name":"Casera Festons","categoria":"Ristorante","latitude":46.48325,"longitude":12.68451,"c":3587},
+{"id":"osm-w384572045","name":"Malga Casera Razzo","categoria":"Ristorante","latitude":46.4783,"longitude":12.60859,"tags":["regionale"],"websiteURL":"https://www.regolavigo.org/","c":3187},
+{"id":"osm-n3956267271","name":"Albergo Neider","categoria":"Ristorante","address":"38","latitude":46.46735,"longitude":12.68413,"phone":"+39043386098","c":3587},
+{"id":"osm-n3956270619","name":"Pizzeria Pame Stifl","categoria":"Pizza","address":"3b","latitude":46.46814,"longitude":12.68502,"tags":["italiana","pizza"],"websiteURL":"http://www.sauris.org/","facebook":"530037467038647","phone":"+39043386242","c":3587},
+{"id":"osm-w35951769","name":"Agriturismo Monte Ruke","categoria":"Ristorante","address":"72","latitude":46.45987,"longitude":12.69287,"websiteURL":"http://www.agriturismomonterucke.it","phone":"+393396166143","c":3587},
+{"id":"osm-w35985960","name":"Albergo Ristorante Borgo Velt","categoria":"Ristorante","address":"78","latitude":46.46766,"longitude":12.69638,"phone":"+39043386211","c":3587},
+{"id":"ov-61f2b79b2a0f44a6","name":"Pizzeria Swami di Spangaro Katia Gaberchek Rudy","categoria":"Pizza","address":"Frazione Sauris di Sopra 3","latitude":46.46796,"longitude":12.68517,"tags":["pizza"],"phone":"+39043386242","c":3587},
+{"id":"ov-7025856d07e947a3","name":"Sauris da Fausto","categoria":"Ristorante","address":"Frazione Sauris di Sopra, 36","latitude":46.46816,"longitude":12.68506,"facebook":"1961967294017378","c":3587},
+{"id":"ov-911bab83dc6d44e9","name":"Rifugio Casera Tartoi","categoria":"Ristorante","address":"Località Tartoi","latitude":46.44677,"longitude":12.60961,"instagramHandle":"rifugiocaseratartoi","websiteURL":"https://rifugiocaseratartoi.it/","facebook":"112448694432733","phone":"+393516095199","c":3523},
+{"id":"ov-3f9f80a2fe554ea1","name":"Agriturismo Monte Ruke","categoria":"Ristorante","address":"Sauris di Sopra 51","latitude":46.46773,"longitude":12.68219,"websiteURL":"http://www.agriturismomonterucke.it","phone":"+393396166143","c":3587},
+{"id":"ov-87fe19a629ad49b0","name":"Zahrebeer","categoria":"Pub","address":"Sauris di Sopra, 50","latitude":46.46809,"longitude":12.6829,"instagramHandle":"zahrebeer","websiteURL":"http://www.zahrebeer.com/","facebook":"374837219351007","phone":"+390433866314","c":3587},
+{"id":"osm-n11156178344","name":"Zeile","categoria":"Ristorante","address":"Sauris di Sopra, 53","latitude":46.46668,"longitude":12.68121,"tags":["italiana"],"facebook":"Zeile.ristobar","phone":"+39043386284","c":3587},
+{"id":"ov-56f89af6226f4e7b","name":"C'entro BAR & Co.","categoria":"Bar","address":"localita velt 70","latitude":46.46453,"longitude":12.69326,"facebook":"950549791702630","phone":"+39043386093","c":3587}
+]

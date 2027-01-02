@@ -1,0 +1,7 @@
+[
+{"id":"osm-n7760902615","name":"Le Petit Grenier","categoria":"Caffè","latitude":45.67849,"longitude":7.23813,"c":1039},
+{"id":"osm-n9823447217","name":"Zambelli","categoria":"Panetteria","latitude":45.61062,"longitude":7.20057,"tags":["pizza"],"c":1101},
+{"id":"ov-4c8a30c538ce4ae7","name":"Hermitage Bar e Self Service Pila","categoria":"Ristorante","latitude":45.66961,"longitude":7.2949,"facebook":"541003066373369","c":1062},
+{"id":"osm-n6511268366","name":"Il Noce e la Strega","categoria":"Ristorante","address":"Frazione Champleval Dessous 1","latitude":45.69606,"longitude":7.22458,"websiteURL":"https://www.ilnoceelastrega.it","phone":"+39016595395","c":1105},
+{"id":"osm-w292747025","name":"Lo Baoutson","categoria":"Ristorante","address":"Località Pila","latitude":45.66961,"longitude":7.29462,"websiteURL":"http://lobaoutson.com/","facebook":"265575116901521","phone":"+393495141647","c":1062}
+]

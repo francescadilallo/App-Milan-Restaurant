@@ -1,0 +1,9 @@
+[
+{"id":"osm-n3750645052","name":"Casa Loa","categoria":"Ristorante","address":"16","latitude":44.45417,"longitude":7.10616,"tags":["vegetariano"],"instagramHandle":"casaloa","websiteURL":"https://www.casaloa.com/","phone":"+393479914625","c":597,"hours":["11:45-14:00,18:00-22:00","11:45-14:00,18:00-22:00","11:45-14:00,18:00-22:00","11:45-14:00,18:00-22:00",null,null,"10:00-17:00"],"hoursFrom":"site"},
+{"id":"osm-n5838829079","name":"Bar Locanda Pizzeria Il Cavallo bianco","categoria":"Pizza","latitude":44.49842,"longitude":7.17953,"c":590},
+{"id":"osm-n5865841801","name":"Agriturismo Lou Bau","categoria":"Ristorante","latitude":44.44624,"longitude":7.10266,"tags":["italiana"],"c":597},
+{"id":"osm-n13451136701","name":"Brieis Relais Alpino","categoria":"Ristorante","address":"Borgata Brieis 1","latitude":44.46388,"longitude":7.10001,"instagramHandle":"brieis_relais_alpino","websiteURL":"https://www.brieis.it/brieis-relais-alpino","c":597},
+{"id":"osm-n13326549665","name":"La Cusino","categoria":"Ristorante","address":"Borgata Chiesa 8","latitude":44.48295,"longitude":7.17951,"tags":["italiana"],"websiteURL":"https://lacusino.it/","facebook":"359058617291720","phone":"+393386834448","c":538},
+{"id":"ov-2fca0ff81b2e4c62","name":"I 3 Scalin","categoria":"Ristorante","address":"Borgata Reinero, 16","latitude":44.45423,"longitude":7.10594,"tags":["italiana"],"facebook":"100507035197442","phone":"+393455798110","c":597},
+{"id":"ov-36f895af61cc4dcc","name":"Magno Locanda","categoria":"Ristorante","address":"Via Don Giacomo Mascarello, 1","latitude":44.40108,"longitude":7.17149,"facebook":"105806578826925","phone":"+3901711988390","c":531}
+]

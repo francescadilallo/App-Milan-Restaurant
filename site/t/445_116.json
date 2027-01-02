@@ -1,0 +1,15 @@
+[
+{"id":"osm-n1558290115","name":"Osteria dei Fabbri","categoria":"Osteria","latitude":44.59857,"longitude":11.65459,"c":3863},
+{"id":"osm-n2309292388","name":"Centro Sociale Fiorentina","categoria":"Bar","latitude":44.53255,"longitude":11.62548,"c":3861},
+{"id":"osm-n2309287465","name":"Agriturismo Il Murello","categoria":"Ristorante","address":"Via Fiorentina 3780","latitude":44.53152,"longitude":11.62339,"tags":["regionale"],"instagramHandle":"agriturismoilmurello","websiteURL":"http://www.agriturismoilmurello.it","phone":"+390516962054","c":3861},
+{"id":"osm-n365164629","name":"Agriturismo Aia Cavicchio","categoria":"Ristorante","address":"Via Fiorentina, 3302a","latitude":44.52681,"longitude":11.62623,"phone":"+390516965239","c":3861},
+{"id":"ov-a795df0bf6df43a8","name":"ristorante Cavok","categoria":"Ristorante","address":"Via Madonna Bottarda, 5","latitude":44.59844,"longitude":11.65456,"tags":["italiana"],"websiteURL":"http://www.ristorantecavok.it/","facebook":"107005351496411","phone":"+393206310346","c":3863},
+{"id":"ov-749b85a8e5fc420b","name":"Monier Ristorante Pizzeria","categoria":"Pizza","address":"Via Provinciale Superiore 99","latitude":44.58878,"longitude":11.6317,"tags":["pizza"],"phone":"+39051883600","c":3863},
+{"id":"ov-f1883766081f44ad","name":"Il Borgo del riso","categoria":"Ristorante","address":"Via Rondanina 12","latitude":44.56035,"longitude":11.62781,"websiteURL":"https://ilborgodelriso.it/","c":3863},
+{"id":"ov-a3c8e7431a7e4647","name":"Baker's Shop","categoria":"Panetteria","address":"Via Sant' Elena, 32","latitude":44.58724,"longitude":11.61246,"facebook":"916296681892991","phone":"+39051883907","c":3863},
+{"id":"ov-ed049fa606aa47fe","name":"Pizzeria Lievito Padre","categoria":"Pizza","address":"Via Sant' Elena, 53","latitude":44.58724,"longitude":11.61176,"tags":["pizza"],"facebook":"232338079969336","phone":"+393275637367","c":3863},
+{"id":"ov-fd7c82497c6d4fef","name":"Al Ritrovo da Dino","categoria":"Pizza","address":"Via Sant'Elena, 53","latitude":44.58722,"longitude":11.61164,"tags":["pizza"],"facebook":"226853854181133","phone":"+39051883311","c":3863},
+{"id":"ov-1961aa65dc654701","name":"Bonetti Stefano & Dante Panificio","categoria":"Panetteria","address":"Via Selva 24","latitude":44.55674,"longitude":11.62788,"phone":"+390516907179","c":3863},
+{"id":"osm-n1558306810","name":"Ristorante Bar Al Tiro","categoria":"Ristorante","address":"Via Valle, 5","latitude":44.59089,"longitude":11.67772,"facebook":"199527320107","phone":"+39051881795","c":3863},
+{"id":"osm-n1541211165","name":"Locanda Pincelli","categoria":"Ristorante","address":"via Selva 52","latitude":44.55662,"longitude":11.62762,"tags":["dehor"],"instagramHandle":"locandapincelli","websiteURL":"https://www.locandapincelli.it/","facebook":"342588239147326","phone":"+390516907003","c":3863}
+]

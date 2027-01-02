@@ -1,0 +1,8 @@
+[
+{"id":"osm-w61925530","name":"Picnic Orso Bruno","categoria":"Bar","latitude":46.26398,"longitude":10.95063,"c":2919},
+{"id":"ov-848e4198484941ec","name":"Albergo ristorante Al capriolo","categoria":"Ristorante","address":"Frazione Cantier, Località Tovel","latitude":46.2636,"longitude":10.94635,"phone":"+390463451405","c":2919},
+{"id":"ov-e2b2bca1d0c54d94","name":"Madonna di Campiglio","categoria":"Ristorante","address":"Grostè","latitude":46.21493,"longitude":10.90046,"tags":["italiana"],"websiteURL":"http://www.groste.it/","facebook":"105711008626278","c":2917},
+{"id":"osm-n771959022","name":"Chalet Tovel","categoria":"Ristorante","address":"Lago di Tovel","latitude":46.26389,"longitude":10.95274,"tags":["regionale"],"instagramHandle":"chaletovel","websiteURL":"http://www.chaletovel.it/","facebook":"298755986905704","phone":"+390463450090","c":2919},
+{"id":"osm-w61925531","name":"Albergo Lago Rosso","categoria":"Ristorante","address":"Località Lago di Tovel","latitude":46.2603,"longitude":10.94399,"tags":["italiana"],"websiteURL":"http://www.albergolagorosso.it/","facebook":"www.albergolagorosso.it","phone":"+390463451242","c":2919},
+{"id":"osm-w61925517","name":"Al Capriolo","categoria":"Ristorante","address":"Via Tovel, 150","latitude":46.29435,"longitude":10.9744,"facebook":"291597021439519","phone":"+390463451405","c":2919}
+]

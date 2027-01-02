@@ -1,0 +1,23 @@
+[
+{"id":"osm-n10370276485","name":"Zorro Mega Pizza Service","categoria":"Pizza","latitude":40.62956,"longitude":9.67912,"tags":["pizza"],"c":7663},
+{"id":"osm-n5825391157","name":"Bar Flori","categoria":"Caffè","latitude":40.62788,"longitude":9.67724,"c":7663},
+{"id":"osm-n9128450317","name":"Bar Tabacchi Burnella","categoria":"Caffè","latitude":40.68878,"longitude":9.63752,"c":7663},
+{"id":"osm-w422485294","name":"Bar Pizzeria Arghentu de Mare","categoria":"Pizza","address":"24","latitude":40.63133,"longitude":9.69396,"tags":["pizza"],"c":7663},
+{"id":"ov-500ad24232734419","name":"San Lorenzo di Budoni","categoria":"Bar","address":"Budoni 88","latitude":40.68136,"longitude":9.68021,"facebook":"489851484377254","c":7593},
+{"id":"ov-59a81843fa914e08","name":"Bar Brunella","categoria":"Bar","address":"Corso Guglielmo Marconi, 6","latitude":40.68811,"longitude":9.6361,"facebook":"104381721439129","phone":"+390784826159","c":7663},
+{"id":"ov-8fe447a67ec94465","name":"Agriturismo predasrujas di Laura e Gianpaolo","categoria":"Ristorante","address":"Località Predas Rujas","latitude":40.64437,"longitude":9.67868,"facebook":"259704424213197","phone":"+393393224746","c":7663},
+{"id":"osm-n1723336943","name":"Agriturismo Muru Idda","categoria":"Ristorante","address":"Località San Lorenzo","latitude":40.67942,"longitude":9.67946,"tags":["regionale"],"websiteURL":"http://agriturismomuruidda.oneminutesite.it","facebook":"Agriturismo-Muru-Idda-78278954631","phone":"+393385257502","c":7593},
+{"id":"osm-w181561571","name":"Agriturismo Su Vrau","categoria":"Ristorante","address":"Località Su Vrau","latitude":40.62399,"longitude":9.69671,"instagramHandle":"su_vrau","websiteURL":"http://www.agriturismosuvrau.com","facebook":"Su-Vrau-101711843243777","phone":"+390784829010","c":7663},
+{"id":"ov-6c84cb9c4b864867","name":"Bar Satta Lucia","categoria":"Bar","address":"Località Tamarispa 1","latitude":40.68035,"longitude":9.66597,"phone":"+390784861121","c":7593},
+{"id":"ov-4144656812474d04","name":"Tenuta Su VRAU","categoria":"Ristorante","address":"Località'Su Vrau","latitude":40.62907,"longitude":9.67846,"instagramHandle":"su_vrau","websiteURL":"http://www.agriturismosuvrau.com","c":7663},
+{"id":"ov-378f4ead13f34d14","name":"Bar 500","categoria":"Vineria","address":"Piazza Guglielmo Marconi 12","latitude":40.68852,"longitude":9.63707,"phone":"+393274249610","c":7663},
+{"id":"ov-a3c87f65dd794397","name":"Al Grano Pizzeria","categoria":"Pizza","address":"Via Cristoforo Colombo 3","latitude":40.68225,"longitude":9.63474,"tags":["pizza"],"phone":"+390784846005","c":7663},
+{"id":"ov-5bcef0b568814555","name":"Bar Antico Terrazzo","categoria":"Vineria","address":"Via Eleonora D'Arborea 16","latitude":40.62741,"longitude":9.67908,"phone":"+393773404123","c":7663},
+{"id":"ov-415017269f614537","name":"Bar Nuovo di Sanna Augusto","categoria":"Bar","address":"Via Liberazione, 11","latitude":40.62946,"longitude":9.67905,"facebook":"106824864323167","c":7663},
+{"id":"ov-ff0d0b7cc5f44169","name":"Bar Caffetteria il Sole","categoria":"Caffè","address":"Via Liberazione, 60","latitude":40.62967,"longitude":9.68194,"facebook":"1815370345150178","phone":"+393421441259","c":7663},
+{"id":"ov-56ea4b1f786d4e8e","name":"BAR TORPÈ di Lai Stefania","categoria":"Ristorante","address":"Via Liberazione, 8","latitude":40.62978,"longitude":9.68047,"facebook":"226511937471356","phone":"+393245684568","c":7663},
+{"id":"ov-ca650be75203467c","name":"La locanda di Zorro","categoria":"Ristorante","address":"Via Madonna del Rimedio, 5","latitude":40.62949,"longitude":9.67911,"tags":["italiana"],"facebook":"796482523795305","phone":"+393471358310","c":7663},
+{"id":"ov-27ab02fc746c4edb","name":"Da Peppe Burgers & Pizza","categoria":"Hamburgheria","address":"Via Michele Pala, 14","latitude":40.62925,"longitude":9.67781,"tags":["burger"],"facebook":"164293230970500","phone":"+393274239678","c":7663},
+{"id":"ov-3ff957561d8f4242","name":"Ristorante Su Debieddu","categoria":"Ristorante","address":"Via Saba, 65 Borgo di San Lorenzo","latitude":40.68162,"longitude":9.67723,"tags":["italiana"],"instagramHandle":"ristorantesudebieddu","facebook":"860218454075177","phone":"+393770988671","c":7593},
+{"id":"ov-51de647afc114730","name":"Bar Sardegna Torpé","categoria":"Bar","address":"Via San Nicolò, 13","latitude":40.62863,"longitude":9.67823,"facebook":"254538278057018","c":7663}
+]

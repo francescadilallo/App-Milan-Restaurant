@@ -1,0 +1,11 @@
+[
+{"id":"osm-n1695819893","name":"La Terrazza","categoria":"Ristorante","latitude":41.24836,"longitude":9.23354,"tags":["italiana"],"c":7606},
+{"id":"ov-0963a7180fc845a4","name":"Anda Be","categoria":"Ristorante","address":"Localita' la Marmorata","latitude":41.24603,"longitude":9.23218,"facebook":"1054462457972533","phone":"+393470828759","c":7606},
+{"id":"ov-0d4e201ef8424b4a","name":"L'approdo Bar & Food","categoria":"Bar","address":"Località Terravecchia, 6","latitude":41.24535,"longitude":9.20798,"facebook":"212341511964436","c":7606},
+{"id":"ov-39aee21ef0694bfa","name":"Li Ciusoni","categoria":"Ristorante","address":"Santa Teresa Gallura 88","latitude":41.22637,"longitude":9.27116,"facebook":"777295215778441","c":7606},
+{"id":"ov-f42b4dec2a834404","name":"Lido 4 mori","categoria":"Bar","address":"Spiaggia La Marmorata","latitude":41.24516,"longitude":9.23794,"facebook":"117289481628842","phone":"+393478720582","c":7606},
+{"id":"ov-e17447c3025f41e7","name":"Da Kalif","categoria":"Ristorante","address":"Valle Dell'Erica Loc La Licciola","latitude":41.22753,"longitude":9.27309,"facebook":"2173624322757570","c":7606},
+{"id":"osm-n1580678618","name":"La Piana","categoria":"Ristorante","address":"Via La Piana, 12","latitude":41.23025,"longitude":9.21676,"facebook":"169043973511150","phone":"+393792611091","c":7606},
+{"id":"ov-7c503c37f957462b","name":"Le Maschere","categoria":"Ristorante","address":"Via Marco Polo, 32","latitude":41.22501,"longitude":9.22042,"facebook":"1692889777627849","phone":"+390789751671","c":7606},
+{"id":"ov-c0dad3e2bd244fd8","name":"Ristorante-pizzeria MARMOR sea food and more","categoria":"Pizza","address":"Via santo stefano, La Marmorata 25","latitude":41.24818,"longitude":9.23316,"phone":"+393514752321","c":7606}
+]

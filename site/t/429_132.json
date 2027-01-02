@@ -1,0 +1,11 @@
+[
+{"id":"osm-w358948777","name":"Il Chioschetto nel bosco","categoria":"Ristorante","address":"Loc santuario Madonna dell Ambro","latitude":42.95089,"longitude":13.28913,"facebook":"366320233483017","phone":"+390736859250","hours":["07:00-23:00","07:00-23:00","07:00-23:00","07:00-23:00","07:00-23:00","07:00-23:00","07:00-23:00"],"c":7483},
+{"id":"osm-w127503794","name":"Hotel Ambro","categoria":"Ristorante","latitude":42.95191,"longitude":13.28854,"websiteURL":"http://www.hotelambro.it","phone":"+393497556526","c":7483},
+{"id":"osm-w285277514","name":"La Capanna","categoria":"Ristorante","latitude":42.98856,"longitude":13.24122,"phone":"+390737520134","c":4053},
+{"id":"ov-5af11cb0556f4c5d","name":"Rifugio del Fargno","categoria":"Ristorante","address":"Forcella Del Fargno","latitude":42.95293,"longitude":13.20783,"facebook":"380012788715517","c":4102},
+{"id":"ov-b0e587f1e867467b","name":"Rifugio Monte Sibilla 1540mt","categoria":"Caffè","address":"Località Monte Sibilla 1540","latitude":42.90755,"longitude":13.29151,"websiteURL":"http://www.rifugiosibilla1540.com/","facebook":"117514185014889","c":4128},
+{"id":"osm-n11167370159","name":"Z Chalet","categoria":"Bar","address":"PIAZZALE PINTURA 11","latitude":42.98832,"longitude":13.24217,"instagramHandle":"zchalet_mountain_club","websiteURL":"https://zchalet.it/","facebook":"918152881605819","phone":"+393312086496","c":4053},
+{"id":"ov-d27babce630341cd","name":"Bar - Pizzeria PA & MA","categoria":"Pizza","address":"Piazza Giacomo Leopardi, 17","latitude":42.99345,"longitude":13.22802,"tags":["pizza"],"facebook":"170089884617090","phone":"+393333374488","c":4053},
+{"id":"ov-7221de5852ab4450","name":"La Capanna - Pintura di Bolognola","categoria":"Ristorante","address":"Piazzale Natalini, Pintura di Bolognola","latitude":42.9911,"longitude":13.24168,"tags":["italiana"],"facebook":"483958311729598","phone":"+393249881646","c":4053},
+{"id":"osm-n2349278384","name":"Osteria del nonno","categoria":"Bar","address":"Via Piedivalle 11","latitude":42.95141,"longitude":13.28843,"facebook":"103343288145001","phone":"+393337919967","c":7483}
+]

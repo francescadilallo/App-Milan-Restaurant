@@ -1,0 +1,21 @@
+[
+{"id":"osm-n13124745309","name":"L'accademia del Runditt","categoria":"Ristorante","latitude":46.12687,"longitude":8.50153,"c":7377},
+{"id":"osm-n2361720112","name":"Bar Acli","categoria":"Caffè","latitude":46.1313,"longitude":8.53354,"tags":["dehor"],"c":7410},
+{"id":"osm-n2371174865","name":"Locanda Lo Scoiattolo","categoria":"Ristorante","latitude":46.13118,"longitude":8.53391,"tags":["dehor"],"c":7410},
+{"id":"osm-n2371248960","name":"Bar Santuario","categoria":"Bar","latitude":46.13045,"longitude":8.54405,"c":7396},
+{"id":"osm-n2375467191","name":"La Serenella","categoria":"Ristorante","latitude":46.13192,"longitude":8.54603,"tags":["italiana"],"c":7396},
+{"id":"osm-n2556856633","name":"La Sosta","categoria":"Ristorante","latitude":46.12709,"longitude":8.5,"tags":["italiana"],"c":7377},
+{"id":"osm-n5222377964","name":"Mini Bar","categoria":"Caffè","latitude":46.10656,"longitude":8.53441,"c":7377},
+{"id":"osm-n8072413818","name":"Bar Smile","categoria":"Bar","latitude":46.13026,"longitude":8.54461,"c":7396},
+{"id":"ov-c6556c40839649a5","name":"Trattoria la Pace","categoria":"Osteria","latitude":46.13173,"longitude":8.54614,"tags":["italiana"],"facebook":"331348131009465","c":7396},
+{"id":"osm-n8072413819","name":"Trattoria Svizzera","categoria":"Osteria","address":"Piazza Mons. Peretti","latitude":46.1299,"longitude":8.54306,"facebook":"406066309812707","phone":"+393355691772","c":7396},
+{"id":"osm-n2685446484","name":"Rifugio il Camoscio","categoria":"Ristorante","address":"Strada per il Blitz","latitude":46.14465,"longitude":8.52076,"tags":["italiana","dehor"],"websiteURL":"http://www.vallevigezzo.eu","facebook":"180810038629795","phone":"+393497067726","c":7362},
+{"id":"osm-n2240274066","name":"Rifugio la Vasca","categoria":"Ristorante","address":"Via Colonnello Giuseppe Garbagni, 102","latitude":46.14398,"longitude":8.50874,"tags":["italiana","dehor"],"websiteURL":"http://www.rifugiolavasca.it/","facebook":"1024440717623427","phone":"+39032498074","c":7362},
+{"id":"ov-270439287171436f","name":"Albergo Panorama Malesco","categoria":"Cocktail Bar","address":"Via Per Re","latitude":46.1307,"longitude":8.50918,"instagramHandle":"hotel.panorama_malesco","websiteURL":"https://albergopanorama.eu/","facebook":"114537634989894","phone":"+393792755984","c":7377},
+{"id":"ov-6bebda140b8542b5","name":"Osteria i Tre Ponti","categoria":"Osteria","address":"Via Re, 63","latitude":46.13247,"longitude":8.55131,"facebook":"162740563583361","phone":"+393498105662","c":7396},
+{"id":"osm-n8072414119","name":"Trattoria Gargino","categoria":"Osteria","address":"Via Stazione 2","latitude":46.12774,"longitude":8.54017,"tags":["regionale"],"facebook":"257356344634753","phone":"+39032497257","c":7396},
+{"id":"osm-n3101692246","name":"Trattoria Pace","categoria":"Osteria","address":"Via Superiore","latitude":46.13476,"longitude":8.54994,"websiteURL":"http://www.trattoriadapace.it/","facebook":"610298725718722","phone":"+39032497357","c":7396},
+{"id":"osm-n10086890356","name":"Leon d'Oro","categoria":"Ristorante","address":"Via Trabucchi 23","latitude":46.12711,"longitude":8.50129,"tags":["regionale"],"phone":"+393457141686","c":7377},
+{"id":"ov-7846a48e0da04fd6","name":"Osteria Ristorante Leon D'oro","categoria":"Osteria","address":"Via Trabucchi 23","latitude":46.10525,"longitude":8.53458,"tags":["italiana"],"websiteURL":"http://www.leondoro.eu/","phone":"+393457141686","c":7377},
+{"id":"ov-e1dee834de1b4897","name":"Trattoria Svizzera","categoria":"Osteria","address":"Via Villette 2","latitude":46.13454,"longitude":8.54996,"tags":["italiana"],"phone":"+393355691772","c":7396}
+]

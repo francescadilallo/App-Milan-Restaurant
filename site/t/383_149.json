@@ -1,0 +1,7 @@
+[
+{"id":"osm-w301351094","name":"Trattoria dai Maniàci","categoria":"Osteria","latitude":38.36938,"longitude":14.9939,"tags":["regionale"],"instagramHandle":"trattoria_maniaci","websiteURL":"https://trattoriamaniaci.com","c":6665},
+{"id":"osm-n4208936532","name":"AsinoBeach","categoria":"Pizza","address":"Contrada Gelso","latitude":38.37063,"longitude":14.99861,"tags":["aeolian","pesce","pizza","asporto"],"instagramHandle":"asinobeach","websiteURL":"http://www.asinobeach.it","phone":"+393333071974","c":6665},
+{"id":"ov-9d429b7b6e5147b9","name":"Trattoria da Pina","categoria":"Osteria","address":"Strada Provinciale 179","latitude":38.3694,"longitude":14.99402,"tags":["italiana"],"facebook":"284751415742054","phone":"+39368668555","c":6665},
+{"id":"osm-w301498550","name":"Ristorante Maria Tindara","categoria":"Ristorante","address":"Via Provinciale 38","latitude":38.38324,"longitude":14.97567,"tags":["regionale"],"instagramHandle":"maria_tindara_vulcano","websiteURL":"http://www.mariatindaravulcano.it/","facebook":"155610401203215","phone":"+390909853004","c":6665},
+{"id":"ov-445115afc3da4600","name":"Il Diavolo dei Polli - Isola di Vulcano","categoria":"Ristorante","address":"via Cardo s.c. Vulcano Piano","latitude":38.38815,"longitude":14.98569,"facebook":"208559156189044","phone":"+390909853034","c":6665}
+]

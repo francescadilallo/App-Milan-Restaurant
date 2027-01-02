@@ -1,0 +1,10 @@
+[
+{"id":"ov-8922bce7fd1741c1","name":"Shahrazad Pub-Pizzeria","categoria":"Pizza","address":"Contrada Serra di Pepe","latitude":40.7467,"longitude":15.68723,"tags":["pizza"],"facebook":"272393742826536","phone":"+393283449673","c":6130},
+{"id":"ov-f578a80635744f06","name":"La Locanda del Bosco","categoria":"Ristorante","address":"Loc. Pierno","latitude":40.79298,"longitude":15.60526,"tags":["italiana"],"websiteURL":"http://www.lalocandadelbosco.com/","facebook":"200602090398790","phone":"+39097698226","c":6135},
+{"id":"ov-b4edbd7a5db04e1d","name":"Trattoria Pizzeria San Vito","categoria":"Pizza","address":"Via Appia 98","latitude":40.71889,"longitude":15.6794,"tags":["pizza"],"phone":"+393457399374","c":6130},
+{"id":"ov-62b89bcebe484506","name":"Bar Tabacchi Gentilesca","categoria":"Bar","address":"Via Appia, 162 A","latitude":40.71754,"longitude":15.68201,"facebook":"104583741726444","phone":"+393478237748","c":6130},
+{"id":"ov-cafc2519a83941c5","name":"Caffetteria Ruotese","categoria":"Caffè","address":"Via Appia, 38","latitude":40.71802,"longitude":15.67606,"websiteURL":"http://caffetteria-r.paqe.io","facebook":"158823074223170","phone":"+39097184412","c":6130},
+{"id":"ov-b2150a0b139142d9","name":"Agritur","categoria":"Ristorante","address":"Via Campestre, 3c","latitude":40.70309,"longitude":15.69908,"tags":["italiana"],"instagramHandle":"agritur.agriturismo","websiteURL":"https://www.agriturlucia.it/wp-content/uploads/2025/07/Menu_Agritur.pdf","facebook":"1495988084063513","phone":"+393493577479","c":6130},
+{"id":"ov-fc43098d569940a0","name":"Fior D'Arancio","categoria":"Panetteria","address":"Via Picone, 1","latitude":40.71872,"longitude":15.67537,"facebook":"487049861318998","phone":"+39097184603","c":6130},
+{"id":"ov-199f8b34fdae4522","name":"White cafè lounge bar","categoria":"Caffè","address":"contada costa del canneto","latitude":40.71308,"longitude":15.68825,"facebook":"571864172835987","phone":"+390971704042","c":6130}
+]

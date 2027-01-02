@@ -1,0 +1,7 @@
+[
+{"id":"ov-2b10fe3439e84bc7","name":"Bar La Noche","categoria":"Bar","latitude":44.9911,"longitude":11.95339,"facebook":"393620011175826","c":3483},
+{"id":"ov-12bb768de8e4482d","name":"Bar Centrale Berra","categoria":"Bar","address":"Piazza della Repubblica, 16","latitude":44.98024,"longitude":11.97903,"facebook":"480099338843444","phone":"+393498254352","c":3903},
+{"id":"ov-7c8bfeaf52274df9","name":"Acquadolce","categoria":"Ristorante","address":"Via Ponte","latitude":44.99332,"longitude":11.95829,"websiteURL":"http://www.locanda-acquadolce.it/home.php","phone":"+39038488477","c":3483},
+{"id":"ov-a9344c513dbd4516","name":"Pizzeria Al Caminetto Berra","categoria":"Pizza","address":"Via Ponte Farmacia 10","latitude":44.97806,"longitude":11.98344,"tags":["pizza"],"phone":"+390532832934","c":3903},
+{"id":"ov-9207a754ae484d90","name":"Altroposto | Villanova Marchesana","categoria":"Pizza","address":"Via del Lavoro 1","latitude":44.9916,"longitude":11.955,"tags":["pizza"],"phone":"+390425790007","c":3483}
+]

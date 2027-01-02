@@ -1,0 +1,6 @@
+[
+{"id":"ov-44dce398240f4b3b","name":"Le Cose Buone Della Botteguccia","categoria":"Panetteria","address":"Corso Umberto I","latitude":38.09906,"longitude":15.21069,"facebook":"165667207237474","phone":"+390909746472","c":6640},
+{"id":"ov-04e156884f38477d","name":"Al Duomo","categoria":"Ristorante","address":"Corso Umberto I, 2","latitude":38.09913,"longitude":15.21068,"tags":["italiana"],"facebook":"2889377434621108","phone":"+393480929316","c":6640},
+{"id":"ov-5cefa855585e4bc2","name":"Caffetteria Da Andrea","categoria":"Pizza","address":"Via Cesare Battisti, 10","latitude":38.09935,"longitude":15.21112,"tags":["pizza"],"facebook":"105002942175834","phone":"+390908841595","c":6640},
+{"id":"osm-n5050825722","name":"Castropub","categoria":"Pizza","address":"Via III Novembre, 8","latitude":38.09927,"longitude":15.21131,"tags":["caffetteria","italian pizza","panini"],"facebook":"Castropub-449330595169098","phone":"+393345975056","c":6640}
+]

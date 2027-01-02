@@ -1,0 +1,14 @@
+[
+{"id":"osm-n13626310754","name":"Caffè Cavour","categoria":"Caffè","latitude":39.68961,"longitude":9.25026,"c":7835},
+{"id":"osm-n13626310756","name":"Caffè del Corso","categoria":"Caffè","latitude":39.69369,"longitude":9.25007,"c":7835},
+{"id":"osm-n13626310757","name":"Monkey Bar","categoria":"Caffè","latitude":39.69279,"longitude":9.24858,"c":7835},
+{"id":"ov-a7350959aa904b53","name":"Ristorante Cor’e Molla","categoria":"Ristorante","latitude":39.68216,"longitude":9.24059,"tags":["italiana"],"instagramHandle":"coremolla","phone":"+393276749571","c":7835},
+{"id":"osm-n5043116292","name":"Antichi Ovili","categoria":"Ristorante","address":"Localita' Taccu","latitude":39.69843,"longitude":9.2598,"facebook":"203149999788647","phone":"+393457183424","c":7835},
+{"id":"ov-49e0b433148d4883","name":"Ristorante Antichi Ovili - Orroli","categoria":"Ristorante","address":"Localita' Taccu","latitude":39.6904,"longitude":9.2284,"facebook":"203149999788647","phone":"+393939747056","c":7834},
+{"id":"ov-86dda453a6324a1a","name":"Ristorante Antichi Ovili - Orroli","categoria":"Ristorante","address":"Localita' Taccu","latitude":39.68975,"longitude":9.25038,"tags":["italiana"],"websiteURL":"http://www.antichiovili.com/","facebook":"297584513628507","phone":"+393939747056","c":7835},
+{"id":"ov-c73485ddcf88490a","name":"Kentos","categoria":"Panetteria","address":"Via Carelli","latitude":39.69217,"longitude":9.2514,"instagramHandle":"kentosardegna","websiteURL":"http://www.kentosardegna.it","facebook":"770644176353919","phone":"+390782847404","c":7835},
+{"id":"ov-d601ee2de7c54a4c","name":"Trattoria Bar Pizzeria Da Pieretto","categoria":"Pizza","address":"Via Efisio Demuro 7","latitude":39.69302,"longitude":9.24998,"phone":"+393463277153","c":7835},
+{"id":"osm-n5902193986","name":"Pizzeria La Mediterranea","categoria":"Pizza","address":"Via Roma 155","latitude":39.6936,"longitude":9.25241,"tags":["pizza","asporto"],"c":7835},
+{"id":"osm-n5904436685","name":"Omu Axiu","categoria":"Ristorante","address":"Via Roma, 82","latitude":39.69217,"longitude":9.25317,"websiteURL":"http://www.omuaxiu.it","facebook":"192469554136821","phone":"+390782845023","c":7835},
+{"id":"ov-c18df7e13fb04c7d","name":"Agriturismo Sa Sienda","categoria":"Ristorante","address":"località Su Pranu","latitude":39.6645,"longitude":9.29539,"facebook":"1625368941031106","phone":"+393289372510","c":7835}
+]

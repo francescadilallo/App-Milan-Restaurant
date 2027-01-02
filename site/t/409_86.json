@@ -1,0 +1,22 @@
+[
+{"id":"osm-n1955261615","name":"Skippers Bar","categoria":"Ristorante","latitude":40.91245,"longitude":8.6986,"c":7534},
+{"id":"osm-n1582460789","name":"da Bore","categoria":"Ristorante","address":"Corso Italia","latitude":40.90009,"longitude":8.68102,"facebook":"416818305357262","phone":"+39079474392","c":7534},
+{"id":"osm-n6805040385","name":"La Carapigna Lu Bagnu","categoria":"Gelateria","address":"Corso Italia 3","latitude":40.90631,"longitude":8.69137,"tags":["dehor"],"c":7534},
+{"id":"ov-2a8839a3585d4fae","name":"Enoteca M.t.r.e Di Malocu Eliana E C.","categoria":"Vineria","address":"Corso Italia 67","latitude":40.9002,"longitude":8.68171,"phone":"+393475438431","c":7534},
+{"id":"osm-n3844532841","name":"Excalibur Pizzeria Bar","categoria":"Pizza","address":"Corso Italia, 101","latitude":40.90161,"longitude":8.68464,"facebook":"111830554927208","phone":"+393496652174","c":7534},
+{"id":"ov-02fde75f1f304045","name":"Trattoria Le tre palme","categoria":"Osteria","address":"Corso Italia, 119","latitude":40.90094,"longitude":8.6831,"tags":["italiana"],"websiteURL":"https://letrepalme.metro.rest/","facebook":"856366377744991","phone":"+393420897663","c":7534},
+{"id":"ov-7d6f83ec27a149ca","name":"Eolo Bistrot","categoria":"Cocktail Bar","address":"Corso Italia, 123","latitude":40.90073,"longitude":8.68263,"facebook":"688226908216848","phone":"+393384471164","c":7534},
+{"id":"ov-b91443621396452f","name":"Il Grecale Ristorante Pizzeria","categoria":"Pizza","address":"Corso Italia, 139","latitude":40.90031,"longitude":8.68146,"tags":["italiana"],"instagramHandle":"ilgrecaleristorantepizzeria","facebook":"720881834605174","phone":"+393898533855","c":7534},
+{"id":"ov-3977600dcbf64792","name":"BluTide Lounge Bar","categoria":"Cocktail Bar","address":"Corso Italia, 141, Lu Bagnu","latitude":40.90007,"longitude":8.6806,"instagramHandle":"hotel_blumarea","websiteURL":"https://www.hotelblumarea.it/","phone":"+39079473070","c":7534},
+{"id":"ov-06e2dc9b6981451b","name":"Ristorante Da Ugo","categoria":"Ristorante","address":"Corso Italia, 17","latitude":40.90586,"longitude":8.69052,"tags":["pesce"],"facebook":"314323982028004","phone":"+39079474124","c":7534},
+{"id":"ov-9f397f96aee641b4","name":"Chiosco bar","categoria":"Bar","address":"Corso Italia, 2","latitude":40.90598,"longitude":8.68901,"facebook":"106928071067609","c":7534},
+{"id":"ov-5d188078863f43a9","name":"L'Antico Vitigno","categoria":"Vineria","address":"Corso Italia, 63, 07031 Castelsardo SS, Italia","latitude":40.90073,"longitude":8.68255,"facebook":"1499491157026462","phone":"+393285615290","c":7534},
+{"id":"ov-37b155d53fcc40d6","name":"Il Posto A Fianco","categoria":"Pizza","address":"Corso Italia, 71, 07031 Castelsardo SS, Italia","latitude":40.90025,"longitude":8.68141,"tags":["pizza"],"facebook":"192842398280963","phone":"+39079474146","c":7534},
+{"id":"osm-n14119761239","name":"Papillon","categoria":"Bar","address":"Corso Italia, 79, 07031 Castelsardo SS, Italia","latitude":40.90094,"longitude":8.68345,"facebook":"217825881596577","phone":"+39079474411","c":7534},
+{"id":"osm-n10539814002","name":"Ristorante l'Incantu","categoria":"Ristorante","address":"Località Bajaloglia","latitude":40.9057,"longitude":8.69884,"websiteURL":"http://www.ristoranteincantu.it/","facebook":"1644566652530830","phone":"+39079474340","c":7534},
+{"id":"osm-n14181606210","name":"Ristorante Pizzeria Ampurias","categoria":"Pizza","address":"Via Genova 6","latitude":40.90521,"longitude":8.68865,"tags":["pizza","italiana","pesce","mediterranean","dehor"],"c":7534},
+{"id":"osm-n6799474887","name":"Ampurias","categoria":"Caffè","address":"Via Genova, 14/16/18","latitude":40.90507,"longitude":8.68827,"websiteURL":"http://www.ampurias.net/","facebook":"441894672643565","phone":"+39079474008","c":7534},
+{"id":"ov-6a2ea4d28b124f41","name":"Trattoria Pizzeria Da Sonia E Matteo","categoria":"Pizza","address":"Via Torino 3","latitude":40.90058,"longitude":8.68112,"tags":["pizza"],"instagramHandle":"dasoniaematteo","websiteURL":"http://www.trattoriapizzeriadasoniaematteo.it/","phone":"+393498243292","c":7534},
+{"id":"ov-7301f4b0fae44010","name":"Moby Dick","categoria":"Pizza","address":"Via Torino, 17","latitude":40.90132,"longitude":8.68084,"tags":["pizza"],"facebook":"MOBY-DICK-471196149565447","phone":"+393420483882","c":7534},
+{"id":"osm-n6798453685","name":"Vela Blu Restaurant","categoria":"Caffè","address":"Via Venezia, 36","latitude":40.90452,"longitude":8.68623,"facebook":"478394498854579","phone":"+39079473050","c":7534}
+]

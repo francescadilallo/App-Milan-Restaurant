@@ -1,0 +1,5 @@
+[
+{"id":"osm-n2822034794","name":"Bar Ristorante La Foresta","categoria":"Ristorante","address":"27","latitude":43.0137,"longitude":10.76099,"tags":["regionale"],"phone":"+390565845177","c":4266},
+{"id":"osm-w211258372","name":"Campetroso","categoria":"Ristorante","address":"Localita Campetroso, 12","latitude":43.07581,"longitude":10.74006,"tags":["italiana"],"instagramHandle":"borgo_campetroso","websiteURL":"http://www.campetroso.it/","facebook":"263126690472361","phone":"+393288420021","c":4402},
+{"id":"osm-n12279667355","name":"Agriturismo Il Palazzotto","categoria":"Ristorante","address":"localita palazzotto","latitude":43.05904,"longitude":10.71697,"tags":["regionale"],"facebook":"120908541869553","phone":"+393475754679","c":4266}
+]

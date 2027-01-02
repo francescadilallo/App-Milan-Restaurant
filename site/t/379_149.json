@@ -1,0 +1,23 @@
+[
+{"id":"osm-n13789198195","name":"Central Bar","categoria":"Caffè","latitude":37.98785,"longitude":14.90979,"c":6646},
+{"id":"osm-n13789198196","name":"Trattoria del Casale","categoria":"Osteria","latitude":37.98785,"longitude":14.9099,"c":6646},
+{"id":"osm-n5169132522","name":"Pani i casa","categoria":"Panetteria","latitude":37.98693,"longitude":14.90988,"c":6646},
+{"id":"osm-n5645929622","name":"La Fontana","categoria":"Bar","latitude":37.91817,"longitude":14.96243,"c":6707},
+{"id":"osm-w242384651","name":"Quadrifoglio","categoria":"Ristorante","latitude":37.98383,"longitude":14.96631,"c":6681},
+{"id":"ov-c13014e63d2841c7","name":"L'Eremo del Zuppaolo","categoria":"Ristorante","address":"Contrada Pozzoleo","latitude":37.96021,"longitude":14.96425,"tags":["italiana"],"websiteURL":"http://www.leremoduzupaolo.com/","facebook":"381475521986437","phone":"+39095925170","c":6707},
+{"id":"ov-6e9daec3ad1f423a","name":"Bar Ritrovo 2 Pioppi","categoria":"Bar","address":"Corso Umberto I, 289","latitude":37.99002,"longitude":14.91352,"facebook":"2223663011194868","phone":"+390941662124","c":6646},
+{"id":"osm-n13789341048","name":"Villa Ribot","categoria":"Ristorante","address":"Strada Statale 116","latitude":37.98881,"longitude":14.91507,"tags":["italiana","pasta","dehor"],"facebook":"279988529543770","phone":"+393386560294","c":6646},
+{"id":"osm-n3126177401","name":"Don Santo","categoria":"Ristorante","address":"Strada Statale 116","latitude":37.97443,"longitude":14.95299,"tags":["italiana"],"instagramHandle":"trattoriatipicadonsanto","websiteURL":"https://www.donsanto.it/","facebook":"543629078988614","phone":"+390941662030","c":6707},
+{"id":"ov-e8e257812ff145cf","name":"Ristorante da Marianna","categoria":"Ristorante","address":"Strada Statale 116","latitude":37.92137,"longitude":14.96055,"instagramHandle":"agrihoteldamarianna","websiteURL":"http://www.damarianna.com","phone":"+39095925149","c":6707},
+{"id":"ov-b32e250152c947c9","name":"Green Bar D'Amico Giuseppe","categoria":"Bar","address":"Via Libertà, 108","latitude":37.916,"longitude":14.96319,"facebook":"1737443216494126","phone":"+39095925327","c":6707},
+{"id":"ov-e0549d056fc64d3f","name":"La Locanda di Capise","categoria":"Ristorante","address":"Via Libertà, 108","latitude":37.916,"longitude":14.96319,"tags":["italiana"],"facebook":"250549445021157","phone":"+393881991007","c":6707},
+{"id":"ov-0f066983c99b4d39","name":"Mollica Bar","categoria":"Bar","address":"Via Libertà, 330","latitude":37.92167,"longitude":14.96085,"facebook":"1457680911224061","phone":"+39095925516","c":6707},
+{"id":"ov-03a42195ad0c4b06","name":"Rosso DiVino","categoria":"Bar","address":"Via Libertà, 8","latitude":37.91827,"longitude":14.9623,"facebook":"107508490659664","phone":"+393313190267","c":6707},
+{"id":"ov-babc46e02cab4cef","name":"Parco Statella","categoria":"Ristorante","address":"Via Montelaguardia 119","latitude":37.91639,"longitude":14.96298,"instagramHandle":"parcostatella","websiteURL":"http://www.parcostatella.com/","phone":"+39095924036","c":6707},
+{"id":"ov-5d17f8b306c242f1","name":"Botticelli Bistro","categoria":"Ristorante","address":"Via Umberto I 12","latitude":37.98694,"longitude":14.90919,"phone":"+393385489191","c":6646},
+{"id":"osm-n13789340989","name":"Caffè Oro","categoria":"Caffè","address":"Via Umberto I, 313 a/b","latitude":37.99008,"longitude":14.91377,"facebook":"107929499041651","phone":"+390941662121","c":6646},
+{"id":"ov-6d26aefa7eb0421e","name":"Bar Tabacchi Tholos C&G","categoria":"Bar","address":"Via Umberto I, 71","latitude":37.9841,"longitude":14.90963,"facebook":"1877355582509464","phone":"+390941329504","c":6646},
+{"id":"ov-94a40a538012406c","name":"La Casa Degli Antichi Sapori","categoria":"Ristorante","address":"Via Vittorio Emanuele","latitude":37.98804,"longitude":14.90972,"facebook":"776431879041913","phone":"+393333776660","c":6646},
+{"id":"osm-n3133402003","name":"Trattoria il Fienile","categoria":"Osteria","address":"Via Vittorio Emanuele 70","latitude":37.98688,"longitude":14.90981,"facebook":"806659666014937","phone":"+390941662313","c":6646},
+{"id":"ov-59bbcd376acd43b1","name":"Risto-Bottega Cafoodda","categoria":"Ristorante","address":"Via Vittorio Emanuele, 102","latitude":37.98762,"longitude":14.90997,"tags":["italiana"],"facebook":"113907854662358","phone":"+393896856289","c":6646}
+]

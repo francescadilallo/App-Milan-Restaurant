@@ -1,0 +1,8 @@
+[
+{"id":"osm-n5351030782","name":"Agriturismo Su Stai","categoria":"Ristorante","latitude":39.49609,"longitude":8.86289,"websiteURL":"http://www.agriturvalbella.it","facebook":"sustai","phone":"+393282814843","c":7788},
+{"id":"osm-n5520268661","name":"Agriturismo Orange Moon","categoria":"Ristorante","latitude":39.42414,"longitude":8.87364,"tags":["sardinian"],"phone":"+390709137144","c":7791},
+{"id":"osm-n6011752692","name":"Pizzeria Potomajo","categoria":"Pizza","address":"Via Guglielmo Marconi 18","latitude":39.48291,"longitude":8.89727,"tags":["pizza"],"c":7786},
+{"id":"ov-1f82599f3bc14e1a","name":"Pizzeria Lady B","categoria":"Pizza","address":"Via Sanluri, 18","latitude":39.48521,"longitude":8.89957,"tags":["pizza"],"facebook":"103969474528935","phone":"+393512356785","c":7786},
+{"id":"osm-n8987553381","name":"Campidano","categoria":"Ristorante","address":"Viale Stazione 29","latitude":39.48334,"longitude":8.89944,"websiteURL":"http://ilcampidano.it/","phone":"+390709388121","c":7786},
+{"id":"osm-n8987553380","name":"Central","categoria":"Caffè","address":"Viale Stazione, 23","latitude":39.48316,"longitude":8.89992,"facebook":"1577530119191259","phone":"+390709388242","c":7786}
+]

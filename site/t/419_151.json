@@ -1,0 +1,11 @@
+[
+{"id":"osm-n613186617","name":"Sarni","categoria":"Pizza","latitude":41.90984,"longitude":15.1684,"tags":["pizza","italiana","accessibile"],"hours":["00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00"],"holidayHours":"00:00-24:00","c":5833},
+{"id":"osm-n13138357975","name":"Sarni","categoria":"Caffè","latitude":41.9085,"longitude":15.16964,"c":5833},
+{"id":"osm-n4351206254","name":"Bar Tropical","categoria":"Bar","latitude":41.92122,"longitude":15.15797,"c":5833},
+{"id":"osm-n4351371896","name":"Lido Azzurro","categoria":"Bar","latitude":41.92271,"longitude":15.16171,"c":5833},
+{"id":"osm-n4351371897","name":"Lido delle Sirene - Da Enzo","categoria":"Ristorante","latitude":41.9232,"longitude":15.15822,"tags":["pesce"],"phone":"+390882689022","c":5833},
+{"id":"osm-w204955042","name":"Eni cafè & shop","categoria":"Caffè","latitude":41.92095,"longitude":15.15692,"tags":["dehor","accessibile"],"phone":"+390882689212","c":5833},
+{"id":"ov-3dec5a8958194305","name":"Autogrill","categoria":"Street Food","address":"Autostrada A14","latitude":41.90865,"longitude":15.16948,"websiteURL":"https://www.myautogrill.it/","facebook":"128476921075634","phone":"+390882689250","c":5833},
+{"id":"ov-819d0101c2024fae","name":"Area di servizio Ga.Si.","categoria":"Bar","address":"S.S. 16 - Km 609","latitude":41.91818,"longitude":15.17864,"facebook":"106519886165219","phone":"+390882689212","c":5833},
+{"id":"ov-c39888a3aa8d4ea9","name":"Chieuti Lido Barone","categoria":"Bar","address":"Via Del Tritone","latitude":41.92317,"longitude":15.15885,"facebook":"238523999503368","phone":"+390882689270","c":5833}
+]

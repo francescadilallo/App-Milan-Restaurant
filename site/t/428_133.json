@@ -1,0 +1,19 @@
+[
+{"id":"osm-w452141175","name":"AgriMusicismo CantaAntonella","categoria":"Ristorante","address":"Strada Provinciale 151 Sorgenti del Vettore","latitude":42.8371,"longitude":13.309,"tags":["dehor"],"facebook":"cantantonellazar","phone":"+393286157613","hours":["00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00"],"holidayHours":"00:00-24:00","c":4127},
+{"id":"osm-n4332210275","name":"Camping Vettore","categoria":"Ristorante","latitude":42.83919,"longitude":13.33017,"tags":["italiana","dehor","asporto"],"c":4127},
+{"id":"osm-w439016079","name":"Piccolo Ranch","categoria":"Ristorante","latitude":42.89161,"longitude":13.30731,"c":4128},
+{"id":"osm-w1374749492","name":"Chicco bar","categoria":"Ristorante","address":"Fraz.Uscerno di Montegallo","latitude":42.86127,"longitude":13.38438,"facebook":"758639497536549","phone":"+393388448821","c":4127},
+{"id":"ov-6be4d8a593a2426a","name":"Taverna del Gallo Sibillino","categoria":"Ristorante","address":"Frazione Balzo Via Annibal Caro","latitude":42.84133,"longitude":13.33259,"facebook":"163574150387348","phone":"+393806976827","c":4127},
+{"id":"ov-b116560bb6984b55","name":"Rifugio Colle Sottovento di Montegallo- Camere e ristorante","categoria":"Ristorante","address":"Frazione Colle, 12","latitude":42.8438,"longitude":13.3072,"facebook":"1034496979931035","phone":"+393898728635","c":4127},
+{"id":"ov-af96ea66e20a4866","name":"La Casetta Di Gerosa","categoria":"Ristorante","address":"Frazione San Giorgio, 65","latitude":42.8868,"longitude":13.35853,"facebook":"267939787180089","phone":"+393391221822","c":4128},
+{"id":"ov-56d2be0f7f8d4ecb","name":"Chicco Bar Trattoria Paesana","categoria":"Caffè","address":"Frazione Uscerno 106","latitude":42.86029,"longitude":13.37901,"phone":"+393388448821","c":4127},
+{"id":"osm-n12734391051","name":"da Carmela","categoria":"Ristorante","address":"Frazione Uscerno, 60","latitude":42.86119,"longitude":13.38319,"facebook":"904470786290030","phone":"+390736806126","c":4127},
+{"id":"ov-21c6b88588134607","name":"Rifugio Altino di Montemonaco - Ristorante","categoria":"Ristorante","address":"Loc. Altino","latitude":42.87924,"longitude":13.30751,"facebook":"116645921879882","phone":"+393386769985","c":4128},
+{"id":"osm-n12947432306","name":"La Cittadella dei Sibillini","categoria":"Ristorante","address":"Località Cittadella, 2","latitude":42.88703,"longitude":13.33873,"tags":["dehor"],"instagramHandle":"cittadelladeisibillini","websiteURL":"http://www.cittadelladeisibillini.it","facebook":"668477789874591","phone":"+390736856361","c":4128},
+{"id":"ov-384162b83a544341","name":"Lo Spuntino Montegallo","categoria":"Ristorante","address":"Piazza Taliani, 1","latitude":42.84274,"longitude":13.33095,"facebook":"391257111074414","phone":"+393288718465","c":4127},
+{"id":"ov-a76ddc3f8012409b","name":"Da Babbalo'","categoria":"Bar","address":"Strada Provinciale Piano","latitude":42.84272,"longitude":13.33088,"facebook":"1526527150811107","c":4127},
+{"id":"ov-e605666000434b8a","name":"Bar Zocchi Di Zocchi Massimo","categoria":"Bar","address":"Via Italia, 7","latitude":42.89939,"longitude":13.32789,"facebook":"1505047156394042","phone":"+390736856416","c":4128},
+{"id":"ov-372bed96f9e44dd7","name":"FornodiLellè Di Sirocchi Francesco","categoria":"Panetteria","address":"Via Roma","latitude":42.89857,"longitude":13.32633,"facebook":"100986078562589","phone":"+390736856213","c":4128},
+{"id":"ov-af22cb12e1ea4a5c","name":"Ristorante Borgo Antico","categoria":"Ristorante","address":"Via Roma","latitude":42.89916,"longitude":13.32741,"websiteURL":"http://www.hotelmontiazzurri.com","phone":"+390736856127","c":4128},
+{"id":"ov-0056cb10b3b947eb","name":"La Tavernetta","categoria":"Ristorante","address":"Via Stradone, 34","latitude":42.8998,"longitude":13.32782,"facebook":"1706613902940110","phone":"+390736855035","c":4128}
+]

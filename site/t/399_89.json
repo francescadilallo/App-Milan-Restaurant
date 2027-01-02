@@ -1,0 +1,19 @@
+[
+{"id":"osm-n12875127700","name":"Isola Gas","categoria":"Caffè","latitude":39.94244,"longitude":8.93675,"c":7716},
+{"id":"osm-n4609438059","name":"Agriturismo Is Domos Antigas","categoria":"Ristorante","latitude":39.97177,"longitude":8.93323,"websiteURL":"https://isdomosantigas.wordpress.com/","facebook":"isdomosantigas","phone":"+393489232214","c":7716},
+{"id":"ov-f61448ebb230400a","name":"Agriturismo Su Pinnatzu","categoria":"Ristorante","latitude":39.94833,"longitude":8.97206,"tags":["italiana"],"facebook":"1442985972580135","phone":"+393289475486","c":7716},
+{"id":"osm-n12875127618","name":"Bar Caffetteria Mastio","categoria":"Caffè","address":"Piazza S. Sedda, 5b","latitude":39.94731,"longitude":8.93942,"facebook":"1652748125010671","phone":"+39078364504","c":7716},
+{"id":"ov-42acc91a24234195","name":"Antico Mulino Artigiano Sulis","categoria":"Panetteria","address":"Samugheo 88","latitude":39.94542,"longitude":8.94743,"websiteURL":"https://www.sardiniaecommerce.it/","facebook":"747279642021684","phone":"+393426408578","c":7716},
+{"id":"ov-370502ad61a445c2","name":"Pane Nostu de Samugheo","categoria":"Panetteria","address":"Via John Fitzgerald Kennedy, 9","latitude":39.94255,"longitude":8.93576,"facebook":"558240507650068","phone":"+393477112745","c":7716},
+{"id":"ov-a91f7d579db84b01","name":"Bar Pizzeria Blue Rose","categoria":"Pizza","address":"Via Kennedy 22","latitude":39.94264,"longitude":8.9358,"phone":"+39078364141","c":7716},
+{"id":"ov-b32820df7a3f49b6","name":"Torrefazione Eurokafè","categoria":"Caffè","address":"Via Kennedy, 53","latitude":39.94474,"longitude":8.94158,"websiteURL":"https://www.eurokafe.it","phone":"+393914650687","c":7716},
+{"id":"osm-w1116505190","name":"Caffè del parco","categoria":"Caffè","address":"Via San Michele","latitude":39.94345,"longitude":8.93864,"facebook":"288395791592346","phone":"+393473494029","c":7716},
+{"id":"ov-f9da4850df884a3a","name":"Pizzeria Da Fabrizio","categoria":"Pizza","address":"Via Santa Croce 62a","latitude":39.94385,"longitude":8.938,"tags":["pizza"],"phone":"+393505291821","c":7716},
+{"id":"ov-2c5bb7a9608843ab","name":"Capanno 45","categoria":"Bar","address":"Via Santa Croce, 45","latitude":39.94435,"longitude":8.93857,"instagramHandle":"capanno_45_","websiteURL":"https://capanno45.wixsite.com/capanno-45?fbclid=PAAabod3k8SlTG7cJtVpE8JCnBdIIXbtyK6R2nJFdlbQ2mCfIBA9PLAofecS4_aem_Ac8Nsf-1vUW36tUwDh81rIDvyTy3JG5ZqM1lYm0ITq0E2qEVS5fW8GXYGx_RWvVQ5oM","facebook":"101494321914648","phone":"+393401619359","c":7716},
+{"id":"ov-35cf8246693448ce","name":"Panificio Su Coccoi","categoria":"Panetteria","address":"Via Vitt. Emanuele 115","latitude":39.94399,"longitude":8.93683,"phone":"+393334849909","c":7716},
+{"id":"ov-765aa37667dc45a8","name":"Ruota Libera","categoria":"Pizza","address":"Via Vittorio Emanuele 38","latitude":39.94617,"longitude":8.93893,"tags":["pizza"],"phone":"+390783649206","c":7716},
+{"id":"ov-fd00ee085a7e4c5d","name":"Panificio Flore di Flore Giancarlo & C.","categoria":"Panetteria","address":"Via Vittorio Emanuele 82","latitude":39.94506,"longitude":8.93835,"phone":"+390783097744","c":7716},
+{"id":"ov-bfb614ad87084e80","name":"Bar Mario","categoria":"Bar","address":"Via Vittorio Emanuele, 23","latitude":39.94652,"longitude":8.93942,"facebook":"112889055454513","phone":"+393485449817","c":7716},
+{"id":"ov-c676974349644b1e","name":"Bar Albergo Ristorante Pizzeria di Bittu Roberto","categoria":"Pizza","address":"Via Vittorio Emanuele, 37","latitude":39.94586,"longitude":8.93878,"tags":["pizza"],"facebook":"364085750305399","phone":"+39078364190","c":7716},
+{"id":"ov-1b20f89e9e3c4066","name":"La bottega dei Sapori","categoria":"Pizza","address":"via vitt Emanuele","latitude":39.94653,"longitude":8.93942,"tags":["pizza"],"facebook":"470734923041642","phone":"+390783631016","c":7716}
+]

@@ -1,0 +1,22 @@
+[
+{"id":"osm-n13184965763","name":"Il Maglio","categoria":"Pizza","latitude":44.64483,"longitude":9.49849,"tags":["pizza","caffetteria","regionale","italiana"],"c":3668},
+{"id":"osm-n13184965767","name":"Forno Cavanna","categoria":"Panetteria","latitude":44.64424,"longitude":9.49833,"c":3668},
+{"id":"osm-n3992009477","name":"Agriturismo Le Sermase","categoria":"Ristorante","latitude":44.69258,"longitude":9.49505,"tags":["regionale"],"c":3667},
+{"id":"ov-7d4cbe6b4d464a9b","name":"Bar Pizzeria Le Miniere","categoria":"Pizza","address":"Corso Roma, 10","latitude":44.64517,"longitude":9.49793,"facebook":"412412529551254","phone":"+390523922452","c":3668},
+{"id":"ov-bc6dca5a9eb14cac","name":"Albergo Bar Ristorante \"Grondana\"","categoria":"Bar","address":"Corso Roma, 19","latitude":44.64558,"longitude":9.4977,"facebook":"333939940017230","phone":"+390523922212","c":3668},
+{"id":"osm-n11093247751","name":"Trattoria Agogliati","categoria":"Osteria","address":"Localita' Salsominore, 8","latitude":44.6455,"longitude":9.40302,"facebook":"305958150237800","phone":"+390523920110","c":3668},
+{"id":"osm-w184666603","name":"Bar Brugneto","categoria":"Caffè","address":"Località Brugneto","latitude":44.66727,"longitude":9.4269,"tags":["regionale","caffetteria","dehor"],"facebook":"1178387048973548","phone":"+390523928155","c":3668},
+{"id":"ov-0a1b40f9de574d7c","name":"Osteria Dallavalle","categoria":"Osteria","address":"Località Cassimoreno 1","latitude":44.64507,"longitude":9.49778,"tags":["italiana"],"phone":"+390523922264","c":3668},
+{"id":"ov-309b34ef43304b4e","name":"Trattoria Cassola Giuseppe","categoria":"Osteria","address":"Località Castelcanafurone 2","latitude":44.67202,"longitude":9.40545,"phone":"+390523928177","c":3668},
+{"id":"ov-e4c24a345c564661","name":"Antica Osteria Dei Nicelli","categoria":"Osteria","address":"Località Nicelli 80","latitude":44.69326,"longitude":9.49595,"tags":["italiana"],"phone":"+390523915116","c":3667},
+{"id":"osm-n8637023117","name":"Paganelli","categoria":"Ristorante","address":"Località Nicelli, 2","latitude":44.69362,"longitude":9.49769,"websiteURL":"http://osteria-gianfranco.poi.place","facebook":"110278727234093","phone":"+390523915116","c":3667},
+{"id":"ov-34257ecd70234fee","name":"Trattoria Bar Fratelli Rocca","categoria":"Osteria","address":"Località Ozzola","latitude":44.69512,"longitude":9.40176,"websiteURL":"https://iehours.com/trattoria-flli-rocca-4900149-it","c":3665},
+{"id":"ov-a285d9b167d54866","name":"Chalet Rocca dei Folli | Pizzeria - Ristorante","categoria":"Pizza","address":"Località Rocca Dei Folli Rocca Dei","latitude":44.63612,"longitude":9.49121,"tags":["italiana"],"websiteURL":"http://www.roccadeifolli.com","facebook":"585702974917148","phone":"+390523924011","c":3668},
+{"id":"ov-502282f2d3fb4eb4","name":"L’Ost in the weekend","categoria":"Ristorante","address":"Località Rompeggio, 19","latitude":44.60393,"longitude":9.49612,"facebook":"105885344261582","phone":"+3905231610496","c":3668},
+{"id":"ov-c7bce712527a40ce","name":"Tiffany Ferrara","categoria":"Ristorante","address":"Piazza Municipale 3","latitude":44.64514,"longitude":9.49771,"websiteURL":"http://ristorantetiffanyferrara.it/","phone":"+390532685081","c":3668},
+{"id":"osm-n13184965762","name":"Osteria dei Mercanti","categoria":"Pizza","address":"Piazza Municipio 6","latitude":44.64491,"longitude":9.4981,"tags":["pizza","carne","griglia","regionale","sausage","caffetteria"],"phone":"+390523922243","c":3668},
+{"id":"osm-n13184965761","name":"Bar Gelateria da Cis","categoria":"Gelateria","address":"Via Genova","latitude":44.64368,"longitude":9.49768,"phone":"+393385888664","c":3668},
+{"id":"osm-n13184965760","name":"Bar Barbara","categoria":"Hamburgheria","address":"Via Guglielmo Marconi, 2","latitude":44.64328,"longitude":9.49919,"tags":["pizza","regionale","burger","italiana","caffetteria"],"facebook":"476387929048718","phone":"+390523922233","c":3668},
+{"id":"ov-31bc77f72b504199","name":"Ristorante Rocca di Ozzola","categoria":"Ristorante","address":"Via Lupi 22 Località Ozzola","latitude":44.69089,"longitude":9.42781,"phone":"+390523934177","c":3665},
+{"id":"ov-a9e086a90d1e4462","name":"L'Antica Bottega","categoria":"Panetteria","address":"Via S. Nicola, 22/24","latitude":44.64463,"longitude":9.4985,"facebook":"243057126225926","phone":"+393395754525","c":3668}
+]

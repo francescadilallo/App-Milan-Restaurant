@@ -1,0 +1,14 @@
+[
+{"id":"osm-n2197738801","name":"Bar Mulino","categoria":"Caffè","latitude":41.48721,"longitude":13.55631,"c":4846},
+{"id":"osm-w795428447","name":"Le Querce","categoria":"Ristorante","latitude":41.49651,"longitude":13.52559,"c":4814},
+{"id":"ov-aec3679101f14fc5","name":"Pizzeria Di Mugno","categoria":"Pizza","address":"12, Piazza Ferrucci, Pico, FR 03020, Via Farnese, 15","latitude":41.45108,"longitude":13.55785,"tags":["pizza"],"facebook":"642894252850074","phone":"+390776543099","c":4833},
+{"id":"ov-08c3655b3b734ef7","name":"Antico Bar","categoria":"Pub","address":"Piazza Ferrucci 15","latitude":41.45108,"longitude":13.55798,"phone":"+390776544596","c":4833},
+{"id":"ov-6c26e43451a74622","name":"L'Angolo Bar","categoria":"Bar","address":"Piazza Francesco Ferrucci, 3","latitude":41.45135,"longitude":13.55817,"websiteURL":"http://locator.sisal.com","facebook":"111179173915772","phone":"+390776544040","c":4833},
+{"id":"ov-3d24764e1ffd44c1","name":"Azienda Agrituristica Vammartino","categoria":"Ristorante","address":"V. Farnese Nord, 5","latitude":41.46094,"longitude":13.56622,"facebook":"1462096574022865","phone":"+390776544335","c":4833},
+{"id":"ov-0a193e03c3424322","name":"SENZA NOME di Simone Marsella","categoria":"Ristorante","address":"Via Antonino Carnevale","latitude":41.4482,"longitude":13.55854,"facebook":"419209281849238","phone":"+390776544876","c":4833},
+{"id":"osm-n10298739000","name":"Il Re","categoria":"Ristorante","address":"Via Capolicolli","latitude":41.48731,"longitude":13.55377,"facebook":"1440457619598731","phone":"+390776549178","c":4846},
+{"id":"ov-0a867199bece4f6c","name":"L'Angelo Del Pane","categoria":"Panetteria","address":"Via Farnese","latitude":41.4504,"longitude":13.55709,"facebook":"225092831257766","phone":"+390776544035","c":4833},
+{"id":"ov-4c8acfb29399468b","name":"Azienda Agrituristica Vammartino","categoria":"Ristorante","address":"Via Farnese 7","latitude":41.45178,"longitude":13.55813,"phone":"+390776544335","c":4833},
+{"id":"ov-df07c0e6015744b6","name":"Bar Dello Sport","categoria":"Caffè","address":"Via G. Marconi","latitude":41.45137,"longitude":13.56051,"facebook":"247979278736181","phone":"+390776544746","c":4833},
+{"id":"ov-ccb34590df1646b8","name":"Castel Pub","categoria":"Pub","address":"Via del Castello","latitude":41.45211,"longitude":13.56086,"facebook":"1687897104808127","phone":"+393406323494","c":4833}
+]

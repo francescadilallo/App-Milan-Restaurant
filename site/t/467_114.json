@@ -1,0 +1,11 @@
+[
+{"id":"osm-n1767603843","name":"Seebalm - Malga Sebia","categoria":"Ristorante","latitude":46.76261,"longitude":11.45095,"facebook":"101894202554937","phone":"+393462763299","c":2727},
+{"id":"osm-n1812854060","name":"Gasthaus zum Stern","categoria":"Ristorante","latitude":46.78062,"longitude":11.41432,"c":2727},
+{"id":"osm-n1812854167","name":"Gasthaus Elisabeth","categoria":"Bar","latitude":46.79133,"longitude":11.43845,"c":2727},
+{"id":"osm-n3950162540","name":"Jägerhof","categoria":"Ristorante","latitude":46.73909,"longitude":11.43806,"websiteURL":"https://www.jaegerhof.org/","phone":"+390471625210","c":2727},
+{"id":"osm-n476867344","name":"Schutzhaus Latzfonser Kreuz - Rifugio Santa Croce di Lazfons","categoria":"Ristorante","latitude":46.70191,"longitude":11.4998,"tags":["regionale"],"websiteURL":"https://www.latzfonserkreuz.com/","hoursText":"Jun-Oct: Mo-Su,PH 11:15-16:00","c":2664},
+{"id":"osm-n8399166217","name":"Kofeljoch Hütte Durnholz","categoria":"Ristorante","latitude":46.73973,"longitude":11.47665,"facebook":"Kofeljoch","phone":"+393476923581","c":2727},
+{"id":"ov-ef4c034b2b8d4111","name":"Fischerwirt","categoria":"Ristorante","address":"Durnholz, 16","latitude":46.74378,"longitude":11.44431,"facebook":"329139110549676","phone":"+390471625523","c":2727},
+{"id":"ov-d3c6f97da2a04cc6","name":"Alpenrestaurant Elisabeth","categoria":"Ristorante","address":"Innerpens, 56","latitude":46.791,"longitude":11.43841,"instagramHandle":"alpenrestaurant.elisabeth","websiteURL":"http://www.alpenrestaurant-elisabeth.com/","facebook":"658531784277995","phone":"+390471627310","c":2727},
+{"id":"osm-n760625065","name":"Reischnhitt","categoria":"Bar","address":"Unterreinswald, 17","latitude":46.70135,"longitude":11.41052,"facebook":"1687921068090662","phone":"+393791567860","c":2727}
+]

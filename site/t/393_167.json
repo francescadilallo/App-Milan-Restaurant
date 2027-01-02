@@ -1,0 +1,17 @@
+[
+{"id":"ov-7fd740fe27794248","name":"Il Rifugio di Tore","categoria":"Ristorante","address":"Savelli, Calabria, Italia","latitude":39.3126,"longitude":16.77947,"instagramHandle":"ilrifugioditore","websiteURL":"http://www.ilrifugioditore.it/","facebook":"105611685412920","c":7285,"hours":["15:00-20:00","15:00-20:00","15:00-20:00","15:00-20:00","15:00-20:00","15:00-20:00","15:00-20:00"],"hoursFrom":"site"},
+{"id":"osm-n2855607329","name":"Pizzeria ristorante al Parco","categoria":"Pizza","latitude":39.32724,"longitude":16.75018,"tags":["pizza"],"c":7285},
+{"id":"osm-n4680844718","name":"Al Solito Posto","categoria":"Caffè","latitude":39.3123,"longitude":16.77696,"c":7285},
+{"id":"osm-n4698017920","name":"St. Peter","categoria":"Ristorante","latitude":39.3132,"longitude":16.77965,"c":7285},
+{"id":"osm-n4698017929","name":"Panificio","categoria":"Panetteria","latitude":39.31256,"longitude":16.77732,"c":7285},
+{"id":"osm-w281615577","name":"Bar al Chiosco","categoria":"Bar","latitude":39.31244,"longitude":16.78172,"c":7285},
+{"id":"osm-n3079037401","name":"Bar da Notaro","categoria":"Caffè","address":"Piazza Casalinuovo","latitude":39.31276,"longitude":16.7793,"facebook":"380752761969018","phone":"+39098499600","c":7285},
+{"id":"ov-26e3a6c43b3344a8","name":"Ristorante Il Parco, Savelli","categoria":"Ristorante","address":"Piazza Pino Grande, Savelli (KR)","latitude":39.31259,"longitude":16.77762,"facebook":"1691693674432052","phone":"+390984658210","c":7285},
+{"id":"ov-f99b64b4f0004f15","name":"Il Vecchio Canneto","categoria":"Ristorante","address":"Via Risorgimento, 8","latitude":39.31359,"longitude":16.77855,"facebook":"130918344235269","phone":"+3280715176","c":7285},
+{"id":"osm-n2888140058","name":"La taverna","categoria":"Ristorante","address":"Via Roma","latitude":39.31252,"longitude":16.77776,"c":7285},
+{"id":"osm-n3079042722","name":"Bar Vesuvio","categoria":"Caffè","address":"Via Roma","latitude":39.3125,"longitude":16.77757,"c":7285},
+{"id":"ov-2273421adc9342cb","name":"Bar Red Passion","categoria":"Bar","address":"Via Roma","latitude":39.3125,"longitude":16.77711,"facebook":"195201660890614","phone":"+393891532919","c":7285},
+{"id":"ov-25355bb7217d4c7a","name":"Pizza Man","categoria":"Pizza","address":"Via Roma 112","latitude":39.31261,"longitude":16.77885,"tags":["pizza"],"phone":"+393898936231","c":7285},
+{"id":"ov-a546f3fe649746a7","name":"Pasticceria 2000 Dolcezze","categoria":"Pasticceria","address":"Via Roma, 125","latitude":39.31234,"longitude":16.77694,"facebook":"110138950448475","phone":"+390984978621","c":7285},
+{"id":"ov-f0d49435053d45b4","name":"Cafe Red Hot","categoria":"Bar","address":"Via Roma, 144","latitude":39.31247,"longitude":16.77671,"facebook":"169394097027440","phone":"+393770976574","c":7285}
+]

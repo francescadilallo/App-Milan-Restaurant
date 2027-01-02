@@ -1,0 +1,5 @@
+[
+{"id":"ov-bf6ebc37ecae4e02","name":"Ristorante da Tommasino","categoria":"Ristorante","address":"Via Lido Azzurro","latitude":35.49847,"longitude":12.59872,"tags":["italiana"],"websiteURL":"http://www.lampedusa.to","facebook":"100544858426370","phone":"+393347968966","c":6752},
+{"id":"osm-w263774559","name":"Moka","categoria":"Ristorante","address":"Via Lido Azzurro, snc","latitude":35.49926,"longitude":12.59949,"facebook":"231591306863034","phone":"+393356166005","c":6752},
+{"id":"osm-n9910369218","name":"Cavalluccio Marino","categoria":"Ristorante","address":"contrada cala croce 3","latitude":35.49845,"longitude":12.59551,"c":6752}
+]

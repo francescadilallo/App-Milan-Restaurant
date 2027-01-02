@@ -1,0 +1,11 @@
+[
+{"id":"ov-ac815a057eca41ee","name":"Braceria Dal Boucher","categoria":"Ristorante","address":"Piazza Aldo Moro 30","latitude":40.91571,"longitude":16.2533,"phone":"+393403792957","c":5902},
+{"id":"osm-n9552061750","name":"Al Poggio","categoria":"Ristorante","address":"Piazza Aldo Moro, 27","latitude":40.91566,"longitude":16.25325,"facebook":"1727629744138630","phone":"+390803231017","c":5902},
+{"id":"ov-52a713c5250249bd","name":"Bar Centrale","categoria":"Cocktail Bar","address":"Piazza Aldo Moro, 41","latitude":40.91616,"longitude":16.25361,"facebook":"256990668259378","phone":"+390803231036","c":5902},
+{"id":"osm-n1446106261","name":"Roxy Bar","categoria":"Pub","address":"SP230, km 47/00","latitude":40.93463,"longitude":16.26711,"facebook":"1813765328868923","phone":"+393335286714","c":5902},
+{"id":"ov-091869cee9a248a9","name":"Birrificio Degli Ostuni","categoria":"Pub","address":"Via Giuseppe Mazzini 9","latitude":40.9171,"longitude":16.25532,"instagramHandle":"birrificiodegliostuni","websiteURL":"http://www.birrificiodegliostuni.it/","phone":"+393896038892","c":5902},
+{"id":"ov-7300f39e7eb2493f","name":"Il Fagiano","categoria":"Ristorante","address":"Via San Nicola s.n. Zona P.I.P","latitude":40.91617,"longitude":16.2598,"tags":["italiana"],"facebook":"500757113282229","phone":"+393403328090","c":5902},
+{"id":"ov-d3fb82c38dea4230","name":"Bar Commercio","categoria":"Bar","address":"Via Vittorio Veneto, 42","latitude":40.91881,"longitude":16.25561,"facebook":"391169304278803","phone":"+390803237430","c":5902},
+{"id":"ov-3c6fa5c2cc5740fc","name":"Al giardino del Gusto","categoria":"Ristorante","address":"Via Vittorio Veneto, 44","latitude":40.9189,"longitude":16.25566,"tags":["italiana"],"facebook":"100338379392837","phone":"+393889834531","c":5902},
+{"id":"ov-2d1dcbe0232e4db1","name":"Sbam! Social Brewery Alta Murgia","categoria":"Pub","address":"Via dei Mille 11","latitude":40.91648,"longitude":16.25456,"instagramHandle":"birrasbam","websiteURL":"http://www.birrasbam.it/","phone":"+390803265111","c":5902}
+]

@@ -1,0 +1,16 @@
+[
+{"id":"osm-n2425685006","name":"Al Borgo","categoria":"Pizza","latitude":41.71389,"longitude":14.29558,"tags":["italiana","pizza"],"c":6965},
+{"id":"osm-n2425685007","name":"Beerbacco","categoria":"Bar","latitude":41.71347,"longitude":14.29495,"c":6965},
+{"id":"osm-n2425685011","name":"Snatcher Bar","categoria":"Bar","latitude":41.71365,"longitude":14.29522,"c":6965},
+{"id":"osm-w274692085","name":"Il Tratturo","categoria":"Ristorante","latitude":41.71241,"longitude":14.25052,"tags":["italiana"],"phone":"+390865837151","c":6999},
+{"id":"ov-ed6d86198e824ea2","name":"Ristorante La Taverna","categoria":"Ristorante","latitude":41.77542,"longitude":14.25324,"facebook":"1881563678558391","phone":"+390865836156","c":7009},
+{"id":"ov-2898afd43a5145d1","name":"La Grande Quercia","categoria":"Ristorante","address":"Contrada Fontecurelli 30","latitude":41.72522,"longitude":14.27896,"phone":"+390865838712","c":6965},
+{"id":"osm-n1391316825","name":"La Grande Quercia","categoria":"Ristorante","address":"Contrada Fontecurelli, 30","latitude":41.73021,"longitude":14.26875,"tags":["regionale"],"facebook":"763360870353640","phone":"+390865838712","c":6965},
+{"id":"ov-ed3e230ac27a45c6","name":"Pizzeria Il Grottino","categoria":"Pizza","address":"Largo S. Stefano","latitude":41.71202,"longitude":14.29624,"phone":"+393394683068","c":6965},
+{"id":"ov-f9b7e4141c8a439d","name":"I Quattro ARCHI","categoria":"Ristorante","address":"Località tagliamento","latitude":41.71389,"longitude":14.29616,"facebook":"1633440846950960","phone":"+393383008318","c":6965},
+{"id":"ov-3a667825169f447d","name":"Ristorante 'da Adriano' a Carovilli","categoria":"Ristorante","address":"Via Napoli, 12","latitude":41.71307,"longitude":14.2939,"tags":["italiana"],"facebook":"103848506328491","phone":"+390865838688","c":6965},
+{"id":"osm-n2425685008","name":"Il Vecchio Mulino","categoria":"Ristorante","address":"Via Roma, 11","latitude":41.71348,"longitude":14.29659,"tags":["italiana"],"facebook":"412138372234505","phone":"+390865838313","c":6965},
+{"id":"osm-n2613682516","name":"Osterija dei Tratturi","categoria":"Ristorante","address":"Via Vittorio Veneto, 14","latitude":41.71365,"longitude":14.2963,"tags":["regionale"],"websiteURL":"https://beb.it/dimoradelsergente","facebook":"191901197898716","phone":"+393332784957","c":6965},
+{"id":"osm-n11178815288","name":"Bar Centrale","categoria":"Pub","address":"Via degli Abruzzi 3","latitude":41.77416,"longitude":14.25927,"facebook":"889055531198944","phone":"+393331096048","c":7009},
+{"id":"osm-w1341582772","name":"La Bacca Rara","categoria":"Ristorante","address":"via fontecurelli","latitude":41.72605,"longitude":14.27687,"instagramHandle":"labaccarara","websiteURL":"https://labaccarara.com/","facebook":"364936226951550","phone":"+393393348900","c":6965}
+]

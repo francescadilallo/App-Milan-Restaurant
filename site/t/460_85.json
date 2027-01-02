@@ -1,0 +1,11 @@
+[
+{"id":"osm-n11006229697","name":"Circolo ACLI","categoria":"Bar","latitude":46.07349,"longitude":8.59206,"tags":["italiana","dehor"],"hours":["10:30-19:00","10:30-22:30",null,"10:30-22:30","10:30-24:00","10:30-19:00","10:30-19:00"],"c":7413},
+{"id":"osm-n11143133794","name":"Circolo Casa del Popolo","categoria":"Caffè","latitude":46.08527,"longitude":8.56868,"c":7372},
+{"id":"ov-d36ddd40f9bb45cd","name":"Circolo A.C.L.I. San Lorenzo","categoria":"Bar","address":"Piazza della Chiesa","latitude":46.07328,"longitude":8.5924,"facebook":"268935183173715","c":7413},
+{"id":"osm-n11143133795","name":"Circolo degli Scozzesi","categoria":"Caffè","address":"Piazza della Repubblica, 4","latitude":46.08531,"longitude":8.5693,"tags":["dehor"],"facebook":"463696220703087","phone":"+393336970352","c":7372},
+{"id":"ov-66bf4fbc71a44b42","name":"Trattoria Degli Operai","categoria":"Osteria","address":"Via Provinciale 1","latitude":46.07336,"longitude":8.59202,"phone":"+39032377130","c":7413},
+{"id":"ov-bed2567d6d714c4d","name":"Trattoria degli Operai","categoria":"Osteria","address":"Via Provinciale Ponte Spoccia 1","latitude":46.08557,"longitude":8.59945,"tags":["italiana"],"phone":"+39032377130","c":7413},
+{"id":"osm-n4699607005","name":"Il Pozzo","categoria":"Ristorante","address":"Via Provinciale, 21","latitude":46.0863,"longitude":8.57197,"facebook":"284441309063164","phone":"+393919179312","c":7372},
+{"id":"ov-183f249437ae448a","name":"Circolo ARCI di Cursolo","categoria":"Bar","address":"Via Vigezzo 2","latitude":46.09784,"longitude":8.567,"facebook":"101989801663949","phone":"+393466185708","c":7413},
+{"id":"ov-e76959a775d74866","name":"Circolo ARCI di Cursolo","categoria":"Bar","address":"Via Vigezzo, 4","latitude":46.09538,"longitude":8.58838,"facebook":"101989801663949","phone":"+393466185708","c":7413}
+]

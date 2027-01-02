@@ -1,0 +1,20 @@
+[
+{"id":"osm-w628027726","name":"Hakuna Matata","categoria":"Hamburgheria","latitude":45.02268,"longitude":10.22681,"tags":["burger","italiana"],"c":3723},
+{"id":"osm-n2485578315","name":"Bar Central","categoria":"Caffè","address":"Piazza Giuseppe Garibaldi, 19","latitude":45.00796,"longitude":10.2194,"tags":["dehor","accessibile"],"facebook":"220710891317182","phone":"+390521876669","c":3723},
+{"id":"ov-f389328956434bd4","name":"Bar pizzeria i portici - cucina tipica","categoria":"Pizza","address":"Piazza Minozzi, 13","latitude":45.00855,"longitude":10.22044,"tags":["pizza"],"facebook":"1049174621830165","phone":"+393491131337","c":3723},
+{"id":"ov-fb32307cd5454c3e","name":"Bar La Rosa Blu","categoria":"Bar","address":"Sp30, 102","latitude":45.08402,"longitude":10.27561,"facebook":"1929425664049237","phone":"+393519319660","c":2495},
+{"id":"ov-f569c5d2bdb64e45","name":"Hotel Ristorante Nuvole","categoria":"Ristorante","address":"Sp87","latitude":45.087,"longitude":10.25268,"tags":["italiana"],"websiteURL":"http://www.hotelnuvole.it/","facebook":"128797800325832","phone":"+393501001234","c":2495},
+{"id":"ov-b91fd8b52fd04312","name":"Laghetto San Cipriano","categoria":"Ristorante","address":"Str. Stagno, 14B","latitude":45.01544,"longitude":10.2316,"facebook":"1503746983177510","phone":"+393923790325","c":3723},
+{"id":"ov-809c08b2f5944e21","name":"Pizzeria Giovane Italia","categoria":"Pizza","address":"Via 24 Aprile 17","latitude":45.08543,"longitude":10.27536,"tags":["pizza"],"instagramHandle":"pizzeria_giovaneitalia1995","websiteURL":"https://pizzeriagiovaneitalia.tumblr.com/","phone":"+393496588723","c":2495},
+{"id":"ov-cf0b7a450eb94268","name":"Pitstop ristorante pizzeria","categoria":"Pizza","address":"Via 24 Aprile, 32","latitude":45.08599,"longitude":10.27525,"facebook":"668826776494769","phone":"+393477968473","c":2495},
+{"id":"ov-519f258b284d495e","name":"La Motta Ristorante Motta Baluffi (CR)","categoria":"Ristorante","address":"Via Argine Cremona, 84","latitude":45.05923,"longitude":10.22812,"tags":["italiana"],"facebook":"165188793493675","phone":"+390375570002","c":2524},
+{"id":"ov-4a1e074d733f47df","name":"Panificio Azzoni","categoria":"Panetteria","address":"Via Giuseppe Garibaldi 6","latitude":45.08503,"longitude":10.20331,"phone":"+39037267842","c":2492},
+{"id":"ov-2681cab6b68c477e","name":"Bar 910","categoria":"Bar","address":"Via Giuseppina 105","latitude":45.08389,"longitude":10.27708,"phone":"+390375705445","c":2495},
+{"id":"ov-1d5a26708fe042ba","name":"Bar trattoria la cingola","categoria":"Osteria","address":"Via Giuseppina, 105","latitude":45.08413,"longitude":10.27707,"tags":["italiana"],"facebook":"112293851776202","phone":"+393425496431","c":2495},
+{"id":"ov-f7b33a04f23343e6","name":"Fuoriporta","categoria":"Pizza","address":"Via Giuseppina, 113","latitude":45.08403,"longitude":10.27775,"tags":["pizza"],"facebook":"162687643815124","phone":"+3903721921009","c":2495},
+{"id":"ov-987ad19333874b81","name":"Nuovole ristorante","categoria":"Ristorante","address":"Via Giuseppina, 19","latitude":45.08391,"longitude":10.27163,"facebook":"115158878218448","phone":"+393778401577","c":2495},
+{"id":"ov-801efb4a6e474d1f","name":"Antica Postumia","categoria":"Ristorante","address":"Via Giuseppina, 8A","latitude":45.09534,"longitude":10.22003,"facebook":"1607928709523169","phone":"+39037267828","c":2492},
+{"id":"ov-bf8f0ea46a5e4706","name":"Birreria Kaoba","categoria":"Bar","address":"Via Pieve Gurata, 6","latitude":45.08613,"longitude":10.24506,"facebook":"121209124599217","phone":"+393482842411","c":2495},
+{"id":"ov-566c810df6f2498b","name":"Bar La Pace","categoria":"Ristorante","address":"Via Roma 22","latitude":45.05439,"longitude":10.2578,"phone":"+390375969001","c":2524},
+{"id":"ov-3b82e4c2cd6446f8","name":"Forno Mariglioni","categoria":"Panetteria","address":"Via Vittorio Veneto, 10","latitude":45.00777,"longitude":10.22109,"facebook":"111629327193873","phone":"+390521876873","c":3723}
+]

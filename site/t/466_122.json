@@ -1,0 +1,9 @@
+[
+{"id":"osm-w113219811","name":"Dürrensee","categoria":"Ristorante","latitude":46.63262,"longitude":12.2294,"tags":["regionale"],"phone":"+390474972399","hours":["09:00-17:00","09:00-17:00",null,"11:00-17:00","09:00-17:00","09:00-17:00","09:00-17:00"],"c":2670},
+{"id":"osm-n12999945447","name":"Drei-Zinnenblick","categoria":"Ristorante","latitude":46.64137,"longitude":12.23167,"tags":["italiana"],"websiteURL":"http://www.hoteltrecime.com","c":2670},
+{"id":"osm-w118944262","name":"Langalm","categoria":"Ristorante","latitude":46.62566,"longitude":12.28979,"tags":["regionale"],"c":2670},
+{"id":"osm-w83855898","name":"Dreischusterhütte - Rifugio Tre Scarperi","categoria":"Ristorante","latitude":46.67457,"longitude":12.29722,"tags":["alpine hut"],"c":2719},
+{"id":"ov-9d5c7e6ba5e440c1","name":"Ristorante Lago di Landro","categoria":"Ristorante","address":"Localita' Landro, 8","latitude":46.63257,"longitude":12.22953,"facebook":"246909748680613","phone":"+390474972399","c":2670},
+{"id":"osm-w186518386","name":"Malga Popena","categoria":"Ristorante","address":"Strada Provinciale 49 di Misurina","latitude":46.60096,"longitude":12.24195,"instagramHandle":"malga_popena","websiteURL":"https://malghemaraiapopena.it/?page_id=17","facebook":"2692907807403326","phone":"+393280672579","c":3139},
+{"id":"osm-w186519264","name":"Malga Rin Bianco","categoria":"Ristorante","address":"Via Monte Piana, 35","latitude":46.60503,"longitude":12.27316,"websiteURL":"https://www.rinbianco.com","facebook":"552050944997609","phone":"+393205699375","c":3139}
+]

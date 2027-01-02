@@ -1,0 +1,13 @@
+[
+{"id":"osm-n4154247271","name":"Costa Filietto","categoria":"Ristorante","latitude":44.83403,"longitude":9.43688,"c":3654},
+{"id":"osm-n6508435762","name":"Ca' del Sartù","categoria":"Ristorante","address":"Località Ca' del Sartù","latitude":44.81632,"longitude":9.45134,"tags":["regionale","italiana","local"],"websiteURL":"https://www.cadelsartu.it/","phone":"+393200515799","c":3654},
+{"id":"ov-9837c7fe466f4ac4","name":"Antica Trattoria","categoria":"Osteria","address":"Località Chiarone","latitude":44.89827,"longitude":9.41101,"tags":["italiana"],"websiteURL":"http://www.chiarone.it","phone":"+390523994948","c":3679},
+{"id":"ov-633b964a0ddd4b0d","name":"Pizzeria Nikita","categoria":"Pizza","address":"Località Nosia","latitude":44.82426,"longitude":9.43486,"tags":["pizza"],"websiteURL":"http://pizzerianikita1.placeweb.site","facebook":"103698055317283","phone":"+393318829988","c":3654},
+{"id":"ov-876314dc78564327","name":"Pizzeria Nikita","categoria":"Pizza","address":"Località Nosia di Mezzano Scotti","latitude":44.81123,"longitude":9.45022,"tags":["pizza"],"phone":"+393318829988","c":3654},
+{"id":"osm-n10827924525","name":"Agriturismo La Rondine","categoria":"Ristorante","address":"Strada Groppo, 28","latitude":44.8862,"longitude":9.44942,"websiteURL":"http://www.larondinegroppo.it/","facebook":"178569768940012","phone":"+390523979138","c":3680},
+{"id":"ov-1815a9b147cb4094","name":"Ristorante Pizzeria Bar Co' Del Ponte","categoria":"Pizza","address":"Via Ponte Vecchio 12","latitude":44.80041,"longitude":9.42653,"tags":["pizza"],"phone":"+393493227558","c":3664},
+{"id":"ov-95d0306122f648c0","name":"Galli Giulio Panetteria","categoria":"Panetteria","address":"Via Provinciale 28","latitude":44.83266,"longitude":9.47488,"phone":"+390523931058","c":3654},
+{"id":"osm-w184217695","name":"Ristorante Albergo da Ranella","categoria":"Ristorante","address":"Via Roma 26","latitude":44.80834,"longitude":9.4277,"websiteURL":"http://www.ristorantedaranella.it","phone":"+390523937126","c":3654},
+{"id":"ov-bc2077505f6c47e9","name":"Trattoria Pizzeria La Chicca","categoria":"Pizza","address":"Via Vecchia statale 45, 47","latitude":44.81121,"longitude":9.4504,"tags":["pizza"],"facebook":"1645538262417847","phone":"+393489008064","c":3654},
+{"id":"osm-n5581216821","name":"La Madre Pietra","categoria":"Ristorante","address":"località Pietra di Bobbiano","latitude":44.84905,"longitude":9.47353,"tags":["regionale","local"],"phone":"+390523950516","c":3689}
+]

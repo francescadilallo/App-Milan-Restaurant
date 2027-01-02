@@ -1,0 +1,20 @@
+[
+{"id":"osm-n2935216142","name":"Lioner","categoria":"Caffè","latitude":39.12424,"longitude":17.10976,"c":7272},
+{"id":"osm-n7580535820","name":"442","categoria":"Pizza","latitude":39.14252,"longitude":17.10003,"tags":["pizza"],"c":7272},
+{"id":"osm-w225103214","name":"Lido Katia","categoria":"Ristorante","latitude":39.15645,"longitude":17.12115,"tags":["regionale"],"c":7272},
+{"id":"osm-w226051223","name":"Shark Water Park","categoria":"Bar","latitude":39.15489,"longitude":17.11986,"c":7272},
+{"id":"osm-w226051369","name":"Aloha Beach","categoria":"Bar","latitude":39.15257,"longitude":17.11982,"c":7272},
+{"id":"osm-w226051457","name":"Wild Wave","categoria":"Bar","latitude":39.1451,"longitude":17.1169,"c":7272},
+{"id":"osm-w395191045","name":"Sesto Senso","categoria":"Pizza","latitude":39.13746,"longitude":17.10398,"tags":["pizza"],"c":7272},
+{"id":"osm-w452909907","name":"Al Porticato","categoria":"Ristorante","latitude":39.13314,"longitude":17.10965,"c":7272},
+{"id":"osm-n1973791826","name":"La Pineta","categoria":"Ristorante","address":"10, Villaggio","latitude":39.17733,"longitude":17.10469,"instagramHandle":"pinetaaudino","websiteURL":"https://www.lapinetacrotone.it/","facebook":"766137773486764","phone":"+393487626368","c":7272},
+{"id":"osm-w235600791","name":"Mamma Tonia","categoria":"Bar","address":"Gabella","latitude":39.14188,"longitude":17.11529,"instagramHandle":"ilcervelloneitalia_official","websiteURL":"http://www.ilcervellone.it/","facebook":"483411485067339","phone":"+393895518925","c":7272},
+{"id":"ov-d5965d05828544ad","name":"Pensiero Italiano - Ristorante Pizzeria","categoria":"Pizza","address":"Via Dei Gelsomini n. 68/a, Loc. Margherita/Gabella","latitude":39.1373,"longitude":17.10382,"phone":"+393349522465","c":7272},
+{"id":"ov-b27e1960f88043b2","name":"Agriturismo 'Casa di Elena'","categoria":"Ristorante","address":"Via Delle Gardenie, loc.tà Gabella Grande","latitude":39.15958,"longitude":17.10355,"tags":["italiana"],"websiteURL":"http://www.casadielena.it/","facebook":"97934008482","phone":"+393392105149","c":7272},
+{"id":"osm-w226051228","name":"El Sombrero","categoria":"Bar","address":"Via degli Abeti, 16","latitude":39.15664,"longitude":17.12224,"facebook":"178312775586649","phone":"+393932470405","c":7272},
+{"id":"ov-8e96c957dc8e4e32","name":"Accademia DELLA PIZZA Krotonese","categoria":"Pizza","address":"Via dei Delfini, 4","latitude":39.15355,"longitude":17.11328,"tags":["pizza"],"facebook":"301368339974843","phone":"+393342488115","c":7272},
+{"id":"osm-n2755635894","name":"Super Forno Maria","categoria":"Panetteria","address":"Via dei Gelsomini 38","latitude":39.13345,"longitude":17.10571,"phone":"+393284683293","c":7272},
+{"id":"ov-bda38a9221524561","name":"Villa Ermenegilda","categoria":"Ristorante","address":"Via dei Gelsomini 77","latitude":39.13167,"longitude":17.10159,"phone":"+393496158792","c":7272},
+{"id":"ov-98e29860ce104fcd","name":"Chiringuito","categoria":"Bar","address":"Via delle Conchiglie, 21","latitude":39.1275,"longitude":17.10933,"facebook":"1128852690500845","phone":"+393289343460","c":7272},
+{"id":"ov-80ae61cf8d36491f","name":"Shark Water Park Disco Music","categoria":"Bar","address":"via degli abeti 8 localita' gabella","latitude":39.16988,"longitude":17.12406,"facebook":"568063000040513","c":7272}
+]

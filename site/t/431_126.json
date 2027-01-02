@@ -1,0 +1,23 @@
+[
+{"id":"osm-n6351992981","name":"Pizz' in piazza","categoria":"Pizza","address":"Piazzetta Caterina Herresthal, 3","latitude":43.15864,"longitude":12.60077,"tags":["pizza"],"facebook":"578131232324967","phone":"+393454696166","hours":[null,"08:30-14:00,16:00-21:00","08:30-14:00,16:00-21:00","08:30-14:00,16:00-21:00","08:30-14:00,16:00-21:00","08:30-13:00,16:00-21:00","18:00-21:00"],"c":4460},
+{"id":"osm-n2858677201","name":"Ristorante da Papò","categoria":"Ristorante","address":"Via Roma 95","latitude":43.15452,"longitude":12.60482,"tags":["accessibile"],"facebook":"1092011720841225","phone":"+393343696948","hours":[null,"12:00-14:00,19:00-22:00","12:00-14:00,19:00-22:00","12:00-14:00,19:00-22:00","12:00-14:00,19:00-22:00","12:00-14:00,19:00-22:00","12:00-14:00,19:00-22:00"],"c":4460},
+{"id":"osm-n3617253338","name":"Il Noceto","categoria":"Ristorante","latitude":43.13967,"longitude":12.68136,"c":4404},
+{"id":"osm-n4244258289","name":"Agroturizmo restoranas ir viesbutis","categoria":"Ristorante","latitude":43.17555,"longitude":12.65479,"c":4460},
+{"id":"osm-n6351992983","name":"La villa dei sapori","categoria":"Pizza","latitude":43.15908,"longitude":12.60337,"tags":["pizza","regionale","italiana"],"c":4460},
+{"id":"osm-n6559684493","name":"La Curtella","categoria":"Ristorante","latitude":43.16014,"longitude":12.60125,"tags":["italiana","dehor","asporto"],"c":4460},
+{"id":"osm-n9738392285","name":"River","categoria":"Caffè","latitude":43.15532,"longitude":12.60332,"c":4460},
+{"id":"ov-dc221251ddee4525","name":"Agriturismo Il Castello, Azienda Agricola Biologica, Fattoria Didattica","categoria":"Ristorante","address":"Frazione Costa di Trex, 25","latitude":43.10188,"longitude":12.66203,"tags":["italiana"],"facebook":"215430311855985","phone":"+39075813683","c":4404},
+{"id":"ov-d5b7694d986e455e","name":"Ristorante Tra Le Colline","categoria":"Ristorante","address":"Frazione Porziano, 92","latitude":43.13957,"longitude":12.68137,"tags":["italiana"],"instagramHandle":"agriturismo_tralecolline","websiteURL":"http://www.tralecolline.be/","facebook":"109881642120986","phone":"+393336879298","c":4404},
+{"id":"osm-n12761683914","name":"Bar della Fontana","categoria":"Bar","address":"Piazza San Sebastiano 8","latitude":43.15892,"longitude":12.60085,"facebook":"1592389031074798","phone":"+393387651496","c":4460},
+{"id":"ov-2d9fac903e014840","name":"Sui Passi Di Francesco","categoria":"Ristorante","address":"Via Castellana 21","latitude":43.15827,"longitude":12.60158,"websiteURL":"http://www.suipassidifrancesco.it/","phone":"+393466156189","c":4460},
+{"id":"ov-f9268c71d54e4be2","name":"Bar Pinky","categoria":"Ristorante","address":"Via Italia 12","latitude":43.15878,"longitude":12.60251,"phone":"+39075901825","c":4460},
+{"id":"ov-db07a34542e04e42","name":"Alla Madonna Del Piatto","categoria":"Ristorante","address":"Via Petrata 37","latitude":43.11132,"longitude":12.62556,"tags":["italiana"],"instagramHandle":"madonnadelpiatto","websiteURL":"http://www.incampagna.com","facebook":"310953788933284","c":4404},
+{"id":"osm-n719963538","name":"Bar Brimbri","categoria":"Bar","address":"Via Roma","latitude":43.19647,"longitude":12.64706,"tags":["dehor"],"c":4460},
+{"id":"ov-b4fd47b3e0be453a","name":"Bottiglieria Barbarossa","categoria":"Vineria","address":"Via Roma, 6","latitude":43.15873,"longitude":12.60145,"facebook":"105590475427958","phone":"+393487923657","c":4460},
+{"id":"ov-3e574d611272497c","name":"Country House Pro Vobis","categoria":"Ristorante","address":"Via S. Fortunato, 23","latitude":43.10792,"longitude":12.60709,"tags":["italiana"],"facebook":"833975376748288","phone":"+39075813738","c":4404},
+{"id":"osm-n2268153458","name":"Castaldo","categoria":"Bar","address":"Via Santa Lucia","latitude":43.19617,"longitude":12.64541,"c":4460},
+{"id":"ov-0e6530b882ee4597","name":"Ristorante Il Poggio","categoria":"Ristorante","address":"Via degli Olivi, 21","latitude":43.16815,"longitude":12.61536,"facebook":"183917211673247","phone":"+390759010171","c":4460},
+{"id":"ov-0e9d4d96e2244353","name":"Il Poggio","categoria":"Ristorante","address":"Via degli Ulivi, 15","latitude":43.15873,"longitude":12.60438,"facebook":"434287543340985","phone":"+390759010171","c":4460},
+{"id":"ov-50a403956a864534","name":"Euroforno","categoria":"Panetteria","address":"Via del Risorgimento, 74","latitude":43.19595,"longitude":12.64872,"facebook":"1688412871389810","phone":"+393711718895","c":4460},
+{"id":"ov-d11412742b1f42da","name":"Il pioppo agriturismo","categoria":"Ristorante","address":"Vocabolo Pioppo 12","latitude":43.15392,"longitude":12.60466,"tags":["italiana"],"phone":"+390759029400","c":4460}
+]

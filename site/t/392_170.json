@@ -1,0 +1,9 @@
+[
+{"id":"ov-d3609a5d8cff4eed","name":"Ristorante Dattilo","categoria":"Ristorante","address":"Contrada Maremonti, 4/6","latitude":39.26613,"longitude":17.08198,"tags":["italiana"],"instagramHandle":"ristorantedattilo","websiteURL":"http://www.dattilo.it/","facebook":"983309408353790","phone":"+390962865613","c":7287,"hours":["09:00-18:30","09:00-18:30","09:00-18:30","09:00-18:30","09:00-18:30","09:00-13:00",null],"hoursFrom":"site"},
+{"id":"osm-n3047554962","name":"Fattoria San Sebastiano","categoria":"Ristorante","latitude":39.2554,"longitude":17.07159,"tags":["regionale"],"c":7287},
+{"id":"ov-afe999bc54544612","name":"Bar Pizzeria My Friend di Aloe Giacinto","categoria":"Pizza","address":"Corso Biagio Miraglia, 36","latitude":39.26638,"longitude":17.05084,"tags":["pizza"],"facebook":"315440312463224","phone":"+39096289154","c":7287},
+{"id":"ov-19c38c952d754b6c","name":"Eden Bar","categoria":"Bar","address":"Strongoli 78","latitude":39.26255,"longitude":17.05615,"facebook":"106219111666940","phone":"+393489868726","c":7287},
+{"id":"ov-8e850ff5ebe44a16","name":"Agriturismo Santa Maria - Torre Melissa","categoria":"Pizza","address":"Traversa Via Provinciale Centro, 13","latitude":39.29886,"longitude":17.08758,"tags":["pizza"],"websiteURL":"http://www.agriturismosantamaria-exp.it/","facebook":"232074410727020","phone":"+393336847031","c":7276},
+{"id":"ov-aee60fa201084250","name":"Pizzeria Griglieria Fragola","categoria":"Pizza","address":"Via Pianette, 3","latitude":39.266,"longitude":17.05947,"facebook":"133608930603278","phone":"+393392475808","c":7287},
+{"id":"ov-613b5cacf6a54967","name":"Bar La Villetta di Francesco Pingitore","categoria":"Bar","address":"Via Tripoli, 17","latitude":39.26599,"longitude":17.04974,"facebook":"576599759188752","phone":"+393395062678","c":7287}
+]

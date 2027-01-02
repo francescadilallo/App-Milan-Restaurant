@@ -1,0 +1,20 @@
+[
+{"id":"osm-n14359192398","name":"Cuor Di Caffè","categoria":"Caffè","latitude":37.56752,"longitude":14.69021,"c":6803},
+{"id":"ov-6c4818f339b94649","name":"A Raisa","categoria":"Ristorante","latitude":37.58566,"longitude":14.68008,"tags":["italiana"],"facebook":"265180784006110","phone":"+390935575090","c":6803},
+{"id":"ov-d3eec3855d4a49ad","name":"Acqua Pazza","categoria":"Pizza","address":"Condrada Raisa","latitude":37.56717,"longitude":14.69013,"tags":["pizza"],"facebook":"899129473542341","phone":"+39093578001","c":6803},
+{"id":"ov-6ac8aa31914b413c","name":"Caseificio Frazzetta","categoria":"Ristorante","address":"Contrada Scaramilli","latitude":37.50515,"longitude":14.66859,"facebook":"347671062659865","c":6830},
+{"id":"ov-c04e1b8a42e14a1c","name":"Cerberus Exclusive","categoria":"Pub","address":"Corso Vittorio Emanuele III, 73","latitude":37.56815,"longitude":14.69034,"websiteURL":"http://cerberusexclusive.placeweb.site/","facebook":"107267052218","phone":"+3909351976405","c":6803},
+{"id":"osm-n12971410858","name":"Bar Grasso","categoria":"Caffè","address":"Corso Vittorio Emanuele III, 80","latitude":37.5681,"longitude":14.69134,"facebook":"1701961880035003","phone":"+39093575169","c":6803},
+{"id":"osm-n472885393","name":"Ristorante Daidone","categoria":"Ristorante","address":"Corso Vittorio Emanuele Terzo","latitude":37.56775,"longitude":14.69017,"tags":["pastry","caffetteria","dehor"],"facebook":"1453174781572674","phone":"+39093575261","c":6803},
+{"id":"osm-w1124729154","name":"Chiosco Epoca","categoria":"Caffè","address":"Piazza Andrea Riggio","latitude":37.56712,"longitude":14.69042,"facebook":"275316342994763","phone":"+393292049280","c":6803},
+{"id":"ov-ef7a0a7a032544cb","name":"Trattoria Glamour","categoria":"Osteria","address":"Piazza Guglielmo Marconi, 1","latitude":37.57067,"longitude":14.69204,"facebook":"1654706298174444","phone":"+393208264048","c":6803},
+{"id":"ov-9f9205f52bd944fd","name":"La Spiga D'oro","categoria":"Street Food","address":"Piazza Indipendenza, 27","latitude":37.5667,"longitude":14.69014,"facebook":"299782177106579","phone":"+39093575843","c":6803},
+{"id":"ov-5b4ced76ed464e82","name":"Ristorante Pizzeria Galassia","categoria":"Pizza","address":"Via Libertà 124","latitude":37.5715,"longitude":14.6908,"tags":["pizza"],"websiteURL":"https://galassia.metro.rest","phone":"+39093575626","c":6803},
+{"id":"ov-104f9ad66be04ec4","name":"Galassia Ristorante Pizzeria \"Fast Food\"","categoria":"Pizza","address":"Via Libertà, 128","latitude":37.57686,"longitude":14.68512,"websiteURL":"https://galassia.metro.rest/","facebook":"1503357863271610","phone":"+39093575626","c":6803},
+{"id":"ov-71c2d3c99ead48a4","name":"Il Barone","categoria":"Pizza","address":"Via Principe Umberto, 101","latitude":37.56912,"longitude":14.69154,"tags":["pizza"],"facebook":"106042842164363","phone":"+393516732111","c":6803},
+{"id":"osm-w1411232841","name":"Baggiano Bros","categoria":"Street Food","address":"Via Principe Umberto, 120","latitude":37.57049,"longitude":14.69225,"facebook":"802966623421259","phone":"+393406241417","c":6803},
+{"id":"ov-70a65bdbc6d84871","name":"Civico 122","categoria":"Ristorante","address":"Via Principe Umberto, 122","latitude":37.57106,"longitude":14.69231,"tags":["italiana"],"facebook":"820465351151699","phone":"+393392583557","c":6803},
+{"id":"ov-ef3f16301e874ccc","name":"Loola-pub Andrea Messina","categoria":"Ristorante","address":"Via Principe Umberto, 135","latitude":37.56985,"longitude":14.69194,"facebook":"129902737734839","c":6803},
+{"id":"ov-1a2ad4e439494b6a","name":"Forno Ro.Ma","categoria":"Panetteria","address":"Via Stazione, 31/35","latitude":37.56438,"longitude":14.68922,"facebook":"271768303461909","phone":"+39093575448","c":6803},
+{"id":"ov-0dfc3179a8aa4f17","name":"Trattoria Gulisano","categoria":"Osteria","address":"Via Stazione, 34","latitude":37.56337,"longitude":14.68908,"tags":["italiana"],"facebook":"356254217913349","phone":"+393281389504","c":6803}
+]

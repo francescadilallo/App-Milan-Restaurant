@@ -1,0 +1,10 @@
+[
+{"id":"osm-n11119186539","name":"Casale Calabrese","categoria":"Ristorante","latitude":42.2764,"longitude":13.23667,"tags":["regionale"],"c":5524},
+{"id":"ov-c918161a6ce5423e","name":"Renzo La Rocca Corvaro","categoria":"Ristorante","address":"Via Cicolana 39","latitude":42.20306,"longitude":13.26258,"tags":["italiana"],"phone":"+390746306048","c":4562},
+{"id":"ov-e570eda2f43a46b0","name":"la galleria","categoria":"Pizza","address":"Via Costantini Colonnello, 14","latitude":42.20354,"longitude":13.26762,"tags":["pizza"],"websiteURL":"http://www.lagalleria.info/","facebook":"754138054679866","phone":"+390746306484","c":4562},
+{"id":"ov-fdac68cf66234b6a","name":"Alma Bar","categoria":"Bar","address":"Via Costantini Colonnello, 35","latitude":42.20336,"longitude":13.26796,"facebook":"642941406044296","c":4562},
+{"id":"ov-cb8ccf3546974aa7","name":"Agriturismo Ruella","categoria":"Ristorante","address":"Via Macchiole, 8","latitude":42.29253,"longitude":13.29155,"tags":["italiana"],"facebook":"165279350200261","phone":"+393485492434","c":5524},
+{"id":"ov-a52083d84bc844c8","name":"Frezzini Giuseppina Pizzeria Carrello","categoria":"Pizza","address":"Via S. Francesco","latitude":42.20494,"longitude":13.26362,"tags":["pizza"],"phone":"+390746306475","c":4562},
+{"id":"ov-d1aa8f1a7a204e2c","name":"De Angelis Cafe","categoria":"Bar","address":"Via S. Francesco, 14","latitude":42.20412,"longitude":13.26338,"facebook":"179158189161992","phone":"+390746306018","c":4562},
+{"id":"ov-9bfc7db097d24830","name":"Bar La Crocetta","categoria":"Caffè","address":"Via del Pizzone, 1","latitude":42.20276,"longitude":13.26834,"facebook":"1431788543792626","phone":"+390746306444","c":4562}
+]

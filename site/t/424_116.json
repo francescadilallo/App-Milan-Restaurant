@@ -1,0 +1,8 @@
+[
+{"id":"ov-ad8d171fa0cd4f1a","name":"Ristorante Fonte Vulci","categoria":"Ristorante","address":"Vulci, Loc. Monte dell'Oro, snc","latitude":42.43608,"longitude":11.64773,"instagramHandle":"fontevulci","websiteURL":"http://www.fontevulci.it/","facebook":"100566469652183","phone":"+393381547636","c":4507,"hours":["12:45-15:00,19:45-22:30",null,null,"12:45-15:00,19:45-22:30","12:45-15:00,19:45-22:30","12:45-15:00,19:45-22:30","12:45-15:00,19:45-22:30"],"hoursFrom":"site"},
+{"id":"ov-05ebb97ddb824d8a","name":"Ristorante Casale Dell'Osteria","categoria":"Osteria","address":"Localita' Vulci","latitude":42.42461,"longitude":11.62484,"tags":["italiana"],"facebook":"101483081579823","phone":"+390766898247","c":4530},
+{"id":"ov-cb62faeed6624a4a","name":"Bistrot Il Piccolo Borgo","categoria":"Ristorante","address":"Località Camposcala, 13","latitude":42.40447,"longitude":11.6136,"tags":["italiana"],"facebook":"211434188897509","phone":"+393388575587","c":4530},
+{"id":"osm-w97543729","name":"Casaletto Mengarelli","categoria":"Ristorante","address":"SP107, Snc","latitude":42.42354,"longitude":11.62951,"tags":["local"],"facebook":"267236273150256","phone":"+39076689519","c":4530},
+{"id":"osm-n9977404463","name":"Da Isolina","categoria":"Ristorante","address":"Sp109, 804","latitude":42.48108,"longitude":11.69716,"tags":["italiana","regionale"],"facebook":"ristorantedaisolina.it","phone":"+390761437162","c":4507},
+{"id":"ov-c19621fb03884519","name":"Terme di Vulci - Glamping &","categoria":"Ristorante","address":"Viale delle Terme - Riminino","latitude":42.46291,"longitude":11.63984,"instagramHandle":"termedivulci","websiteURL":"https://termedivulci.com/","facebook":"640188799475648","phone":"+390761438574","c":4507}
+]

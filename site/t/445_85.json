@@ -1,0 +1,13 @@
+[
+{"id":"osm-n2933006312","name":"Pro loco di Olbicella","categoria":"Bar","latitude":44.54028,"longitude":8.5818,"c":934},
+{"id":"ov-27bc373086da4eb7","name":"Ristorante albergo moretti","categoria":"Ristorante","latitude":44.52955,"longitude":8.53331,"tags":["italiana"],"facebook":"914106048734237","phone":"+39014470072","c":974},
+{"id":"ov-85552421d0474938","name":"Pizzeria BADO'S","categoria":"Pizza","address":"Abasse 274","latitude":44.54745,"longitude":8.52452,"tags":["pizza"],"phone":"+390144370495","c":974},
+{"id":"ov-03c0ecc0abd0459a","name":"Il Viandante","categoria":"Pizza","address":"Fraz. Piancastagna Loc. Moretti, 121","latitude":44.5292,"longitude":8.53293,"tags":["pizza"],"facebook":"305030050390548","phone":"+393452736124","c":974},
+{"id":"osm-n2295551250","name":"Pro Loco","categoria":"Ristorante","address":"Località San Luca 29","latitude":44.57519,"longitude":8.58981,"phone":"+393460157126","c":934},
+{"id":"ov-28d1051b74d64cfb","name":"Cascina \"La Moglietta\"","categoria":"Ristorante","address":"San luca molare","latitude":44.57559,"longitude":8.5902,"websiteURL":"http://www.cascinamoglietta.it/","facebook":"644609322394073","phone":"+393283828180","c":934},
+{"id":"ov-2802ddf329bd4c18","name":"Bandita Di Cassinelle","categoria":"Bar","address":"Via Costalunga","latitude":44.57628,"longitude":8.55337,"websiteURL":"http://www.bandita.it/","facebook":"112448698922113","c":886},
+{"id":"ov-b2121188b95d440f","name":"Bar Ravera","categoria":"Bar","address":"Via Costalunga 56","latitude":44.57379,"longitude":8.55331,"phone":"+390143842123","c":886},
+{"id":"osm-n2302215055","name":"Il Campanile","categoria":"Pizza","address":"Via Costalunga, 1","latitude":44.57648,"longitude":8.5539,"tags":["pizza","regionale"],"facebook":"153101785418767","phone":"+393920149817","hoursText":"Mo off","c":886},
+{"id":"ov-18da009ee1424d0a","name":"Bandita Di Cassinelle","categoria":"Bar","address":"via Costalunga","latitude":44.5747,"longitude":8.54445,"websiteURL":"http://www.bandita.it/","facebook":"112448698922113","c":886},
+{"id":"ov-fd8b4711a2524e37","name":"Bandita Di Cassinelle","categoria":"Bar","address":"via Costalunga","latitude":44.58013,"longitude":8.55676,"websiteURL":"http://www.bandita.it/","facebook":"112448698922113","c":886}
+]

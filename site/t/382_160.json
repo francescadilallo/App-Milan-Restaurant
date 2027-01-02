@@ -1,0 +1,7 @@
+[
+{"id":"osm-n12154105384","name":"Bar del Panto","categoria":"Bar","latitude":38.28386,"longitude":16.05419,"c":6471},
+{"id":"ov-de787927230141e6","name":"Bar Moleti Village","categoria":"Bar","address":"Contrada Moleti","latitude":38.27305,"longitude":16.08092,"facebook":"104079775660987","c":6446},
+{"id":"ov-8d7ee4fc825a4add","name":"Ristorante Parco d'Aspromonte","categoria":"Ristorante","address":"Via Alciede de Gasperi","latitude":38.22104,"longitude":16.04585,"tags":["italiana"],"facebook":"288191008255405","phone":"+3901711890018","c":6480},
+{"id":"ov-0e340e6a3f7c4b42","name":"Torrefazione Euro Caffe","categoria":"Caffè","address":"Via Francesco Perre, 28","latitude":38.21993,"longitude":16.04455,"facebook":"106161598566911","phone":"+393472863654","c":6480},
+{"id":"osm-n1423156196","name":"La Quiete dei Monti","categoria":"Ristorante","address":"Via Monte Trepitò","latitude":38.27928,"longitude":16.04824,"facebook":"189231688161161","phone":"+390966472237","c":6471}
+]

@@ -1,0 +1,16 @@
+[
+{"id":"osm-n1268407976","name":"Ristorante Alpi","categoria":"Ristorante","latitude":44.66629,"longitude":9.03058,"tags":["regionale"],"c":984},
+{"id":"osm-n3323047287","name":"Agriturismo e Caseificio Soc. Cooperativa Agricola Vallenostra - Progetto Agriable","categoria":"Ristorante","address":"Cascina Valle 1","latitude":44.6716,"longitude":9.05834,"tags":["regionale","accessibile"],"websiteURL":"https://www.vallenostra.it","phone":"+39014394131","c":939},
+{"id":"ov-cd96797c26994b20","name":"Locanda di mamma maria","categoria":"Ristorante","address":"Frazione Borassi, 25","latitude":44.66492,"longitude":9.03105,"facebook":"668683559884845","phone":"+39014394183","c":984},
+{"id":"ov-4136a693da454646","name":"Ristorante Costa Salata","categoria":"Ristorante","address":"Località Costa Salata","latitude":44.62666,"longitude":9.05381,"tags":["italiana"],"facebook":"1623052481281985","phone":"+393382343866","c":939},
+{"id":"ov-dac43e18ca4f4a6c","name":"Ristorante Costa Salata","categoria":"Ristorante","address":"Località Costa Salata 10","latitude":44.62266,"longitude":9.04896,"phone":"+393382343866","c":939},
+{"id":"osm-w384151758","name":"Morando","categoria":"Ristorante","address":"Località Lago Patrono, 9","latitude":44.6397,"longitude":9.06099,"facebook":"269164679890703","phone":"+393393831504","c":939},
+{"id":"ov-1f6aee64dbcc4f74","name":"Ristorante Mulino Rio De Cascè","categoria":"Ristorante","address":"Località Mulino Rio Cascè 1","latitude":44.614,"longitude":9.04534,"facebook":"194477740898707","phone":"+393404761479","c":1306},
+{"id":"ov-edbc5d159dcc463b","name":"Ristorante Rio De Cascè","categoria":"Ristorante","address":"Mulino Cascè, 1","latitude":44.60058,"longitude":9.0388,"tags":["italiana"],"phone":"+393404761479","c":1306},
+{"id":"ov-5ea9916117704685","name":"Boggeri Fabio Panetteria","categoria":"Panetteria","address":"Piazza Liassa 8","latitude":44.67461,"longitude":9.09417,"phone":"+39014399421","c":868},
+{"id":"osm-n1268489915","name":"Pizzeria Il Patio","categoria":"Pizza","address":"Piazza della Vittoria, 27/A","latitude":44.67328,"longitude":9.09504,"tags":["pizza"],"instagramHandle":"ilpatio_cabella","websiteURL":"https://www.ilpatiocabella.it/ilpatiocabella/","facebook":"1517721065123624","phone":"+393455792173","c":868},
+{"id":"ov-dcb875b7c7d84d81","name":"Circolo Val Vobbia","categoria":"Caffè","address":"Piazza della posta, 17","latitude":44.60067,"longitude":9.03923,"facebook":"115582061507339","phone":"+390108979351","c":1306},
+{"id":"ov-533c1b72c00548b4","name":"Cuore di Pane Bio","categoria":"Panetteria","address":"Via Casellina, 7","latitude":44.67545,"longitude":9.09422,"websiteURL":"http://www.laboratoriocuoredipane.bio/","facebook":"540806272780180","phone":"+393791071485","c":868},
+{"id":"osm-n1268499509","name":"Bar Ristorante Appennino","categoria":"Ristorante","address":"Via Cosola 14","latitude":44.67435,"longitude":9.0942,"phone":"+390143919500","c":868},
+{"id":"ov-01b0033ddf174083","name":"Cà di Matt Mongiardino Ligure Azienda Agri-Turistica","categoria":"Ristorante","address":"Vico Valle, 1","latitude":44.63858,"longitude":9.06127,"tags":["italiana"],"instagramHandle":"cadimatt_mongiardino","websiteURL":"https://agriturismocadimatt.it/","facebook":"112609157200186","phone":"+393477983713","c":939}
+]

@@ -1,0 +1,14 @@
+[
+{"id":"osm-n5088809650","name":"Bar La Crosa","categoria":"Caffè","latitude":44.30356,"longitude":7.17404,"hours":[null,null,null,"19:00-23:00","19:00-00:30","12:00-00:30","12:00-20:00"],"c":725},
+{"id":"osm-n14519224402","name":"Bar Centro Fondo","categoria":"Caffè","latitude":44.39871,"longitude":7.17417,"c":531},
+{"id":"osm-n4997266070","name":"Rifugio Carbonetto","categoria":"Ristorante","latitude":44.37053,"longitude":7.15205,"tags":["regionale","dehor"],"c":557},
+{"id":"osm-n810385270","name":"Trattoria La Grotta","categoria":"Osteria","latitude":44.30786,"longitude":7.17662,"c":725},
+{"id":"osm-n2956114126","name":"Caffè Piazza","categoria":"Caffè","address":"Piazza Vittorio Veneto 3","latitude":44.30678,"longitude":7.17339,"websiteURL":"http://Www.chaletmontenebius.com/","facebook":"680379768751066","phone":"+390171959243","c":725},
+{"id":"ov-1e3a8687bb7e40a6","name":"Osteria Da Mari","categoria":"Osteria","address":"Via Don B. Galaverna 22","latitude":44.39581,"longitude":7.19036,"phone":"+393473468620","c":531},
+{"id":"osm-w381931249","name":"La Leonada di Vinadio","categoria":"Ristorante","address":"Via Roma 16","latitude":44.30683,"longitude":7.17453,"tags":["italiana","dehor"],"c":725},
+{"id":"osm-n1387482514","name":"Trattoria Pizzeria Bar La locanda di Vinadio","categoria":"Pizza","address":"Via Roma, 16","latitude":44.30644,"longitude":7.17382,"websiteURL":"https://g.co/kgs/Tn5VEQ","facebook":"110139650619391","phone":"+390171959506","c":725},
+{"id":"osm-n7791842543","name":"Bar Genzianella","categoria":"Caffè","address":"Via Vittorio Emanuele III, 45","latitude":44.30685,"longitude":7.17361,"websiteURL":"https://bar-genzianella-affittacamere-la-genzianella.viaggiareconstile.top","facebook":"105548061788983","phone":"+393711455583","c":725},
+{"id":"osm-n3851303038","name":"Hotel Ligure","categoria":"Ristorante","address":"Via Vittorio Emanuele Terzo 3-5","latitude":44.3073,"longitude":7.17505,"phone":"+390171959149","c":725},
+{"id":"osm-w311727409","name":"La Meiro","categoria":"Ristorante","address":"Via dei Pinet 1","latitude":44.39842,"longitude":7.17298,"tags":["regionale"],"websiteURL":"https://www.terredicastelmagno.com/","facebook":"1593962117544118","phone":"+393356931946","c":531},
+{"id":"ov-f0e913a831084349","name":"Fonti Di Vinadio","categoria":"Ristorante","address":"Vinadio","latitude":44.30013,"longitude":7.14898,"instagramHandle":"acqua_santanna","websiteURL":"http://www.santanna.it","facebook":"204290719697020","phone":"+390171959007","c":725}
+]

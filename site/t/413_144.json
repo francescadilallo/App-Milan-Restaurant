@@ -1,0 +1,12 @@
+[
+{"id":"ov-884bccc1355b4bb1","name":"Birrificio artigianale Erbanina","categoria":"Pub","address":"via curti","latitude":41.3228,"longitude":14.4385,"instagramHandle":"birrificio_erbanina","websiteURL":"http://www.birrificioerbanina.com/","facebook":"610192479382531","phone":"+3908231877060","c":4914,"hours":["15:00-18:00","10:00-12:00","15:00-18:00",null,"15:00-18:00","10:00-13:00",null],"hoursFrom":"site"},
+{"id":"osm-w886823934","name":"Masseria Reale","categoria":"Ristorante","latitude":41.39253,"longitude":14.43963,"tags":["italiana"],"phone":"+3908231607084","c":4898},
+{"id":"osm-w558610772","name":"Rifugio Montano","categoria":"Ristorante","address":"Sella del Perrone-Bocca della Selva","latitude":41.37925,"longitude":14.49873,"c":5003},
+{"id":"ov-fefcbe6b24ef482a","name":"Osteria Open46","categoria":"Osteria","address":"Via Fontana del Fiore 30","latitude":41.30711,"longitude":14.40924,"tags":["italiana"],"phone":"+3908231296967","c":4914},
+{"id":"ov-62eebeda232f42fc","name":"Osteria Open46","categoria":"Osteria","address":"Via Fontana del Fiore I Traversa, 11","latitude":41.32592,"longitude":14.42432,"tags":["italiana"],"facebook":"509611362913977","phone":"+3908231296967","c":4914},
+{"id":"ov-d512b1726ce84be1","name":"Ristorante Pizzeria La Selva","categoria":"Pizza","address":"Via Fontanelle, 13","latitude":41.31517,"longitude":14.41881,"tags":["italiana"],"facebook":"497829940336630","phone":"+393394602188","c":4914},
+{"id":"ov-3c23ed74de274587","name":"Ristorante La Fortezza","categoria":"Ristorante","address":"Via San Felice","latitude":41.30402,"longitude":14.45044,"tags":["italiana"],"facebook":"392532705449","phone":"+390823915367","c":4914},
+{"id":"ov-2c7830c3257e4d40","name":"Casale U Varigliu","categoria":"Ristorante","address":"Via Schiavi","latitude":41.32454,"longitude":14.43402,"tags":["italiana"],"websiteURL":"http://www.casaleuvarigliu.com/","facebook":"748711371925110","phone":"+3908231656284","c":4914},
+{"id":"ov-023fbb5bdc2448bc","name":"Le Cesarelle di Chiara Mennone","categoria":"Ristorante","address":"Via curti, snc","latitude":41.32246,"longitude":14.43985,"tags":["italiana"],"facebook":"543149459128784","phone":"+390823910079","c":4914},
+{"id":"ov-c6dc53f3e9994cae","name":"La Selva","categoria":"Pizza","address":"Via dell’Eremo Calvisi","latitude":41.32452,"longitude":14.42222,"tags":["pizza"],"facebook":"543127779538797","phone":"+393899350826","c":4914}
+]

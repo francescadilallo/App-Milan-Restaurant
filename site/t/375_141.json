@@ -1,0 +1,15 @@
+[
+{"id":"osm-n1819473335","name":"Caffè Marra","categoria":"Caffè","latitude":37.58617,"longitude":14.17379,"c":6817},
+{"id":"ov-cc5507d9cb534589","name":"Alimentari Restivo","categoria":"Ristorante","address":"Corso Garibaldi, 193","latitude":37.58685,"longitude":14.17155,"tags":["italiana"],"websiteURL":"http://www.alimentarirestivo.it/","facebook":"72357008557","phone":"+39093531278","c":6817},
+{"id":"ov-7e6d79edf090459e","name":"Panificio Villarosa","categoria":"Panetteria","address":"Corso Garibaldi, 221","latitude":37.58702,"longitude":14.17069,"facebook":"105857744262077","phone":"+393295633594","c":6817},
+{"id":"ov-72529201978b494f","name":"Trattoria Casa Mia","categoria":"Osteria","address":"Corso Garibaldi, 242","latitude":37.58732,"longitude":14.16953,"tags":["italiana"],"facebook":"482913328550974","phone":"+393802683059","c":6817},
+{"id":"ov-a4dae7d98d6548e1","name":"Kilometro 120","categoria":"Pub","address":"Corso Garibaldi, 269","latitude":37.58724,"longitude":14.16802,"facebook":"384674035245228","phone":"+393272153536","c":6817},
+{"id":"ov-35d3a8ad27354560","name":"Trattoria Bognanno","categoria":"Osteria","address":"Corso Garibaldi, 74","latitude":37.58619,"longitude":14.17541,"tags":["italiana"],"facebook":"480783095779914","phone":"+39093531119","c":6817},
+{"id":"ov-28d5839ed32840bf","name":"Bar Pizzeria Trattoria Orchidea","categoria":"Pizza","address":"Corso Giuseppe Garibaldi 216","latitude":37.58701,"longitude":14.17131,"phone":"+393283613910","c":6817},
+{"id":"ov-60518bd37d5a4d80","name":"Au vieux bar","categoria":"Cocktail Bar","address":"Corso Giuseppe Garibaldi, 100","latitude":37.58638,"longitude":14.17444,"facebook":"166647223458882","phone":"+393508293485","c":6817},
+{"id":"ov-e3cd1ff2eb3c4cc3","name":"Enoteca Dioniso Di Leonardo Castrianni","categoria":"Vineria","address":"Corso Regina Margherita 103","latitude":37.58528,"longitude":14.17347,"phone":"+39093532153","c":6817},
+{"id":"ov-8ea447ff8b844f7d","name":"Borgo Deodato agriturismo","categoria":"Ristorante","address":"Enna C/da San Cataldo adiacente Stazione Villarosa","latitude":37.56113,"longitude":14.19737,"tags":["italiana"],"websiteURL":"http://www.borgodeodato.it/","facebook":"628349833859552","phone":"+393395750278","c":6806},
+{"id":"osm-n1819473334","name":"Gran Caffè Centrale","categoria":"Caffè","address":"Piazza Vittorio Veneto, 7","latitude":37.58658,"longitude":14.17397,"facebook":"647300192045817","phone":"+390935567071","c":6817},
+{"id":"ov-47d51cc62c864da9","name":"Bar Centrale","categoria":"Caffè","address":"Via Pietro Maroncelli 6","latitude":37.58633,"longitude":14.17585,"phone":"+390935567071","c":6817},
+{"id":"ov-0e610ef92dd34172","name":"Bar Insonnia","categoria":"Bar","address":"corso 94010, Corso Garibaldi, 176","latitude":37.58668,"longitude":14.17239,"facebook":"1085790664875564","phone":"+3286037886","c":6817}
+]

@@ -1,0 +1,10 @@
+[
+{"id":"osm-n1576753806","name":"illy","categoria":"Caffè","latitude":41.04865,"longitude":9.20756,"c":7598},
+{"id":"osm-n4203456289","name":"Ristorante Da Tommy","categoria":"Ristorante","address":"Cristoforo Colombo","latitude":41.04585,"longitude":9.20912,"tags":["dehor"],"websiteURL":"http://www.luogosanto.info/","facebook":"176218659096509","phone":"+39079652495","c":7598},
+{"id":"ov-4945589c77704236","name":"Museum Café","categoria":"Caffè","address":"Via Giosuè Carducci, 7","latitude":41.05018,"longitude":9.20602,"facebook":"311868785489865","phone":"+393382799473","c":7598},
+{"id":"ov-fc351dddf06a41d6","name":"Enhorabona | Alghero","categoria":"Ristorante","address":"Via Giuseppe Garibaldi 101","latitude":41.05354,"longitude":9.2044,"tags":["pesce"],"facebook":"Enhorabona-387260991465661","phone":"+390799893078","c":7598},
+{"id":"ov-451a7769805c4367","name":"Pirredda e Samarkina pasticceria e paninoteca","categoria":"Pasticceria","address":"Via Giuseppe Mazzini, 107","latitude":41.05489,"longitude":9.20282,"tags":["panini"],"facebook":"102639704744480","phone":"+390799541221","c":7598},
+{"id":"ov-e583717142f04058","name":"Vizi e Servizi - Bar Tabacchi Caffetteria Nieddu Luogosanto","categoria":"Bar","address":"Via Principe Umberto, 4","latitude":41.05094,"longitude":9.2056,"websiteURL":"http://arst.sardegna.it/index.html","facebook":"2115148838736012","phone":"+39079652631","c":7598},
+{"id":"osm-w305333882","name":"Ristorante Pizzeria Il Girasole","categoria":"Pizza","address":"Via San Trano 31","latitude":41.04887,"longitude":9.20783,"tags":["pizza","dehor"],"websiteURL":"http://www.luogosanto.info/","phone":"+39079652552","c":7598},
+{"id":"osm-n13474564654","name":"La Funtanedda","categoria":"Ristorante","address":"via San Trano","latitude":41.0487,"longitude":9.20753,"facebook":"762639190449021","phone":"+39079650000","c":7598}
+]

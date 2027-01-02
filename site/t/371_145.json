@@ -1,0 +1,9 @@
+[
+{"id":"osm-n10597311150","name":"Casale dei Consoli","categoria":"Ristorante","address":"Contrada Palazzello","latitude":37.11558,"longitude":14.58286,"tags":["italiana"],"instagramHandle":"casale_dei_consoli","websiteURL":"http://www.casaledeiconsoli.it/","facebook":"520341534669137","phone":"+39093328561","c":6873},
+{"id":"ov-626d27745b7e47ab","name":"La Casa degli Angeli","categoria":"Ristorante","address":"SP 39 km 5","latitude":37.16561,"longitude":14.54391,"websiteURL":"http://www.lacasadegliangeli.it/","facebook":"1502502010048980","phone":"+39093325317","c":6828},
+{"id":"ov-9b1a9c9f05f14080","name":"Divina Sala Ricevimenti","categoria":"Ristorante","address":"Via Collegiata, 153","latitude":37.18104,"longitude":14.50467,"websiteURL":"http://www.divinasalaricevimenti.it","facebook":"128846137789920","phone":"+39093360529","c":6828},
+{"id":"osm-n13039064772","name":"Caffè del Borgo","categoria":"Caffè","address":"Via Palermo, 17","latitude":37.12745,"longitude":14.5783,"facebook":"331093837278859","phone":"+393509588001","c":6828},
+{"id":"osm-n2460849316","name":"Asm","categoria":"Caffè","address":"Via Palermo, 3","latitude":37.12783,"longitude":14.57822,"facebook":"1476693495994479","phone":"+39093328526","c":6828},
+{"id":"ov-3429040b2ce24a45","name":"Agriturismo Russa Belladonna","categoria":"Ristorante","address":"Via Rosiglione Piano San Paolo","latitude":37.1591,"longitude":14.52858,"instagramHandle":"agriturismo.russabelladonna","websiteURL":"http://www.russabelladonna.it","phone":"+393349488715","c":6828},
+{"id":"ov-e4e69a539fef4f59","name":"Villa D'Andrea","categoria":"Ristorante","address":"Via degli Achei, 3","latitude":37.17173,"longitude":14.55911,"instagramHandle":"villadandrea","websiteURL":"http://www.villadandrea.it/","facebook":"198432823618734","phone":"+39093360017","c":6828}
+]

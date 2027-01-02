@@ -1,0 +1,11 @@
+[
+{"id":"osm-n12214975855","name":"Mandri","categoria":"Ristorante","address":"Strada statale londa-stia SS. 556","latitude":43.86662,"longitude":11.61727,"tags":["tuscan"],"instagramHandle":"ristorantemandri","websiteURL":"https://www.ristorantemandri.it/","facebook":"263119183827666","phone":"+390558354086","hours":[null,null,null,null,null,"12:00-14:00,19:00-22:00","12:00-14:00,19:00-22:00"],"c":4227},
+{"id":"ov-ead0bb76eace4aef","name":"Caffè Le Torri","categoria":"Caffè","address":"Borgo San Lorenzo, 31/r","latitude":43.89769,"longitude":11.65895,"facebook":"412553342681835","phone":"+390550946333","c":4239},
+{"id":"ov-23d6000ed3da4f37","name":"Trattoria La Fornace","categoria":"Osteria","address":"Località Fornace 13","latitude":43.85547,"longitude":11.61228,"tags":["italiana"],"phone":"+390577793026","c":4227},
+{"id":"osm-n3378256769","name":"Caffè Falterona","categoria":"Caffè","address":"Piazza della Vittoria 1","latitude":43.8974,"longitude":11.65801,"tags":["dehor"],"websiteURL":"https://caffefalterona.it/","facebook":"106476965829540","phone":"+393336930845","c":4239},
+{"id":"osm-w291359904","name":"Il Colonnello","categoria":"Ristorante","address":"Via Gino Milli, 4","latitude":43.86818,"longitude":11.60357,"tags":["local"],"instagramHandle":"ristoranteilcolonnello","websiteURL":"http://www.ristoranteilcolonnello.com/","facebook":"155199507884163","phone":"+390558354045","c":4227},
+{"id":"osm-n12967388251","name":"Circolo Arci 8 Dicembre Arnaldo Amadei","categoria":"Bar","address":"Via del Borgo 36","latitude":43.89879,"longitude":11.66085,"c":4239},
+{"id":"osm-n1944637401","name":"Osteria Il Rifugio","categoria":"Osteria","address":"Via del Borgo 9","latitude":43.8977,"longitude":11.65847,"phone":"+390558375055","c":4239},
+{"id":"osm-n1944637398","name":"Risto-Pub Conte di Campiglia","categoria":"Pub","address":"Vicolo Campo d'Arrigo 8","latitude":43.89785,"longitude":11.65807,"facebook":"1502461333312154","phone":"+39055664344","c":4239},
+{"id":"ov-46bb2c6025bd4dea","name":"Conte Di Campiglia Microbirrificio","categoria":"Pub","address":"Vicolo Campo d'Arrigo, 8","latitude":43.89791,"longitude":11.65806,"facebook":"1502461333312154","phone":"+393664142970","c":4239}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"ov-6a501c86b5a74066","name":"Pizzeria Basilicò","categoria":"Pizza","address":"Località Santa Margherita, 85C","latitude":38.09792,"longitude":15.50437,"tags":["italiana"],"websiteURL":"https://basilicoprenotazioni.superbexperience.com/","facebook":"104874497600198","phone":"+390902402414","c":6672},
+{"id":"ov-06daf6fc01cb4ad0","name":"Beautiful Beach","categoria":"Ristorante","address":"SS 114 Orientale Sicula, km 11, 700","latitude":38.09061,"longitude":15.50293,"facebook":"107718625639128","phone":"+393661157021","c":6672},
+{"id":"ov-8ba798fe340b4b32","name":"U Paninaru","categoria":"Street Food","address":"SS114, km 11 e 600 lungomare","latitude":38.08944,"longitude":15.50177,"facebook":"684030425036968","phone":"+393497556498","c":6672},
+{"id":"ov-3583f64256084cc9","name":"Lido Zahir","categoria":"Pizza","address":"SS114, km 12.200","latitude":38.08775,"longitude":15.50066,"tags":["pizza"],"facebook":"1651106315134871","phone":"+393713753714","c":6672},
+{"id":"ov-fa476e60a6fe4d76","name":"Ray's Bar","categoria":"Bar","address":"Sea Front","latitude":38.09123,"longitude":15.50299,"facebook":"561831573997461","phone":"+390901234567","c":6672},
+{"id":"ov-665ce129e0ad4166","name":"U Paninaru","categoria":"Street Food","address":"Strada Provinciale Santa Margherita 11","latitude":38.09595,"longitude":15.50189,"phone":"+393497556498","c":6672},
+{"id":"ov-1150d5f139d4432d","name":"La Paninoteca del Macellaio","categoria":"Ristorante","address":"Strada Statale 114 Orientale Sicula 37","latitude":38.09766,"longitude":15.50089,"phone":"+393801782506","c":6672},
+{"id":"ov-49e827d9dbc14679","name":"Meeting Bar","categoria":"Ristorante","address":"Via Nazionale 120","latitude":38.09392,"longitude":15.50243,"phone":"+39090631005","c":6672},
+{"id":"ov-bfe686bd1c714ab6","name":"MA CHÌ Lounge BAR","categoria":"Cocktail Bar","address":"Via Nazionale 9 S.Margherita","latitude":38.09512,"longitude":15.50312,"facebook":"1424419187677096","phone":"+393497556498","c":6672},
+{"id":"ov-03196c14b6014c13","name":"Gelatomania","categoria":"Gelateria","address":"Via Nazionale, n 84","latitude":38.09246,"longitude":15.50169,"facebook":"1451397845161324","phone":"+393347424369","c":6672}
+]

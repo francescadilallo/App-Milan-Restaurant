@@ -1,0 +1,7 @@
+[
+{"id":"ov-3a36b18d527046c0","name":"Extrabar pub","categoria":"Bar","address":"Piazza Papa Giovanni XXIII, 14","latitude":37.8358,"longitude":13.15388,"facebook":"1601593543441147","phone":"+393290208352","c":6603},
+{"id":"ov-be08a06bd4d146a9","name":"Panineria Del Corso","categoria":"Street Food","address":"Via Umberto I 193","latitude":37.83906,"longitude":13.15541,"phone":"+393386086613","c":6603},
+{"id":"ov-5b9b8e010eb048e0","name":"CafÈ & SoccuegghiÈ","categoria":"Caffè","address":"Via Umberto I, 91","latitude":37.8397,"longitude":13.15436,"facebook":"1763999707188259","phone":"+390916851122","c":6603},
+{"id":"ov-58fdd45741f64a62","name":"Gran Vulcano","categoria":"Pizza","address":"Via dei Lilla, 8","latitude":37.8857,"longitude":13.10093,"tags":["pizza"],"facebook":"246584088875366","phone":"+39092436722","c":6561},
+{"id":"ov-c8ea201371b34d8b","name":"SPA Sicilia","categoria":"Ristorante","address":"c.da Dammusi","latitude":37.8406,"longitude":13.15802,"tags":["italiana"],"facebook":"167137523317705","phone":"+39091857891","c":6603}
+]

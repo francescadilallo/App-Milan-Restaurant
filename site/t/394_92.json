@@ -1,0 +1,5 @@
+[
+{"id":"ov-2bb7c9b0399f4d4d","name":"Panificio Sorelle Agus","categoria":"Panetteria","address":"D'Arborea,, Via E, 40","latitude":39.49631,"longitude":9.29794,"facebook":"920835708009914","phone":"+39070950262","c":7844},
+{"id":"ov-086c06afe5964ca5","name":"Agrilandia","categoria":"Ristorante","address":"Maidana","latitude":39.4129,"longitude":9.20711,"tags":["italiana"],"facebook":"863090443837069","phone":"+390707458000","c":7812},
+{"id":"ov-020ffe9d7cde4e1d","name":"Bar-collo","categoria":"Bar","address":"Via Eleonora d'Arborea, 31","latitude":39.49605,"longitude":9.29927,"facebook":"2256611001258099","phone":"+393519728019","c":7844}
+]

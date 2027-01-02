@@ -1,0 +1,12 @@
+[
+{"id":"osm-n10876282465","name":"Trattoria da Andrea","categoria":"Osteria","latitude":37.62931,"longitude":14.19323,"c":6817},
+{"id":"ov-96640a19024c4599","name":"La Fenice Ristorante Pizzeria di Andrea Scelfo ex Pergola Alimena","categoria":"Pizza","address":"Contrada Balze sn","latitude":37.69727,"longitude":14.11725,"tags":["italiana"],"phone":"+393494475129","c":6544},
+{"id":"ov-f669d139e40c4060","name":"Tasca d'Almerita","categoria":"Ristorante","address":"Contrada Regaleali","latitude":37.69694,"longitude":14.11346,"instagramHandle":"tascadalmerita","websiteURL":"http://www.tascadalmerita.it/contatti","phone":"+390921544011","c":6544},
+{"id":"ov-b4067ee150cf4c92","name":"Pizzeria Oasis","categoria":"Pizza","address":"Piazza La Furia, 17","latitude":37.62944,"longitude":14.19331,"facebook":"1463897063902285","phone":"+393881177873","c":6817},
+{"id":"ov-ae36f7e0f10442cc","name":"I Love Pizza Bar","categoria":"Pizza","address":"Ss290, 90020","latitude":37.6929,"longitude":14.1143,"tags":["pizza"],"facebook":"503383459789245","phone":"+390921568142","c":6544},
+{"id":"ov-ab55860044284317","name":"Panificio Cirmia","categoria":"Panetteria","address":"Via Arco, 7","latitude":37.69479,"longitude":14.11309,"facebook":"62888292671","phone":"+393270046481","c":6544},
+{"id":"osm-n9290650403","name":"Allegro Bar","categoria":"Caffè","address":"Via Tumia, 26","latitude":37.62915,"longitude":14.193,"facebook":"217226338455618","c":6817},
+{"id":"ov-65b37b835cdc4161","name":"L'Oasi Del Gusto","categoria":"Ristorante","address":"Via VIII Emanuele, 74","latitude":37.69602,"longitude":14.11483,"facebook":"1678615069077851","phone":"+393515759654","c":6544},
+{"id":"ov-09a1233e14c94e0a","name":"Charme Lounge Bar","categoria":"Bar","address":"Via Vittorio Emanuele","latitude":37.69528,"longitude":14.11354,"facebook":"244626099505467","phone":"+390921646048","c":6544},
+{"id":"ov-5551d7d9f2ab4ba6","name":"La Fenice Ristorante Pizzeria di Andrea Scelfo","categoria":"Pizza","address":"via vicinale balze","latitude":37.69529,"longitude":14.11308,"tags":["pizza"],"facebook":"833183903467796","phone":"+393494475129","c":6544}
+]

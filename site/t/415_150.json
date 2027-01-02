@@ -1,0 +1,11 @@
+[
+{"id":"osm-n6054429474","name":"Locanda Bosco San Cristoforo","categoria":"Pizza","address":"Strada Provinciale 1/Contrada San Cristoforo","latitude":41.53733,"longitude":15.04766,"tags":["pizza","regionale","italiana","dehor"],"facebook":"348930185187219","phone":"+393333346671","hours":["10:00-23:30","10:00-23:30","10:00-23:30","10:00-23:30","10:00-23:30","10:00-23:30","10:00-23:30"],"c":5858},
+{"id":"ov-035eb1e642864881","name":"Evergreen - Ristorante Pizzeria","categoria":"Pizza","address":"Contrada Fortore","latitude":41.52492,"longitude":15.00632,"tags":["pizza"],"facebook":"100338662094502","phone":"+393890454445","c":5858},
+{"id":"ov-6ad5506f3b674ce6","name":"Ristorante Pizzeria Bella Vista","categoria":"Pizza","address":"Contrada Piana Capraia, Snc","latitude":41.50864,"longitude":15.09832,"tags":["italiana"],"facebook":"218737051490693","phone":"+393402662513","c":5845},
+{"id":"ov-f6e2ce37ce0b4e16","name":"Ieronimo Cafè","categoria":"Caffè","address":"Corso Giuseppe Garibaldi, 39","latitude":41.52672,"longitude":15.00554,"facebook":"594610113928141","phone":"+393393790993","c":5858},
+{"id":"ov-06f1f3c3300340de","name":"Cor d mamm","categoria":"Pizza","address":"Corso Umberto","latitude":41.52764,"longitude":15.00456,"tags":["pizza"],"facebook":"850058085119564","phone":"+393891055524","c":5858},
+{"id":"ov-826e87f138854d02","name":"Bar Giando","categoria":"Bar","address":"Corso Umberto I, 81","latitude":41.52592,"longitude":15.00455,"facebook":"603642943090935","c":5858},
+{"id":"ov-e9720f52f34849ed","name":"Monte Sambuco","categoria":"Bar","address":"Motta Montecorvino","latitude":41.52708,"longitude":15.07881,"facebook":"430487850297575","c":5845},
+{"id":"ov-52a869e66e054112","name":"Panificio Patricelli e Marucci","categoria":"Panetteria","address":"Sp2, 27","latitude":41.52677,"longitude":15.00405,"facebook":"201192810213077","phone":"+390881556110","c":5858},
+{"id":"ov-f30c7c886469466b","name":"DA MIRKO","categoria":"Ristorante","address":"via Aldo moro","latitude":41.52916,"longitude":15.00476,"facebook":"1456018731111047","c":5858}
+]

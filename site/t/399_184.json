@@ -1,0 +1,19 @@
+[
+{"id":"osm-n11035478309","name":"Anam","categoria":"Ristorante","latitude":39.99171,"longitude":18.41358,"c":5989},
+{"id":"osm-n11037552936","name":"Lamanna's","categoria":"Ristorante","latitude":39.99897,"longitude":18.41991,"c":6057},
+{"id":"osm-n11037697578","name":"Cala 71","categoria":"Bar","latitude":39.99143,"longitude":18.41373,"tags":["dehor"],"c":5989},
+{"id":"osm-n2360669184","name":"Residence Acquaviva","categoria":"Ristorante","latitude":39.98991,"longitude":18.41373,"c":5989},
+{"id":"ov-5c65b46d1c664b6d","name":"Cutty Sark - Marina Di Andrano","categoria":"Caffè","latitude":39.97099,"longitude":18.40678,"facebook":"187608621374021","c":5967},
+{"id":"osm-n11384300559","name":"Malibù","categoria":"Ristorante","address":"Andrano 75","latitude":39.97223,"longitude":18.40745,"facebook":"200979859949417","c":5967},
+{"id":"ov-b41b41e11cce4eb8","name":"Chiaro di Luna","categoria":"Bar","address":"Cala dell'acquaviva","latitude":39.99152,"longitude":18.41395,"facebook":"374106415791083","phone":"+393205349062","c":5989},
+{"id":"ov-b1196cccadbf40a5","name":"Argentiera","categoria":"Bar","address":"Castro 73030","latitude":39.9989,"longitude":18.42222,"facebook":"1439186796157136","c":6057},
+{"id":"osm-w379750714","name":"Pisco River's Bar","categoria":"Bar","address":"Lungomare Delle Agavi","latitude":39.96574,"longitude":18.40461,"tags":["dehor"],"facebook":"102547168967037","phone":"+393338452493","c":5967},
+{"id":"osm-n898257462","name":"L'Isola che non c'e","categoria":"Ristorante","address":"Via Amerigo Vespucci 34","latitude":39.96339,"longitude":18.40341,"phone":"+390836926074","c":5967},
+{"id":"osm-n12151347235","name":"Martinucci Laboratory","categoria":"Pasticceria","address":"Via Colombo 6","latitude":39.96467,"longitude":18.40427,"instagramHandle":"martinuccilaboratory","websiteURL":"https://martinuccilaboratory.it/","phone":"+390833726097","c":5967},
+{"id":"ov-ea7f13efb3f044dd","name":"La Pizzica","categoria":"Ristorante","address":"Via Cristoforo Colombo, 205","latitude":39.97179,"longitude":18.40514,"tags":["italiana"],"facebook":"89843678338","phone":"+393277863139","c":5967},
+{"id":"ov-4be69c0993d6439e","name":"A'Verace Pizzeria Napoletana","categoria":"Pizza","address":"Via Cristoforo Colombo, 3","latitude":39.97015,"longitude":18.40493,"tags":["pizza"],"facebook":"103522685274425","phone":"+393487132938","c":5967},
+{"id":"ov-223929f83a384888","name":"37 Nodi Fish E Food","categoria":"Ristorante","address":"Via Litoranea Tricase 70","latitude":39.99789,"longitude":18.41917,"tags":["pesce"],"phone":"+393339086572","c":6057},
+{"id":"osm-w379750343","name":"Cochabamba","categoria":"Bar","address":"Via Lungomare Delle Agavi","latitude":39.96521,"longitude":18.40506,"websiteURL":"http://www.sunbrellaweb.it/spiaggia/4926/marina-di-andrano-zona-fiume/lido-cochabamba.html","facebook":"310866159010913","phone":"+393274467996","c":5967},
+{"id":"ov-d703faf5183146fe","name":"Maré","categoria":"Ristorante","address":"Viale Europa, 31","latitude":39.97292,"longitude":18.40758,"websiteURL":"https://mare-ristorante.it","facebook":"101840744769761","phone":"+393280347242","c":5967},
+{"id":"ov-ae783806c6e0404d","name":"Chiosco Grotta Verde Andrano","categoria":"Bar","address":"grotta verde","latitude":39.96396,"longitude":18.40422,"facebook":"1930517503851096","phone":"+393288035690","c":5967}
+]

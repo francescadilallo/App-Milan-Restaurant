@@ -1,0 +1,9 @@
+[
+{"id":"osm-n13995579774","name":"Bar alla Fresca","categoria":"Bar","latitude":46.39659,"longitude":12.84832,"c":3590},
+{"id":"ov-36f0bcb98f1842bf","name":"Fratelli Gambon Az Agr","categoria":"Ristorante","address":"Località Sot Maleon","latitude":46.3195,"longitude":12.8042,"tags":["italiana"],"facebook":"103632999173549","phone":"+393715177407","c":6951},
+{"id":"osm-n7009842801","name":"Locanda Vittoria","categoria":"Ristorante","address":"Piazza Marchet, 1","latitude":46.39441,"longitude":12.86594,"facebook":"1011757282343604","phone":"+393793297784","c":3565},
+{"id":"ov-0732d48209e74250","name":"Alla Rosa","categoria":"Ristorante","address":"V. Nazionale, 10","latitude":46.39679,"longitude":12.84811,"facebook":"117484495001879","phone":"+39043380880","c":3590},
+{"id":"osm-n6438900901","name":"Al Pioniere","categoria":"Ristorante","address":"Val di Preone, 3","latitude":46.35814,"longitude":12.88047,"tags":["italiana"],"facebook":"1180343252028351","phone":"+393442502689","c":3565},
+{"id":"ov-aa761e33d4ba4347","name":"Bar La Stella Socchieve","categoria":"Bar","address":"Via Nazionale, 9","latitude":46.397,"longitude":12.84797,"facebook":"2441806789383145","phone":"+393273505818","c":3590},
+{"id":"ov-c5bdd4d21cfe47c3","name":"Osteria di Nonta","categoria":"Osteria","address":"Via S. Maurizio, 1","latitude":46.39839,"longitude":12.8382,"tags":["italiana"],"facebook":"1771556502943975","phone":"+393385987306","c":3590}
+]

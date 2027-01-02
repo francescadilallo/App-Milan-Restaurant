@@ -1,0 +1,21 @@
+[
+{"id":"ov-7f900b31af574f49","name":"Santi e Briganti Osteria","categoria":"Osteria","latitude":41.51283,"longitude":13.77126,"tags":["italiana"],"facebook":"SantieBrigantiOsteria","phone":"+393423854622","c":4871},
+{"id":"ov-b874a4c969144029","name":"Birrificio Eureka","categoria":"Pub","address":"Casilina sud 135","latitude":41.51034,"longitude":13.70354,"facebook":"163267833810047","phone":"+393494796571","c":4804},
+{"id":"ov-5e888f9eddc24e5f","name":"Bar Reale Terelle FR","categoria":"Bar","address":"Piazza Crolla Vincenzo, 7","latitude":41.55389,"longitude":13.77868,"facebook":"552784701468065","phone":"+393294377442","c":4859},
+{"id":"ov-403e5122068a4675","name":"Santo Bevitore Terelle","categoria":"Ristorante","address":"Piazza Tari","latitude":41.55201,"longitude":13.7786,"tags":["italiana"],"facebook":"503782456788733","phone":"+393807962366","c":4859},
+{"id":"ov-8b07ea1a27394395","name":"Bar Italia","categoria":"Bar","address":"Piazza Vittorio Veneto","latitude":41.50607,"longitude":13.75177,"facebook":"260808691324610","c":4834},
+{"id":"ov-15a69a2654b94a4b","name":"Ristorante Al Mulino","categoria":"Ristorante","address":"Strada Regionale Casilina, 126","latitude":41.50866,"longitude":13.70389,"facebook":"137810359572658","phone":"+39077679306","c":4804},
+{"id":"ov-8ee0a71ac2ee4a27","name":"Il Vecchio Mulino","categoria":"Ristorante","address":"Via Campo Spinello II, 3","latitude":41.50693,"longitude":13.70493,"tags":["italiana"],"websiteURL":"https://img.italiaonline.it/0WO0N000002WOc3WAG_0WO0N000002WOc3WAG_13566195.png","facebook":"158486924655338","phone":"+39077679278","c":4804},
+{"id":"osm-w388153390","name":"Ristorante Lago dei Cigni","categoria":"Ristorante","address":"Via Capodaqua 77","latitude":41.51733,"longitude":13.70746,"tags":["regionale"],"c":4804},
+{"id":"osm-w388535891","name":"Marilyn","categoria":"Ristorante","address":"Via Casilina Sud","latitude":41.50869,"longitude":13.70352,"tags":["regionale"],"c":4804},
+{"id":"osm-w398616278","name":"Main Street","categoria":"Bar","address":"Via Casilina Sud","latitude":41.50755,"longitude":13.70788,"c":4804},
+{"id":"osm-w398616284","name":"Manu'","categoria":"Ristorante","address":"Via Casilina Sud","latitude":41.50656,"longitude":13.70792,"phone":"+390776728908","c":4789},
+{"id":"osm-n3917259142","name":"La Buona Cucina Ciociara","categoria":"Ristorante","address":"Via Casilina Sud 110","latitude":41.50927,"longitude":13.70246,"tags":["regionale"],"c":4804},
+{"id":"osm-n3917259774","name":"L'Incontro","categoria":"Pizza","address":"Via Casilina Sud 98","latitude":41.50968,"longitude":13.70163,"tags":["pizza"],"facebook":"918128441616265","phone":"+39077679104","c":4804},
+{"id":"ov-b322b872d49c43e2","name":"DeaCafè","categoria":"Caffè","address":"Via Casilina Sud, 191","latitude":41.50542,"longitude":13.71234,"facebook":"2241451216167230","phone":"+390776726140","c":4804},
+{"id":"ov-46cbe487256c414a","name":"Fratelli Madre","categoria":"Ristorante","address":"Via Casilina, 153","latitude":41.5074,"longitude":13.70773,"tags":["italiana"],"facebook":"104550155654131","phone":"+393497318539","c":4804},
+{"id":"ov-3a020b17759141da","name":"Ristorante Sushiya Castrocielo","categoria":"Sushi","address":"Via Casilina, 191","latitude":41.50551,"longitude":13.71211,"tags":["sushi"],"websiteURL":"http://bit.ly/sushya","facebook":"749552831585742","phone":"+393489897701","c":4804},
+{"id":"ov-7026a934253844c3","name":"Al Chiosco da Cristina","categoria":"Ristorante","address":"Via Roma","latitude":41.55291,"longitude":13.77703,"facebook":"106331979135380","phone":"+390776272525","c":4859},
+{"id":"ov-a82ead3c15c54134","name":"Tenuta Corte Guadicciolo","categoria":"Ristorante","address":"Via guadicciolo","latitude":41.51191,"longitude":13.70918,"tags":["italiana"],"instagramHandle":"tenutacorteguadicciolo","websiteURL":"https://tenutacorteguadicciolo.it/","facebook":"102536371574470","phone":"+393339193749","c":4804},
+{"id":"ov-12d469965a8648d2","name":"Il Sentiero Bar Osteria Terelle","categoria":"Bar","address":"via vigna","latitude":41.55151,"longitude":13.77793,"facebook":"887981497997476","c":4859}
+]

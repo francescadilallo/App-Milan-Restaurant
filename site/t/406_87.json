@@ -1,0 +1,23 @@
+[
+{"id":"ov-8ac72107871c4d34","name":"Regina Ristopub","categoria":"Pub","address":"Corso Giovanni Spano, 82","latitude":40.66489,"longitude":8.74721,"websiteURL":"http://www.reginaristopub.it/","facebook":"507092312771990","phone":"+393481422325","c":7562,"hours":["12:00-15:00,19:30-23:00","12:00-15:00,19:30-23:00","12:00-15:00,19:30-23:00","12:00-15:00,19:30-23:00","12:00-15:00,19:30-23:00","12:00-15:00,19:30-23:00",null],"hoursFrom":"site"},
+{"id":"osm-n5456946564","name":"Su Coloru","categoria":"Pizza","address":"Ss597","latitude":40.66207,"longitude":8.71197,"tags":["pizza"],"facebook":"278971565925451","phone":"+393475949365","hours":["12:30-14:30,19:30-22:30","12:30-14:30,19:30-22:30","12:30-14:30,19:30-22:30","12:30-14:30,19:30-22:30","12:30-14:30,19:30-22:30","12:30-14:30,19:30-22:30","12:30-14:30,19:30-22:30"],"c":7562},
+{"id":"osm-n13391113538","name":"Arizona Bar","categoria":"Caffè","latitude":40.66454,"longitude":8.74697,"c":7562},
+{"id":"osm-w1460088361","name":"Panificio Logudoro","categoria":"Panetteria","latitude":40.66318,"longitude":8.73553,"c":7562},
+{"id":"ov-6f3efafb28874744","name":"Caffetteria da Mario - Ploaghe","categoria":"Caffè","address":"Bar Mario, Via Arrio, 1","latitude":40.66377,"longitude":8.74533,"websiteURL":"https://g.co/kgs/TV5JR8","facebook":"442882832533015","phone":"+393407854539","c":7562},
+{"id":"ov-cdbd081c351948f5","name":"Pizzeria da Franz","categoria":"Pizza","address":"Corso Giovanni Spano 115","latitude":40.66337,"longitude":8.74076,"phone":"+393403703321","c":7562},
+{"id":"ov-8f7a6cc59a604015","name":"Enigma Bar","categoria":"Bar","address":"Corso Giovanni Spano, 133","latitude":40.6641,"longitude":8.74624,"facebook":"1615001965472732","phone":"+393401527900","c":7562},
+{"id":"ov-18ed04510391413a","name":"Trattoria Bar Del Corso","categoria":"Osteria","address":"Corso Giovanni Spano, 175","latitude":40.66366,"longitude":8.74478,"facebook":"116491198165225","phone":"+393934176891","c":7562},
+{"id":"ov-f5dd5eacbf3d4ade","name":"Bar Caffetteria 2010","categoria":"Bar","address":"Corso Giovanni Spano, 307","latitude":40.66313,"longitude":8.73692,"facebook":"949227348462282","phone":"+39079448036","c":7562},
+{"id":"ov-d8f985cf3ed84bed","name":"Pizza Cocktail","categoria":"Pizza","address":"Corso Giovanni Spano, 39","latitude":40.66555,"longitude":8.74803,"tags":["pizza"],"facebook":"301162513949082","phone":"+39079447074","c":7562},
+{"id":"ov-bcbc34ce1c6f4ece","name":"Pizzeria da Franz","categoria":"Pizza","address":"Corso Giovanni Spano, 95","latitude":40.66462,"longitude":8.74683,"tags":["pizza"],"facebook":"2058302677622026","phone":"+39079448829","c":7562},
+{"id":"ov-601bcc8ce8754b9c","name":"Cafe San Pietro","categoria":"Caffè","address":"Corso Regina Margherita, 2","latitude":40.66648,"longitude":8.74877,"facebook":"103356885436547","phone":"+393281395979","c":7562},
+{"id":"ov-52a8d0235a2141e4","name":"HOP PUB Hamburgeria","categoria":"Hamburgheria","address":"Corso Regina Margherita, 51","latitude":40.66861,"longitude":8.74968,"facebook":"1194338697390575","phone":"+393337973076","c":7562},
+{"id":"ov-b81ba96d4afc4d54","name":"Pizzeria Fanatic","categoria":"Pizza","address":"Corso Spano 36","latitude":40.66553,"longitude":8.7481,"tags":["pizza"],"facebook":"Pizzeria-Fanatic-393433920759346","phone":"+39079447038","c":7562},
+{"id":"ov-bdf8546b4f9f4c3f","name":"Saccargia's Bar","categoria":"Bar","address":"Loc. Saccargia","latitude":40.67029,"longitude":8.7508,"facebook":"335649309938714","phone":"+393496182441","c":7562},
+{"id":"osm-n13391113531","name":"La Grotta","categoria":"Ristorante","address":"Piazza San Pietro 12","latitude":40.6658,"longitude":8.74938,"tags":["italiana","dehor"],"phone":"+323296637986","c":7562},
+{"id":"ov-8db96493ff924709","name":"Art Cafe","categoria":"Caffè","address":"Piazza San Pietro 7","latitude":40.66622,"longitude":8.74872,"phone":"+39079448754","c":7562},
+{"id":"ov-38bfd8fd160d4363","name":"Panificio Chessa","categoria":"Panetteria","address":"Via Antonio Fais","latitude":40.66178,"longitude":8.74399,"facebook":"921138051076850","phone":"+393493518742","c":7562},
+{"id":"ov-3f8b1acc27ca4209","name":"Tortuga Ristobar","categoria":"Pub","address":"Via Cesare Battisti 65","latitude":40.66404,"longitude":8.73745,"phone":"+393518271847","c":7562},
+{"id":"ov-aaed8b1d34c242bd","name":"Bar Da Claudio","categoria":"Caffè","address":"Via Logudoro 3","latitude":40.66989,"longitude":8.74946,"phone":"+393401198148","c":7562},
+{"id":"ov-770b4b2cbea445b2","name":"Pasticceria Cesaracciu Baule","categoria":"Pasticceria","address":"Via Pietro Salis, 77","latitude":40.66391,"longitude":8.74701,"facebook":"100490298867789","phone":"+393493384376","c":7562}
+]

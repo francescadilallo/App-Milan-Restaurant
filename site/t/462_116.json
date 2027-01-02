@@ -1,0 +1,7 @@
+[
+{"id":"osm-w433028320","name":"Agritur Malga Valmaggiore","categoria":"Ristorante","latitude":46.27975,"longitude":11.64844,"tags":["alpine hut"],"instagramHandle":"malga_valmaggiore","websiteURL":"https://www.malgavalmaggiore.it/","hours":["09:00-17:00","09:00-17:00","09:00-17:00","09:00-17:00","09:00-17:00","09:00-17:00","09:00-17:00"],"c":2851},
+{"id":"ov-7b911d7f9aa248ad","name":"Rifugio Refavaie","categoria":"Bar","address":"Località Refavaie","latitude":46.2162,"longitude":11.6235,"websiteURL":"http://www.rifugiorefavaie.com","facebook":"652217534852550","phone":"+390439710009","c":2848},
+{"id":"osm-w681808393","name":"Agritur Maso Lena","categoria":"Ristorante","address":"Salita alla Cascata 1","latitude":46.29825,"longitude":11.60226,"instagramHandle":"maso_lena","websiteURL":"http://www.masolena.it/","phone":"+390462502000","c":2851},
+{"id":"ov-3daf4695db384bb0","name":"Pizzeria L'Arcade","categoria":"Pizza","address":"Via IX Novembre 4","latitude":46.29348,"longitude":11.60224,"tags":["pizza"],"phone":"+393400021359","c":2851},
+{"id":"osm-w681808230","name":"Ristorante bar Miola","categoria":"Ristorante","address":"località Miola, 1","latitude":46.29798,"longitude":11.60665,"websiteURL":"http://www.ristorantemiola.com/","facebook":"118182544980728","phone":"+393403761958","c":2851}
+]

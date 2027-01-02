@@ -1,0 +1,16 @@
+[
+{"id":"osm-w385699993","name":"Agriturismo Lou Fraise","categoria":"Ristorante","address":"Borgata A. Valle, 14/bis","latitude":44.57087,"longitude":7.28643,"tags":["italiana"],"instagramHandle":"agriturismo_lou_fraise","websiteURL":"https://www.agriturismoloufraise.com/","facebook":"647846178414505","phone":"+393516273720","c":570,"hours":["12:00-16:00","12:00-16:00","12:00-16:00","12:00-16:00","12:00-22:00","12:00-22:00","12:00-22:00"],"hoursFrom":"site"},
+{"id":"osm-n5839911890","name":"Agriturismo Garnero Giuseppe","categoria":"Ristorante","latitude":44.57554,"longitude":7.219,"phone":"+39017520977312","c":683},
+{"id":"osm-n6160025650","name":"Agriturismo La Cinciallegra","categoria":"Ristorante","latitude":44.57146,"longitude":7.26684,"c":570},
+{"id":"osm-n9612869923","name":"L'Ostu dal Casalot","categoria":"Ristorante","latitude":44.57682,"longitude":7.28586,"tags":["italiana","dehor"],"c":570},
+{"id":"osm-w156979957","name":"B&B Ma.Ka.Co.","categoria":"Ristorante","latitude":44.54008,"longitude":7.23991,"tags":["regionale"],"c":685},
+{"id":"ov-4d7f242e06244a25","name":"Reis Libero Cibo Di Montagna","categoria":"Ristorante","address":"Borgata Chiot Martin","latitude":44.58459,"longitude":7.23546,"facebook":"1109347812499515","phone":"+390175978033","c":683},
+{"id":"osm-w385531362","name":"La Barmasso","categoria":"Ristorante","address":"Borgata Paschero32","latitude":44.58927,"longitude":7.20351,"tags":["italiana"],"instagramHandle":"la_barmasso","websiteURL":"https://www.labarmasso.com/","facebook":"104823485751516","phone":"+393892048524","c":683},
+{"id":"ov-ccebd7d3dd4745c1","name":"Ristorante Albergo Amici","categoria":"Ristorante","address":"Borgata Rore 22","latitude":44.57673,"longitude":7.22607,"websiteURL":"http://www.amicirore.it/ristorante/","phone":"+390175977119","c":683},
+{"id":"ov-3a1a6f286f404b12","name":"L’Oste dei Sarvanot","categoria":"Gelateria","address":"Borgata Rore, 12020 Sampeyre CN, Italia","latitude":44.57517,"longitude":7.22817,"websiteURL":"https://www.amicirore.it/rore-sampeyre/","facebook":"112043953883624","phone":"+393482230972","c":683},
+{"id":"ov-03808b20131944a9","name":"Birra Boero Cuneo","categoria":"Pub","address":"Localita Borgata Centrale","latitude":44.57101,"longitude":7.25213,"facebook":"865172366839614","phone":"+393408204639","c":570},
+{"id":"osm-n5859098398","name":"Agriturismo La Crùppia","categoria":"Ristorante","address":"Strada Comunale Meyra Brancia 1","latitude":44.57217,"longitude":7.29349,"tags":["regionale"],"phone":"+393792340260","c":570},
+{"id":"osm-w385532456","name":"Albergo Ristorante Becetto","categoria":"Ristorante","address":"Via Borgata Paschero, 38","latitude":44.58956,"longitude":7.20222,"facebook":"1504676769862627","phone":"+390175977120","c":683},
+{"id":"osm-n9894633540","name":"I Chimi","categoria":"Ristorante","address":"Via Vecchia, 39","latitude":44.57189,"longitude":7.27775,"tags":["italiana"],"websiteURL":"https://www.locandaichimi.it","facebook":"101489434881123","phone":"+390175976241","c":570},
+{"id":"osm-n6160025649","name":"Ristobar La Spada reale","categoria":"Ristorante","address":"Via Vittorio Veneto, 53","latitude":44.57159,"longitude":7.27798,"facebook":"163693697032846","phone":"+393336748872","c":570}
+]

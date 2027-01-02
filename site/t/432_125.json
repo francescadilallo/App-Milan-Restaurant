@@ -1,0 +1,8 @@
+[
+{"id":"osm-n983923931","name":"Il Panaro","categoria":"Ristorante","address":"Località Cima di","latitude":43.26121,"longitude":12.56266,"tags":["italiana"],"websiteURL":"https://www.ilpanaro.com/","facebook":"146326148775567","phone":"+39075920035","hours":["09:30-23:00",null,"09:30-23:00","09:30-23:00","09:30-23:00","09:30-23:00","09:30-23:00"],"c":4427},
+{"id":"osm-w504764188","name":"Oasi Verde di Mengara","categoria":"Ristorante","address":"Loc. Vallingegno","latitude":43.26888,"longitude":12.56403,"websiteURL":"http://www.oasiverdemengara.it/","facebook":"154279904607138","phone":"+390759227004","c":4427},
+{"id":"ov-341fc35099644179","name":"Il Castello Di Poreta","categoria":"Ristorante","address":"Localita Poreta","latitude":43.23283,"longitude":12.56541,"facebook":"472560859511273","phone":"+393288639570","c":4427},
+{"id":"osm-n7345773997","name":"1540 di Cristiano Baldoncini","categoria":"Panetteria","address":"Via Valdichiascio 5","latitude":43.26557,"longitude":12.57486,"phone":"+393316408096","c":4427},
+{"id":"ov-78047134f1bf41b5","name":"Bar Ristorante Il Contadino","categoria":"Ristorante","address":"loc.Vallingegno","latitude":43.25168,"longitude":12.56127,"tags":["italiana"],"facebook":"430620714158062","phone":"+39075920116","c":4427},
+{"id":"ov-ee710bdf64e04cb7","name":"Bar Ristorante Il Contadino","categoria":"Ristorante","address":"loc.Vallingegno","latitude":43.24807,"longitude":12.55548,"tags":["italiana"],"facebook":"430620714158062","phone":"+39075920116","c":4427}
+]

@@ -1,0 +1,6 @@
+[
+{"id":"ov-df081d4f09ac4acd","name":"PelliGrill","categoria":"Ristorante","address":"Il Pelicano","latitude":42.37355,"longitude":11.18786,"tags":["italiana"],"phone":"+390564858285","c":4391},
+{"id":"osm-n7921964454","name":"La Tartaruga","categoria":"Ristorante","address":"Le canelle","latitude":42.37816,"longitude":11.14104,"facebook":"219499618090681","phone":"+393388991913","c":4391},
+{"id":"ov-051f2f39616545f6","name":"Roxy Bar","categoria":"Caffè","address":"Via Campagnatico, 10","latitude":42.39893,"longitude":11.19968,"facebook":"262929410948191","c":4391},
+{"id":"ov-3bb2f564d1604158","name":"Panificio Rispoli Mauro","categoria":"Panetteria","address":"Via Campagnatico, 14/16","latitude":42.39886,"longitude":11.19965,"facebook":"831341090261058","phone":"+390564834202","c":4391}
+]

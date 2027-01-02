@@ -1,0 +1,15 @@
+[
+{"id":"osm-n10837045204","name":"Ai Confini Ristorante","categoria":"Ristorante","latitude":46.49866,"longitude":13.58494,"c":3596},
+{"id":"osm-n2178528741","name":"Casa Oitzinger","categoria":"Caffè","latitude":46.48033,"longitude":13.52262,"tags":["accessibile"],"phone":"+393332853569","c":3596},
+{"id":"osm-n2178528745","name":"Laura","categoria":"Caffè","latitude":46.48023,"longitude":13.52259,"c":3596},
+{"id":"osm-w36020864","name":"Baita Florianca","categoria":"Ristorante","latitude":46.48603,"longitude":13.54764,"facebook":"311054199620930","c":3596},
+{"id":"osm-w36677751","name":"Malga Lussari","categoria":"Ristorante","latitude":46.47545,"longitude":13.53369,"c":3596},
+{"id":"osm-n9871948276","name":"La Locanda del Minatore","categoria":"Ristorante","address":"Largo Giuseppe Mazzini 4","latitude":46.44202,"longitude":13.57078,"tags":["regionale","dehor"],"facebook":"lalocandadelminatore","phone":"+393387674416","c":3596},
+{"id":"osm-n3371067849","name":"Albergo Rododendro","categoria":"Ristorante","address":"Località Monte Lussari","latitude":46.48098,"longitude":13.52153,"tags":["regionale"],"websiteURL":"http://www.hotelspartiacque.com/hotel-rododendro","facebook":"751871238507278","phone":"+390428653923","c":3596},
+{"id":"osm-n11142964655","name":"da Jure","categoria":"Ristorante","address":"Monte Lussari","latitude":46.48077,"longitude":13.52217,"tags":["italiana"],"websiteURL":"https://rifugioalconvento.it/ristorante/","facebook":"184841764890708","phone":"+393381781133","c":3596},
+{"id":"osm-n3358341695","name":"Rosenwirt Hütte","categoria":"Ristorante","address":"Monte lussari","latitude":46.48042,"longitude":13.52253,"tags":["italiana","regionale"],"facebook":"1383687421913890","phone":"+393468660290","c":3596},
+{"id":"osm-w36646175","name":"Chalet al Lago","categoria":"Ristorante","address":"Sp76","latitude":46.4269,"longitude":13.56709,"tags":["italiana","regionale"],"facebook":"1050014701837741","phone":"+393381063954","c":3596},
+{"id":"osm-n12455555632","name":"Pizzeria Al Borgo Pacanais","categoria":"Pizza","address":"Via Frassinella 21","latitude":46.49674,"longitude":13.50101,"tags":["pizza"],"instagramHandle":"al_borgo_pacanais","facebook":"469101646275059","phone":"+393206671418","c":3596},
+{"id":"ov-30842c58d23b4f15","name":"Pizzeria Lussari di Presbona di Preschern Marilena & C.","categoria":"Pizza","address":"Via Frassinella 21","latitude":46.49614,"longitude":13.5011,"tags":["pizza"],"phone":"+39042860221","c":3596},
+{"id":"ov-a3110f59605b4ea5","name":"Chalet al lago","categoria":"Ristorante","address":"Via Nevea, 19","latitude":46.43852,"longitude":13.56902,"facebook":"100208228366376","phone":"+393471085534","c":3596}
+]

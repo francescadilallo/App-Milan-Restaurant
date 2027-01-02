@@ -1,0 +1,10 @@
+[
+{"id":"osm-w1212719883","name":"Chiosco “Le Dune”","categoria":"Bar","latitude":39.11551,"longitude":8.257,"instagramHandle":"sunset_le_dune_carloforte","c":7875},
+{"id":"ov-a7ef9110a7104685","name":"Chiringuidi","categoria":"Bar","address":"Guidi beach","latitude":39.1009,"longitude":8.29865,"facebook":"105070392308877","phone":"+393406956494","c":7875},
+{"id":"ov-081a62ffb81e4e53","name":"Ristorante 1Maggio","categoria":"Ristorante","address":"Localita tacca rossa","latitude":39.17233,"longitude":8.28717,"instagramHandle":"ristorante1maggio","facebook":"109058708118352","phone":"+390781850098","c":7875},
+{"id":"ov-e30118bcba9048b8","name":"La Conca","categoria":"Ristorante","address":"Localita' Bue Marino","latitude":39.10121,"longitude":8.27434,"tags":["italiana"],"websiteURL":"http://www.ristorante-laconchiglia.it/","facebook":"452750781474103","phone":"+390781852075","c":7875},
+{"id":"ov-6df2ebe9865641e0","name":"Cala Mezzaluna","categoria":"Ristorante","address":"Località Mezzaluna","latitude":39.10216,"longitude":8.26966,"facebook":"747961511914080","c":7875},
+{"id":"ov-30701fa1dbf04579","name":"Pizzeria Da Clemente","categoria":"Pizza","address":"Località Sabino","latitude":39.14317,"longitude":8.2882,"tags":["pizza"],"facebook":"109710372145720","phone":"+390781215678","c":7875},
+{"id":"osm-w1416969317","name":"La Caletta Beach Club","categoria":"Ristorante","address":"Località Spalmatore Spiaggia","latitude":39.11724,"longitude":8.25845,"c":7875},
+{"id":"ov-ef09838d32e14d07","name":"Pizzeria trattoria Guidi","categoria":"Pizza","address":"Sp103","latitude":39.10211,"longitude":8.29476,"tags":["italiana"],"facebook":"110866273825407","phone":"+393386389820","c":7875}
+]

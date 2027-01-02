@@ -1,0 +1,10 @@
+[
+{"id":"osm-n11140988996","name":"Bar Santa Maria","categoria":"Caffè","latitude":38.14908,"longitude":16.05957,"c":6494},
+{"id":"ov-bf5dfea8d81d4f4f","name":"Villaggio Borgia","categoria":"Ristorante","address":"Contrada Campolaco","latitude":38.10157,"longitude":16.06077,"facebook":"1089422477801647","phone":"+393453801954","c":6499},
+{"id":"ov-aee658afb9c74471","name":"Il Mulino","categoria":"Pizza","address":"Via Don Luigi Sturzo 6","latitude":38.14598,"longitude":16.06472,"tags":["pizza"],"phone":"+393791226830","c":6494},
+{"id":"ov-76dd4f7ca42147a9","name":"Pasticceria Bar Gelateria F.lli Galea","categoria":"Gelateria","address":"Via Napoli, 11","latitude":38.18632,"longitude":16.0836,"phone":"+39096463129","c":6443},
+{"id":"ov-c754fcc4e25749a0","name":"Ristorante Pizzeria Griglieria il Gusto","categoria":"Pizza","address":"Via Napoli, snc","latitude":38.18664,"longitude":16.08322,"tags":["italiana"],"facebook":"271290606562300","phone":"+393207692605","c":6443},
+{"id":"ov-7b96cbe5f0154aae","name":"Pizzeria rosticceria borgo antico","categoria":"Pizza","address":"Via Nazionale, 58","latitude":38.14935,"longitude":16.06013,"facebook":"299337270401885","phone":"+393200368481","c":6494},
+{"id":"ov-cd26f03078284dd8","name":"La Tavernetta","categoria":"Pizza","address":"Via Piazza Resistenza 11","latitude":38.14862,"longitude":16.06356,"tags":["pizza"],"phone":"+393277124726","c":6494},
+{"id":"ov-73bd16a124874918","name":"Ristorante Pizzeria Primula","categoria":"Pizza","address":"Via S. S, Via Santi Pietro e Paolo","latitude":38.18554,"longitude":16.08454,"facebook":"1043964748979725","phone":"+39096463061","c":6443}
+]

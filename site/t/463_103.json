@@ -1,0 +1,13 @@
+[
+{"id":"ov-6751fc45ee524a7b","name":"Osteria del Moleta","categoria":"Osteria","address":"Via Bolladore, 22","latitude":46.32596,"longitude":10.32204,"tags":["italiana"],"websiteURL":"http://www.osteriadelmoleta.com/","facebook":"157501020983599","phone":"+390342801233","c":1681,"hours":[null,null,"12:00-14:00,18:30-24:00","12:00-14:00,18:30-24:00","12:00-14:00,18:30-01:00","12:00-14:00,18:30-01:00","12:00-14:00,18:30-24:00"],"hoursFrom":"site"},
+{"id":"osm-n11877550943","name":"Bar Trattoria","categoria":"Bar","latitude":46.35243,"longitude":10.35574,"c":1681},
+{"id":"ov-65e7ac9452364dea","name":"Bar Cardoni Di Zubiani Michela","categoria":"Cocktail Bar","address":"Via A. Zubiani 22","latitude":46.33262,"longitude":10.32677,"phone":"+390342801203","c":1681},
+{"id":"ov-0495db79f6eb4326","name":"Karma bar paninoteca","categoria":"Street Food","address":"Via Antonio Gramsci, 6","latitude":46.33106,"longitude":10.3266,"tags":["panini"],"facebook":"370374399657787","phone":"+393490963131","c":1681},
+{"id":"ov-67716cd2a73842f8","name":"Bar Pasticceria Black And White Di Togni Anna","categoria":"Pasticceria","address":"Via Ezio Vanoni 16","latitude":46.3309,"longitude":10.32584,"phone":"+390342801700","c":1681},
+{"id":"ov-32a2bce6ba994992","name":"Bar Palasport","categoria":"Caffè","address":"Via Giuseppe Verdi 2","latitude":46.3275,"longitude":10.32596,"phone":"+390342802155","c":1681},
+{"id":"ov-ae58a33ea6ba4ae6","name":"Bar Palazzetto dello sport","categoria":"Bar","address":"Via Giuseppe Verdi, 1","latitude":46.32782,"longitude":10.32966,"facebook":"261357240863588","phone":"+393711165136","c":1681},
+{"id":"ov-abd78bf6f5cb431c","name":"Trattoria Alpina","categoria":"Osteria","address":"Via Stelvio, 132","latitude":46.3526,"longitude":10.35578,"facebook":"417175792167966","phone":"+390342820212","c":1681},
+{"id":"ov-51cb104eb6a24b9b","name":"Agriturismo Quinto Quarto","categoria":"Ristorante","address":"Via Stelvio, 152, 23033","latitude":46.31709,"longitude":10.30515,"tags":["italiana"],"websiteURL":"http://www.grosio.com/alberghi/agriturismo-moon-cafe-489.htm","facebook":"147415971955071","phone":"+393770973503","c":1655},
+{"id":"ov-5ab486a283224af5","name":"Ristorante Hotel Albergo Rezia","categoria":"Ristorante","address":"Via Zubiani 60","latitude":46.33254,"longitude":10.33342,"tags":["italiana"],"phone":"+390342801514","c":1681},
+{"id":"ov-f95bcd93e8674f5f","name":"Pasticceria Gelateria Caffetteria Bolandrini","categoria":"Gelateria","address":"Viale Liberta', 2B","latitude":46.33059,"longitude":10.32707,"websiteURL":"http://pasticceriabolandrinisondalo.it/","facebook":"105762205224788","phone":"+390342802379","c":1681}
+]

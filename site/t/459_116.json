@@ -1,0 +1,14 @@
+[
+{"id":"osm-w219843235","name":"Bicigrill Tezze","categoria":"Gelateria","address":"Loc. Pra Minati","latitude":45.98592,"longitude":11.66782,"tags":["regionale","pizza","italiana","gelato","dehor"],"websiteURL":"https://www.valsuganarentbike.com","facebook":"1886131731677940","phone":"+393347688884","hours":["08:00-22:00","08:00-22:00","08:00-22:00","08:00-22:00","08:00-22:00","08:00-22:00","08:00-22:00"],"c":2816},
+{"id":"osm-n14081603760","name":"Centro Fondo Enego Marcesina","categoria":"Bar","latitude":45.95461,"longitude":11.63955,"c":3057},
+{"id":"osm-w175899185","name":"Rifugio Valmaron","categoria":"Ristorante","latitude":45.95297,"longitude":11.64074,"tags":["dehor"],"c":3057},
+{"id":"osm-n3602704493","name":"Kiss Bar","categoria":"Caffè","address":"Località Pianello 37","latitude":45.9723,"longitude":11.68294,"tags":["panini"],"c":2816},
+{"id":"osm-w120671934","name":"Baita Monte Lisser","categoria":"Ristorante","address":"Località Tombal, 5","latitude":45.94707,"longitude":11.68066,"facebook":"1496607123906774","phone":"+393337187900","c":3057},
+{"id":"ov-a61898562b044fc6","name":"Bar route 47","categoria":"Bar","address":"Ss47","latitude":45.97237,"longitude":11.68313,"facebook":"972753565930799","phone":"+393279787384","c":2816},
+{"id":"ov-c1b359471747424f","name":"Ristorante & Hotel Da Remo","categoria":"Ristorante","address":"Via Masetto Vecchio","latitude":45.99744,"longitude":11.66663,"facebook":"1135141466347268","phone":"+390461425541","c":2816},
+{"id":"ov-cc54273d5a294f2c","name":"Albergo Ristorante da Remo","categoria":"Ristorante","address":"Via Masetto Vecchio 59","latitude":45.99078,"longitude":11.66755,"phone":"+390461769190","c":2816},
+{"id":"osm-n5858878403","name":"Brindisi","categoria":"Caffè","address":"Via Nazionale","latitude":45.98976,"longitude":11.67253,"c":2816},
+{"id":"ov-2d72c2dffe5a4f23","name":"Pub da Tano","categoria":"Pub","address":"Via Nazionale, 18","latitude":45.98998,"longitude":11.67253,"facebook":"105234744211540","phone":"+393387164453","c":2816},
+{"id":"ov-63be1fa14c534cfb","name":"Snack Bar San Giorgio","categoria":"Bar","address":"Via Nazionale, 42","latitude":45.98386,"longitude":11.67572,"facebook":"1980487528667183","phone":"+390461769294","c":2816},
+{"id":"osm-n4771215157","name":"Pensione al Pino","categoria":"Ristorante","address":"Via Stoner 53","latitude":45.91364,"longitude":11.67625,"tags":["regionale","dehor"],"websiteURL":"https://www.albergoalpinoenego.it/","phone":"+390424490266","c":3057}
+]

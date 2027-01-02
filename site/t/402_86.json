@@ -1,0 +1,10 @@
+[
+{"id":"osm-n1585581793","name":"Cafè Green","categoria":"Caffè","latitude":40.29616,"longitude":8.65594,"c":7657},
+{"id":"osm-w268048543","name":"Agriturismo Montiferru","categoria":"Ristorante","latitude":40.24377,"longitude":8.66559,"tags":["regionale"],"phone":"+393281924348","c":7721},
+{"id":"osm-n1585579545","name":"Caffé Sindia","categoria":"Caffè","address":"Corso Umberto I, 72","latitude":40.2961,"longitude":8.65503,"facebook":"106371671314966","phone":"+39078541493","c":7657},
+{"id":"osm-n1585586965","name":"Bar Cossedda","categoria":"Caffè","address":"Corso Umberto, 47B","latitude":40.29602,"longitude":8.65766,"facebook":"1730984113784252","phone":"+39078541244","c":7657},
+{"id":"ov-87113c769eba47a3","name":"Agripizza Abbalughente","categoria":"Pizza","address":"SS 129bis Trasversale Sarda","latitude":40.29066,"longitude":8.62917,"tags":["pizza"],"instagramHandle":"abbalughente_agriturismo","websiteURL":"http://www.abbalughente.it/","facebook":"370668523790627","phone":"+393497012618","c":7657},
+{"id":"ov-681514365bae4909","name":"Trattoria Bar Pizzeria da Pieretto","categoria":"Pizza","address":"Via Demuro 7","latitude":40.29343,"longitude":8.65673,"phone":"+393463277153","c":7657},
+{"id":"ov-8153aeb0f79245a2","name":"Hub Ristorante Caffetteria","categoria":"Ristorante","address":"Via Emilio Lussu 16","latitude":40.29215,"longitude":8.65659,"websiteURL":"https://www.progettoh.it/hub-ristorante-caffetteria/","phone":"+390785226107","c":7657},
+{"id":"ov-41079ef755364615","name":"Panificio Su Bistoccu","categoria":"Panetteria","address":"Vico Vittorio Zedda, 2","latitude":40.29659,"longitude":8.65664,"facebook":"104230731821707","phone":"+39078541756","c":7657}
+]

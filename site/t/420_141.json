@@ -1,0 +1,12 @@
+[
+{"id":"osm-n14099396951","name":"Bar Madonna","categoria":"Bar","latitude":42.04233,"longitude":14.18728,"tags":["dehor"],"c":5669},
+{"id":"osm-n14103463024","name":"Pizza e Dolci da Emilia","categoria":"Pasticceria","address":"120","latitude":42.04176,"longitude":14.18639,"c":5669},
+{"id":"ov-7082c8e25b254870","name":"Rifugio Fonte della Noce","categoria":"Ristorante","address":"Contrada Cesa Piana","latitude":42.00232,"longitude":14.15922,"facebook":"286767328031295","phone":"+393474816710","c":5672},
+{"id":"osm-n14100581064","name":"Dart & Wine","categoria":"Vineria","address":"Largo del Mercato 7","latitude":42.04138,"longitude":14.18683,"tags":["dehor"],"facebook":"1220086814801751","phone":"+39087291573","c":5669},
+{"id":"ov-f44bbba45e4e4ca1","name":"HidFood - Rifugio Grotta del Cavallone","categoria":"Ristorante","address":"Stazione di partenza della Grotta del Cavallone","latitude":42.02568,"longitude":14.16196,"tags":["italiana"],"facebook":"100858949759054","phone":"+393755622196","c":5713},
+{"id":"ov-069b80ac81dc4638","name":"Osteria Livornese","categoria":"Osteria","address":"Via Castello 5","latitude":42.01982,"longitude":14.17275,"phone":"+393317003802","c":5713},
+{"id":"ov-2a8d520e6f314ec8","name":"Bioagriturismo Sofia","categoria":"Ristorante","address":"Via Forno Vecchio 9","latitude":42.04215,"longitude":14.18907,"phone":"+393472723967","c":5669},
+{"id":"osm-n14110975621","name":"A un Passo dalla Maiella","categoria":"Pizza","address":"Via Nazionale Frentana 76","latitude":42.04254,"longitude":14.18742,"tags":["pizza","regionale","dehor"],"phone":"+393493434886","c":5669},
+{"id":"ov-a2433530a73640a8","name":"Bar La Tarantola","categoria":"Bar","address":"Via Roma, 47","latitude":42.02021,"longitude":14.17002,"facebook":"108098138181712","c":5713},
+{"id":"ov-14db4fac284144d9","name":"Pala barella: La Palamajella","categoria":"Pizza","address":"Via Roma, 68","latitude":42.02025,"longitude":14.16991,"tags":["pizza"],"facebook":"101110345835825","phone":"+393391397870","c":5713}
+]

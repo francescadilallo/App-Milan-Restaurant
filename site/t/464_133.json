@@ -1,0 +1,16 @@
+[
+{"id":"osm-w36020511","name":"Autogrill","categoria":"Ristorante","address":"Autostrada A23 Palmanova-Tarvisio","latitude":46.49858,"longitude":13.37565,"tags":["italiana","regionale","vegetariano","dehor"],"facebook":"161706373988860","phone":"+39042841946","hours":["00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00"],"holidayHours":"00:00-24:00","c":3535},
+{"id":"osm-w36018499","name":"Trattoria F.lli Martina","categoria":"Osteria","address":"Via Roma 38","latitude":46.40822,"longitude":13.30962,"tags":["regionale","italiana","pesce","dehor"],"phone":"+39043352161","hours":["10:00-22:00","10:00-22:00","10:00-22:00","10:00-22:00","10:00-22:00","10:00-22:00","10:00-22:00"],"c":3508},
+{"id":"osm-n2362232687","name":"Osteria all'Orso","categoria":"Pub","latitude":46.43813,"longitude":13.30853,"c":3508},
+{"id":"osm-n2577261158","name":"Bar da Luciana","categoria":"Caffè","latitude":46.40901,"longitude":13.31139,"c":3508},
+{"id":"osm-n2577261163","name":"Bar pizzeria Da Luisa","categoria":"Pizza","latitude":46.40854,"longitude":13.311,"tags":["pizza"],"c":3508},
+{"id":"ov-4b3dd84b1ad64b0d","name":"Osteria Ai Ors","categoria":"Osteria","address":"Loc. Vidali, 11","latitude":46.43804,"longitude":13.30866,"tags":["italiana"],"websiteURL":"https://soloist.ai/osteriaaiors","facebook":"113576438741832","phone":"+393484461830","c":3508},
+{"id":"ov-b6cec17ae7e042ee","name":"Confine Austria-Italia Valbruna","categoria":"Ristorante","address":"Malborghetto Valbruna 36","latitude":46.49872,"longitude":13.3757,"tags":["italiana"],"facebook":"209538585775117","c":3535},
+{"id":"ov-1751a585de2e4f9e","name":"Pizzeria \"Dal Vito\"","categoria":"Pizza","address":"Via Roma","latitude":46.40823,"longitude":13.31073,"tags":["pizza"],"phone":"+393943352021","c":3508},
+{"id":"ov-48defb4e50b2465e","name":"Trattoria Chalet Al Lago","categoria":"Osteria","address":"Via Roma 21","latitude":46.40813,"longitude":13.3099,"tags":["italiana"],"phone":"+393381063954","c":3508},
+{"id":"ov-74d34cdf89d14bf5","name":"panificio Donadelli","categoria":"Panetteria","address":"Via Roma 24","latitude":46.40841,"longitude":13.31015,"phone":"+39043252047","c":3508},
+{"id":"ov-54f7fc78889a4588","name":"Panificio Donadelli di Donadelli Bruno &.C.","categoria":"Panetteria","address":"Via Roma 37","latitude":46.40712,"longitude":13.3069,"phone":"+39043352047","c":3508},
+{"id":"ov-20581a15e6d64d9e","name":"Da quei tre","categoria":"Ristorante","address":"Via Roma, 5","latitude":46.4085,"longitude":13.31092,"facebook":"101538262593803","phone":"+390433060986","c":3508},
+{"id":"osm-n4183838581","name":"Stazione di Chiusaforte","categoria":"Ristorante","address":"Via Stazione 15","latitude":46.40941,"longitude":13.3107,"tags":["dehor"],"instagramHandle":"stazione_di_chiusaforte","websiteURL":"https://www.stazionedichiusaforte.it/","facebook":"153592101501254","phone":"+39043352344","hoursText":"Mo-Su,PH 09:00-18:00; Nov-Mar off","c":3508},
+{"id":"ov-1ed6c352412a4578","name":"La Cecote - Drink&Food","categoria":"Ristorante","address":"Via della Stazione 3","latitude":46.40866,"longitude":13.3103,"phone":"+393498913105","c":3508}
+]

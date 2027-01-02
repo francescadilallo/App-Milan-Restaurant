@@ -1,0 +1,22 @@
+[
+{"id":"osm-n13917320980","name":"Osteria dello Zi","categoria":"Pizza","latitude":42.26493,"longitude":13.15939,"tags":["pizza"],"c":4583},
+{"id":"osm-n6524712928","name":"Bar dell'Amicizia di Giancarlo","categoria":"Bar","latitude":42.27067,"longitude":13.16183,"c":4583},
+{"id":"osm-w1418374037","name":"La Sierra","categoria":"Caffè","latitude":42.26724,"longitude":13.13505,"tags":["dehor"],"c":4583},
+{"id":"ov-627d885f3e2f4719","name":"U'Scertu - Altopiano di Rascino","categoria":"Ristorante","address":"Località Rascino","latitude":42.26745,"longitude":13.13257,"facebook":"2268910573374449","phone":"+393405002621","c":4583},
+{"id":"ov-a4be8d65d6a3408a","name":"Caffe Leomporra 1953","categoria":"Caffè","address":"Pescorocchiano 62","latitude":42.2407,"longitude":13.18145,"facebook":"494730344364492","phone":"+393450706679","c":4604},
+{"id":"ov-7b7ea4c3014845df","name":"A casa dei Miei","categoria":"Ristorante","address":"SP26/a, 33","latitude":42.20214,"longitude":13.1222,"tags":["italiana"],"facebook":"102527784800381","phone":"+393405439565","c":4604},
+{"id":"ov-5959300abfbe4b57","name":"Osteria La Tana del Drago","categoria":"Osteria","address":"Strada Statale Salto Cicolana, 15","latitude":42.24901,"longitude":13.10014,"tags":["italiana"],"facebook":"287139514722858","phone":"+390746558113","c":4605},
+{"id":"ov-763b75120a7a4ce7","name":"Bar Clan","categoria":"Bar","address":"Torre Di Taglio, Via XX Settembre","latitude":42.23972,"longitude":13.18521,"facebook":"2530872686928579","phone":"+39074639431","c":4604},
+{"id":"ov-f77aa9a838564f55","name":"Café del borgo","categoria":"Caffè","address":"Via 20 Settembre, 41","latitude":42.23933,"longitude":13.18589,"facebook":"105597788053895","c":4604},
+{"id":"ov-73fb2574ca4f4de4","name":"Ristorante Il Barone","categoria":"Ristorante","address":"Via Case Sparse 2","latitude":42.26342,"longitude":13.14542,"websiteURL":"https://ristorante-il-barone.metadaesplorare.top","phone":"+39074654777","c":4583},
+{"id":"ov-700100c2898b419d","name":"Sierra Pub","categoria":"Pub","address":"Via Case Sparse, 2","latitude":42.24015,"longitude":13.14637,"facebook":"100906859351434","phone":"+393348572904","c":4583},
+{"id":"ov-b64c1ae1959547f0","name":"Hostaria 23","categoria":"Ristorante","address":"Via Cesare Battisti, 1","latitude":42.24128,"longitude":13.18344,"facebook":"200083963178531","phone":"+393402637692","c":4604},
+{"id":"ov-0654a8b886a14ad3","name":"Il Vecchio Forno","categoria":"Panetteria","address":"Via Corso, 56/58","latitude":42.26382,"longitude":13.15154,"facebook":"1757682357869904","phone":"+393406498144","c":4583},
+{"id":"ov-753583c9b6594f58","name":"John Pedro Bar","categoria":"Bar","address":"Via Don Agostino Gismondi, 2, Via Castello, 1","latitude":42.24407,"longitude":13.15132,"facebook":"1394030803954631","c":4583},
+{"id":"ov-5bdf8ac7cff848a3","name":"Bar Sam","categoria":"Bar","address":"Via Marsica snc","latitude":42.20438,"longitude":13.14331,"facebook":"111501115074018","phone":"+393519006777","c":4604},
+{"id":"ov-6992de69884f49f6","name":"Ristorante PxA","categoria":"Ristorante","address":"Via Marsicana, 55","latitude":42.20525,"longitude":13.14927,"tags":["italiana"],"facebook":"874639992633088","phone":"+390746338380","c":4604},
+{"id":"osm-n11160279877","name":"Alucard Cafè","categoria":"Caffè","address":"Via Podgora, 59","latitude":42.26201,"longitude":13.14286,"facebook":"150765484996522","phone":"+393298917418","c":4583},
+{"id":"ov-d0095948fb474f21","name":"Sfreddafacioli","categoria":"Ristorante","address":"Via Ville, 10","latitude":42.2662,"longitude":13.11214,"facebook":"1892124831037733","phone":"+390746522006","c":4583},
+{"id":"ov-f729e5e315c544a2","name":"Bar del Poggio","categoria":"Bar","address":"Via Vittorio Veneto, 2","latitude":42.26478,"longitude":13.12531,"facebook":"279375579104318","phone":"+393298212043","c":4583},
+{"id":"ov-7f0024aff87e425f","name":"Antichi Sapori","categoria":"Panetteria","address":"Via delle Fornaci 9","latitude":42.26487,"longitude":13.16001,"websiteURL":"http://www.prodottitipici.saltocicolano.it/pagina.asp?U=&Se=4&Sz=1&P=1&D=","phone":"+393206759683","c":4583}
+]

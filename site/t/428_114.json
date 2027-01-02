@@ -1,0 +1,7 @@
+[
+{"id":"ov-0850894af96e49f1","name":"Ristorante Il Lucherino","categoria":"Ristorante","address":"Località Lucherino, Snc","latitude":42.88202,"longitude":11.47666,"websiteURL":"http://leggimenu.it/menu/ristoranteillucherino","facebook":"1664158990528686","phone":"+390564992014","c":4382},
+{"id":"ov-b127f1db08724ec1","name":"Albar","categoria":"Bar","address":"Piazza Napoli, 1","latitude":42.88691,"longitude":11.48043,"facebook":"106895158405100","phone":"+393456052437","c":4382},
+{"id":"ov-c3e146eb4fbc4343","name":"Ristorante Il Riccio","categoria":"Ristorante","address":"Via Dell'Amiata 25","latitude":42.88471,"longitude":11.47967,"phone":"+390564992004","c":4382},
+{"id":"osm-n492938661","name":"Becagli","categoria":"Caffè","address":"Via Provinciale 54","latitude":42.85087,"longitude":11.45999,"facebook":"1742575855962559","phone":"+390564962035","c":4376},
+{"id":"osm-n4918958621","name":"La Rosa dei Venti, Castiglioncello Bandini","categoria":"Ristorante","address":"Via del Madonnino","latitude":42.87423,"longitude":11.44105,"facebook":"101781271845043","phone":"+393474973159","c":4382}
+]

@@ -1,0 +1,11 @@
+[
+{"id":"ov-0aefa1242e284154","name":"Polleria e rosticceria Bulfamante","categoria":"Ristorante","address":"via Tasca","latitude":37.74694,"longitude":13.82884,"instagramHandle":"polleriabulfamante","websiteURL":"https://polleriabulfamante.wixsite.com/website","facebook":"597812097007393","phone":"+393899935036","c":6618,"hours":["09:00-13:30,17:00-21:30","09:00-13:30,17:00-21:30","09:00-13:30,17:00-21:30","09:00-13:30,17:00-21:30","09:00-13:30,17:00-21:30","09:00-13:30,17:00-21:30",null],"hoursFrom":"site"},
+{"id":"ov-9bb46bf4d66f4b0a","name":"Contrada Crete cucina agricola","categoria":"Ristorante","address":"Contrada Crete Ferrigna","latitude":37.7471,"longitude":13.82756,"tags":["italiana"],"instagramHandle":"contradacrete_valledolmo","facebook":"380646368461485","phone":"+393505867752","c":6618},
+{"id":"osm-n11407221919","name":"San Carlo","categoria":"Bar","address":"Corso Garibaldi, 186","latitude":37.74715,"longitude":13.82764,"facebook":"1540674486151697","phone":"+393273215817","c":6618},
+{"id":"ov-30450e0ecd4e4859","name":"One","categoria":"Ristorante","address":"Via Generale Cadorna, 81","latitude":37.74782,"longitude":13.82805,"facebook":"337719220148671","phone":"+393882528940","c":6618},
+{"id":"ov-e6da40193c4e4d9b","name":"Pub Melagodo","categoria":"Pub","address":"Via Giovanni Lanza, 147","latitude":37.74721,"longitude":13.82661,"facebook":"233285686709746","c":6618},
+{"id":"ov-ad56b59f501a40a7","name":"Cosi Duci Bar e Pasticceria","categoria":"Pasticceria","address":"Via Vittorio Emanuele III 45","latitude":37.74765,"longitude":13.82769,"phone":"+390921994350","c":6618},
+{"id":"ov-b77d11d2645d494f","name":"Kahlua bar","categoria":"Ristorante","address":"Via Vittorio Emanuele III, 31","latitude":37.74636,"longitude":13.83147,"websiteURL":"https://www.menudigitale.io/kahlua-bar","facebook":"604667449670185","phone":"+393807986096","c":6618},
+{"id":"ov-6e46a595f5ef4b52","name":"Dolci Sapori","categoria":"Bar","address":"Via Vittorio Emanuele III, 45","latitude":37.74607,"longitude":13.83214,"facebook":"1195626717239144","c":6618},
+{"id":"ov-41ab8e86e7f542b0","name":"Panificio Siragusa","categoria":"Panetteria","address":"Via Vittorio Veneto, 27-29","latitude":37.74761,"longitude":13.83011,"facebook":"1993820167564877","phone":"+393282132983","c":6618}
+]

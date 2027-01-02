@@ -1,0 +1,20 @@
+[
+{"id":"osm-n6665458409","name":"Azienda Malesa di Salvatore Mette","categoria":"Street Food","latitude":40.65162,"longitude":9.32857,"c":7587},
+{"id":"osm-w1230075147","name":"Ristorante Pizzeria San Lorenzo","categoria":"Pizza","latitude":40.65135,"longitude":9.32933,"tags":["regionale","pizza","asporto"],"websiteURL":"http://web.tiscali.it/","phone":"+39079723250","c":7587},
+{"id":"osm-w1230078102","name":"Giovanni Mette","categoria":"Caffè","latitude":40.65139,"longitude":9.33057,"c":7587},
+{"id":"osm-w1230082080","name":"Bar della Piazza","categoria":"Caffè","latitude":40.65109,"longitude":9.32971,"c":7587},
+{"id":"osm-w1230095807","name":"Bar Sport","categoria":"Caffè","latitude":40.65062,"longitude":9.32891,"tags":["dehor"],"c":7587},
+{"id":"osm-w1230095808","name":"Nieddu","categoria":"Pizza","latitude":40.65059,"longitude":9.32884,"tags":["pizza"],"c":7587},
+{"id":"osm-w1230098572","name":"Montacuto Street food & beverage","categoria":"Hamburgheria","latitude":40.65212,"longitude":9.32921,"tags":["regionale","caffetteria","burger","pollo","pizza","carne"],"c":7587},
+{"id":"osm-w1230106320","name":"Bar del Corso","categoria":"Caffè","latitude":40.65001,"longitude":9.32803,"tags":["dehor"],"c":7587},
+{"id":"osm-w1230106323","name":"Marco Marchioro","categoria":"Panetteria","latitude":40.64965,"longitude":9.32753,"c":7587},
+{"id":"osm-w1230106324","name":"Massimo Marchioro","categoria":"Pasticceria","latitude":40.64959,"longitude":9.32747,"c":7587},
+{"id":"osm-w1465995198","name":"Bar Scanu","categoria":"Caffè","latitude":40.64898,"longitude":9.32655,"tags":["dehor"],"c":7587},
+{"id":"ov-3422cce2b9e84d65","name":"Strapizzami","categoria":"Pizza","address":"Via Alfonso la Marmora 3","latitude":40.65129,"longitude":9.33084,"tags":["pizza"],"phone":"+393925844121","c":7587},
+{"id":"osm-n10285721424","name":"Civico 21","categoria":"Pub","address":"Via Europa, 21a","latitude":40.64939,"longitude":9.3301,"tags":["pizza","regionale"],"websiteURL":"https://civico21.eatbu.com/?lang=it","facebook":"110356798379702","phone":"+393512433405","c":7587},
+{"id":"osm-w1230095789","name":"Giovanni Nieddu","categoria":"Pasticceria","address":"Via Petrarca 5","latitude":40.65099,"longitude":9.33371,"phone":"+39079723390","c":7587},
+{"id":"osm-n5222410479","name":"Pizzeria da Simone","categoria":"Pizza","address":"Via Roma 25","latitude":40.64931,"longitude":9.32664,"tags":["pizza","regionale","asporto"],"phone":"+39079723373","c":7587},
+{"id":"ov-0917a68028154cd1","name":"Pasticceria La Golosa","categoria":"Pasticceria","address":"Via Roma, 38","latitude":40.64965,"longitude":9.3274,"facebook":"101510872528947","phone":"+39079723599","c":7587},
+{"id":"osm-w1230097217","name":"Germany Bar","categoria":"Caffè","address":"Via Roma, 56","latitude":40.65004,"longitude":9.32821,"tags":["dehor"],"websiteURL":"https://germanybarzwei.oneminutesite.it/","facebook":"1681174415303633","phone":"+39079723003","c":7587},
+{"id":"ov-b57e173eeff243c8","name":"Pizzeria Giannone","categoria":"Pizza","address":"Via Roma, 73","latitude":40.65045,"longitude":9.3288,"tags":["pizza"],"facebook":"110348680391961","phone":"+393342332903","c":7587}
+]

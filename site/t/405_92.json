@@ -1,0 +1,14 @@
+[
+{"id":"osm-n14197063563","name":"Caffè e Delizie","categoria":"Caffè","latitude":40.57789,"longitude":9.26037,"c":7592},
+{"id":"osm-n431256685","name":"bar da gerolamo","categoria":"Caffè","latitude":40.57905,"longitude":9.25774,"c":7592},
+{"id":"ov-d9413412e69544fb","name":"Albergo la Madonnina","categoria":"Ristorante","address":"Corso Presidente A. Segni, 11","latitude":40.57218,"longitude":9.25592,"facebook":"201850303284401","phone":"+393496860107","c":7592},
+{"id":"ov-8747ecb2d0fa4c84","name":"Fantasy Pub","categoria":"Pub","address":"Corso Regina Elena, 11","latitude":40.57908,"longitude":9.26173,"facebook":"531603043675441","phone":"+393277333706","c":7592},
+{"id":"ov-35ce4fdfd6784982","name":"Ristorante Grand Bleu","categoria":"Ristorante","address":"Corso Vittorio Emanuele 1","latitude":40.57798,"longitude":9.26272,"phone":"+393339134134","c":7592},
+{"id":"ov-94f69d83eb624e33","name":"Bar Sa Corte Di Catta Pieranna","categoria":"Bar","address":"Corso Vittorio Emanuele, 45","latitude":40.57809,"longitude":9.25993,"facebook":"1984640411608812","phone":"+393466409780","c":7592},
+{"id":"ov-cc40915a1ac344d6","name":"L'Ottocento","categoria":"Ristorante","address":"Corso Vittorio Emanuele, 80","latitude":40.57777,"longitude":9.25727,"facebook":"884529264969670","phone":"+393490994953","c":7592},
+{"id":"ov-497a9acadd6c4c80","name":"Ristorante S'Iscopalzu","categoria":"Ristorante","address":"Strada provinciale Osidda-Nule","latitude":40.50714,"longitude":9.23883,"facebook":"1830569380519131","phone":"+393476404095","c":7650},
+{"id":"ov-6b2004bfc8024543","name":"Museum Café","categoria":"Caffè","address":"Via Giosuè Carducci 7","latitude":40.5774,"longitude":9.25964,"phone":"+393382799473","c":7592},
+{"id":"ov-6b2a3d6c5ca6469d","name":"Pasticceria Dolci Tentazioni","categoria":"Pasticceria","address":"Via S. Ambrogio, 8","latitude":40.57923,"longitude":9.25457,"facebook":"747988261913723","phone":"+393479253318","c":7592},
+{"id":"ov-a7768635086f4565","name":"Ristorante Pizzeria Affittacamere Logudoro","categoria":"Pizza","address":"Via San Quirico 2","latitude":40.57878,"longitude":9.26089,"phone":"+390799330122","c":7592},
+{"id":"ov-abcc65111ce34cc2","name":"Ristorante Pizzeria Fantasy da Nanna","categoria":"Pizza","address":"angolo Cavour, Corso Regina Elena, 11/B","latitude":40.5792,"longitude":9.26176,"facebook":"259864801491822","phone":"+393409296551","c":7592}
+]

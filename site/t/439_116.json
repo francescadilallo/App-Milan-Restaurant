@@ -1,0 +1,16 @@
+[
+{"id":"osm-w302890412","name":"Bar Cavallino","categoria":"Bar","address":"Località Cavallino 101","latitude":43.93208,"longitude":11.63792,"facebook":"374862783148861","phone":"+393471129275","hours":["07:00-23:00","07:00-23:00","07:00-23:00","07:00-23:00","07:00-23:00","07:00-23:00","07:00-23:00"],"c":4239},
+{"id":"osm-n9624829847","name":"Chio-sco","categoria":"Street Food","address":"Viale Acquacheta 10","latitude":43.98216,"longitude":11.68612,"tags":["regionale"],"hours":[null,null,null,null,"11:00-14:30,17:00-21:00","11:00-21:00","11:00-21:00"],"c":3941},
+{"id":"osm-n4221196633","name":"Bar Centrale","categoria":"Bar","latitude":43.92596,"longitude":11.61779,"c":4239},
+{"id":"osm-n6469164452","name":"Forno San Benedetto in Alpe","categoria":"Panetteria","latitude":43.98239,"longitude":11.68803,"c":3941},
+{"id":"osm-n9630215028","name":"Caffè Garibaldi","categoria":"Caffè","latitude":43.92581,"longitude":11.61772,"tags":["dehor"],"c":4239},
+{"id":"ov-1306387a6eae46a0","name":"La Bottega di Castagneto","categoria":"Ristorante","address":"Località Castagneto, 1","latitude":43.94374,"longitude":11.61567,"tags":["italiana"],"websiteURL":"http://bottegadeigaudenti-it.webnode.it","facebook":"113245952024617","phone":"+393346726371","c":4239},
+{"id":"osm-n5379052921","name":"Ristorante Agnoletti","categoria":"Ristorante","address":"San Godenzo 2 V, Via Forlivese, 4A","latitude":43.92588,"longitude":11.61789,"tags":["regionale","local"],"facebook":"121905131196865","phone":"+390558374016","c":4239},
+{"id":"osm-n8708768999","name":"La Bottega Dei Gaudenti","categoria":"Ristorante","address":"Strada Comunale Castagneto Petrognano","latitude":43.94376,"longitude":11.61556,"phone":"+393315657956","c":4239},
+{"id":"ov-51e702f9dfa44096","name":"Bar Il muraglione.ss67","categoria":"Ristorante","address":"Via Forlivese 91","latitude":43.9293,"longitude":11.62245,"instagramHandle":"bar_ilmuraglione.ss67","websiteURL":"https://www.barilmuraglione.it","phone":"+390558374019","c":4239},
+{"id":"osm-n2310460908","name":"Bar Il Muraglione","categoria":"Ristorante","address":"Via Forlivese, 91","latitude":43.93272,"longitude":11.65546,"instagramHandle":"bar_ilmuraglione.ss67","websiteURL":"https://www.barilmuraglione.it/","facebook":"964253717104202","phone":"+390558374019","c":4239},
+{"id":"osm-n6469164451","name":"Ristorante Il Laghetto","categoria":"Pizza","address":"Via Molino 11","latitude":43.98256,"longitude":11.68859,"tags":["regionale","pizza"],"phone":"+390543965241","c":3941},
+{"id":"ov-9180832eb2984eb3","name":"Forno S.Benedetto In Alpe di Nannetti Paolo & C.","categoria":"Panetteria","address":"Via Molino 20","latitude":43.98243,"longitude":11.68801,"phone":"+390543965323","c":3941},
+{"id":"ov-24359388f83949a0","name":"Il Vignale Ostello Ristorante","categoria":"Ristorante","address":"Viale Acquacheta, 68","latitude":43.98351,"longitude":11.68702,"websiteURL":"http://www.ostelloilvignale.it/","facebook":"1800649253502330","phone":"+393475999078","c":3941},
+{"id":"ov-b56176cdb2854128","name":"Comunello di casale","categoria":"Ristorante","address":"loc. casale","latitude":43.907,"longitude":11.636,"websiteURL":"http://www.comunellodicasale.it/","facebook":"278240775891463","phone":"+393312307277","c":4239}
+]

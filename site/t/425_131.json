@@ -1,0 +1,15 @@
+[
+{"id":"osm-n1779014520","name":"Bar La Sorgente","categoria":"Bar","latitude":42.51229,"longitude":13.13505,"c":4561},
+{"id":"ov-7d19aff3fd7e44fb","name":"Battilocchi Pasticceria","categoria":"Pasticceria","address":"Corso San Giuseppe","latitude":42.58615,"longitude":13.14336,"facebook":"104687398624188","phone":"+390746922265","c":4572},
+{"id":"osm-w1548122154","name":"Bar Silvana","categoria":"Caffè","address":"Località Pallottini 15","latitude":42.59179,"longitude":13.16296,"phone":"+390746947092","c":4572},
+{"id":"ov-9ab6841f90a94c41","name":"Birra Alta Quota","categoria":"Pub","address":"Località Ricci","latitude":42.59561,"longitude":13.16307,"instagramHandle":"birraaltaquota","websiteURL":"https://www.birraaltaquota.it/","facebook":"572119119502734","phone":"+393469803923","c":4572},
+{"id":"osm-w1197031949","name":"Trattoria Vacunea","categoria":"Pizza","address":"Via Bacugno, 9","latitude":42.54728,"longitude":13.1298,"tags":["pizza"],"facebook":"726168160784610","phone":"+390746959073","c":4612},
+{"id":"osm-n11951396706","name":"Bar Ristorante Pizzeria Fonte Viva","categoria":"Pizza","address":"Via Luigi Troiani 5","latitude":42.51267,"longitude":13.13415,"facebook":"1447856762200935","phone":"+3907461730371","c":4561},
+{"id":"ov-e0b868ea509d483a","name":"Ranieri Savini Food Wine","categoria":"Vineria","address":"Via Luigi Troiani 61","latitude":42.51182,"longitude":13.1366,"tags":["italiana"],"phone":"+393463034266","c":4561},
+{"id":"ov-c8b6c9a971814745","name":"Bar Pasticceria La Sorgente","categoria":"Pasticceria","address":"Via Luigi Troiani, 39","latitude":42.51147,"longitude":13.13762,"facebook":"342753143515295","phone":"+390746940207","c":4561},
+{"id":"ov-1034814aac2641a3","name":"Bar Da Carpentiere","categoria":"Bar","address":"Via Luigi Troiani, 53","latitude":42.51197,"longitude":13.13683,"facebook":"1053782321378559","phone":"+390746940174","c":4561},
+{"id":"ov-6859ca404edd4af9","name":"Il Genovese Ristorante","categoria":"Ristorante","address":"Via Luigi Troiani, 61","latitude":42.51192,"longitude":13.13699,"tags":["italiana"],"facebook":"349689344900615","phone":"+393792666476","c":4561},
+{"id":"ov-27989331ae7e4e34","name":"Osteria da Bartasca","categoria":"Osteria","address":"Via Sacco, 02010","latitude":42.56455,"longitude":13.14861,"tags":["italiana"],"websiteURL":"http://www.youtube.com/watch?v=rLCFR_XBys8","facebook":"156272644394214","phone":"+393349632559","c":4572},
+{"id":"ov-3faa97416a584932","name":"Ristorante Benny's","categoria":"Ristorante","address":"Via Salaria 10","latitude":42.52906,"longitude":13.1003,"phone":"+390746951134","c":4612},
+{"id":"ov-50c5182be8ef4127","name":"Hotel - Ristorante \"Da Valerio\"","categoria":"Ristorante","address":"Via Salaria per L'Aquila, 15","latitude":42.56418,"longitude":13.14907,"tags":["italiana"],"websiteURL":"http://www.davalerio.it/","facebook":"1865707013550780","phone":"+393514698206","c":4572}
+]

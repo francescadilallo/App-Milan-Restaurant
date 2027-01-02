@@ -1,0 +1,14 @@
+[
+{"id":"osm-n4155636090","name":"Ristorante Tre Fiumi","categoria":"Ristorante","address":"Località Madonna dei Tre Fiumi, 16","latitude":44.0147,"longitude":11.44318,"websiteURL":"https://www.albergoristorantetrefiumi.it/","facebook":"865983520174965","phone":"+390558403015","hours":["19:00-21:00","19:00-21:00","19:00-21:00","19:00-21:00","19:00-21:00","19:00-21:00","19:00-21:00"],"c":4210},
+{"id":"osm-n2289109470","name":"Bar Sport","categoria":"Bar","latitude":44.0035,"longitude":11.42812,"c":4210},
+{"id":"osm-n763212309","name":"Da santina","categoria":"Ristorante","latitude":44.06951,"longitude":11.41669,"tags":["italiana"],"c":4221},
+{"id":"osm-n9909451165","name":"Il Nido dell'Allocco","categoria":"Caffè","latitude":44.03886,"longitude":11.48397,"tags":["regionale"],"c":4210},
+{"id":"osm-n2108976770","name":"Ristorante da Sonia","categoria":"Ristorante","address":"2","latitude":44.09555,"longitude":11.43987,"tags":["regionale"],"facebook":"ristoranteLiviSonia","phone":"+393356212280","c":4232},
+{"id":"osm-w158289224","name":"Le Spiagge di Tamara","categoria":"Ristorante","address":"Località Alpe 3","latitude":44.05837,"longitude":11.48156,"tags":["regionale","grill","dehor"],"facebook":"177206072458317","phone":"+39055812281","hoursText":"Tu off","c":4232},
+{"id":"ov-5af73616a1e24933","name":"Rifugio I Diacci","categoria":"Ristorante","address":"Località I Diacci","latitude":44.06366,"longitude":11.46954,"facebook":"520713554611372","phone":"+393397722208","c":4232},
+{"id":"osm-n5105526121","name":"I'Cantuccio","categoria":"Pizza","address":"Via Angelo Gatti 3","latitude":44.00384,"longitude":11.42873,"tags":["italian pizza","local"],"facebook":"446241145444883","phone":"+390558495710","c":4210},
+{"id":"osm-n290089472","name":"Agriturismo Badia di Moscheta","categoria":"Ristorante","address":"Via Moscheta 898","latitude":44.07463,"longitude":11.42386,"tags":["grill","local"],"instagramHandle":"badia_di_moscheta","facebook":"badiadimoscheta2017","phone":"+390558144015","c":4221},
+{"id":"ov-b3789ea1a2f54efa","name":"La Bottega Di Grezzano","categoria":"Pizza","address":"Via di Grezzano 24","latitude":44.00212,"longitude":11.42293,"tags":["pizza"],"websiteURL":"http://www.ristorantelabottega.com/","phone":"+393926581237","c":4210},
+{"id":"osm-n5203684021","name":"Bottega di Grezzano","categoria":"Ristorante","address":"Via di Grezzano, 24","latitude":44.013,"longitude":11.407,"websiteURL":"http://www.ristorantelabottega.com/","facebook":"174101055978908","phone":"+393926581237","c":4210},
+{"id":"ov-c6ad5fdbcc7c45fd","name":"Pizza taxi da Kimbo","categoria":"Pizza","address":"piazza Dante","latitude":44.01006,"longitude":11.43673,"tags":["pizza"],"facebook":"654058661122223","phone":"+393773737138","c":4210}
+]

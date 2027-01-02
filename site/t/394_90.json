@@ -1,0 +1,22 @@
+[
+{"id":"osm-n2049895667","name":"Garden","categoria":"Ristorante","address":"SP 33 Km 1,800","latitude":39.4586,"longitude":9.02447,"tags":["regionale"],"websiteURL":"http://www.gardenhotelnuraminis.it","c":7833},
+{"id":"osm-n2603332838","name":"Novanta gradi","categoria":"Pub","address":"SP5, Via Serramanna, 2/A","latitude":39.442,"longitude":9.01226,"facebook":"124617884313470","phone":"+393313540811","c":7833},
+{"id":"ov-4850244d6ed44157","name":"サマッツァイ","categoria":"Ristorante","address":"Samatzai 88","latitude":39.48331,"longitude":9.0333,"tags":["italiana"],"facebook":"1402548546664413","c":7842},
+{"id":"ov-c9925c0fa03a4aff","name":"Zaffe","categoria":"Cocktail Bar","address":"Sp4 7","latitude":39.44076,"longitude":9.01278,"instagramHandle":"zaffe_sangavino","websiteURL":"http://www.zaffecafe.it/","phone":"+393208667920","c":7833},
+{"id":"ov-1adf4d5655ad4eee","name":"Su Cramu","categoria":"Pizza","address":"Sp5.25, 82","latitude":39.48754,"longitude":9.06436,"tags":["pizza"],"facebook":"660464761042463","phone":"+393201499098","c":7837},
+{"id":"ov-f136ad64c8fa4714","name":"Campidarte","categoria":"Ristorante","address":"Via Branca, 3","latitude":39.40862,"longitude":9.06378,"instagramHandle":"campidarte","websiteURL":"http://www.campidarte.org/","facebook":"339912876094015","phone":"+393924036094","c":7862},
+{"id":"ov-fa355c611a1445cd","name":"Pub Pizzeria Funtà Ruxi","categoria":"Pizza","address":"Via Cagliari, 2","latitude":39.48175,"longitude":9.03354,"tags":["pizza"],"facebook":"542498602469260","phone":"+393472511216","c":7842},
+{"id":"osm-n13677389967","name":"Bar Pitzus","categoria":"Caffè","address":"Via Cagliari, 20","latitude":39.48077,"longitude":9.0334,"facebook":"101042171700034","phone":"+39070910672","c":7842},
+{"id":"ov-14ddfd0b3b5c44b8","name":"Pizza Time La Pineta","categoria":"Pizza","address":"Via Cecco Angiolieri 9","latitude":39.44186,"longitude":9.01122,"tags":["pizza"],"phone":"+393312319129","c":7833},
+{"id":"ov-aaa8234595544e5c","name":"Pizzeria mangia e taci dí Murgia Luana","categoria":"Pizza","address":"Via Eleonora d'Arborea, 2","latitude":39.48357,"longitude":9.03313,"tags":["pizza"],"facebook":"551287644913011","phone":"+393349080102","c":7842},
+{"id":"ov-626f1ec99e744748","name":"Coca Bar and Food","categoria":"Bar","address":"Via Guasila, 5","latitude":39.48776,"longitude":9.06494,"facebook":"108347679644711","phone":"+393485464954","c":7837},
+{"id":"ov-bf4a78babf974259","name":"Due Esse Di Sollai Giuliano & C.","categoria":"Ristorante","address":"Via Mancini, 15","latitude":39.48724,"longitude":9.06413,"facebook":"873954076071984","phone":"+393283319780","c":7837},
+{"id":"ov-ada624dd99144097","name":"Panetteria M.F. di Mauro Fonnesu","categoria":"Panetteria","address":"Via Nazionale, 138","latitude":39.44314,"longitude":9.01183,"facebook":"100352352176569","phone":"+393480442180","c":7833},
+{"id":"osm-n9207192452","name":"Vanilla","categoria":"Caffè","address":"Via Nazionale, 156","latitude":39.44397,"longitude":9.01165,"tags":["pastry","dehor"],"facebook":"149794432023421","phone":"+393281211215","c":7833},
+{"id":"ov-879ca760cb264d69","name":"President cafè","categoria":"Caffè","address":"Via Sandro Pertini, 9A","latitude":39.47895,"longitude":9.03394,"facebook":"111256466897450","phone":"+393296597863","c":7842},
+{"id":"osm-w295929217","name":"Funtanedda","categoria":"Caffè","address":"Via Santa Caterina","latitude":39.48606,"longitude":9.06546,"c":7837},
+{"id":"ov-61f38c5dcb9e4848","name":"Panifici Bandinu","categoria":"Panetteria","address":"Via Santa Maria, 37","latitude":39.48184,"longitude":9.03564,"facebook":"102117844916875","phone":"+393498710531","c":7842},
+{"id":"osm-n13677389953","name":"Al.Ma.","categoria":"Ristorante","address":"Via Sardegna","latitude":39.47972,"longitude":9.03648,"tags":["italiana"],"facebook":"174994063385518","phone":"+393406916569","c":7842},
+{"id":"osm-n3195314483","name":"Shardana","categoria":"Pizza","address":"Via Umberto 1","latitude":39.44172,"longitude":9.01278,"tags":["pizza"],"phone":"+393296578291","hoursText":"Tu off","c":7833},
+{"id":"osm-n2603347371","name":"Panificio Caboni","categoria":"Panetteria","address":"Via Umberto 6","latitude":39.44178,"longitude":9.01304,"c":7833}
+]

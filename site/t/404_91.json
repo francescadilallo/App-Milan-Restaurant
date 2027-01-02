@@ -1,0 +1,14 @@
+[
+{"id":"osm-n5071669923","name":"Agriturismo Sa Mandra Noa","categoria":"Ristorante","latitude":40.42569,"longitude":9.12446,"tags":["regionale"],"websiteURL":"http://www.mandranoa.it","phone":"+39079796408","c":7523},
+{"id":"osm-w302637042","name":"S'Astore Hotel Ristorante Pizzeria","categoria":"Pizza","latitude":40.458,"longitude":9.16195,"tags":["italiana","pizza"],"websiteURL":"https://www.sastore.it/","c":7523},
+{"id":"ov-157d3a62c8514b6a","name":"Bar Mario - Astoria","categoria":"Bar","address":"Corso Cocco Ortu","latitude":40.45562,"longitude":9.16873,"facebook":"821296531287686","phone":"+393491787087","c":7523},
+{"id":"ov-f79ca47f2ccf479d","name":"Su Anzu ristorante pizzeria","categoria":"Pizza","address":"Località San Saturnino","latitude":40.42456,"longitude":9.12116,"tags":["italiana"],"facebook":"101479322223128","phone":"+393289217961","c":7523},
+{"id":"ov-52166373d1654b33","name":"Pizzeria Di Crasta Michele","categoria":"Pizza","address":"Via Antonio Segni 2","latitude":40.4639,"longitude":9.19412,"tags":["pizza"],"phone":"+39079798063","c":7553},
+{"id":"ov-f27cca620c0f4717","name":"Panificio PITITOS","categoria":"Ristorante","address":"Via Fratelli Cervi 16","latitude":40.46117,"longitude":9.19167,"phone":"+39079798090","c":7553},
+{"id":"osm-n14135114426","name":"Pasticcerica Denti","categoria":"Pasticceria","address":"Via Funtanedda s.n.","latitude":40.45662,"longitude":9.17292,"facebook":"1698022773779535","phone":"+39079796930","c":7523},
+{"id":"ov-ff1440e38ba344c5","name":"F.lli Bitti Panificazione","categoria":"Panetteria","address":"Via Giuseppe Mazzini 1","latitude":40.45602,"longitude":9.16956,"phone":"+39079796980","c":7523},
+{"id":"ov-855e4c004d9248af","name":"6 Denari","categoria":"Ristorante","address":"Via Marcello Lelli 63","latitude":40.45549,"longitude":9.173,"websiteURL":"http://www.ioritiro.it","phone":"+393405779042","c":7523},
+{"id":"ov-0629430be77f4f45","name":"Il Giardino Pizzeria Ristorante Birreria","categoria":"Pizza","address":"Via Santa Croce, 11","latitude":40.45655,"longitude":9.16735,"tags":["pizza"],"phone":"+39079796285","c":7523},
+{"id":"osm-n13362193608","name":"Pasticceria Mellino","categoria":"Pasticceria","address":"Via Santa Maria, 12","latitude":40.46139,"longitude":9.18694,"facebook":"333992863398470","phone":"+393494051745","c":7553},
+{"id":"osm-n12759355638","name":"Cuccurazzu Antonio","categoria":"Caffè","address":"Via Tirso, 14","latitude":40.45717,"longitude":9.16501,"facebook":"104596188691299","phone":"+393401034339","c":7523}
+]

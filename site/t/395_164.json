@@ -1,0 +1,23 @@
+[
+{"id":"ov-3da5bd43afcc4f32","name":"Royal Coffee","categoria":"Caffè","latitude":39.5847,"longitude":16.43319,"facebook":"153991158071324","phone":"+390983032664","c":6335},
+{"id":"ov-9ba8f937de8c4fc1","name":"Ristorante Antiche Mura","categoria":"Ristorante","latitude":39.524,"longitude":16.46492,"facebook":"1387479544915981","phone":"+393388606247","c":6193},
+{"id":"ov-993307391df94831","name":"San Giacomo D'Acri (CS)","categoria":"Ristorante","address":"Acri 78","latitude":39.52558,"longitude":16.46346,"facebook":"239105499443474","c":6193},
+{"id":"ov-65e343efb8ed4f61","name":"Da Rosalbino","categoria":"Ristorante","address":"C/da Crista","latitude":39.53679,"longitude":16.42287,"tags":["italiana"],"facebook":"589155071151813","phone":"+390984946359","c":6193},
+{"id":"ov-ae3a7e7bad8f4dcb","name":"Greco Caffè","categoria":"Caffè","address":"C/da macchia","latitude":39.50676,"longitude":16.42239,"instagramHandle":"greco.caffe","websiteURL":"https://grecocaffe.com/","facebook":"2322202718064511","phone":"+390984911112","c":6193},
+{"id":"ov-af8bbb73ac844790","name":"Oasi di Pace","categoria":"Ristorante","address":"Contrada Cuccio","latitude":39.57206,"longitude":16.45481,"facebook":"1901380283443796","phone":"+39098386186","c":6304},
+{"id":"osm-n12334251464","name":"Il cacciatore","categoria":"Ristorante","address":"Contrada Gammarossa, 37","latitude":39.56209,"longitude":16.41539,"facebook":"197442600976175","phone":"+390984947227","c":6193},
+{"id":"ov-28b75c20916d4870","name":"Greco Caffè","categoria":"Caffè","address":"Contrada Macchia","latitude":39.51333,"longitude":16.42675,"instagramHandle":"greco.caffe","websiteURL":"http://www.grecocaffe.com/","phone":"+390984911112","c":6193},
+{"id":"ov-1638f16cbeec4ee8","name":"Ristorante Pizzeria Malu","categoria":"Pizza","address":"Contrada Serralonga 201","latitude":39.5093,"longitude":16.43982,"tags":["pizza"],"phone":"+393891586052","c":6193},
+{"id":"ov-278cd167975e4751","name":"Castello “Lui & Lei”","categoria":"Ristorante","address":"Contrada Ternità","latitude":39.535,"longitude":16.47801,"facebook":"116880481490668","phone":"+393936577754","c":6193},
+{"id":"osm-n3903858068","name":"Bar Le Cupole","categoria":"Bar","address":"Piazza Garibaldi, Vaccarizzo Albanese, CS 87060","latitude":39.58646,"longitude":16.43338,"facebook":"212053172254523","phone":"+39098384416","c":6335},
+{"id":"ov-1dd646b790204fb8","name":"New York Cafè","categoria":"Bar","address":"Via Antonio Gramsci 49","latitude":39.58289,"longitude":16.42068,"websiteURL":"http://www.nyc.gov","c":6299},
+{"id":"ov-5e1a34e9c2304895","name":"Pinseria pizzeria il vicolo del gusto","categoria":"Pizza","address":"Via Gerolamo De Rada, 10","latitude":39.58459,"longitude":16.42039,"tags":["italiana"],"facebook":"2147376475486791","phone":"+39098386551","c":6299},
+{"id":"ov-2c3d23f7065a410f","name":"Osteria Pizzeria Ca' Dei Matti","categoria":"Pizza","address":"Via Giano 15","latitude":39.58102,"longitude":16.45427,"tags":["pizza"],"phone":"+393406488986","c":6304},
+{"id":"ov-330b16ef48fc475a","name":"Al Fusillo","categoria":"Ristorante","address":"Via Matermare, 1","latitude":39.57779,"longitude":16.41887,"facebook":"238574262843912","phone":"+390983849937","c":6299},
+{"id":"ov-efb1e025811a421f","name":"Caffè Roma","categoria":"Bar","address":"Via Roma, 52","latitude":39.58209,"longitude":16.45406,"facebook":"269761013199358","phone":"+393891528182","c":6304},
+{"id":"ov-6c935f0d857841b3","name":"Fermento Ristopub","categoria":"Ristorante","address":"Via Roma, 71","latitude":39.5823,"longitude":16.45415,"facebook":"224838574037193","phone":"+393388970618","c":6304},
+{"id":"ov-9da67cdbbadd4209","name":"Old Dog Cafe","categoria":"Bar","address":"Via San Giacomo, 310","latitude":39.52613,"longitude":16.46416,"facebook":"1797124743871566","phone":"+393939374017","c":6193},
+{"id":"ov-55a8d8e1254b42e5","name":"La rotonda del Santuario","categoria":"Ristorante","address":"Via della Sibaritide","latitude":39.58555,"longitude":16.41794,"facebook":"534970129959197","phone":"+39098384641","c":6299},
+{"id":"ov-8789d3fa1a5c436d","name":"Lounge Pub 89","categoria":"Pub","address":"Via della Sibaritide, 10","latitude":39.58648,"longitude":16.41782,"facebook":"110429424527565","phone":"+393713470525","c":6299},
+{"id":"ov-b7e05763417948d5","name":"Ristorante 'Da Mirko'","categoria":"Ristorante","address":"c.da Guglielmo","latitude":39.5594,"longitude":16.44843,"tags":["italiana"],"facebook":"146273752058298","phone":"+393356731148","c":6193}
+]

@@ -1,0 +1,9 @@
+[
+{"id":"osm-n309028838","name":"Borgata Troianelli","categoria":"Ristorante","latitude":41.17216,"longitude":16.2136,"c":7509},
+{"id":"ov-348894df91e94c83","name":"Villa Fashion Andria","categoria":"Ristorante","latitude":41.18714,"longitude":16.27794,"facebook":"334697540053167","phone":"+393287239554","c":7509},
+{"id":"osm-w78628984","name":"La Locanda dei Duchi","categoria":"Ristorante","address":"Contrada San Marzano","latitude":41.11486,"longitude":16.29238,"instagramHandle":"lalocandadeiduchi","websiteURL":"http://www.lalocandadeiduchi.com/","facebook":"337911979728429","phone":"+390883569745","c":7509},
+{"id":"ov-94e3088a2d384381","name":"Km7RISTO","categoria":"Ristorante","address":"Contrada Troianelli","latitude":41.17201,"longitude":16.21354,"tags":["italiana"],"facebook":"548480861671732","phone":"+393274679742","c":7509},
+{"id":"ov-e100492cf6a84292","name":"Villa Imperiale","categoria":"Ristorante","address":"Viale Villa Verde","latitude":41.12085,"longitude":16.27778,"facebook":"445077845915466","phone":"+393398133289","c":7509},
+{"id":"ov-e7fd2d1cb9284d4e","name":"Cali Farm and Biobistrot","categoria":"Ristorante","address":"Viale dei Colli Sereni","latitude":41.12632,"longitude":16.28436,"websiteURL":"http://aziendaagricolacali.wordpress.com/","facebook":"304045346376585","phone":"+393318313327","c":7509},
+{"id":"ov-c87aef00951b4e7e","name":"Agriturismo Regina Delle Volpi","categoria":"Ristorante","address":"contrada coda di volpe","latitude":41.16834,"longitude":16.2317,"websiteURL":"http://www.pugliaimperiale.com/turismo/planyourtrip/ristoranti/index.asp?categoria=&citta=1&Submit=CERCA","facebook":"372990856211740","phone":"+393470007887","c":7509}
+]

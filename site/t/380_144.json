@@ -1,0 +1,16 @@
+[
+{"id":"osm-n2958254249","name":"Bar Roma","categoria":"Caffè","address":"Piazza Roma 3","latitude":38.02401,"longitude":14.44052,"websiteURL":"http://locator.sisal.com","phone":"+390921332686","hours":["06:30-13:00,15:30-21:30","06:30-13:00,15:30-21:30","06:30-13:00,15:30-21:30",null,"06:30-13:00,15:30-21:30","06:30-13:00,15:30-21:30","06:30-13:00,15:30-21:30"],"c":6635},
+{"id":"osm-n14434193672","name":"Pub Bar \"Las Vegas\"","categoria":"Pub","address":"Via Luciano Orlando 68","latitude":38.02375,"longitude":14.44153,"hours":["08:00-02:30","08:00-02:30","08:00-02:30","08:00-02:30","08:00-02:30","08:00-02:30","08:00-02:30"],"c":6635},
+{"id":"osm-n10994918899","name":"Bar Canale","categoria":"Caffè","latitude":38.02414,"longitude":14.44386,"c":6635},
+{"id":"osm-n2961246398","name":"Serraino","categoria":"Panetteria","latitude":38.03335,"longitude":14.44925,"c":6635},
+{"id":"ov-adb41ffb1a634c8e","name":"Villa Antiva","categoria":"Ristorante","address":"Contrada Piana 2","latitude":38.03427,"longitude":14.4246,"websiteURL":"http://villantiva.it/","phone":"+393515949590","c":6635},
+{"id":"ov-247bbfd6880a4e55","name":"Il Casalino Cucina e pizza","categoria":"Ristorante","address":"Contrada Sant'Anna","latitude":38.03423,"longitude":14.44315,"tags":["italiana"],"facebook":"2404890649737872","phone":"+393356128001","c":6635},
+{"id":"ov-4a430e2f6a0c43d5","name":"Barbar","categoria":"Pizza","address":"Via Benedetto Brin, 26","latitude":38.03316,"longitude":14.45157,"tags":["pizza"],"facebook":"389170267835357","phone":"+393208476807","c":6635},
+{"id":"ov-4cb14b31add34acb","name":"Bar Lungomare","categoria":"Bar","address":"Via Colombo, 128","latitude":38.03395,"longitude":14.44807,"facebook":"125713434528","phone":"+390921335559","c":6635},
+{"id":"ov-dd5fa28df204403d","name":"Ristorante del Lido Little Paradise","categoria":"Ristorante","address":"Via Cristoforo Colombo","latitude":38.03308,"longitude":14.46155,"phone":"+393208476807","c":6635},
+{"id":"ov-eb9c979c564a497e","name":"Bluemare","categoria":"Ristorante","address":"Via Cristoforo Colombo, 128","latitude":38.03386,"longitude":14.44801,"facebook":"102638004845963","phone":"+390921335779","c":6635},
+{"id":"ov-169d803d2b0d4ed2","name":"Revolution Bar","categoria":"Panetteria","address":"Via Locatelli, 41","latitude":38.02421,"longitude":14.44081,"facebook":"384971552266044","phone":"+393371548652","c":6635},
+{"id":"osm-n10994918896","name":"Bar Ristorante Le Arcate","categoria":"Ristorante","address":"Via Orlando Luciano, 244","latitude":38.02455,"longitude":14.44385,"facebook":"312262703728","phone":"+390921332010","c":6635},
+{"id":"ov-3becc791af0342af","name":"Las Vegas BarPub","categoria":"Bar","address":"Via Orlando Luciano, 68","latitude":38.02381,"longitude":14.4412,"facebook":"185509462240346","phone":"+390921332808","c":6635},
+{"id":"osm-n14434194914","name":"Bar \"Fratelli Zaffo\"","categoria":"Caffè","address":"Via Roma 2","latitude":38.0247,"longitude":14.4404,"tags":["caffetteria","pastry"],"phone":"+393201829853","c":6635}
+]

@@ -1,0 +1,14 @@
+[
+{"id":"osm-n4770207501","name":"Trattoria La veranda","categoria":"Osteria","address":"Lungomare degli Ardeatini 271","latitude":41.58696,"longitude":12.49803,"tags":["italiana"],"websiteURL":"http://la-veranda.italia-centro.it","phone":"+39069133249","c":4745},
+{"id":"ov-8b1ef0b7a4f84919","name":"Trattoria \"vecchi Tempi\"","categoria":"Osteria","address":"Lungomare degli Ardeatini 366","latitude":41.59078,"longitude":12.49469,"phone":"+393205544536","c":4745},
+{"id":"osm-n6545609885","name":"B-palace","categoria":"Ristorante","address":"Lungomare degli Ardeatini 445","latitude":41.59426,"longitude":12.49032,"phone":"+39069133081","c":4745},
+{"id":"ov-0e25a0e6de9c40a0","name":"Rosa Dei Venti","categoria":"Bar","address":"Lungomare degli Ardeatini, 185","latitude":41.58908,"longitude":12.49619,"facebook":"1288163301318805","c":4745},
+{"id":"ov-51ee0f51c6b542c4","name":"Al Barumba Beach/Spiaggia","categoria":"Bar","address":"Lungomare degli Ardeatini, 229","latitude":41.58597,"longitude":12.49943,"facebook":"100284269391084","phone":"+393513869152","c":4745},
+{"id":"ov-047317175b31411f","name":"Mady Mar bar","categoria":"Ristorante","address":"Lungomare degli Ardeatini, 294","latitude":41.58913,"longitude":12.49647,"facebook":"108789518516474","phone":"+393756506159","c":4745},
+{"id":"osm-n1968506350","name":"Blue Marine","categoria":"Caffè","address":"Lungomare degli Ardeatini, 395","latitude":41.59194,"longitude":12.49315,"websiteURL":"http://www.esempio.com","facebook":"762971260403589","phone":"+393802467405","c":4745},
+{"id":"ov-cf6ebd90307542e2","name":"Makai Ritual Beach/Spiaggia","categoria":"Cocktail Bar","address":"Lungomare degli Ardeatini, 395","latitude":41.59177,"longitude":12.49334,"facebook":"588289314375466","phone":"+393713981565","c":4745},
+{"id":"osm-n8170031252","name":"Tonino","categoria":"Gelateria","address":"Lungomare degli Ardeatini, 462","latitude":41.59346,"longitude":12.49208,"facebook":"146333102114229","phone":"+39069134191","c":4745},
+{"id":"ov-1b103b0c19614835","name":"Marediroma","categoria":"Ristorante","address":"Via Enna 30","latitude":41.59893,"longitude":12.49646,"websiteURL":"http://www.golfmarediroma.it","c":4745},
+{"id":"osm-w818309858","name":"La cannuccia","categoria":"Ristorante","address":"Viale Firenze 1","latitude":41.59643,"longitude":12.48836,"facebook":"stabilimento.lacannuccia","phone":"+393929304292","c":4745},
+{"id":"osm-n9981152731","name":"Al baretto","categoria":"Caffè","address":"Viale Firenze 9","latitude":41.59746,"longitude":12.48998,"facebook":"2068381740136703","phone":"+39069134571","c":4745}
+]

@@ -1,0 +1,11 @@
+[
+{"id":"osm-n6858719959","name":"Pasticceria Biscotteria Artigianale","categoria":"Pasticceria","latitude":42.2691,"longitude":11.9008,"c":4532},
+{"id":"ov-7139fdafeb304aa0","name":"Mamma Mia Trattoria","categoria":"Osteria","address":"Largo Fiume, 4","latitude":42.26862,"longitude":11.90047,"tags":["italiana"],"facebook":"105847947519633","phone":"+3907661904959","c":4532},
+{"id":"ov-b06b9b284a594f6c","name":"Dolci & Amore","categoria":"Gelateria","address":"Lungomare Harmine","latitude":42.26985,"longitude":11.90438,"facebook":"750894464929489","phone":"+393883859132","c":4532},
+{"id":"ov-d450b9d1f206497b","name":"Frantoio D'Ubaldi - Etruscolio","categoria":"Ristorante","address":"Strada Provinciale Sipiccianese, 5","latitude":42.27078,"longitude":11.90419,"facebook":"118793641490752","phone":"+393339665729","c":4532},
+{"id":"ov-04932bfdd5bb4d06","name":"Enoteca Platti","categoria":"Vineria","address":"Via Alessandro Castello, 3","latitude":42.26842,"longitude":11.90045,"facebook":"562059880900877","phone":"+390766860580","c":4532},
+{"id":"ov-5c5484cc72d14278","name":"Antico Forno Fiorucci","categoria":"Ristorante","address":"Via Aurelia Nord, 21","latitude":42.26866,"longitude":11.90005,"facebook":"100948318988690","phone":"+390766860849","c":4532},
+{"id":"ov-b22550282d0f4bfa","name":"Sagra della Carne Maremmana","categoria":"Ristorante","address":"Via Aurelia Nord, 41","latitude":42.26831,"longitude":11.90004,"facebook":"101794339250589","phone":"+393428339575","c":4532},
+{"id":"ov-ea1d84400dca449b","name":"IGLOO 2000","categoria":"Gelateria","address":"Via Aurelia Nord, 71","latitude":42.27153,"longitude":11.90469,"facebook":"1414530898760019","phone":"+393297373314","c":4532},
+{"id":"ov-cd1abc2f119a4b27","name":"Agriturismo Il Noce","categoria":"Ristorante","address":"Via Aurelia Strada Statale 1 Bis, Località Cinelli","latitude":42.29097,"longitude":11.93559,"phone":"+393276758404","c":4552}
+]

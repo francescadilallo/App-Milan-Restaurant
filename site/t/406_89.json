@@ -1,0 +1,14 @@
+[
+{"id":"osm-n13131044521","name":"Karalis Bar","categoria":"Caffè","latitude":40.61176,"longitude":8.99057,"c":7558},
+{"id":"osm-w172760687","name":"Bar Gelateria Art Café","categoria":"Gelateria","address":"Corso Aldo Moro","latitude":40.61031,"longitude":8.99104,"c":7558},
+{"id":"osm-w1473684797","name":"Bar Pizzeria Il Veliero","categoria":"Pizza","address":"Piazza Venticinque Aprile","latitude":40.61053,"longitude":8.991,"tags":["pizza"],"phone":"+39079780150","c":7558},
+{"id":"ov-a1bf1198df224167","name":"Quilivane Express","categoria":"Bar","address":"S.P. NR. 63 SNC frazione Loc. Chilivani","latitude":40.61904,"longitude":8.93421,"facebook":"105743575211073","phone":"+393477131719","c":7558},
+{"id":"ov-8624dfc25c6641ff","name":"Bar Tabacchi Centro Ristoro Mesu e Rios","categoria":"Bar","address":"SS597, 07014 Ozieri SS, Italia","latitude":40.61298,"longitude":8.98849,"facebook":"103569181374916","c":7558},
+{"id":"ov-7f90a12cd9a74d27","name":"Quilivane Express","categoria":"Ristorante","address":"Sp63, Snc","latitude":40.61083,"longitude":8.92794,"facebook":"110044264677442","phone":"+393477131719","c":7558},
+{"id":"osm-w172753041","name":"Petretto's Bar","categoria":"Caffè","address":"Strada Provinciale 1","latitude":40.60407,"longitude":8.9887,"c":7558},
+{"id":"osm-r15310716","name":"Terradoro","categoria":"Pizza","address":"Strada provinciale Ozieri Chilivani","latitude":40.61069,"longitude":8.95291,"tags":["regionale","pizza","sardinian","italiana","senza glutine","dehor"],"instagramHandle":"ristorante_pizzeria_terradoro","facebook":"Terradorohotelristorante","phone":"+39079758904","c":7558},
+{"id":"ov-5a161244407c44c0","name":"Ti Delizio di Ilenia Murtinu","categoria":"Panetteria","address":"Via Canonico Agostino Sanna, 17","latitude":40.6088,"longitude":8.98896,"facebook":"103758391887399","phone":"+393776618961","c":7558},
+{"id":"ov-35bfee17ca554cc1","name":"Artigiani del dolce Peano","categoria":"Panetteria","address":"Via Enzo Ferrari, 22-28","latitude":40.6039,"longitude":8.99285,"instagramHandle":"dolcipeano","websiteURL":"http://www.dolcipeano.it/","facebook":"291640851031712","phone":"+393473847450","c":7558},
+{"id":"ov-66faf20ecba6486e","name":"Dolci Peano","categoria":"Pasticceria","address":"Z.I. Localita Traccone Ozieri","latitude":40.6039,"longitude":8.99285,"instagramHandle":"dolcipeano","websiteURL":"http://www.dolcipeano.it/","facebook":"291640851031712","phone":"+39079780460","c":7558},
+{"id":"ov-9adf9422f6d44069","name":"Spaghetteria La Cantina di Tore","categoria":"Ristorante","address":"fronte fiera, Via Canonico Agostino Sanna","latitude":40.60874,"longitude":8.98841,"facebook":"460745691119617","phone":"+393533061827","c":7558}
+]

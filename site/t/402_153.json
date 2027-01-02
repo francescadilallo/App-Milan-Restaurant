@@ -1,0 +1,7 @@
+[
+{"id":"osm-n10052111499","name":"San Giuseppe","categoria":"Ristorante","latitude":40.21665,"longitude":15.33563,"c":5345},
+{"id":"osm-w448807995","name":"IL RIFUGIO DEI BRIGANTI","categoria":"Ristorante","latitude":40.28218,"longitude":15.36375,"c":5326},
+{"id":"osm-w754023923","name":"RISTORANTE CHALET NICOLETTI","categoria":"Ristorante","latitude":40.28551,"longitude":15.35615,"c":5326},
+{"id":"ov-bfe6a25339694cfe","name":"Il Rifugio Dei Briganti - Ristorante Laurino nel Cilento","categoria":"Ristorante","address":"Croce di Pruno","latitude":40.28313,"longitude":15.34652,"tags":["italiana"],"facebook":"1581003312157536","phone":"+393290788805","c":5288},
+{"id":"ov-b3a9b84a93d8490f","name":"Ristorante Rifugio Rosolea","categoria":"Pizza","address":"via Monte Gelbison, località Rosolea","latitude":40.21668,"longitude":15.3008,"tags":["pizza"],"facebook":"1665142497089098","phone":"+393472448758","c":5345}
+]

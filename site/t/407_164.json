@@ -1,0 +1,9 @@
+[
+{"id":"osm-n11092432410","name":"La Locanda","categoria":"Ristorante","latitude":40.76627,"longitude":16.40399,"c":5892},
+{"id":"ov-f5dee353757341ce","name":"Braceria del colle","categoria":"Ristorante","latitude":40.79921,"longitude":16.42281,"facebook":"389209494274395","phone":"+390803200988","c":5892},
+{"id":"ov-2c4786b1a0354e6d","name":"Alcomaro Ristorante - Braceria","categoria":"Ristorante","address":"Contrada Albanello, 70024 Gravina in Puglia BA, Italia","latitude":40.79083,"longitude":16.42909,"tags":["italiana"],"facebook":"100179784860043","phone":"+393517605004","c":5892},
+{"id":"ov-d12b2c0b6e2a4ab6","name":"La Taverna Del Brigante","categoria":"Ristorante","address":"Masseria Picciano, Snc","latitude":40.70366,"longitude":16.46934,"facebook":"1076036462439982","phone":"+393471544363","c":6173},
+{"id":"ov-587b734acdcc49a0","name":"Il Muretto","categoria":"Ristorante","address":"Parcone Santa Sofia, Contrada Parcone","latitude":40.79508,"longitude":16.43485,"websiteURL":"http://www.masseriasantasofia.com/","facebook":"371221839603796","phone":"+393661112223","c":5892},
+{"id":"ov-6000c95e1c6c4d70","name":"Divin Colle Ricevimenti","categoria":"Ristorante","address":"SP201 C.da Quattro Carri","latitude":40.7687,"longitude":16.49771,"facebook":"112511391339795","phone":"+393395841759","c":5892},
+{"id":"ov-25237f7e43b844c9","name":"La Camera Ducale Ricevimenti e Ristorante","categoria":"Ristorante","address":"via Guardialto","latitude":40.78767,"longitude":16.47059,"facebook":"214716929106182","phone":"+393395841759","c":5892}
+]

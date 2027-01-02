@@ -1,0 +1,9 @@
+[
+{"id":"osm-n1781743144","name":"Baita Caricc","categoria":"Ristorante","latitude":46.43013,"longitude":10.19635,"instagramHandle":"baitacaricc","websiteURL":"https://www.agriturismocaricc.com/","phone":"+390342985381","c":1692},
+{"id":"osm-w233885873","name":"La Tresenda","categoria":"Ristorante","latitude":46.49287,"longitude":10.11826,"tags":["regionale"],"c":1659},
+{"id":"osm-w233886034","name":"Camino","categoria":"Ristorante","latitude":46.499,"longitude":10.11709,"c":1659},
+{"id":"osm-w289761273","name":"Ristoro Baita Altumeira","categoria":"Ristorante","latitude":46.43456,"longitude":10.19383,"tags":["italiana"],"c":1692},
+{"id":"osm-w233885771","name":"Agriturismo Alpe Mine","categoria":"Ristorante","address":"Valle Delle Mine","latitude":46.47408,"longitude":10.13481,"instagramHandle":"alpelivigno","websiteURL":"http://www.agriturismoalpemine.it/","facebook":"647304865357108","phone":"+393382544781","c":1659},
+{"id":"osm-w233885774","name":"Albergo Forcola","categoria":"Ristorante","address":"Via Campaciol, 12","latitude":46.48263,"longitude":10.10409,"websiteURL":"http://www.livnet.it/it/ric_tur/alberghi/2stelle/forcola","facebook":"349179329184505","phone":"+390342979294","c":1659},
+{"id":"osm-n4649862600","name":"Toilasor","categoria":"Ristorante","address":"Via Compart, 535","latitude":46.49822,"longitude":10.1168,"instagramHandle":"ristorante_whiskeria_toilasor","facebook":"303624349747553","phone":"+390342979259","c":1659}
+]

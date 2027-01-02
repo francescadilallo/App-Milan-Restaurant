@@ -1,0 +1,12 @@
+[
+{"id":"osm-n13013450305","name":"Lorenza's Stelvio treats","categoria":"Pasticceria","latitude":46.52872,"longitude":10.45342,"c":2735},
+{"id":"osm-n13013450306","name":"Bruno's","categoria":"Hamburgheria","latitude":46.52874,"longitude":10.4535,"tags":["burger"],"c":2735},
+{"id":"osm-n13013450307","name":"Caffè Perego","categoria":"Ristorante","latitude":46.52859,"longitude":10.45272,"tags":["regionale","dehor"],"websiteURL":"https://www.hotelperego.it/","phone":"+393394470450","c":1631},
+{"id":"osm-n3183043672","name":"Ernst's","categoria":"Hamburgheria","latitude":46.52861,"longitude":10.45356,"tags":["burger"],"c":2735},
+{"id":"osm-w73256721","name":"Nazionalpark","categoria":"Caffè","latitude":46.51647,"longitude":10.406,"c":1631},
+{"id":"osm-w129219164","name":"Alpengasthof Tibet Hütte - Albergo e Ristorante Rifugio Tibet","categoria":"Ristorante","address":"10","latitude":46.52754,"longitude":10.45591,"tags":["regionale"],"websiteURL":"https://www.tibet-stelvio.com/","facebook":"502900049767678","phone":"+390342903360","hoursText":"Jun-Oct","c":2735},
+{"id":"ov-28e42d0c337144f3","name":"Quarta Cantoniera","categoria":"Caffè","address":"Località IV^ Cantoniera dello Stelvio","latitude":46.53938,"longitude":10.43384,"facebook":"226120934133847","phone":"+390342910790","c":1631},
+{"id":"osm-n3183043671","name":"Richard","categoria":"Hamburgheria","address":"Passo dello","latitude":46.52858,"longitude":10.45351,"tags":["burger"],"facebook":"106653661908910","phone":"+393387624559","c":2735},
+{"id":"osm-n466140974","name":"Genziana","categoria":"Ristorante","address":"Strada del Passo dello Stelvio","latitude":46.52922,"longitude":10.45261,"websiteURL":"http://www.hotelgenziana.com/","facebook":"1453638498265844","phone":"+390342904523","c":1631},
+{"id":"ov-1c99d13982c14991","name":"Ernstl's Bratwurst","categoria":"Ristorante","address":"Strada del Passo dello Stelvio, 6","latitude":46.52863,"longitude":10.45347,"facebook":"1569997703293288","phone":"+393479994184","c":2735}
+]

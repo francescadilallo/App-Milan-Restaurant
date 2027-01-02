@@ -1,0 +1,6 @@
+[
+{"id":"osm-n2132541167","name":"Sa carrozzera","categoria":"Ristorante","latitude":40.57283,"longitude":8.69748,"c":7522},
+{"id":"osm-n5812515906","name":"Sa Casara","categoria":"Pizza","address":"Italia, Loc. Pirazida, 1","latitude":40.57037,"longitude":8.69478,"tags":["pizza","regionale"],"facebook":"1448693342092570","phone":"+393358018629","c":7522},
+{"id":"ov-0a1cb7a69c034703","name":"The Picciri's Pub","categoria":"Pub","address":"Località Sa Sea","latitude":40.53461,"longitude":8.64695,"facebook":"106514634489200","phone":"+393289046177","c":7576},
+{"id":"ov-928d79c76db54f22","name":"Bar Mejlogu Di Cherchi Carmelo","categoria":"Bar","address":"Piazza Solinas A., 21","latitude":40.57207,"longitude":8.69737,"facebook":"1727468980648055","phone":"+390794121761","c":7522}
+]

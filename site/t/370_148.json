@@ -1,0 +1,16 @@
+[
+{"id":"osm-n9178889933","name":"Coffee Break","categoria":"Caffè","latitude":37.07156,"longitude":14.88343,"c":6891},
+{"id":"osm-w223088316","name":"Art di Tavalo","categoria":"Ristorante","latitude":37.0505,"longitude":14.80856,"tags":["italiana"],"c":6879},
+{"id":"osm-n13357436187","name":"Caffettiamo","categoria":"Caffè","address":"61","latitude":37.08562,"longitude":14.88572,"instagramHandle":"caffettiamo_caffe","websiteURL":"https://caffettiamo.com","facebook":"486744881527694","phone":"+393881457374","c":6891},
+{"id":"osm-n9178889943","name":"Bar Liberty","categoria":"Caffè","address":"74","latitude":37.08575,"longitude":14.8856,"facebook":"114333785065283","c":6891},
+{"id":"ov-f233ef7450eb4f8f","name":"Agriturismo Bosco Rotondo","categoria":"Ristorante","address":"Contrada Bosco Rotondo","latitude":37.08646,"longitude":14.88626,"facebook":"107448932205093","phone":"+393453210362","c":6891},
+{"id":"ov-d4ba30a9237b4cfb","name":"Agriturismo Giannavi","categoria":"Ristorante","address":"Contrada Giannavi' sp 23","latitude":37.0367,"longitude":14.86149,"tags":["italiana"],"websiteURL":"http://www.giannavi.it/","facebook":"150916521632500","phone":"+390931881776","c":6902},
+{"id":"ov-5ebab160e7644d11","name":"Bar Oasi","categoria":"Bar","address":"Corso Vittorio Emanuele 75","latitude":37.08541,"longitude":14.88476,"phone":"+390931878362","c":6891},
+{"id":"ov-0ca1690c1d194132","name":"Sorsi e Morsi","categoria":"Ristorante","address":"Corso Vittorio Emanuele, 87","latitude":37.08543,"longitude":14.88453,"facebook":"2161927064071173","phone":"+390931878075","c":6891},
+{"id":"ov-d2f0f2411c534a6d","name":"Liberocontadino","categoria":"Ristorante","address":"Strada Comunale Monterotondo 6","latitude":37.04174,"longitude":14.80673,"websiteURL":"http://www.liberocontadino.it/","phone":"+393398477546","c":6879},
+{"id":"ov-9b32bdd1ed5b4b33","name":"Bar Cocò","categoria":"Caffè","address":"Via Archiloco, 2","latitude":37.05854,"longitude":14.89987,"facebook":"269201960289561","phone":"+3909311969337","c":6902},
+{"id":"osm-n9768195448","name":"Estro","categoria":"Ristorante","address":"Via Martiri di Via Fani, 11","latitude":37.0607,"longitude":14.89673,"instagramHandle":"estrorestaurant","websiteURL":"http://www.estroristorante.com/","facebook":"109301773751267","phone":"+3909311969166","c":6902},
+{"id":"ov-811e3d69017a42c3","name":"Bottega Primosole","categoria":"Bar","address":"Via Primosole, 114","latitude":37.05768,"longitude":14.8977,"facebook":"110849540638633","phone":"+393533933863","c":6902},
+{"id":"ov-9db51f4e1d654237","name":"Pizzeria Del Borgo","categoria":"Pizza","address":"Via Scipione L'Africano 28","latitude":37.05914,"longitude":14.8984,"tags":["pizza"],"phone":"+393277798850","c":6902},
+{"id":"ov-59b721d30e0d48b9","name":"Ammuccamu","categoria":"Street Food","address":"Viale Vittorio Veneto, 143","latitude":37.08588,"longitude":14.88245,"facebook":"110300361900210","phone":"+393773482962","c":6891}
+]

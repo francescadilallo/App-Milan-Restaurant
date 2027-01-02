@@ -1,0 +1,22 @@
+[
+{"id":"ov-c074ebf3146743da","name":"Hotel Cardellino","categoria":"Pizza","address":"Via Dante Alighieri 36","latitude":39.55804,"longitude":9.04242,"tags":["pizza"],"instagramHandle":"hotelcardellino","websiteURL":"http://www.hotelcardellinoisili.com/","phone":"+390782802004","c":7824,"hours":["06:00-24:00","06:00-24:00","06:00-24:00",null,"06:00-24:00","06:00-24:00","06:00-24:00"],"hoursFrom":"site"},
+{"id":"osm-n13649297188","name":"Panificio Deidda","categoria":"Panetteria","latitude":39.53886,"longitude":9.0843,"c":7836},
+{"id":"osm-n13649297194","name":"Pizzeria da Mimmo","categoria":"Pizza","latitude":39.53896,"longitude":9.08565,"tags":["pizza"],"c":7836},
+{"id":"osm-n5294609956","name":"Agriturismo di Guasila","categoria":"Ristorante","latitude":39.54305,"longitude":9.05014,"tags":["regionale","sardinian"],"c":7824},
+{"id":"ov-60993460ca854f5f","name":"Agriturismo Di Penta Official","categoria":"Ristorante","address":"Località Bangius","latitude":39.53721,"longitude":9.09423,"facebook":"284843621976468","phone":"+393457075282","c":7836},
+{"id":"osm-n13271271501","name":"La Beveria","categoria":"Pizza","address":"Piazza Mater Dei 7","latitude":39.56873,"longitude":9.07423,"tags":["italian pizza"],"instagramHandle":"labeveria_guamaggiore","websiteURL":"https://klik.klikende.it/w/Y0R9hK3j","facebook":"784175901446810","phone":"+393519063532","c":7823},
+{"id":"osm-n5286261981","name":"Bar Centrale","categoria":"Caffè","address":"Piazza Municipio","latitude":39.56124,"longitude":9.04581,"c":7824},
+{"id":"ov-a736b8adca604037","name":"Le Vecchie Carceri","categoria":"Ristorante","address":"Via Centrale 78","latitude":39.56937,"longitude":9.07591,"tags":["italiana"],"websiteURL":"http://www.levecchiecarceri.it/","phone":"+393397052158","c":7823},
+{"id":"ov-1f3eced7e0fe4c36","name":"Pizzeria Burranca Efisio","categoria":"Pizza","address":"Via John Fitzgerald Kennedy 27","latitude":39.5392,"longitude":9.08326,"tags":["pizza"],"phone":"+390709804037","c":7836},
+{"id":"osm-n13649310658","name":"Pink Point","categoria":"Caffè","address":"Via Kennedy, 2","latitude":39.53959,"longitude":9.08758,"facebook":"899534306785486","phone":"+390709804005","c":7836},
+{"id":"ov-f8601bae582b496f","name":"Panificio amor di pane","categoria":"Panetteria","address":"Via Municipio, 3","latitude":39.56961,"longitude":9.07271,"facebook":"846443495401039","phone":"+393928649087","c":7823},
+{"id":"ov-96dcce715ce14359","name":"Da Andrea Pasticceria","categoria":"Pasticceria","address":"Via Roma, 30","latitude":39.56064,"longitude":9.04487,"facebook":"156132584407590","phone":"+39070986183","c":7824},
+{"id":"osm-n13649297146","name":"Times Cafè","categoria":"Pizza","address":"Via Roma, 33","latitude":39.53883,"longitude":9.08409,"tags":["pizza"],"websiteURL":"http://locator.sisal.com","facebook":"577423436091809","phone":"+393515500511","c":7836},
+{"id":"ov-a42cdc4662864403","name":"S'Accabadora","categoria":"Ristorante","address":"Via Roma, 49","latitude":39.53899,"longitude":9.08422,"facebook":"667671523646561","phone":"+393274929861","c":7836},
+{"id":"ov-ae037396f3cb41fd","name":"Ristorante Pizzeria Rocce Bianche","categoria":"Pizza","address":"Via Segariu, 130","latitude":39.55876,"longitude":9.03937,"websiteURL":"https://disv.it/RocceBianche2","facebook":"869014799842117","phone":"+393466058168","c":7824},
+{"id":"ov-dbc61eb6dd894ad8","name":"Roby's BAR","categoria":"Caffè","address":"Via Segariu, 132","latitude":39.55873,"longitude":9.03933,"facebook":"186044944753458","phone":"+39070986804","c":7824},
+{"id":"ov-577a4be354524476","name":"Bar Cicalo","categoria":"Caffè","address":"Via Segariu, 25","latitude":39.55941,"longitude":9.04327,"facebook":"601629286543028","phone":"+39070986239","c":7824},
+{"id":"osm-n13644522248","name":"Tipo 1 Pizza e Pane","categoria":"Panetteria","address":"Via Segariu, 51","latitude":39.55924,"longitude":9.04263,"facebook":"245450828645877","phone":"+39070986646","c":7824},
+{"id":"osm-n13644522250","name":"Dolc&Caffè","categoria":"Caffè","address":"Via Serrenti, 3","latitude":39.55895,"longitude":9.04195,"facebook":"787897157951715","phone":"+393406972965","c":7824},
+{"id":"ov-c960752865fe484c","name":"Cantina Barru","categoria":"Bar","address":"Via del Progresso","latitude":39.53997,"longitude":9.08873,"facebook":"668430533021822","phone":"+393297190462","c":7836}
+]

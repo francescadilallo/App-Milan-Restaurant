@@ -1,0 +1,18 @@
+[
+{"id":"osm-n12159813212","name":"Gelateria alle Alpi","categoria":"Gelateria","address":"Viale Udine 4","latitude":46.39357,"longitude":13.22233,"phone":"+393886948613","hours":["10:00-22:00","10:00-22:00","10:00-22:00","10:00-22:00","10:00-22:30","10:00-22:30","10:00-22:30"],"c":3574},
+{"id":"osm-n11116140905","name":"Vecchio Mulino","categoria":"Caffè","latitude":46.37483,"longitude":13.28027,"c":3573},
+{"id":"osm-w36033315","name":"ex stazione ferroviaria di Resiutta","categoria":"Bar","latitude":46.39438,"longitude":13.21462,"c":3574},
+{"id":"osm-w36035682","name":"Trattoria alle Sorgenti","categoria":"Osteria","latitude":46.30788,"longitude":13.27334,"c":3532},
+{"id":"osm-w36677112","name":"Rosticceria Da Vito","categoria":"Ristorante","latitude":46.39397,"longitude":13.22328,"c":3574},
+{"id":"ov-475b78751fb24760","name":"pecoraneraovaro","categoria":"Pub","address":"Località Ronc, 1","latitude":46.37775,"longitude":13.29598,"websiteURL":"http://lapecoraneraovaro.weebly.com/","facebook":"110971188928567","phone":"+393385466702","c":3573},
+{"id":"ov-9ef1273579bf4582","name":"Bar Pizzeria Hamm","categoria":"Pizza","address":"SS13 Via Udine, 35","latitude":46.39384,"longitude":13.22331,"tags":["pizza"],"websiteURL":"http://barpizzeriahamm.it/","facebook":"103987271968826","phone":"+393802159998","c":3574},
+{"id":"osm-n11235410442","name":"Osteria alla Speranza","categoria":"Osteria","address":"Via Prato 3","latitude":46.37788,"longitude":13.28607,"tags":["regionale"],"websiteURL":"https://www.osteriaallasperanzaresia.com/","phone":"+39043353057","c":3573},
+{"id":"ov-5cddf25a11f844e3","name":"Panificio Pasticceria Pugnetti","categoria":"Pasticceria","address":"Via Prato, 14","latitude":46.37766,"longitude":13.28779,"facebook":"113674518795336","phone":"+39043353238","c":3573},
+{"id":"ov-f6c112b112444831","name":"Panificio pasticceria \"Le delizie di Resia\"","categoria":"Pasticceria","address":"Via Roma 11","latitude":46.39287,"longitude":13.21921,"phone":"+39043351218","c":3574},
+{"id":"osm-n12137263587","name":"Bar Genzianella","categoria":"Caffè","address":"Via Roma 4","latitude":46.393,"longitude":13.21943,"facebook":"586828964996989","c":3574},
+{"id":"ov-333d908471bb4667","name":"Vecchia Rosticceria Contato","categoria":"Ristorante","address":"Viale Udine, 19","latitude":46.39394,"longitude":13.22125,"tags":["italiana"],"websiteURL":"http://Www.pollomoto.it/","facebook":"486315644858563","phone":"+390433094059","c":3574},
+{"id":"ov-7c634ba61d484948","name":"Rosticceria f.lli Contato\"","categoria":"Ristorante","address":"Viale Udine, 19","latitude":46.39387,"longitude":13.22116,"facebook":"barrosticceria.contato","phone":"+39043351474","c":3574},
+{"id":"ov-b8b1f1c7102b4e58","name":"Le Botti","categoria":"Bar","address":"Viale Udine, 22","latitude":46.39367,"longitude":13.22406,"websiteURL":"http://www.sisal.com","facebook":"240657096653019","phone":"+393664729924","c":3574},
+{"id":"ov-3fc4955a3ad24477","name":"Il Polletto","categoria":"Ristorante","address":"Viale Udine, 27","latitude":46.39408,"longitude":13.22176,"facebook":"188828447654922","phone":"+393514139844","c":3574},
+{"id":"osm-w36033187","name":"Al Buon arrivo","categoria":"Ristorante","address":"Viale Udine, 31","latitude":46.39398,"longitude":13.22165,"facebook":"108820475564732","phone":"+393293398447","c":3574}
+]

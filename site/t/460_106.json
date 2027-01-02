@@ -1,0 +1,14 @@
+[
+{"id":"osm-n13124802366","name":"Malga Cengledino","categoria":"Ristorante","latitude":46.04399,"longitude":10.68012,"tags":["dehor"],"c":2886},
+{"id":"osm-n606228615","name":"Carlone","categoria":"Ristorante","latitude":46.00672,"longitude":10.69794,"c":2916},
+{"id":"osm-n721098571","name":"Miramonti","categoria":"Bar","latitude":46.00109,"longitude":10.69246,"c":2916},
+{"id":"osm-w168652656","name":"La Primula","categoria":"Caffè","latitude":46.03858,"longitude":10.69931,"tags":["german"],"c":2886},
+{"id":"osm-w168652805","name":"Rifugio Albergo Bar Ristorante Limes","categoria":"Ristorante","latitude":46.01368,"longitude":10.66921,"tags":["regionale"],"instagramHandle":"visittrentino","websiteURL":"http://www.visittrentino.it/it/a/valli-giudicarie-e-valle-del-chiese/albergo-breguzzo-limes","c":2916},
+{"id":"osm-w244091809","name":"Albergo Rifugio Gorck","categoria":"Ristorante","latitude":46.07929,"longitude":10.66673,"c":2914},
+{"id":"osm-n462127221","name":"Baite di Prà","categoria":"Ristorante","address":"Frazione Borzago, 2A","latitude":46.09929,"longitude":10.69535,"tags":["agritur"],"websiteURL":"https://baitedipra.com/","facebook":"160344604143144","phone":"+393480025707","c":2873},
+{"id":"ov-6f52e65b068e439e","name":"Rifugio Limes Breguzzo","categoria":"Ristorante","address":"Localita' Canal, 1","latitude":46.01387,"longitude":10.66922,"instagramHandle":"albergolimes","websiteURL":"http://www.albergolimes.it/","facebook":"1890324477897998","phone":"+390465901666","c":2916},
+{"id":"osm-w168652767","name":"Albergo Pont'Arnò","categoria":"Ristorante","address":"Malga D'Arno","latitude":46.02757,"longitude":10.65099,"tags":["regionale"],"websiteURL":"https://pontarno.it/","facebook":"291306200998413","phone":"+390465901565","c":2916},
+{"id":"osm-n13283268903","name":"Giorgio il Fornaio","categoria":"Panetteria","address":"Via Roma","latitude":46.00354,"longitude":10.69538,"phone":"+390465901028","c":2916},
+{"id":"ov-ea35f4ef5ebf48e9","name":"Ristorante Pizzeria Alpino Breguzzo","categoria":"Pizza","address":"Via Roma, 41","latitude":46.00633,"longitude":10.69802,"tags":["italiana"],"facebook":"338233356752960","phone":"+390465901226","c":2916},
+{"id":"ov-7176b3aceb7c4221","name":"Beb Trattoria Miravalle","categoria":"Osteria","address":"Zona Artigianale 3","latitude":46.00045,"longitude":10.69322,"phone":"+390465901593","c":2916}
+]

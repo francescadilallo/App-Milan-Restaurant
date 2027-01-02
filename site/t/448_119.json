@@ -1,0 +1,13 @@
+[
+{"id":"osm-n2257883891","name":"Ristorante Red Rose","categoria":"Ristorante","latitude":44.88913,"longitude":11.97752,"tags":["italiana"],"c":3891},
+{"id":"ov-7bb3ba789bd14112","name":"Gherardi City","categoria":"Ristorante","address":"Località Gherardi Centro","latitude":44.839,"longitude":11.95423,"facebook":"477246992332056","c":3891},
+{"id":"ov-4995ba07791b4f94","name":"Panificio Trombini Enea","categoria":"Panetteria","address":"Via Corso Matteotti 32","latitude":44.88524,"longitude":11.97756,"phone":"+390532835607","c":3891},
+{"id":"ov-c4bd113fb87f4570","name":"Barone Rosso","categoria":"Ristorante","address":"Via I Maggio, 1","latitude":44.88737,"longitude":11.98787,"tags":["italiana"],"facebook":"1721339521445356","phone":"+393403634337","c":3891},
+{"id":"ov-88048e7d37cf4a32","name":"Panificio Moderno","categoria":"Panetteria","address":"Via Ludovico Ariosto 105","latitude":44.80098,"longitude":11.97388,"phone":"+390533654099","c":3901},
+{"id":"ov-b5a7f263f4c8409d","name":"Al Porto di Mare","categoria":"Ristorante","address":"Via Ludovico Ariosto, 93","latitude":44.80085,"longitude":11.97254,"tags":["pesce"],"facebook":"678892009211209","phone":"+393663270320","c":3901},
+{"id":"ov-530432b66cb0462a","name":"Bar Jolly","categoria":"Pub","address":"Via Martiri della Libertà 7","latitude":44.88376,"longitude":11.97906,"phone":"+393925088888","c":3891},
+{"id":"ov-4a3b21a90b7f4f2e","name":"Il GELATO di GINO","categoria":"Gelateria","address":"Via Martiri, 19","latitude":44.88425,"longitude":11.97899,"facebook":"327954903731891","phone":"+393338844473","c":3891},
+{"id":"ov-9bc8724f30254be5","name":"La Busa","categoria":"Ristorante","address":"Via Palmiro Togliatti, 1","latitude":44.88474,"longitude":11.97948,"tags":["italiana"],"facebook":"105782576189000","phone":"+390532836325","c":3891},
+{"id":"ov-e4595db96c8a48c5","name":"Ristorante Toscano Portovino","categoria":"Ristorante","address":"Via Provinciale, 29","latitude":44.81226,"longitude":11.99361,"facebook":"171762369540035","phone":"+39053353340","c":3901},
+{"id":"ov-0027fe59407e4512","name":"La Brace","categoria":"Ristorante","address":"Via del Mare, 150/e","latitude":44.81464,"longitude":11.90611,"tags":["italiana"],"websiteURL":"http://www.labraceristorante.net/","facebook":"541434119207632","phone":"+390533600480","c":3904}
+]

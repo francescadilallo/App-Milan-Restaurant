@@ -1,0 +1,23 @@
+[
+{"id":"osm-n12055127710","name":"Bistro Castel","categoria":"Bar","address":"Ehrenburger Straße - Via Casteldarne 19","latitude":46.79624,"longitude":11.83708,"phone":"+393482801654","hours":["09:00-23:00","09:00-23:00","09:00-23:00",null,"09:00-23:00","09:00-23:00","09:00-22:00"],"c":2663},
+{"id":"osm-n2038696471","name":"Schupfe","categoria":"Pub","address":"Località Aue, 12","latitude":46.77635,"longitude":11.88173,"facebook":"354164791394393","phone":"+393391383099","hours":["09:00-20:00","09:00-20:00","09:00-20:00","09:00-20:00","09:00-20:00",null,null],"c":2722},
+{"id":"osm-n2755999816","name":"Lerchner's in Runggen","categoria":"Ristorante","address":"Runggen/Ronchi 3a","latitude":46.77842,"longitude":11.87718,"tags":["regionale","vegetariano","dehor"],"instagramHandle":"lerchners.runggen.restaurant","websiteURL":"https://lerchners.it","facebook":"Lerchners-in-Runggen-203022163191289","phone":"+390474404014","hours":[null,null,"12:00-15:00,18:30-22:00","12:00-15:00,18:30-22:00","12:00-15:00,18:30-22:00","12:00-15:00,18:30-22:00","12:00-15:00,18:30-22:00"],"c":2722},
+{"id":"osm-w42731389","name":"Gasthof Saalerwirt","categoria":"Ristorante","address":"Saalen 4","latitude":46.76532,"longitude":11.86733,"tags":["regionale"],"instagramHandle":"saalerwirt","websiteURL":"https://www.saalerwirt.com/","hours":["08:00-23:00",null,"08:00-23:00","08:00-23:00","08:00-23:00","08:00-23:00","08:00-23:00"],"c":2722},
+{"id":"osm-n12859740355","name":"Bar Rosa","categoria":"Caffè","latitude":46.71486,"longitude":11.87912,"c":2689},
+{"id":"osm-n335687295","name":"Berger","categoria":"Caffè","latitude":46.77248,"longitude":11.86866,"c":2722},
+{"id":"osm-w106289654","name":"Berggasthof Häusler","categoria":"Ristorante","latitude":46.77949,"longitude":11.83598,"c":2722},
+{"id":"osm-w106300586","name":"Gasthof Knapp","categoria":"Ristorante","latitude":46.79845,"longitude":11.83448,"c":2663},
+{"id":"osm-w212660736","name":"Posta","categoria":"Ristorante","latitude":46.72219,"longitude":11.89176,"c":2689},
+{"id":"ov-c98f0916b1a44b85","name":"Cafe Irene","categoria":"Caffè","latitude":46.77642,"longitude":11.87744,"facebook":"182512999337641","c":2722},
+{"id":"ov-e6296849f4a94710","name":"Gatterer","categoria":"Panetteria","address":"Baumüller Boden, 4","latitude":46.77441,"longitude":11.87076,"websiteURL":"https://www.klausgatterer.com","facebook":"2422666461107335","phone":"+390474404016","c":2722},
+{"id":"osm-n9123023354","name":"Walder Alm","categoria":"Ristorante","address":"Ellen","latitude":46.76698,"longitude":11.81978,"tags":["regionale"],"facebook":"218474281845323","phone":"+393490987951","c":2722},
+{"id":"ov-7904f2c51eba4768","name":"Walder-Alm","categoria":"Pub","address":"Ellen","latitude":46.77755,"longitude":11.83639,"facebook":"218474281845323","phone":"+393490987951","c":2722},
+{"id":"ov-37bd43cfcf1f4ad4","name":"Poke Scuse","categoria":"Ristorante","address":"Europagalerie 28","latitude":46.77417,"longitude":11.86814,"tags":["poke"],"phone":"+3933512345678","c":2722},
+{"id":"ov-07c9b98b77de47ee","name":"Pizza A Mano","categoria":"Pizza","address":"Handwerkerzone, 1","latitude":46.79981,"longitude":11.8446,"tags":["pizza"],"instagramHandle":"pizzaamanosuedtirol","websiteURL":"http://www.pizzaamano.com/","facebook":"108403413988569","phone":"+390474835035","c":2663},
+{"id":"ov-f9aac2a8e9824489","name":"Albergo Maria Saalengasthof Maria Saalen","categoria":"Ristorante","address":"Sares, 4","latitude":46.76519,"longitude":11.86755,"facebook":"576493039076725","phone":"+390474403147","c":2722},
+{"id":"ov-d48e7ecc127e444f","name":"Sportbar Lorenzn","categoria":"Bar","address":"St. Lorenzen, Via Brunico, 7","latitude":46.78373,"longitude":11.8974,"facebook":"101687415255770","c":2722},
+{"id":"osm-n2446369198","name":"Gader","categoria":"Ristorante","address":"Str. Longega 10","latitude":46.72182,"longitude":11.89109,"tags":["regionale","italiana","dehor"],"c":2689},
+{"id":"osm-w461723205","name":"Al Carga","categoria":"Ristorante","address":"Strada Rina 31","latitude":46.71536,"longitude":11.87944,"websiteURL":"http://www.alcarga.it","phone":"+390474501004","c":2689},
+{"id":"ov-30d876096e6c4f65","name":"Bar Cafè Pub Karo","categoria":"Bar","address":"Via Casteldarne 3","latitude":46.79925,"longitude":11.84053,"phone":"+390474561020","c":2663},
+{"id":"osm-n9123043676","name":"Welschellner Alm - Malga Munt da Rina","categoria":"Ristorante","address":"Welschellen St. Vigil Enneberg San Vigilio Marebbe BZ IT 39030 Welschellen Rina","latitude":46.71377,"longitude":11.85298,"tags":["regionale"],"websiteURL":"https://www.muntdarina.com/","facebook":"583194365521051","phone":"+393356614500","hoursText":"Th off","c":2689}
+]

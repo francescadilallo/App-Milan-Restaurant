@@ -1,0 +1,15 @@
+[
+{"id":"osm-n11048279008","name":"La Falesia","categoria":"Caffè","latitude":41.73558,"longitude":16.11858,"hours":["09:00-19:00","09:00-19:00","09:00-19:00","09:00-19:00","09:00-19:00","09:00-19:00","09:00-19:00"],"c":5842},
+{"id":"osm-w406867807","name":"bar vignanotica","categoria":"Caffè","latitude":41.76072,"longitude":16.1592,"tags":["dehor"],"hours":["07:00-23:00","07:00-23:00","07:00-23:00","07:00-23:00","07:00-23:00","07:00-23:00","07:00-23:00"],"c":5842},
+{"id":"osm-n11048334144","name":"Ristorante Azzurro","categoria":"Ristorante","latitude":41.73454,"longitude":16.11746,"tags":["dehor"],"phone":"+390884226345","c":5842},
+{"id":"osm-n949621551","name":"Masseria Sgarrazza","categoria":"Ristorante","latitude":41.79984,"longitude":16.1411,"c":5869},
+{"id":"ov-59df8baf97624870","name":"Ristorante Terrazza Dei Faraglioni","categoria":"Ristorante","latitude":41.74628,"longitude":16.14257,"facebook":"549085428898242","c":5842},
+{"id":"osm-w279218126","name":"Lorenzo","categoria":"Ristorante","address":"Contrada Mattinatella","latitude":41.73441,"longitude":16.11742,"tags":["italiana"],"facebook":"106203435370168","phone":"+390884559478","c":5842},
+{"id":"ov-d0b483909abc4aae","name":"Lido Cala Rosa","categoria":"Ristorante","address":"Contrada Mattinatella","latitude":41.73416,"longitude":16.11767,"facebook":"115857680259161","phone":"+390884226584","c":5842},
+{"id":"ov-ed416ef8489e405b","name":"Trattoria da Tonino Vignanotica","categoria":"Osteria","address":"Contrada Vignanotica","latitude":41.76186,"longitude":16.15497,"tags":["italiana"],"facebook":"417742114990439","phone":"+393463129686","c":5842},
+{"id":"osm-n559232690","name":"Monte Barone","categoria":"Ristorante","address":"Hotel dei Faraglioni, S.P. 53 km 15 Litoranea Mattinata-Vieste Bivio Baia delle Zagare","latitude":41.74975,"longitude":16.13851,"tags":["italiana"],"facebook":"128769601050779","phone":"+393286118481","c":5842},
+{"id":"osm-n964938161","name":"Bar Trattoria La Montagna","categoria":"Osteria","address":"Litoranea Per Vieste","latitude":41.76224,"longitude":16.13524,"facebook":"1434288706842839","phone":"+390884000000","c":5842},
+{"id":"ov-82e0db2d47bf44fc","name":"Ristorante I Delfini","categoria":"Ristorante","address":"Localita","latitude":41.7901,"longitude":16.1878,"facebook":"1832024500451493","phone":"+393335836864","c":5869},
+{"id":"ov-247c7b266fdc4d7f","name":"Ristorante San Michele","categoria":"Ristorante","address":"Sp53","latitude":41.73835,"longitude":16.11365,"facebook":"203880166341821","phone":"+390884550314","c":5842},
+{"id":"ov-9743a4d984cc4b03","name":"Le Casette Mattinata","categoria":"Bar","address":"Strada Provinciale Mattinata Vieste","latitude":41.74865,"longitude":16.13693,"facebook":"100626232253558","c":5842}
+]

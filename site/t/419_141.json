@@ -1,0 +1,19 @@
+[
+{"id":"ov-b55f4cfdad3d45d6","name":"Trattoria da Lucia","categoria":"Osteria","address":"Contrada Collesalardo, 44","latitude":41.97848,"longitude":14.13352,"websiteURL":"http://www.palena.net/?page_id=64","facebook":"572187016237208","phone":"+390872918192","c":5684},
+{"id":"ov-d82db84d262a41ac","name":"L'eremo","categoria":"Ristorante","address":"Contrada Lami","latitude":41.98733,"longitude":14.13233,"facebook":"819846858414310","phone":"+390872919007","c":5684},
+{"id":"ov-53e31ea05a6444b7","name":"Caffè del Corso","categoria":"Caffè","address":"Corso Umberto I, 57","latitude":41.98371,"longitude":14.13816,"facebook":"219795581399542","phone":"+390872918166","c":5684},
+{"id":"osm-n11093016923","name":"Bar Centrale","categoria":"Bar","address":"Corso Umberto Primo 8","latitude":41.98507,"longitude":14.13834,"c":5684},
+{"id":"ov-e2b267e134584dfb","name":"L’incontro Palena","categoria":"Ristorante","address":"Località Colleveduta, 53","latitude":41.9829,"longitude":14.14315,"tags":["italiana"],"instagramHandle":"lincontropalena","websiteURL":"http://www.lincontropalena.it/","facebook":"159769098046442","phone":"+393284325605","c":5684},
+{"id":"ov-b7710747ac3c43b0","name":"Panetteria Testa Arduino","categoria":"Panetteria","address":"Piazza Municipio","latitude":41.98499,"longitude":14.1385,"facebook":"471729666336773","phone":"+393802616111","c":5684},
+{"id":"ov-0f89e0da1b47419e","name":"Di Cino Peppino","categoria":"Pizza","address":"Piazza Municipio, 4","latitude":41.98465,"longitude":14.13877,"tags":["pizza"],"facebook":"1644770739145866","phone":"+390872918202","c":5684},
+{"id":"osm-n11093016917","name":"Le Casette","categoria":"Bar","address":"Strada Statale 84 Frentana","latitude":41.98639,"longitude":14.13537,"c":5684},
+{"id":"osm-w472630376","name":"Rifugio Fonte della Noce","categoria":"Ristorante","address":"Via Cesa, Contrada Piana","latitude":41.97537,"longitude":14.18345,"facebook":"517594798302832","phone":"+393474816710","c":5672},
+{"id":"osm-n11093016919","name":"Da Sandra","categoria":"Panetteria","address":"Via Frentana","latitude":41.98567,"longitude":14.13636,"facebook":"220350344812247","phone":"+393395302078","c":5684},
+{"id":"osm-n11093824043","name":"Casa dell'Orso","categoria":"Ristorante","address":"Via Sant'Antonio","latitude":41.98006,"longitude":14.12862,"tags":["italiana","accessibile"],"websiteURL":"http://www.casadellorso.wix.com/palena","facebook":"193133007487189","phone":"+393201977193","c":5684},
+{"id":"ov-fab049f054854165","name":"Bar Maiella","categoria":"Bar","address":"Via Trento e Trieste","latitude":41.98532,"longitude":14.13781,"facebook":"1734360386800982","c":5684},
+{"id":"osm-n11093016910","name":"Il Muretto","categoria":"Caffè","address":"Via Trento e Trieste, 39","latitude":41.98567,"longitude":14.13722,"instagramHandle":"_il_muretto_","facebook":"263365360459351","phone":"+39087232198","c":5684},
+{"id":"osm-n11093016906","name":"Ristorante Bar La Majella","categoria":"Ristorante","address":"Via Trento e Trieste, 5","latitude":41.9853,"longitude":14.13807,"facebook":"178346298984103","phone":"+393387334305","c":5684},
+{"id":"osm-n304889096","name":"Bar Stazione","categoria":"Caffè","address":"Via della Stazione, SS84","latitude":41.91872,"longitude":14.10519,"facebook":"1424221764383867","phone":"+393398665859","c":5684},
+{"id":"ov-9e0e734f7d044eb6","name":"Willys Pub","categoria":"Pub","address":"via sant'Antonio fabbricato H4a.","latitude":41.97815,"longitude":14.13187,"facebook":"418718394874398","phone":"+390872918104","c":5684},
+{"id":"ov-ce9de58bbf724a0b","name":"Willys Pub","categoria":"Pub","address":"via sant'Antonio fabbricato H4a.","latitude":41.98287,"longitude":14.13937,"facebook":"418718394874398","phone":"+390872918104","c":5684}
+]

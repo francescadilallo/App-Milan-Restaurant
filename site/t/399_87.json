@@ -1,0 +1,20 @@
+[
+{"id":"osm-n3231874848","name":"Pizzeria Il Capriccio","categoria":"Pizza","address":"Via Alberto La Marmora 49","latitude":39.9521,"longitude":8.73394,"tags":["pizza","asporto"],"facebook":"183692391672400","phone":"+393716298875","hours":[null,"17:00-24:00","17:00-24:00","17:00-24:00","17:00-24:00","17:00-24:00","17:00-24:00"],"c":7707},
+{"id":"osm-n3231874846","name":"Bar Pizzeria Da Lello","categoria":"Pizza","address":"Via Antonio Gramsci 15","latitude":39.94901,"longitude":8.73263,"tags":["pizza"],"facebook":"antonio.delugas.5","hours":["08:00-24:00","08:00-24:00","08:00-24:00",null,"08:00-24:00","08:00-24:00","08:00-24:00"],"c":7707},
+{"id":"osm-w316175534","name":"L'Oasi di Ivana Marcias","categoria":"Caffè","address":"Viale Trieste","latitude":39.9893,"longitude":8.75032,"facebook":"Loasi-di-Andrea-Camedda-870823569728274","phone":"+393240458855","hours":[null,"19:30-23:30","19:30-23:30","19:30-23:30","19:30-23:30","19:30-23:30","19:30-23:30"],"c":7747},
+{"id":"osm-w316175537","name":"L'Oasi di Ivana Marcias","categoria":"Pizza","address":"Viale Trieste 1","latitude":39.98887,"longitude":8.74995,"tags":["pizza"],"facebook":"Loasi-di-Andrea-Camedda-870823569728274","phone":"+393240458855","hours":[null,"19:30-23:30","19:30-23:30","19:30-23:30","19:30-23:30","19:30-23:30","19:30-23:30"],"c":7747},
+{"id":"osm-w318824595","name":"Bar Principe","categoria":"Caffè","latitude":39.95925,"longitude":8.70919,"c":7750},
+{"id":"ov-59986ee625c24551","name":"Da Ciancio","categoria":"Ristorante","latitude":39.95395,"longitude":8.73603,"tags":["italiana"],"facebook":"105343221808394","c":7707},
+{"id":"ov-f0d2342192ee4c9c","name":"Caseificio Su Grabiolu","categoria":"Street Food","latitude":39.90458,"longitude":8.78438,"facebook":"566204173457520","phone":"+393293519249","c":7727},
+{"id":"osm-n3294238809","name":"Agriturismo Grabiolu","categoria":"Ristorante","address":"Località su Grabiolu","latitude":39.90438,"longitude":8.78578,"tags":["regionale"],"facebook":"1431171353846073","phone":"+393293519249","c":7727},
+{"id":"ov-6f34fa15ca574cd7","name":"Pizzeria TuViè","categoria":"Pizza","address":"Via Antonio Gramsci, 15","latitude":39.94907,"longitude":8.73264,"tags":["pizza"],"facebook":"1172869302566350","phone":"+393513859934","c":7707},
+{"id":"osm-w327028460","name":"Pala Tullio","categoria":"Caffè","address":"Via Brigata Sassari 53","latitude":39.98891,"longitude":8.75301,"c":7747},
+{"id":"osm-n4484283046","name":"Panificio Erdas","categoria":"Panetteria","address":"Via Cagliari 18","latitude":39.95747,"longitude":8.70746,"c":7750},
+{"id":"ov-50776cd05c3c4bef","name":"Il brillo","categoria":"Bar","address":"Via Lamarmora, 27","latitude":39.95074,"longitude":8.73324,"instagramHandle":"il_brillo_ollastra","facebook":"1610055275749284","c":7707},
+{"id":"ov-cd029cfaf5ae405c","name":"Trilly Bar","categoria":"Bar","address":"Via Principe Umberto, 26","latitude":39.95836,"longitude":8.70728,"facebook":"300881293810415","phone":"+393420080442","c":7750},
+{"id":"osm-n3803609291","name":"Pasticceria Sa Sardigna","categoria":"Pasticceria","address":"Via Salvatore Angelo De Castro 12","latitude":39.95125,"longitude":8.73413,"c":7707},
+{"id":"ov-3519e9e722404270","name":"La Tana del Roxy","categoria":"Ristorante","address":"Via Sardegna, 136","latitude":39.91503,"longitude":8.76379,"facebook":"695842430535903","phone":"+393713886948","c":7727},
+{"id":"ov-0f2d7565b3e54f76","name":"Bar-Trattoria-pizzeria da Diego","categoria":"Pizza","address":"Via Sardegna, 68","latitude":39.9189,"longitude":8.76185,"tags":["italiana"],"facebook":"1893159377465362","phone":"+393474633234","c":7727},
+{"id":"osm-n13159895082","name":"Roxy Bar","categoria":"Caffè","address":"Via Sardegna, 84","latitude":39.91839,"longitude":8.76228,"facebook":"229412247749765","phone":"+393450768069","c":7727},
+{"id":"ov-7f2015e075394639","name":"White Bar","categoria":"Bar","address":"principe umberto","latitude":39.96204,"longitude":8.714,"facebook":"431946216935757","phone":"+393498379831","c":7750}
+]

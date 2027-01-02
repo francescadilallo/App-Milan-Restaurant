@@ -1,0 +1,7 @@
+[
+{"id":"osm-n2329783838","name":"La Locanda del Ponte","categoria":"Ristorante","latitude":43.14699,"longitude":11.28702,"c":4357},
+{"id":"osm-n8283563535","name":"Locanda di Beppe a Tocchi","categoria":"Ristorante","latitude":43.13282,"longitude":11.26055,"c":4357},
+{"id":"ov-4d7923e0caa14761","name":"Ai Girasoli","categoria":"Pizza","address":"Localita' Castello, Snc","latitude":43.18794,"longitude":11.26292,"tags":["pizza"],"facebook":"1430808897132071","phone":"+3905771503090","c":4372},
+{"id":"osm-n5374664612","name":"Ristorante del Doccio","categoria":"Ristorante","address":"Ss223","latitude":43.15252,"longitude":11.2895,"tags":["italiana"],"websiteURL":"http://www.ildoccio.it/","phone":"+390577818021","c":4358},
+{"id":"osm-n2731706054","name":"Bar Il Doccio","categoria":"Caffè","address":"Ss223, 4","latitude":43.15274,"longitude":11.28925,"websiteURL":"http://www.ildoccio.it/","facebook":"102249435722020","phone":"+390577817690","c":4358}
+]

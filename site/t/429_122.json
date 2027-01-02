@@ -1,0 +1,13 @@
+[
+{"id":"osm-n14066310180","name":"Pochini Paola","categoria":"Bar","latitude":42.96973,"longitude":12.26579,"c":4430},
+{"id":"osm-n9159056637","name":"Borgo Sant'Apollinare","categoria":"Ristorante","latitude":42.99043,"longitude":12.2643,"websiteURL":"https://www.borgosantapollinare.it/","facebook":"421733491019097","phone":"+390759977721","c":4430},
+{"id":"ov-2d99b16e1b9e4642","name":"Il Posto delle More","categoria":"Ristorante","address":"Località Civitella dei Conti, 2","latitude":42.906,"longitude":12.29706,"facebook":"365974846805621","phone":"+390758741735","c":4492},
+{"id":"ov-3297b52e0d074429","name":"Franciss","categoria":"Cocktail Bar","address":"Piazza Polimante, 14","latitude":42.98555,"longitude":12.28039,"facebook":"102730104937788","phone":"+393518181355","c":4430},
+{"id":"ov-1d7cd8d574ed4684","name":"Ristorante pizzeria Infiniti Sapori 8","categoria":"Pizza","address":"Piazza Polimanti, 8","latitude":42.98582,"longitude":12.27955,"tags":["italiana"],"facebook":"614608925058470","phone":"+393887982171","c":4430},
+{"id":"ov-c1d1a7d893fe49ce","name":"Casale Delle Due Fonti","categoria":"Ristorante","address":"Podere Casale - Fraz. S.Vito in Monte - 05010 San Venanzo (Umbria)","latitude":42.90567,"longitude":12.21504,"tags":["italiana"],"websiteURL":"http://www.casaledelleduefonti.it/","facebook":"279949878719417","phone":"+390758743530","c":4492},
+{"id":"ov-09bef82b609b440a","name":"Cantina La Spina","categoria":"Vineria","address":"Via Emilio Alessandrini 2","latitude":42.98698,"longitude":12.28433,"websiteURL":"http://www.cantinalaspina.it/","phone":"+393492304108","c":4430},
+{"id":"osm-n4539721239","name":"Snack Bar 2 Erre","categoria":"Caffè","address":"Via Roma, 15","latitude":42.99246,"longitude":12.21169,"facebook":"snackbar.dueerre","phone":"+39075839227","c":4443},
+{"id":"ov-a0dda1d00b114fbf","name":"Maca Muta","categoria":"Vineria","address":"Via S. Cristoforo, 8","latitude":42.94851,"longitude":12.28033,"facebook":"110751410285548","phone":"+393485513344","c":4430},
+{"id":"ov-ca4ac7abdfb343c2","name":"La Carneria","categoria":"Ristorante","address":"Via Vittorio Emanuele Secondo, 4","latitude":42.98637,"longitude":12.28,"facebook":"151393352120927","phone":"+393792324569","c":4430},
+{"id":"ov-6c6630fd6c4d4edc","name":"Il Vecchio Braciere","categoria":"Ristorante","address":"Vocabolo Civitella dei Conti, 21","latitude":42.90581,"longitude":12.29779,"tags":["italiana"],"instagramHandle":"ilvecchiobraciere","websiteURL":"https://www.ilvecchiobraciere.it/","facebook":"103243939106108","phone":"+393277589488","c":4492}
+]

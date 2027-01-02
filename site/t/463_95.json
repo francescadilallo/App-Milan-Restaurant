@@ -1,0 +1,7 @@
+[
+{"id":"osm-n8869426775","name":"Lu & Lu","categoria":"Caffè","latitude":46.33372,"longitude":9.51556,"c":1698},
+{"id":"ov-54a5f7fb1ba44c3a","name":"Bar Caffé Rossi Loretta","categoria":"Caffè","address":"Fraz. Dogana 16","latitude":46.33321,"longitude":9.5132,"phone":"+393934338639","c":1698},
+{"id":"osm-n7855093853","name":"Ristorante Pizzeria Altavilla","categoria":"Pizza","address":"Via Dogana 1","latitude":46.33287,"longitude":9.51068,"instagramHandle":"altavilla_pizzeria_ristorante","phone":"+39034338606","c":1698},
+{"id":"osm-n2388786757","name":"Caffè Mokarabia","categoria":"Caffè","address":"Via Dogana 26","latitude":46.33311,"longitude":9.5129,"tags":["dehor"],"c":1698},
+{"id":"osm-n9657726219","name":"Crotto Ghiggi","categoria":"Ristorante","address":"Via Roma 31","latitude":46.33179,"longitude":9.50317,"tags":["regionale"],"phone":"+390343263035","c":1698}
+]

@@ -1,0 +1,13 @@
+[
+{"id":"osm-n1517014150","name":"Le Francesche","categoria":"Ristorante","latitude":43.15143,"longitude":12.80312,"websiteURL":"https://www.lefrancesche.it/","c":4437},
+{"id":"osm-w387585494","name":"bar Spindoli","categoria":"Bar","latitude":43.19371,"longitude":12.8987,"c":4066},
+{"id":"ov-e6e8b7b677584715","name":"La Pizzicheria","categoria":"Ristorante","latitude":43.11084,"longitude":12.85272,"facebook":"1731846273598177","phone":"+390742813893","c":4437},
+{"id":"ov-ccae22d586e04b75","name":"Rifugio Monte Pennino","categoria":"Ristorante","address":"Località Poggio Sorifa","latitude":43.14555,"longitude":12.85596,"facebook":"112728587169276","phone":"+393341058000","c":4066},
+{"id":"osm-n11787194975","name":"Pian delle Stelle","categoria":"Pizza","address":"Via Monte Alago","latitude":43.13622,"longitude":12.82994,"tags":["italian pizza"],"facebook":"977822549021018","phone":"+393333324690","c":4437},
+{"id":"osm-n11787195016","name":"La Taverna de Cinicchia","categoria":"Ristorante","address":"Via Monte Alago","latitude":43.13401,"longitude":12.83001,"websiteURL":"http://www.cinicchia.it/","facebook":"593619424057207","phone":"+390742860862","c":4437},
+{"id":"ov-439086a1f9a24d50","name":"La taverna de Cinicchia","categoria":"Ristorante","address":"Via Monte Alago","latitude":43.12982,"longitude":12.80899,"phone":"+390742818242","c":4437},
+{"id":"ov-a5adefad791c4ef6","name":"Cinicchia","categoria":"Ristorante","address":"Via Monte Alago","latitude":43.1203,"longitude":12.83949,"websiteURL":"https://cinicchia.it/","facebook":"107106764429866","phone":"+390742818242","c":4437},
+{"id":"osm-n1520265786","name":"Pizzeria \"Lo Chalet\"","categoria":"Pizza","address":"Via Rio Fergia, 15","latitude":43.17961,"longitude":12.80034,"facebook":"180362412145113","phone":"+390742810101","c":4437},
+{"id":"ov-16d6cc09188742c6","name":"A Casa Mia","categoria":"Ristorante","address":"Vocabolo Colleaprico, 12","latitude":43.11586,"longitude":12.85896,"facebook":"1453040348241903","phone":"+393488588597","c":4437},
+{"id":"ov-38f657d024a54021","name":"Ristorante La Roccia","categoria":"Ristorante","address":"vocabolo poggio parrano","latitude":43.15149,"longitude":12.80298,"tags":["italiana"],"websiteURL":"http://www.lefrancesche.it/","facebook":"251261358226613","phone":"+390742810363","c":4437}
+]

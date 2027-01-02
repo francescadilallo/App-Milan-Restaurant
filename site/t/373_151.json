@@ -1,0 +1,7 @@
+[
+{"id":"osm-n5071992622","name":"Bar Lungomare","categoria":"Caffè","latitude":37.31378,"longitude":15.10142,"tags":["accessibile"],"c":6888},
+{"id":"osm-w332304935","name":"Tiger Bar","categoria":"Caffè","latitude":37.30377,"longitude":15.11821,"tags":["dehor"],"c":6888},
+{"id":"ov-f46b9e14d18c47f7","name":"Reysol Disco Pub","categoria":"Pub","address":"Contrada Castelluccio","latitude":37.30664,"longitude":15.1283,"facebook":"116725013787865","phone":"+393441895148","c":6888},
+{"id":"ov-399dbfb074b04e1b","name":"Il Triangolo Ristorante - Pizzeria","categoria":"Pizza","address":"Lungomare Agnone Bagni","latitude":37.31099,"longitude":15.10372,"tags":["italiana"],"websiteURL":"http://www.iltriangolohotel.com/","facebook":"440082449495974","phone":"+393317923329","c":6888},
+{"id":"ov-603caaed75e64c9b","name":"Chateau d'Or","categoria":"Ristorante","address":"Strada Statale 114","latitude":37.31469,"longitude":15.10075,"facebook":"1810243695787877","phone":"+3909311814709","c":6888}
+]

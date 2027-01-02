@@ -1,0 +1,17 @@
+[
+{"id":"ov-336af6d4c422434c","name":"Schiccio","categoria":"Ristorante","address":"Contrada Schiccio, 1","latitude":38.17443,"longitude":15.79128,"facebook":"1691049427888242","phone":"+393473471687","c":6503},
+{"id":"ov-c871ec7387ef4711","name":"Sotto Le Stelle Ristorante Pizzeria","categoria":"Pizza","address":"Strada Comunale Nasiti-Terreti 10","latitude":38.16412,"longitude":15.75812,"tags":["pizza"],"phone":"+393497496255","c":6483},
+{"id":"ov-34571923dc904a9e","name":"Sotto Le Stelle Ristorante Pizzeria","categoria":"Pizza","address":"Strada Terreti, 10","latitude":38.12027,"longitude":15.71016,"facebook":"169067323165948","phone":"+393497496255","c":6483},
+{"id":"ov-a849c2d3e0b947af","name":"Nunziatina Cucina & Tradizione","categoria":"Ristorante","address":"Via Giuseppe Garibaldi 1","latitude":38.17212,"longitude":15.75748,"tags":["italiana"],"phone":"+393398739665","c":6500},
+{"id":"ov-de92f446cc334dcc","name":"Locanda LE CIVETTE","categoria":"Ristorante","address":"Via Nazionale, 13","latitude":38.17418,"longitude":15.79657,"facebook":"420298834649809","phone":"+390965740304","c":6503},
+{"id":"ov-5a7e7f4cedaf4cf4","name":"Al Vecchio Castello The princess","categoria":"Ristorante","address":"Via Provinciale Cannavò, 45","latitude":38.10034,"longitude":15.70591,"tags":["italiana"],"facebook":"106432937920499","phone":"+393473722220","c":6483},
+{"id":"ov-8278728a2d1f430a","name":"Bar Santa Domenica","categoria":"Bar","address":"Via Provinciale Santa Domenica di Terreti","latitude":38.12452,"longitude":15.73934,"facebook":"108564567332971","phone":"+390965681151","c":6483},
+{"id":"ov-f6cbd0a045824fed","name":"La Trattoria di Marianna","categoria":"Osteria","address":"Via Provinciale Vinco, 75","latitude":38.10778,"longitude":15.72158,"facebook":"1096026810458027","phone":"+393402625968","c":6483},
+{"id":"ov-26c93b4324d84289","name":"La Rotonda","categoria":"Ristorante","address":"Via Reggio Campi 157","latitude":38.1191,"longitude":15.71349,"websiteURL":"https://pizzerialarotonda.it","phone":"+393245544625","c":6483},
+{"id":"ov-5dd9328d59684d47","name":"Golden Cafe","categoria":"Ristorante","address":"Via de Nava 1","latitude":38.18272,"longitude":15.72164,"phone":"+393272678339","c":6436},
+{"id":"ov-672cc4a797354365","name":"Bar Italia e Ristorante Sant'Oliva - Vinco Rc","categoria":"Ristorante","address":"Vinco","latitude":38.10675,"longitude":15.72093,"facebook":"457319610964425","phone":"+390965342121","c":6483},
+{"id":"ov-1ba45cd253ea4b66","name":"Paradiso","categoria":"Ristorante","address":"bivio Ortì) , 72 Via Provinciale, Via Provinciale, Via Straorino Ortì, 72","latitude":38.14236,"longitude":15.73954,"tags":["italiana"],"facebook":"1035453223135900","phone":"+393463097492","c":6483},
+{"id":"ov-0d9942ae927c4cbc","name":"Kellerhouse Ristorante Pizzeria Bar Gelateria","categoria":"Gelateria","address":"sant'alessio con vialone pavia","latitude":38.1735,"longitude":15.7577,"tags":["pizza"],"facebook":"1658484434388329","phone":"+393923257862","c":6500},
+{"id":"osm-n13898079239","name":"Scialapopulu","categoria":"Ristorante","address":"via Garibaldi 48","latitude":38.17268,"longitude":15.75807,"tags":["local","vegetariano","senza glutine"],"phone":"+393299194781","c":6500},
+{"id":"ov-80766c0c520a452d","name":"Ristorante Sant'oliva Vinco","categoria":"Ristorante","address":"via oliva 2, vinco","latitude":38.10289,"longitude":15.72911,"tags":["italiana"],"facebook":"928650120553827","phone":"+390965342121","c":6483}
+]

@@ -1,0 +1,8 @@
+[
+{"id":"osm-w524106246","name":"Hotel Ristorante Noveis","categoria":"Ristorante","latitude":45.71378,"longitude":8.19014,"c":7022},
+{"id":"ov-c0dde678da4a4c26","name":"Ristorante Albergo bar Noveis","categoria":"Ristorante","address":"Frazione Noveis, 20","latitude":45.71345,"longitude":8.19017,"tags":["italiana"],"facebook":"102520709105495","phone":"+393459265225","c":7022},
+{"id":"osm-w213544420","name":"Ristorante Baruffa","categoria":"Ristorante","address":"Loc. Giare snc","latitude":45.775,"longitude":8.10178,"facebook":"207748632636116","phone":"+390163732575","c":380},
+{"id":"osm-n7325020760","name":"Bar dello Gnomo","categoria":"Caffè","address":"Via Monte Rosa","latitude":45.78967,"longitude":8.11117,"facebook":"505614719821423","phone":"+393496436965","c":379},
+{"id":"osm-n7325020733","name":"Ristorante Pizzeria alle Due A","categoria":"Pizza","address":"Via Silvestro Pianazzi, 14","latitude":45.79222,"longitude":8.11294,"facebook":"639323826192502","phone":"+393470455108","c":379},
+{"id":"osm-n7325020758","name":"Bar del Bensinat","categoria":"Caffè","address":"Via Silvestro Pianazzi, 18","latitude":45.79269,"longitude":8.11316,"facebook":"267261383469698","phone":"+39016371694","c":379}
+]

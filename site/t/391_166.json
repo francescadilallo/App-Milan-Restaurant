@@ -1,0 +1,15 @@
+[
+{"id":"osm-n12192554671","name":"Isola del Ristoro","categoria":"Ristorante","latitude":39.19833,"longitude":16.66228,"c":7271},
+{"id":"osm-n13789901101","name":"Io Sono Il Lago","categoria":"Ristorante","latitude":39.19597,"longitude":16.65416,"c":7271},
+{"id":"osm-n8821299139","name":"da Pietro","categoria":"Pizza","latitude":39.19684,"longitude":16.65837,"tags":["pizza"],"c":7271},
+{"id":"ov-c46a9e5ef6134c96","name":"Ristorante Pizzeria \"Il Ritrovo Da Cristina\"","categoria":"Pizza","latitude":39.1889,"longitude":16.69273,"tags":["italiana"],"facebook":"520573571734638","phone":"+39096246038","c":7271},
+{"id":"osm-w224235593","name":"La Tana del Lupo","categoria":"Bar","address":"Località Tirivolo 58","latitude":39.1067,"longitude":16.61964,"c":6419},
+{"id":"ov-5827f895c6e84a6d","name":"Ristorante Eno Fly","categoria":"Ristorante","address":"Località Trepido","latitude":39.18625,"longitude":16.69719,"phone":"+393296569122","c":7271},
+{"id":"ov-76efde50ba6b4bfa","name":"Ristorante Nuovo Eno Fly","categoria":"Ristorante","address":"Localitá trepidò","latitude":39.19176,"longitude":16.67331,"tags":["italiana"],"instagramHandle":"villaggio_baffa","websiteURL":"http://www.villaggiobaffa.it/","facebook":"754796804567694","phone":"+390962616789","c":7271},
+{"id":"ov-e6af2d93572a4d56","name":"Da Zio Paolo Bar Ristorante Pizzeria Palaghiaccio","categoria":"Pizza","address":"Piazzale Seggiovia Palumbo Sila","latitude":39.19212,"longitude":16.65146,"tags":["pizza"],"facebook":"347147135628115","phone":"+393287542683","c":7271},
+{"id":"ov-653aed560fc44d0e","name":"\"Il Bosco\" - Ristorante Pizzeria Grigleria","categoria":"Pizza","address":"Piazzale Seggiovia, Villaggio Palumbo","latitude":39.19182,"longitude":16.64793,"websiteURL":"https://www.ristoranteilboscosila.it/","phone":"+390962493127","c":7271},
+{"id":"osm-n12123831260","name":"Isola di Ristoro Teatro Tenda Ampollino","categoria":"Ristorante","address":"Ss179","latitude":39.19838,"longitude":16.6624,"facebook":"1829574083932765","phone":"+393393752159","c":7271},
+{"id":"ov-a68bf0f800dd4f4b","name":"Trattoria LA boscaiola","categoria":"Osteria","address":"Ss179, 49","latitude":39.18879,"longitude":16.69239,"websiteURL":"http://trattorialaboscaiola1.placeweb.site","facebook":"1485169141722415","phone":"+393293957129","c":7271},
+{"id":"ov-d78e0e80184642b2","name":"Gli Archi In Pietra","categoria":"Ristorante","address":"Via Fiume Soleo, 1","latitude":39.19488,"longitude":16.68369,"facebook":"340454572727674","phone":"+393392792424","c":7271},
+{"id":"ov-94cd096313434a3d","name":"La Pineta Ristorante Pizzeria","categoria":"Pizza","address":"Via Trepidò Villaggio Baffa 10","latitude":39.19152,"longitude":16.69451,"tags":["pizza"],"instagramHandle":"pinetaaudino","websiteURL":"https://www.lapinetacrotone.it/","phone":"+393487626368","c":7271}
+]

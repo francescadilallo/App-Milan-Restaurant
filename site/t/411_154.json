@@ -1,0 +1,12 @@
+[
+{"id":"osm-w405938513","name":"Vanità Bakery","categoria":"Ristorante","address":"Corso Dauno Irpino 10","latitude":41.10559,"longitude":15.45785,"tags":["pasticceria","pastry","caffè"],"phone":"+393317576309","c":5853},
+{"id":"ov-9727bdcc06354359","name":"Bar Pasticceria Peccati Di Gola Di L&L","categoria":"Pasticceria","address":"Corso Dauno Irpino, 177","latitude":41.10193,"longitude":15.4642,"facebook":"187333228599445","phone":"+390885654093","c":5853},
+{"id":"ov-e4da3082a04d40b2","name":"Le Magie della Farina","categoria":"Panetteria","address":"Corso Dauno Irpino, 25","latitude":41.10537,"longitude":15.45856,"facebook":"1164917737011694","phone":"+393471125476","c":5853},
+{"id":"ov-3fc5d4a63caf4e70","name":"Antica Osteria","categoria":"Osteria","address":"Corso Giuseppe Piccolo 7","latitude":41.10195,"longitude":15.45899,"phone":"+390885654575","c":5853},
+{"id":"osm-n4226441802","name":"Bar Fennino","categoria":"Caffè","address":"Corso Principe Umberto 48","latitude":41.10334,"longitude":15.45979,"phone":"+390885654108","c":5853},
+{"id":"ov-eae4ddaaf0504759","name":"bar feninnoteam","categoria":"Cocktail Bar","address":"Corso Principe Umberto, 48","latitude":41.10329,"longitude":15.45983,"facebook":"1649960048585990","c":5853},
+{"id":"ov-ebec8e276eb5482a","name":"La Rocca Pub","categoria":"Ristorante","address":"Corso Principe Umberto, 8","latitude":41.10448,"longitude":15.4594,"tags":["italiana"],"facebook":"104725355734178","phone":"+393756191840","c":5853},
+{"id":"ov-950fcd658b7d4eee","name":"Sax Bar","categoria":"Caffè","address":"Piazza Aldo Moro, 29","latitude":41.10248,"longitude":15.45989,"websiteURL":"http://locator.sisal.com","facebook":"1817026645259544","phone":"+390885654240","c":5853},
+{"id":"ov-f72096081a79475c","name":"Ristorante Pizzeria La Maddalena | Rocchetta Sant'antonio","categoria":"Pizza","address":"Piazza Maria Teresa di Lascia 3","latitude":41.10085,"longitude":15.45766,"instagramHandle":"ristorantepizzerialamaddalena_","phone":"+390885090440","c":5853},
+{"id":"osm-n4185607986","name":"Piper","categoria":"Ristorante","address":"SP 137","latitude":41.15851,"longitude":15.41066,"tags":["italiana"],"facebook":"1669846733258166","phone":"+390881371963","c":5862}
+]

@@ -1,0 +1,16 @@
+[
+{"id":"ov-66982d81944a47ad","name":"Da Annarella","categoria":"Ristorante","latitude":42.59748,"longitude":13.23088,"facebook":"1389459844508354","phone":"+390746818033","c":4557},
+{"id":"ov-79d9e7212c0f40c9","name":"Trattoria Belvedere","categoria":"Osteria","latitude":42.59932,"longitude":13.22801,"facebook":"105684871814266","phone":"+390746818004","c":4557},
+{"id":"ov-b4cdffea02594bb8","name":"Bisbar","categoria":"Bar","address":"Frazione Varoni, 2","latitude":42.59934,"longitude":13.22808,"facebook":"374067839778442","phone":"+393391989525","c":4557},
+{"id":"osm-n7513572924","name":"Ristorante Thomas","categoria":"Ristorante","address":"Largo delle Croci 4","latitude":42.52578,"longitude":13.24412,"instagramHandle":"thomaspizzeriaristorante","websiteURL":"https://www.ristorantethomas.com/","facebook":"118860591311667","phone":"+393497264145","c":5479},
+{"id":"osm-n5196985824","name":"La Giara","categoria":"Bar","address":"Sp106","latitude":42.52081,"longitude":13.25474,"facebook":"1674948736053785","phone":"+393462206180","c":5444},
+{"id":"ov-ac971c8629924605","name":"Bar Centrale","categoria":"Bar","address":"Via Angelo Maria Ricci, 2","latitude":42.51864,"longitude":13.29953,"facebook":"699417566763096","c":5444},
+{"id":"ov-ef2fb5b781d74e84","name":"Forno-Alimentari Soccorsi Valentina","categoria":"Panetteria","address":"Via Codice Esatto 103475 45","latitude":42.52577,"longitude":13.24445,"phone":"+390862908206","c":5479},
+{"id":"ov-c54c000c75fb4afd","name":"Pallone Village","categoria":"Ristorante","address":"Via Molinella, 17","latitude":42.51962,"longitude":13.25113,"facebook":"144219115625376","phone":"+390862901048","c":5479},
+{"id":"osm-n7512670519","name":"Bar del Corso","categoria":"Caffè","address":"Via Nazionale 30","latitude":42.52555,"longitude":13.24336,"c":5479},
+{"id":"ov-6b6fc1545053463a","name":"Panificazione Cialfi","categoria":"Panetteria","address":"Via S. Giovanni","latitude":42.50686,"longitude":13.27246,"facebook":"102832644963929","phone":"+390862906340","c":5479},
+{"id":"ov-23773a50e0d54e6d","name":"Forno Baiocco","categoria":"Panetteria","address":"Via dei Cappuccini, 11","latitude":42.52728,"longitude":13.23959,"websiteURL":"http://www.luigibaiocco.it","facebook":"283503905102723","phone":"+390862902535","c":5479},
+{"id":"osm-w871199734","name":"La Monachina","categoria":"Ristorante","address":"Via della Molinella","latitude":42.51948,"longitude":13.24778,"instagramHandle":"lamonachina_","websiteURL":"http://www.lamonachina.it/","facebook":"279291742131588","phone":"+390862902386","c":5479},
+{"id":"ov-3fd81d68a3414d1b","name":"Birrificio Cafasse","categoria":"Pub","address":"Via della Stazione, 2","latitude":42.51769,"longitude":13.29909,"facebook":"100163880471417","phone":"+393500849080","c":5444},
+{"id":"osm-w872951828","name":"Ristorante Panthanis","categoria":"Ristorante","address":"Via delle Vigne, 5","latitude":42.52618,"longitude":13.25502,"facebook":"895257427279467","phone":"+390862901160","c":5479}
+]

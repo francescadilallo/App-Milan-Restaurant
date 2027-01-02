@@ -1,0 +1,11 @@
+[
+{"id":"osm-w430776286","name":"Bar Scarpaccia","categoria":"Caffè","address":"Via della Scarpaccia 51","latitude":43.77595,"longitude":11.69375,"tags":["accessibile"],"websiteURL":"https://ilovecasentino.it/bar-scarpaccia.php","facebook":"1765163050370680","phone":"+390575504074","hours":["08:00-22:00","08:00-22:00","08:00-22:00","08:00-22:00",null,"08:00-22:00","08:00-22:00"],"c":4339},
+{"id":"ov-0538c4d1b6c14769","name":"Forno Pasticceria Il Cantuccio","categoria":"Pasticceria","address":"Localita' Pagliericcio, 18","latitude":43.73212,"longitude":11.67553,"facebook":"181731112605899","phone":"+390575570477","c":4313},
+{"id":"ov-9ad38528be444222","name":"Trattoria Nonna Cateeina","categoria":"Osteria","address":"Località Lonnano, 52","latitude":43.79054,"longitude":11.61004,"tags":["italiana"],"facebook":"764426366981061","phone":"+390575558010","c":4339},
+{"id":"ov-87f46ff6bb8b47d9","name":"La Tana del Paglione","categoria":"Ristorante","address":"Località Pagliericcio, 16","latitude":43.73222,"longitude":11.67547,"facebook":"share","phone":"+3905751662017","c":4313},
+{"id":"osm-n2208339223","name":"Chalet il Valico","categoria":"Caffè","address":"Strada Regionale Consuma, 60","latitude":43.78267,"longitude":11.60134,"websiteURL":"http://www.chaletilvalico.it/","facebook":"457914481029736","phone":"+390558306501","c":4325},
+{"id":"osm-n2429846140","name":"Locanda Fonte allo Spino","categoria":"Ristorante","address":"Strada Statale della Consuma","latitude":43.7848,"longitude":11.65072,"tags":["regionale"],"facebook":"693521754039554","phone":"+393315915083","c":4313},
+{"id":"ov-a64137c9bb1e42cc","name":"Da Rosario","categoria":"Pizza","address":"Via Molino, 13","latitude":43.73943,"longitude":11.61923,"tags":["pizza"],"facebook":"230618267060992","phone":"+390575542018","c":4325},
+{"id":"ov-102e3180cc734414","name":"Borgo Ripiattelli Toscana","categoria":"Ristorante","address":"Via Ripiattelli, 1","latitude":43.76704,"longitude":11.62589,"tags":["italiana"],"facebook":"114226375006100","phone":"+393920361098","c":4313},
+{"id":"ov-ecbbad4434164ef4","name":"Ristorante Il Canto del Fuoco","categoria":"Pizza","address":"Via Roma, 2","latitude":43.74324,"longitude":11.62795,"tags":["pizza"],"facebook":"329138757778678","phone":"+390575542038","c":4325}
+]

@@ -1,0 +1,15 @@
+[
+{"id":"osm-n8109912936","name":"Locanda Michelacci","categoria":"Ristorante","address":"Via Nuova 8","latitude":43.90683,"longitude":11.7934,"tags":["italiana","accessibile"],"phone":"+393714521332","hours":["07:00-23:00","07:00-23:00","07:00-23:00","07:00-23:00","07:00-23:00","07:00-23:00","07:00-23:00"],"c":3947},
+{"id":"osm-n5061759560","name":"Bar - Ristorante Lago","categoria":"Ristorante","latitude":43.90434,"longitude":11.78626,"c":3947},
+{"id":"osm-n9396865935","name":"Il Caffè","categoria":"Caffè","latitude":43.97695,"longitude":11.77701,"c":3943},
+{"id":"ov-04ad2527ec874699","name":"Bar Il Caffè Famiglia Mengozzi","categoria":"Bar","address":"P.za dei Caduti, 9","latitude":43.97694,"longitude":11.77709,"facebook":"604320146733077","phone":"+393714737453","c":3943},
+{"id":"osm-n9396843287","name":"Il Granaio","categoria":"Ristorante","address":"Piazza Ricci, 7","latitude":43.97735,"longitude":11.77663,"facebook":"623414697670427","phone":"+3905431999583","c":3943},
+{"id":"osm-w186102892","name":"Agriturismo Ridolla","categoria":"Ristorante","address":"Podere Pian dei Preti","latitude":43.97155,"longitude":11.76864,"websiteURL":"https://ridolla.com/","phone":"+393402518213","c":3943},
+{"id":"ov-5a8d74fedb1c4754","name":"Il Ponte Romano Giumella","categoria":"Bar","address":"Premilcuore","latitude":43.96701,"longitude":11.76126,"instagramHandle":"lucky_sport_","websiteURL":"http://www.luckysportonline.com","facebook":"376317575738407","c":3943},
+{"id":"osm-n538530222","name":"Ristorante Residenza Turistica Fiumicello","categoria":"Ristorante","address":"Via Fiumicello 1","latitude":43.93685,"longitude":11.75002,"tags":["regionale","dehor","accessibile"],"websiteURL":"https://www.residencefiumicello.com/","facebook":"893122810770624","phone":"+390543956836","c":3943},
+{"id":"ov-858aba8e1a1b49d4","name":"trattoria del cervo","categoria":"Osteria","address":"Via Montalto 124","latitude":43.98159,"longitude":11.78389,"phone":"+390543956941","c":3943},
+{"id":"osm-n8109912932","name":"Bel Posto","categoria":"Ristorante","address":"Via Nuova 31","latitude":43.9066,"longitude":11.79357,"tags":["local"],"facebook":"583372451696532","phone":"+393779679185","c":3947},
+{"id":"osm-n9431022742","name":"La Rocchetta","categoria":"Ristorante","address":"Via Pieve 1","latitude":43.97876,"longitude":11.77867,"phone":"+390543956959","c":3943},
+{"id":"osm-n13075883812","name":"Bar Alpino","categoria":"Caffè","address":"Via Roma 21","latitude":43.97904,"longitude":11.78003,"facebook":"541038125992436","phone":"+393386877177","c":3943},
+{"id":"osm-n13075883815","name":"La Rosa Del Rabbi","categoria":"Caffè","address":"Via Roma 3","latitude":43.97853,"longitude":11.77928,"tags":["dehor"],"websiteURL":"https://larosadelrabbi.it/","c":3943}
+]

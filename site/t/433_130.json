@@ -1,0 +1,12 @@
+[
+{"id":"osm-n11435905895","name":"Norma","categoria":"Ristorante","latitude":43.3656,"longitude":13.02799,"c":4018},
+{"id":"osm-n453243895","name":"Agriturismo Abbazia di San Salvatore in Valdicastro","categoria":"Ristorante","latitude":43.36516,"longitude":13.04852,"websiteURL":"https://valdicastro.it/","phone":"+39073274017","c":4018},
+{"id":"osm-n4022196178","name":"Il Colle del Sole","categoria":"Ristorante","address":"Frazione Poggeto","latitude":43.30649,"longitude":13.02518,"tags":["italiana","dehor"],"instagramHandle":"il_colle_del_sole","websiteURL":"http://www.ilcolledelsolematelica.it/","facebook":"1385959004966239","phone":"+390737787989","c":4071},
+{"id":"ov-82fd57f5510c40fe","name":"Agriturismo Val Di Castro","categoria":"Ristorante","address":"Loc. Valdicastro 31","latitude":43.36507,"longitude":13.04814,"websiteURL":"http://www.valdicastro.it/","phone":"+393281510039","c":4018},
+{"id":"ov-8561f7053e2840d8","name":"Caffetteria della Stazione","categoria":"Caffè","address":"Piazza 10 Settembre, 11","latitude":43.34084,"longitude":13.00733,"facebook":"279375079371232","phone":"+3907323306","c":4018},
+{"id":"osm-n4881337701","name":"Bar Ristorante \"Forconi\"","categoria":"Gelateria","address":"Strada provinciale Pian dell'Elmo 5","latitude":43.34282,"longitude":13.05997,"tags":["pizza","italiana","regionale","panini","gelato","dehor"],"websiteURL":"http://Www.ristoranteforconi.it/","facebook":"126532804041699","phone":"+390733618265","c":4050},
+{"id":"ov-5792f628d60749d3","name":"Ristorante Pizzeria \" I Bufali\"","categoria":"Pizza","address":"Via Giacomo Leopardi, 40","latitude":43.37427,"longitude":13.07857,"tags":["italiana"],"facebook":"646816558693777","phone":"+390733619144","c":4086},
+{"id":"ov-d32e800410f84894","name":"Ristorante Bar Cresceria Forconi","categoria":"Ristorante","address":"Via Strada Provinciale 5","latitude":43.3713,"longitude":13.08177,"websiteURL":"http://Www.ristoranteforconi.it/","phone":"+390733618265","c":4086},
+{"id":"ov-2c9c3914c64d4f0a","name":"Gatto Matto","categoria":"Ristorante","address":"via Dante","latitude":43.34295,"longitude":13.00135,"tags":["italiana"],"facebook":"370602901578","phone":"+393203896658","c":4018},
+{"id":"ov-e9d3c40f3cc84abb","name":"Gatto Matto","categoria":"Ristorante","address":"via Dante","latitude":43.34026,"longitude":13.00871,"tags":["italiana"],"facebook":"370602901578","phone":"+393203896658","c":4018}
+]

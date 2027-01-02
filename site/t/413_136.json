@@ -1,0 +1,8 @@
+[
+{"id":"osm-n3305552658","name":"Bar Caffetteria Il Castello","categoria":"Bar","address":"8","latitude":41.38423,"longitude":13.68223,"c":4813},
+{"id":"ov-f7a08cdd3ec74f29","name":"Agef cafè","categoria":"Bar","address":"Badia di Esperia via colonnetta snc","latitude":41.3847,"longitude":13.68524,"facebook":"102324456030818","c":4813},
+{"id":"ov-ccd5bc5ae1604898","name":"Panificio F.lli Di Costanzo","categoria":"Panetteria","address":"Via Rave Grosse, 22","latitude":41.38295,"longitude":13.68333,"instagramHandle":"panificiodicostanzo","websiteURL":"http://www.panesperia.it/","facebook":"274817883310351","phone":"+390776937158","c":4813},
+{"id":"osm-w84198674","name":"Rifugio di Pornito","categoria":"Ristorante","address":"Via Redentore 4","latitude":41.30689,"longitude":13.62022,"instagramHandle":"rifugioilrifugio","websiteURL":"https://ilrifugiopornito.it","phone":"+393889868876","c":4757},
+{"id":"ov-2b1d9e7d7dff4da2","name":"Pizzalandia","categoria":"Pizza","address":"Via Trombe di Rose 2","latitude":41.38443,"longitude":13.68118,"tags":["pizza"],"phone":"+390776907013","c":4813},
+{"id":"osm-n12667375070","name":"Trattoria da Carmina","categoria":"Osteria","address":"Via XX Settembre, 23","latitude":41.38451,"longitude":13.68518,"websiteURL":"https://trattoriadacarmina.com/","facebook":"706390529229687","phone":"+390776937242","c":4813}
+]

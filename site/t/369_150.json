@@ -1,0 +1,16 @@
+[
+{"id":"osm-n14178344065","name":"Arte & Gusto","categoria":"Pasticceria","latitude":36.90213,"longitude":15.06778,"phone":"+393205320812","hours":["17:00-21:00","17:00-21:00",null,"17:00-21:00","17:00-21:00","17:00-21:00","17:00-21:00"],"c":6900},
+{"id":"osm-n14178340686","name":"Amunì Cafè","categoria":"Caffè","latitude":36.90027,"longitude":15.06649,"c":6900},
+{"id":"osm-n8497603329","name":"Panificio Vinci","categoria":"Panetteria","latitude":36.90027,"longitude":15.06801,"c":6900},
+{"id":"osm-n12259789796","name":"Da Eva e Zio Pippo","categoria":"Ristorante","address":"Contrada Carrubbella","latitude":36.9681,"longitude":15.07626,"tags":["regionale"],"websiteURL":"https://goo.gl/maps/xn53dViS57x","facebook":"1565168960368309","phone":"+393408326304","c":6900},
+{"id":"ov-66a56b0b9244437b","name":"Trattoria Eva e Zio Pippo Marino - Marinello","categoria":"Osteria","address":"Contrada Carrubbella","latitude":36.97056,"longitude":15.05804,"tags":["italiana"],"websiteURL":"https://goo.gl/maps/xn53dViS57x","facebook":"1565168960368309","phone":"+393408326304","c":6900},
+{"id":"osm-n593630333","name":"Cava Grande ra Za Gina","categoria":"Ristorante","address":"Contrada Monzello Di Pietre, Contrada Avola Antica","latitude":36.9675,"longitude":15.09382,"facebook":"1512832545682075","phone":"+393473502342","c":6889},
+{"id":"ov-a2c374180c184dfc","name":"Agriturismo Stallaini","categoria":"Ristorante","address":"Contrada Stallaini","latitude":36.99657,"longitude":15.06611,"tags":["italiana"],"instagramHandle":"agricolastallaini","websiteURL":"http://www.agriturismostallaini.com/","facebook":"200657879998828","phone":"+393349898688","c":6900},
+{"id":"ov-fde4c317093a4c92","name":"Il Panino Golosone","categoria":"Street Food","address":"Largo Luigi Settembrini 4","latitude":36.90104,"longitude":15.06764,"tags":["panini"],"phone":"+393273593881","c":6900},
+{"id":"osm-n7650165335","name":"Villa Bruna","categoria":"Ristorante","address":"Ss287, 20","latitude":36.93006,"longitude":15.06384,"facebook":"108806088585435","phone":"+390931813225","c":6900},
+{"id":"osm-n11834981352","name":"Le Note del Gusto","categoria":"Pasticceria","address":"Via Alessio di Giovanni, 20","latitude":36.90019,"longitude":15.06638,"facebook":"116316863571397","phone":"+393248874254","c":6900},
+{"id":"ov-b79170dce9fb40cb","name":"Mokarta Caffè","categoria":"Caffè","address":"Via Fazello Tommaso 98","latitude":36.90204,"longitude":15.06835,"phone":"+390931891836","c":6900},
+{"id":"osm-w818836077","name":"La Pineta","categoria":"Ristorante","address":"Via San Corrado, 1","latitude":36.92865,"longitude":15.06184,"websiteURL":"https://lapinetanoto.it/","facebook":"696414943775717","phone":"+393297075715","c":6900},
+{"id":"ov-72d7887032554bb8","name":"Lumìa Organic Restaurant","categoria":"Ristorante","address":"Via San Giuseppe Marziani, 3","latitude":36.92809,"longitude":15.06475,"instagramHandle":"dimoradellebalze","websiteURL":"https://dimoradellebalze.com/ristorante/","facebook":"108024385718377","phone":"+393279064756","c":6900},
+{"id":"ov-3d74e34604244074","name":"Eval Bar","categoria":"Bar","address":"viao Alessio Di Giovanni","latitude":36.90007,"longitude":15.06639,"facebook":"447776795604280","phone":"+393273588457","c":6900}
+]

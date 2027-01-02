@@ -1,0 +1,7 @@
+[
+{"id":"osm-n10971425096","name":"Il Brigante","categoria":"Caffè","address":"Via Scalo Ferroviario","latitude":40.59351,"longitude":16.24158,"websiteURL":"https://www.ristorantepizzeriailbrigante.it","facebook":"539274659818213","phone":"+390835671001","c":6168,"hours":[null,"06:00-24:00","06:00-24:00","06:00-24:00","06:00-24:00","06:00-24:00","06:00-24:00"],"hoursFrom":"site"},
+{"id":"ov-fc227ab9b8344a98","name":"Bar Pasticceria Del Corso","categoria":"Pasticceria","address":"Corso Vittorio Emanuele 9","latitude":40.54938,"longitude":16.22938,"phone":"+393209725301","c":6168},
+{"id":"ov-b19b3424f49045ff","name":"Bar Conca d'Oro","categoria":"Bar","address":"Piazza Europa","latitude":40.54852,"longitude":16.22762,"facebook":"101904892650349","phone":"+390238582894","c":6168},
+{"id":"ov-2f7f25eef3024c89","name":"Panificio Fratelli Calciano S.D.F.","categoria":"Panetteria","address":"Via Garibaldi 48","latitude":40.54783,"longitude":16.22685,"phone":"+390835671053","c":6168},
+{"id":"ov-5fa8e9b84bc24f52","name":"Pizzeria Amici Di Levi 18","categoria":"Pizza","address":"Via Rocco Scotellaro 9","latitude":40.54778,"longitude":16.22787,"phone":"+393493285556","c":6168}
+]

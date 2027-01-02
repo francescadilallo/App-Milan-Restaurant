@@ -1,0 +1,14 @@
+[
+{"id":"ov-85d23ea9217a4350","name":"Punto Ristoro La Lanterna","categoria":"Ristorante","latitude":41.48153,"longitude":15.12461,"facebook":"102950504791517","phone":"+393274935929","c":5871},
+{"id":"osm-n6270069185","name":"Antichi Sapori","categoria":"Ristorante","address":"Corso Vittorio Emanuele II', 33","latitude":41.43314,"longitude":15.12229,"facebook":"1579571058927715","phone":"+390881592220","c":5814},
+{"id":"osm-n1111919654","name":"Ristorante da Liberato","categoria":"Ristorante","address":"Località Fornaci","latitude":41.42919,"longitude":15.12415,"tags":["italiana"],"websiteURL":"http://www.ristorantedaliberato.it","facebook":"143794719011551","phone":"+390881592368","c":5814},
+{"id":"ov-7d71ebb15df94362","name":"Stella","categoria":"Bar","address":"Piazza Umberto I, 47","latitude":41.47765,"longitude":15.12458,"facebook":"658167601238548","phone":"+393895864991","c":5871},
+{"id":"osm-n563898193","name":"Pit Stop","categoria":"Bar","address":"S.S. 17 Km. 305+520","latitude":41.49719,"longitude":15.15469,"c":5871},
+{"id":"ov-7557c4b34d024344","name":"Pizzeria Al Piatto Da Gino","categoria":"Pizza","address":"Via Belvedere 33","latitude":41.43156,"longitude":15.12109,"tags":["pizza"],"phone":"+390881592369","c":5814},
+{"id":"ov-c16d57bcc1fd4871","name":"La Baita Alberona","categoria":"Pizza","address":"Via Calvario","latitude":41.42721,"longitude":15.12393,"tags":["pizza"],"facebook":"207818200056016","phone":"+390881592310","c":5814},
+{"id":"ov-67472e258fe34c6e","name":"Caffè del Corso","categoria":"Caffè","address":"Via Dietro le Mura","latitude":41.47878,"longitude":15.12437,"facebook":"110095277406902","phone":"+390881550147","c":5871},
+{"id":"ov-3bd1e7a247754adb","name":"La Casina","categoria":"Ristorante","address":"Via Lucera, 76","latitude":41.43043,"longitude":15.1254,"facebook":"119367521605344","phone":"+393480433960","c":5814},
+{"id":"ov-656c13d9fac24886","name":"Bar Fantasy","categoria":"Bar","address":"Via Stradale Lucera, 22","latitude":41.43224,"longitude":15.12332,"facebook":"243998348974420","phone":"+390881592038","c":5814},
+{"id":"ov-dc1fde99c5674f14","name":"La Balconata - volturino","categoria":"Ristorante","address":"Via XXIV Maggio, 6","latitude":41.47842,"longitude":15.12445,"tags":["italiana"],"facebook":"858572704176572","phone":"+390881550118","c":5871},
+{"id":"ov-b20b53d161d44d89","name":"Kalan Lounge Bar","categoria":"Cocktail Bar","address":"via nazionale snc","latitude":41.48233,"longitude":15.11805,"facebook":"438856355974965","phone":"+393791979140","c":5871}
+]

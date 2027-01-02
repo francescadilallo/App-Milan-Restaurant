@@ -1,0 +1,14 @@
+[
+{"id":"ov-af846fb1771e4b34","name":"Bar San Michele","categoria":"Bar","address":"Corso Giorgio Castriota Skanderbeg, 76","latitude":39.29013,"longitude":16.97473,"facebook":"361711490897256","phone":"+393294188419","c":7276},
+{"id":"ov-f90b761714cc474d","name":"La Farmacia del Gusto","categoria":"Ristorante","address":"Corso Umberto","latitude":39.24811,"longitude":16.95767,"instagramHandle":"lafarmaciadelgusto","websiteURL":"https://www.lafarmaciadelgusto.it/","facebook":"2212666625639912","phone":"+393470294476","c":7266},
+{"id":"ov-a4222f9edb7e4c6a","name":"Ristorante Il Ritrovo Santuario Madonna Della Scala","categoria":"Ristorante","address":"Località Madonna della Scala","latitude":39.22806,"longitude":16.90378,"tags":["italiana"],"facebook":"450933051598488","phone":"+393387505302","c":7263},
+{"id":"ov-e5e7c1892a014b92","name":"Trifini la pasticceria","categoria":"Pasticceria","address":"Via Claudio Crea, 37","latitude":39.20173,"longitude":16.96701,"facebook":"110565455295503","phone":"+393312431287","c":7281},
+{"id":"ov-a5c5cb9b7b87457b","name":"Bar Pizzeria MILLENNIUM San Nicola del'alto - On line","categoria":"Pizza","address":"Via Gerolamo de Rada, 63","latitude":39.29244,"longitude":16.96966,"phone":"+393421096218","c":7283},
+{"id":"ov-ec6e158d7d0f44b3","name":"Origine","categoria":"Ristorante","address":"Via Montagnapiana","latitude":39.24936,"longitude":16.94874,"facebook":"107123892210543","phone":"+393792250823","c":7266},
+{"id":"ov-2b515d2e00394640","name":"Del Gaudio Giuseppe Forno","categoria":"Panetteria","address":"Via Roma","latitude":39.24998,"longitude":16.95514,"phone":"+39096282043","c":7266},
+{"id":"ov-4edb484f4a16451c","name":"Cenzone's Bar","categoria":"Ristorante","address":"Via Vittorio Veneto","latitude":39.24938,"longitude":16.95748,"facebook":"316883678505477","phone":"+39096282136","c":7266},
+{"id":"ov-4c227ef23ea449fb","name":"Omnia Bistrot","categoria":"Ristorante","address":"Via Vittorio Veneto, 144","latitude":39.24945,"longitude":16.95737,"tags":["italiana"],"instagramHandle":"omniabistrot","websiteURL":"https://www.omniabistrot.it/","facebook":"839722832548748","phone":"+390962669831","c":7266},
+{"id":"ov-d3a37535fbe54b1f","name":"Faiilpieno_","categoria":"Ristorante","address":"Via Vittorio Veneto, 2","latitude":39.24914,"longitude":16.95657,"facebook":"109804867457024","phone":"+3909621710010","c":7266},
+{"id":"ov-aeea176defea4663","name":"Sweet Cafe","categoria":"Caffè","address":"Via Vittorio Veneto, 21","latitude":39.24893,"longitude":16.95666,"facebook":"597865407366571","phone":"+390962613809","c":7266},
+{"id":"ov-22e3448dda8249bd","name":"Non Solo Pane","categoria":"Panetteria","address":"Via della Resistenza, 53","latitude":39.25048,"longitude":16.9576,"facebook":"1455794618054657","phone":"+39096282999","c":7266}
+]

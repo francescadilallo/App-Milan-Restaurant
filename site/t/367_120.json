@@ -1,0 +1,13 @@
+[
+{"id":"osm-n13791185003","name":"La Portella","categoria":"Bar","latitude":36.79184,"longitude":12.03821,"c":6531},
+{"id":"osm-n814625145","name":"Papuscia","categoria":"Ristorante","latitude":36.79175,"longitude":12.0355,"tags":["regionale"],"c":6531},
+{"id":"ov-15a104effbc84f1d","name":"Locanda dell'Elefante","categoria":"Ristorante","address":"Cala dell'Elefante","latitude":36.79636,"longitude":12.04929,"websiteURL":"https://www.locandadellelefante.com/","facebook":"284196174778408","phone":"+393792017775","c":6531},
+{"id":"osm-n445824791","name":"Le Cale","categoria":"Ristorante","address":"Contrada Cala Levante, 34","latitude":36.79742,"longitude":12.04807,"facebook":"1558672611031349","phone":"+390923915451","c":6531},
+{"id":"osm-n13791152301","name":"Bar Beluga","categoria":"Ristorante","address":"Piazza Perugia, 13","latitude":36.79124,"longitude":12.03848,"facebook":"347800765423517","phone":"+3909231570125","c":6531},
+{"id":"osm-n3924304682","name":"Panificio Terremoto","categoria":"Panetteria","address":"Via Khamma;Via Kamma 112","latitude":36.79963,"longitude":12.03443,"websiteURL":"https://panificioterremotopnl.webnode.it/","facebook":"771192972896518","phone":"+390923915039","c":6531},
+{"id":"ov-b0e78ba9860d4d9f","name":"Mueggen, L’isola nell’isola","categoria":"Ristorante","address":"Via Salita Mueggen","latitude":36.79859,"longitude":12.03459,"facebook":"1797486810333064","phone":"+393292227183","c":6531},
+{"id":"ov-c092f02a91494316","name":"Mueggen, L’isola nell’isola","categoria":"Ristorante","address":"Via Salita Mueggen","latitude":36.79351,"longitude":12.02061,"websiteURL":"http://vinimurana.it/","facebook":"1797486810333064","phone":"+393292227183","c":6531},
+{"id":"osm-n3924304889","name":"La Conchiglia","categoria":"Ristorante","address":"Via Tracino 19","latitude":36.79663,"longitude":12.03638,"facebook":"417559301708594","phone":"+390923915333","c":6531},
+{"id":"ov-3cfcb4a1b1c2456e","name":"Acquamore Pantelleria","categoria":"Ristorante","address":"Via dei Mennuli 5","latitude":36.79569,"longitude":12.0378,"websiteURL":"http://acquamorepantelleria.com/","phone":"+393755768541","c":6531},
+{"id":"ov-fc06fa7af1204740","name":"Acquamore Pantelleria","categoria":"Ristorante","address":"Via dei Mennuli, 4","latitude":36.7974,"longitude":12.04195,"facebook":"106135431733061","phone":"+393755768541","c":6531}
+]

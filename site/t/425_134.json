@@ -1,0 +1,19 @@
+[
+{"id":"osm-n12990213017","name":"La Locanda del Cervo","categoria":"Ristorante","address":"SS 80 Frazione Paladini","latitude":42.54273,"longitude":13.46143,"tags":["local","abbruzzese"],"facebook":"483830298328082","phone":"+390861950149","hours":[null,"12:00-15:00,19:00-22:00","12:00-15:00,19:00-22:00","12:00-15:00,19:00-22:00","12:00-15:00,19:00-22:00","12:00-15:00,19:00-22:00","12:00-15:00,19:00-22:00"],"c":5554},
+{"id":"osm-w159001613","name":"Ristorante Albergo \"La Rocchetta\"","categoria":"Ristorante","address":"Strada Statale 80 del Gran Sasso d'Italia","latitude":42.548,"longitude":13.48297,"tags":["italiana"],"facebook":"LaRocchettaRistorantepizzeria","phone":"+390861950114","hours":[null,"00:00-14:30,19:00-23:45","00:00-14:30,19:00-23:45","00:00-14:30,19:00-23:45","00:00-14:30,19:00-23:45","00:00-14:30,19:00-23:45",null],"c":5554},
+{"id":"osm-n11076596364","name":"Zi' Marì","categoria":"Ristorante","latitude":42.59189,"longitude":13.44887,"c":5554},
+{"id":"osm-n13031445609","name":"L'Oasi","categoria":"Caffè","latitude":42.5526,"longitude":13.47679,"c":5554},
+{"id":"osm-n4367333789","name":"Bar \"La Rocchetta\"","categoria":"Bar","latitude":42.5481,"longitude":13.4831,"phone":"+390861950114","c":5554},
+{"id":"osm-n9713852281","name":"Rifugio 100 Fonti","categoria":"Ristorante","latitude":42.59029,"longitude":13.43984,"c":5554},
+{"id":"ov-1ec58bdfc46b47ba","name":"Pub-ristoro la Vecchia Quercia","categoria":"Ristorante","address":"Alvi di Crognaleto","latitude":42.5587,"longitude":13.45222,"facebook":"409093179249253","phone":"+393337106377","c":5554},
+{"id":"osm-w158903833","name":"Ristorante di Frattoli","categoria":"Ristorante","address":"Crognaleto","latitude":42.57564,"longitude":13.46448,"tags":["italiana","accessibile"],"facebook":"491389467557639","c":5554},
+{"id":"osm-n3607110293","name":"Il Camoscio","categoria":"Ristorante","address":"Crognaleto 65","latitude":42.55272,"longitude":13.47789,"facebook":"421904048166196","c":5554},
+{"id":"ov-48ade4a62cec40cb","name":"Il Ristoro trattoria Monti della Laga","categoria":"Osteria","address":"Frattoli 64043","latitude":42.57571,"longitude":13.4645,"websiteURL":"http://www.agritour.te.it/old/montidellalaga.htm","facebook":"341104829883565","phone":"+390861957218","c":5554},
+{"id":"osm-n11909618887","name":"Osteria del pescatore","categoria":"Osteria","address":"Sr577, 13","latitude":42.53204,"longitude":13.4096,"facebook":"159351347975743","phone":"+390862900227","c":5439},
+{"id":"ov-639e7b2bbfe84773","name":"Bar Il Camoscio di Ceci Mirca & C.","categoria":"Bar","address":"Via Nazionale Aprati 1","latitude":42.57527,"longitude":13.46332,"phone":"+390861950106","c":5554},
+{"id":"ov-7ef420b6343a4e9b","name":"Bar Trattoria Il Porcino","categoria":"Osteria","address":"Via Oberdan","latitude":42.54792,"longitude":13.47805,"phone":"+393493847152","c":5554},
+{"id":"osm-n1826418884","name":"Serena","categoria":"Ristorante","address":"Via Rio Fucino 7","latitude":42.52934,"longitude":13.40963,"websiteURL":"http://www.ristoranteserenacampotosto.it/","facebook":"472568713540004","phone":"+390862900213","c":5439},
+{"id":"ov-f49c8772a2f74638","name":"Trattoria - Bar, Val Chiarino","categoria":"Osteria","address":"Via Statale, 4","latitude":42.51961,"longitude":13.42359,"phone":"+390862293084","c":5439},
+{"id":"ov-cc3267f442d349d4","name":"Bar Ristorante Monte Gorzano","categoria":"Ristorante","address":"Via Strada Provinciale, 15","latitude":42.59192,"longitude":13.44889,"facebook":"137076913069584","phone":"+393401876135","c":5554},
+{"id":"ov-dd764b9542ee4bf4","name":"Ristorante Bar Marinelli Loreta","categoria":"Bar","address":"Vicolo San Giorgio 1","latitude":42.55349,"longitude":13.46732,"facebook":"171890603010687","phone":"+393662820026","c":5554}
+]

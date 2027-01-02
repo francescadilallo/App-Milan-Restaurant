@@ -1,0 +1,9 @@
+[
+{"id":"ov-072859a0da064205","name":"Castello Degli Dei","categoria":"Ristorante","address":"Via Papa Giovanni Paolo II 14","latitude":38.38712,"longitude":16.1089,"instagramHandle":"castellodeglidei","websiteURL":"http://www.castellodeglidei.it/","phone":"+390966948249","c":6491,"hours":["12:00-15:00,19:30-24:00","12:00-15:00,19:30-24:00","12:00-15:00,19:30-24:00","12:00-15:00,19:30-24:00","12:00-15:00,19:30-24:00","12:00-15:00,19:30-24:00","12:00-15:00,19:30-24:00"],"hoursFrom":"site"},
+{"id":"ov-3d9f019c6b1e4ed3","name":"Ristorante Passo Del Mercante","categoria":"Ristorante","address":"Contrada Gallinaro, 1","latitude":38.38631,"longitude":16.17728,"facebook":"521043657937847","phone":"+393347631413","c":6447},
+{"id":"ov-8c75c8a343104035","name":"San Nicodemo Agriturismo","categoria":"Ristorante","address":"Contrada San Nicodemo","latitude":38.37355,"longitude":16.19076,"facebook":"513113572094497","phone":"+393351722026","c":6464},
+{"id":"ov-1aea426cce584af6","name":"Panificio Stilo Bruno","categoria":"Panetteria","address":"Via Aldo Moro","latitude":38.33179,"longitude":16.16546,"facebook":"1660823710885415","phone":"+390964385996","c":6440},
+{"id":"ov-0ca455976069409b","name":"La Scaletta","categoria":"Ristorante","address":"Via Francesco Florimo, 14","latitude":38.38527,"longitude":16.10816,"facebook":"231394997192236","phone":"+390966946390","c":6491},
+{"id":"osm-n5820418888","name":"Pane Amore e Fantasia","categoria":"Panetteria","address":"Via San Francesco da Paola 1","latitude":38.33242,"longitude":16.16001,"phone":"+390964385904","c":6440},
+{"id":"osm-n12154067264","name":"Ristorante da Cosimo","categoria":"Ristorante","address":"angolo, Via Aldo Moro, 1","latitude":38.33113,"longitude":16.16437,"facebook":"334340546658527","phone":"+393297211506","c":6440}
+]

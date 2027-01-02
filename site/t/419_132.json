@@ -1,0 +1,11 @@
+[
+{"id":"ov-c4461be527894d7e","name":"Ristorante La brace Vallepietra","categoria":"Ristorante","latitude":41.9167,"longitude":13.2333,"facebook":"1805692526348622","phone":"+390774899118","c":4736},
+{"id":"ov-a31277c47bf74e18","name":"Ristorante Da Romano","categoria":"Ristorante","address":"Piazza Italia, 1","latitude":41.92686,"longitude":13.23089,"facebook":"110512067959081","phone":"+393476030204","c":4736},
+{"id":"ov-a90e084e0d6e46f5","name":"Ristoro del Pellegrino","categoria":"Ristorante","address":"S.S. Trinità","latitude":41.92528,"longitude":13.23267,"facebook":"1454773561496470","phone":"+393471193181","c":4736},
+{"id":"ov-183f707404444df9","name":"Le Pezze Piane","categoria":"Ristorante","address":"S.p. Subiaco Vallepietra km 23.400","latitude":41.92622,"longitude":13.23135,"facebook":"2594665547228781","phone":"+390774899167","c":4736},
+{"id":"ov-1322aa7538fe45d7","name":"Ristorante \"PEZZE PIANE\"","categoria":"Ristorante","address":"Strada provinciale Subiaco-Vallepietra Km 23.400","latitude":41.91389,"longitude":13.22318,"facebook":"147713961905511","phone":"+390774899167","c":4736},
+{"id":"ov-28331da3efd24eb5","name":"Ristorante Simbrivio","categoria":"Ristorante","address":"Via SS. Trinita","latitude":41.92548,"longitude":13.23328,"tags":["italiana"],"facebook":"1560764187317753","phone":"+390774899019","c":4736},
+{"id":"ov-c37cdded298842d5","name":"Pizzeria D'Agnese","categoria":"Pizza","address":"Via Salvo D'Acquisto, 29","latitude":41.92558,"longitude":13.23111,"tags":["italiana"],"facebook":"449996568808102","phone":"+393478816062","c":4736},
+{"id":"ov-e9c0ca8081e0484e","name":"Civico 23","categoria":"Bar","address":"Via San Francesco, 23","latitude":41.9263,"longitude":13.23181,"facebook":"321996167669613","c":4736},
+{"id":"ov-6ff6e29ff9494dbc","name":"Ristorante La brace Vallepietra","categoria":"Ristorante","address":"Via Santa Triniga, 8","latitude":41.92545,"longitude":13.23286,"facebook":"1805692526348622","phone":"+390774899118","c":4736}
+]

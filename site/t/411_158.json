@@ -1,0 +1,9 @@
+[
+{"id":"osm-n703490191","name":"Sarni","categoria":"Ristorante","latitude":41.1915,"longitude":15.81334,"c":5832},
+{"id":"ov-886a69a6b1c64703","name":"Bar Fiore","categoria":"Bar","latitude":41.10484,"longitude":15.86001,"facebook":"110522133634916","phone":"+393925548376","c":6102},
+{"id":"osm-w34399581","name":"Agriturismo Il Sole","categoria":"Ristorante","address":"700, Via S. Stefano, km 8","latitude":41.19704,"longitude":15.8462,"tags":["regionale"],"facebook":"153019852139887","phone":"+393498410759","c":5832},
+{"id":"osm-n253724326","name":"Autogrill","categoria":"Ristorante","address":"Autostrada Canosa-Napoli 16","latitude":41.19277,"longitude":15.81239,"tags":["italiana","regionale"],"instagramHandle":"autogrill","websiteURL":"https://www.autogrill.it/","phone":"+39800069069","c":5832},
+{"id":"osm-w1270374199","name":"Terre di Gaudio","categoria":"Ristorante","address":"Contrada FALCONE","latitude":41.10708,"longitude":15.89572,"websiteURL":"https://www.terredigaudio.com/","facebook":"terredigaudio.it","phone":"+393917942924","c":6102},
+{"id":"osm-n3618142584","name":"Santa Lucia","categoria":"Ristorante","address":"Contrada Fora, 28 Strada Provinciale 143 dell'Ofanto","latitude":41.19714,"longitude":15.88065,"tags":["pesce"],"instagramHandle":"ristorante_santalucia_ceri","websiteURL":"http://www.santaluciacerignola.it/","facebook":"SantaLuciaRistoranteCerignola","phone":"+393760080221","c":5832},
+{"id":"ov-847a12905c2f4edf","name":"Masseria Cafora","categoria":"Pizza","address":"Strada Vicinale Santo Stefano, 8","latitude":41.19902,"longitude":15.85262,"tags":["pizza"],"websiteURL":"http://www.agriturismomasseriacafora.it/","facebook":"800072453512246","phone":"+393487196710","c":5832}
+]

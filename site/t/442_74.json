@@ -1,0 +1,14 @@
+[
+{"id":"osm-n9047898257","name":"Gran Viver","categoria":"Street Food","address":"Strada Provinciale Santa Lucia 20","latitude":44.23782,"longitude":7.40566,"websiteURL":"http://www.bargranviver.it/","facebook":"278031538669","phone":"+390171978462","c":562,"hours":["08:30-23:00","08:30-23:00","08:30-23:00","08:30-23:00","08:30-23:00","08:30-23:00","08:30-23:00"],"hoursFrom":"site"},
+{"id":"osm-n3851249458","name":"Ristorante Ca Di Rous","categoria":"Ristorante","address":"Corso Francia, 23","latitude":44.24185,"longitude":7.40057,"websiteURL":"https://www.hoteltroisetoiles.com/","facebook":"636745883418368","phone":"+390171978283","c":562},
+{"id":"osm-n1573468414","name":"Bar en Brinhola","categoria":"Caffè","address":"Frazione Brignola, 8","latitude":44.29668,"longitude":7.45273,"facebook":"546679508730075","phone":"+390171264022","c":670},
+{"id":"osm-n1446946910","name":"Bar Miramonti","categoria":"Caffè","address":"Sp22, 2","latitude":44.29324,"longitude":7.42929,"facebook":"161226197622088","phone":"+39017197241","c":711},
+{"id":"osm-n2451814441","name":"Ruota 2","categoria":"Ristorante","address":"Sp22, 4","latitude":44.29349,"longitude":7.42964,"websiteURL":"http://www.ristoranteruotadue.it/","facebook":"568333419862940","phone":"+39017197289","c":711},
+{"id":"ov-56c698c5d82f44af","name":"Ristorante dell'Aktiv Hotel Alpi Marittime","categoria":"Ristorante","address":"Strada Provinciale per S. Lucia 14","latitude":44.23759,"longitude":7.40547,"websiteURL":"http://www.hotelalpimarittime.it","phone":"+393355931749","c":562},
+{"id":"ov-ab15b536e7f04340","name":"Bar Fiocco di Neve","categoria":"Caffè","address":"Strada provinciale per santa lucia, 28","latitude":44.23528,"longitude":7.41085,"facebook":"145172902021966","c":562},
+{"id":"osm-n9106324497","name":"Al Drago Nero","categoria":"Caffè","address":"Via Circonvallazione 4","latitude":44.2683,"longitude":7.45622,"c":661},
+{"id":"ov-10a5744103e04f76","name":"Dragonera Osteria di Montagna","categoria":"Osteria","address":"Via Circonvallazione, 4","latitude":44.26819,"longitude":7.45638,"facebook":"1031758223352792","phone":"+393924242032","c":661},
+{"id":"osm-n6219357932","name":"Spada Reale","categoria":"Ristorante","address":"Via Massimo Barale 11","latitude":44.26952,"longitude":7.45649,"tags":["italiana"],"c":661},
+{"id":"ov-63ca13c1c7644f15","name":"Bar Ciot Tavola Calda","categoria":"Ristorante","address":"Via Ospedale, 59","latitude":44.24133,"longitude":7.40039,"facebook":"1722874034709725","phone":"+3901711870583","c":562},
+{"id":"ov-f97d7e1427ff4509","name":"Rifugio Esterate","categoria":"Bar","address":"tetti Cilia, Strada comunale Esterate, località Esterate","latitude":44.21759,"longitude":7.41421,"facebook":"100171564906269","phone":"+393478817137","c":562}
+]

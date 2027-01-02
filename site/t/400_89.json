@@ -1,0 +1,13 @@
+[
+{"id":"osm-n13195984004","name":"Sa Posta","categoria":"Pizza","latitude":40.04537,"longitude":8.90415,"tags":["pizza"],"c":7742},
+{"id":"osm-n13265546291","name":"Bar Centrale","categoria":"Caffè","address":"Piazza dell'emigrante, 4","latitude":40.08463,"longitude":8.91187,"facebook":"284132851704663","phone":"+390783651416","c":7670},
+{"id":"ov-00391906d6cb46b0","name":"Su Creccu","categoria":"Ristorante","address":"Strada Statale 388","latitude":40.02999,"longitude":8.99247,"tags":["italiana"],"websiteURL":"http://sucreccu.com/","facebook":"435771080506290","phone":"+393683084401","c":7648},
+{"id":"ov-a8734fb31dfe4cfe","name":"Sa Funtana Di Cossu Mose","categoria":"Pizza","address":"Via Brigata Sassari, 31","latitude":40.03285,"longitude":8.98688,"tags":["pizza"],"facebook":"1572845626320315","phone":"+39078466349","c":7648},
+{"id":"ov-f7e08b91786a48e1","name":"Panificio Pasticceria Loddo Nicola","categoria":"Pasticceria","address":"Via Giacomo Matteotti, 8","latitude":40.03806,"longitude":8.98373,"facebook":"139423842773439","phone":"+39078466254","c":7648},
+{"id":"ov-9887459037cb437b","name":"Agriturismo Satanchitta","categoria":"Ristorante","address":"Via Giuseppe Garibaldi, 1","latitude":40.04549,"longitude":8.90282,"websiteURL":"https://www.satanchitta.com/","facebook":"1391538414313975","phone":"+393406637316","c":7742},
+{"id":"osm-w294096648","name":"Pizzeria spaghetteria Sas Nughes","categoria":"Pizza","address":"Via Sas Nughes 5","latitude":40.03416,"longitude":8.90022,"tags":["pizza","regionale"],"facebook":"RistorantePizzeriaSasNughes","phone":"+390783462482","c":7681},
+{"id":"ov-22a01b662ec84304","name":"Panificio Dolce Pane","categoria":"Panetteria","address":"Via Savoia 2","latitude":40.0368,"longitude":8.9868,"phone":"+39078466205","c":7648},
+{"id":"ov-06cf5de2bd7347eb","name":"Bar Da Gigi","categoria":"Bar","address":"Via Tirso, 3","latitude":40.04559,"longitude":8.90265,"facebook":"352832805354146","phone":"+393283667923","c":7742},
+{"id":"ov-4dbd7883dda34365","name":"Home Restaurant L'agrifoglio","categoria":"Ristorante","address":"Via Umberto I 48","latitude":40.08355,"longitude":8.91271,"phone":"+393423738113","c":7670},
+{"id":"ov-8f607c3f79454483","name":"Murphys' Pub","categoria":"Pub","address":"Via Umberto, 81","latitude":40.03772,"longitude":8.98326,"facebook":"223908647654875","phone":"+39078466099","c":7648}
+]

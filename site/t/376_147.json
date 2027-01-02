@@ -1,0 +1,16 @@
+[
+{"id":"osm-n12971954216","name":"Duck Coffee","categoria":"Caffè","latitude":37.66563,"longitude":14.78119,"c":6804},
+{"id":"osm-n12971954257","name":"Bar Anfuso e Figli","categoria":"Caffè","latitude":37.6213,"longitude":14.7411,"c":6804},
+{"id":"osm-n14341142201","name":"Bar Jolly","categoria":"Bar","latitude":37.62266,"longitude":14.73988,"c":6804},
+{"id":"osm-n14341142202","name":"Bar Del Centro","categoria":"Bar","address":"Piazza A. Sciacca, 11","latitude":37.62272,"longitude":14.74013,"facebook":"106508271041450","phone":"+39093573396","c":6804},
+{"id":"ov-d6e05d016ac8470a","name":"Bar Pasticceria Oddo Graziano","categoria":"Pasticceria","address":"Piazza A. Sciacca, 28","latitude":37.62265,"longitude":14.73999,"facebook":"569824816438995","phone":"+390935917020","c":6804},
+{"id":"ov-9f765f2884ba4471","name":"Central Bar Leanza Fausto","categoria":"Ristorante","address":"Piazza Aristide Sciacca 11","latitude":37.62265,"longitude":14.74033,"phone":"+39093573576","c":6804},
+{"id":"ov-7189b9c9e90c4209","name":"Eden Pub","categoria":"Bar","address":"Piazza Duomo, 15","latitude":37.62373,"longitude":14.74003,"facebook":"104239417985640","phone":"+393335840053","c":6804},
+{"id":"ov-217afd762c3846d8","name":"Agriturismo Conte Ruggero","categoria":"Ristorante","address":"Ss 121","latitude":37.65177,"longitude":14.72625,"tags":["italiana"],"websiteURL":"http://www.agriturismoconteruggero.it/","facebook":"676219505862429","phone":"+393808970441","c":6813},
+{"id":"ov-4e586164f6814228","name":"Agriturismo Conte Ruggero","categoria":"Ristorante","address":"Ss 121","latitude":37.65053,"longitude":14.73129,"tags":["italiana"],"websiteURL":"http://www.agriturismoconteruggero.it/","facebook":"676219505862429","phone":"+393808970441","c":6813},
+{"id":"ov-1c1910a1fd2b46f6","name":"Al Purgatorio","categoria":"Ristorante","address":"Via Cesare Battisti 36","latitude":37.62361,"longitude":14.73968,"instagramHandle":"ristorante_alpurgatorio","websiteURL":"https://www.ristorantealpurgatorio.it/","phone":"+3909351808572","c":6804},
+{"id":"ov-c137102ce4524e5b","name":"Tabacchi Giammarco Gulisano","categoria":"Caffè","address":"Via Giuseppe Fiorenza, 49","latitude":37.62191,"longitude":14.74127,"facebook":"812528978904705","phone":"+39093573237","c":6804},
+{"id":"ov-8b55549013944464","name":"La Creperia","categoria":"Pasticceria","address":"Via Giuseppe Garibaldi, 5","latitude":37.62276,"longitude":14.74018,"facebook":"232377810444071","c":6804},
+{"id":"ov-07d499ac3ef64442","name":"La Panetteria Del Viale","categoria":"Panetteria","address":"Via Lazio, 123","latitude":37.61985,"longitude":14.74195,"facebook":"531400374023031","phone":"+39093573022","c":6804},
+{"id":"ov-ea3ce97f6e03425e","name":"Coffee Shop di Elena Paratore","categoria":"Caffè","address":"Via Umberto I, 57","latitude":37.62135,"longitude":14.74096,"facebook":"Coffee-Shop-di-Elena-Paratore-426303467819461","phone":"+393205531377","c":6804}
+]

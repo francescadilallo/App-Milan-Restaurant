@@ -1,0 +1,17 @@
+[
+{"id":"ov-080b341460794c0d","name":"Circolo Stella","categoria":"Bar","latitude":41.23284,"longitude":15.01125,"facebook":"1556711687896037","c":5167},
+{"id":"ov-d3f884933d3c4f14","name":"La Brocca","categoria":"Bar","address":"Corso Vittorio Emanuele III, 15","latitude":41.23473,"longitude":15.01065,"facebook":"104511324381453","phone":"+393334048033","c":5167},
+{"id":"ov-2f1c135447c94ddb","name":"Bar Massimo e le Favole di Pina","categoria":"Bar","address":"Corso Vittorio Emanuele, 20","latitude":41.29754,"longitude":15.08511,"facebook":"607980799565999","phone":"+390824960520","c":4993},
+{"id":"ov-7e528f221fdc4cf9","name":"Ristorante Bar Il Commentatore di Parrella Roldano","categoria":"Bar","address":"Piazza Giovanni Xxiii 17","latitude":41.23461,"longitude":15.00558,"phone":"+390825849620","c":5167},
+{"id":"ov-cc97d9bbac874284","name":"Il Commendatore Irish Pub","categoria":"Caffè","address":"Piazza Papa Giovanni XXIII 17","latitude":41.23444,"longitude":15.00703,"phone":"+390825849620","c":5167},
+{"id":"ov-8b1ac884d6c04213","name":"Il Commendatore","categoria":"Pub","address":"Piazza Papa Giovanni XXIII, 17","latitude":41.23492,"longitude":15.0053,"facebook":"123270724735494","phone":"+390825849620","c":5167},
+{"id":"ov-f380aeb30d004472","name":"Agriturismo Le Bolle","categoria":"Ristorante","address":"Strada Malvizza di Sopra, 92","latitude":41.25371,"longitude":15.06515,"tags":["italiana"],"websiteURL":"http://www.agriturismolebolle.it/","facebook":"964975733589797","phone":"+393475886785","c":5199},
+{"id":"ov-d69bd91a0d274d31","name":"La Cascata","categoria":"Pizza","address":"Via 25 Aprile 1","latitude":41.23472,"longitude":15.00533,"tags":["pizza"],"phone":"+390825849549","c":5167},
+{"id":"ov-e454a77cb4d64f5e","name":"Tenuta Monte San Silvestro","categoria":"Ristorante","address":"Via Petrini, 16","latitude":41.23203,"longitude":15.00811,"tags":["italiana"],"websiteURL":"http://www.ristorantecongusto.it/","facebook":"103412014593396","phone":"+393387791114","c":5167},
+{"id":"ov-902900c431ed4315","name":"Pasticceria Del Viscovo","categoria":"Pasticceria","address":"Via Sandro Pertini","latitude":41.23205,"longitude":15.00812,"facebook":"509542682485816","phone":"+393425081926","c":5167},
+{"id":"ov-840e79f2e19e417d","name":"Ristorante La Cascata","categoria":"Ristorante","address":"Via XXV Aprile, 9","latitude":41.23592,"longitude":15.00994,"tags":["italiana"],"facebook":"468334849885803","phone":"+390825849549","c":5167},
+{"id":"ov-14bd46a36fec492d","name":"Borgo Paradiso","categoria":"Ristorante","address":"Viale Cesare Battisti 22","latitude":41.23392,"longitude":15.00909,"instagramHandle":"borgoparadiso","websiteURL":"http://borgoparadiso.altervista.org/","phone":"+393716259529","c":5167},
+{"id":"ov-ea14e6b83fbf4079","name":"Lo Chalet dei Viaggi","categoria":"Ristorante","address":"Viale Europa, 44","latitude":41.23264,"longitude":15.00437,"facebook":"331521773636814","phone":"+390825849765","c":5167},
+{"id":"ov-a73231cdf75a4579","name":"• Bar Capricci •","categoria":"Pizza","address":"Viale Roma, 22","latitude":41.29789,"longitude":15.0835,"tags":["pizza"],"facebook":"112249310538529","phone":"+390824960115","c":4993},
+{"id":"ov-af4af698e2d8473f","name":"Pizzeria D'asporto Di Ivo Cristino","categoria":"Pizza","address":"Viale della Rimembranza 8","latitude":41.23438,"longitude":15.00732,"tags":["pizza"],"phone":"+390825849754","c":5167}
+]

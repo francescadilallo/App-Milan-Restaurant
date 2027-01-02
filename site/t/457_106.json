@@ -1,0 +1,9 @@
+[
+{"id":"osm-n1436592585","name":"Trattoria Le Fontane","categoria":"Osteria","address":"Via Briano","latitude":45.71487,"longitude":10.66334,"tags":["regionale","dehor","accessibile"],"phone":"+39036571057","hours":["08:00-21:00","08:00-21:00","08:00-21:00","08:00-21:00","08:00-21:00","08:00-21:00","08:00-21:00"],"c":2151},
+{"id":"osm-n1918417363","name":"Paradiso","categoria":"Pizza","address":"Via Muslone 48","latitude":45.70664,"longitude":10.68579,"tags":["pizza"],"websiteURL":"https://www.paradisogarda.it/gardasee/Pizzeria-Restaurant.html/","facebook":"1618275901825680","phone":"+39036571223","hours":["18:30-22:30",null,"18:30-22:30","18:30-22:30","18:30-22:30","12:00-14:00,18:30-22:30","12:00-14:00,18:30-22:30"],"c":2151},
+{"id":"osm-n12529046830","name":"Cuba Caffe","categoria":"Caffè","latitude":45.78236,"longitude":10.61749,"c":2173},
+{"id":"osm-n4510125636","name":"Al Borgo di Cima Rest","categoria":"Ristorante","latitude":45.78063,"longitude":10.62995,"tags":["local"],"websiteURL":"https://www.alborgocimarest.it","phone":"+390365388120","c":2173},
+{"id":"osm-w842640919","name":"Al Vecchio Mulino Agriturismo","categoria":"Ristorante","latitude":45.72438,"longitude":10.63797,"tags":["italiana"],"c":2151},
+{"id":"osm-w197032547","name":"Rifugio Malga Corva / Scoiattolo","categoria":"Ristorante","address":"Località Cima Rest","latitude":45.77369,"longitude":10.62896,"facebook":"620998228015494","phone":"+393337411846","c":2173},
+{"id":"osm-n4099692118","name":"Locanda La Genzianella","categoria":"Ristorante","address":"Via Dei Patrioti 40","latitude":45.73337,"longitude":10.63986,"tags":["regionale"],"phone":"+39036571133","c":2151}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"osm-n2451723487","name":"Laghetto","categoria":"Caffè","latitude":46.01317,"longitude":8.80742,"tags":["dehor"],"websiteURL":"https://laghettodiastano.ch/","hours":["09:00-20:00","09:00-20:00","09:00-20:00","09:00-20:00","09:00-20:00","09:00-20:00","09:00-20:00"],"c":1401},
+{"id":"osm-n14426044748","name":"Cavagnin - Café, Thé, Chocolat","categoria":"Caffè","latitude":46.01822,"longitude":8.80402,"c":1401},
+{"id":"osm-n3940146238","name":"Agriturismo Le Gemelle","categoria":"Ristorante","latitude":46.05659,"longitude":8.82476,"tags":["regionale"],"c":1397},
+{"id":"osm-n4450336909","name":"Rifugio Dumenza","categoria":"Ristorante","latitude":46.03267,"longitude":8.80884,"tags":["regionale"],"phone":"+393484768271","c":1401},
+{"id":"osm-w132706368","name":"Ristorante-Ostello Vetta Monte Lema","categoria":"Ristorante","latitude":46.04089,"longitude":8.83537,"tags":["regionale","dehor"],"websiteURL":"https://www.montelema.ch/risto.php?m=3&s=1","phone":"+41919671353","c":1397},
+{"id":"osm-n4856387734","name":"Agriturismo Kedo","categoria":"Ristorante","address":"Via Addolorata","latitude":46.07601,"longitude":8.81667,"tags":["dehor"],"phone":"+390332568501","c":1397},
+{"id":"ov-4ef4505376284c98","name":"BARCHET Ristorante","categoria":"Ristorante","address":"Via Leonardo da Vinci, 1","latitude":46.07064,"longitude":8.82734,"websiteURL":"http://www.monteviasco.it/","facebook":"204044926311737","phone":"+393488839418","c":1397},
+{"id":"ov-abea26d820214de5","name":"Trattoria Pizzeria Stella Alpina","categoria":"Pizza","address":"Via alla Svizzera, 5","latitude":46.07568,"longitude":8.80786,"tags":["italiana"],"facebook":"262927757193127","phone":"+393406633207","c":1473},
+{"id":"osm-n4373727498","name":"Il Vecchio Circolo","categoria":"Ristorante","address":"Via dei Caduti 9","latitude":46.07073,"longitude":8.82822,"tags":["regionale"],"phone":"+390332568529","c":1397},
+{"id":"ov-01dbd00a30c04156","name":"Ristorante Il Camoscio Bellavista","categoria":"Ristorante","address":"v. Nostra Signora Della Serta","latitude":46.07147,"longitude":8.82674,"tags":["italiana"],"facebook":"284827888215195","phone":"+393759191711","c":1397}
+]

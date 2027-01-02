@@ -1,0 +1,4 @@
+[
+{"id":"ov-1569991696724004","name":"Penny","categoria":"Ristorante","address":"Strada Provinciale ex Strada Statale 580","latitude":40.51676,"longitude":16.81464,"tags":["italiana"],"instagramHandle":"penny.italia","websiteURL":"https://www.penny.it","c":5921,"hours":["08:00-20:00","08:00-20:00","08:00-20:00","08:00-20:00","08:00-20:00","08:00-20:00",null],"hoursFrom":"site"},
+{"id":"osm-n11293310012","name":"Caffetteria Del Donno","categoria":"Caffè","address":"Km. 17.200, Strada Statale 580, Ginosa, TA 74013","latitude":40.51182,"longitude":16.81848,"facebook":"1409876845894837","phone":"+390998295777","c":5921}
+]

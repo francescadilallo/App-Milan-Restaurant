@@ -1,0 +1,11 @@
+[
+{"id":"ov-e7e446f11cb447c0","name":"Canopia Habitat Gastronomico","categoria":"Ristorante","address":"Via Francesco Paolo Perez, 106","latitude":38.107,"longitude":13.53296,"tags":["italiana"],"instagramHandle":"canopia_habitatgastronomico","websiteURL":"https://www.canopia.it/","facebook":"111042740359782","phone":"+39091904701","c":6609,"hours":["18:30-23:00","18:30-23:00","18:30-23:00","18:30-23:00","18:30-23:00","12:30-15:00,18:30-23:00","12:30-15:00,18:30-23:00"],"hoursFrom":"site"},
+{"id":"osm-n14231731201","name":"Ipoocampo Food, Drink, Sea","categoria":"Bar","latitude":38.11325,"longitude":13.52086,"tags":["deli","italiana"],"c":6548},
+{"id":"osm-n1464371251","name":"Mongerbino","categoria":"Ristorante","latitude":38.11816,"longitude":13.50881,"c":6548},
+{"id":"ov-5d20a8ed8e954cfd","name":"Antica Residenza Don Ciccio","categoria":"Ristorante","address":"Via Consona Monte 14","latitude":38.10119,"longitude":13.50863,"tags":["italiana"],"phone":"+39091968960","c":6548},
+{"id":"ov-f3ed1e18d80a4763","name":"Posteggio 45","categoria":"Caffè","address":"Via Fiume D'Italia, 71a","latitude":38.10634,"longitude":13.50038,"facebook":"242363322441125","phone":"+393336837716","c":6548},
+{"id":"ov-9211998dd4ba48fc","name":"Pineta Club Altavilla","categoria":"Ristorante","address":"Via Fiume d'Italia, 35, 90011 Bagheria PA, Italia","latitude":38.10722,"longitude":13.50113,"facebook":"381814385633272","phone":"+3281022529","c":6548},
+{"id":"ov-bed62c02bc634f48","name":"Kalambaca","categoria":"Pizza","address":"Via Fiume d'Italia, 9, 90011 Bagheria PA, Italia","latitude":38.10678,"longitude":13.5006,"tags":["pizza"],"facebook":"342899782560668","phone":"+390917864294","c":6548},
+{"id":"osm-n1863095348","name":"bar Mongerbino","categoria":"Ristorante","address":"Via Francesco Paolo Perez 91","latitude":38.11685,"longitude":13.51061,"phone":"+39091955532","c":6548},
+{"id":"ov-de0fe8eb6d0f4c5b","name":"Bar Pizzeria Mongerbino","categoria":"Pizza","address":"Via Francesco Perez 91","latitude":38.11577,"longitude":13.51551,"tags":["pizza"],"facebook":"485435464866108","phone":"+39091955532","c":6548}
+]

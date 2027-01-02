@@ -1,0 +1,13 @@
+[
+{"id":"osm-w204462595","name":"Begnama","categoria":"Ristorante","latitude":44.58369,"longitude":9.30372,"c":1292},
+{"id":"osm-n11987952254","name":"Agriturismo Villacella","categoria":"Ristorante","address":"5","latitude":44.50083,"longitude":9.37233,"tags":["regionale","genovese","vegetariano","senza glutine"],"phone":"+393489101010","c":1288},
+{"id":"ov-24e70436abca464e","name":"Trattoria Al Valico","categoria":"Osteria","address":"Strada Provinciale del Fregarolo 3","latitude":44.51643,"longitude":9.31509,"websiteURL":"http://www.trattoriaalvalico.it/","phone":"+393934869352","c":1264},
+{"id":"osm-w204444307","name":"Bar Trattoria AL VALICO","categoria":"Osteria","address":"Strada provinciale n. 48 del Fregarolo","latitude":44.51867,"longitude":9.32235,"tags":["regionale"],"websiteURL":"https://www.trattoriaalvalico.com/","facebook":"1167240556637361","phone":"+393934869352","c":1264},
+{"id":"osm-n4307715368","name":"Bar Val D'Aveto","categoria":"Bar","address":"Via Capoluogo, 6","latitude":44.52617,"longitude":9.38548,"websiteURL":"http://www.valdaveto.net","facebook":"162495620474463","phone":"+3901851970093","c":1288},
+{"id":"ov-f39784faf1f04f5a","name":"Mordi & Fuggi","categoria":"Bar","address":"Via Monte Ortigara, 47","latitude":44.54575,"longitude":9.30487,"facebook":"1394508207261782","phone":"+393924771655","c":1264},
+{"id":"ov-031674cf226149f0","name":"Oasi Bianca Bar","categoria":"Bar","address":"Via Padre Giuliani 31","latitude":44.54686,"longitude":9.30445,"phone":"+39010952374","c":1264},
+{"id":"osm-n3600098910","name":"Ristorante Tomasi","categoria":"Ristorante","address":"Via Relama 61","latitude":44.55664,"longitude":9.30861,"phone":"+39010952032","c":1292},
+{"id":"osm-n440629894","name":"Bar degli amici","categoria":"Bar","address":"Via Roma 10","latitude":44.52614,"longitude":9.38599,"phone":"+390185870000","c":1288},
+{"id":"osm-n4629935789","name":"american","categoria":"Bar","address":"Via Roma, 14","latitude":44.52605,"longitude":9.3862,"facebook":"102082968517847","phone":"+393805231499","c":1288},
+{"id":"ov-a9c584c7baa84a8b","name":"U Furna'","categoria":"Panetteria","address":"Via Roma, 4","latitude":44.52586,"longitude":9.38492,"websiteURL":"http://www.panificioufurna.it/","facebook":"1737277679851030","phone":"+390185870024","c":1288}
+]

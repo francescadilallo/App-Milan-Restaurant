@@ -1,0 +1,11 @@
+[
+{"id":"osm-n915399678","name":"Chiosco al Lago Ballano","categoria":"Caffè","latitude":44.36839,"longitude":10.10295,"c":3716},
+{"id":"osm-n2063544232","name":"Bar Valter","categoria":"Caffè","address":"Piazza Fiera Grossa 10","latitude":44.36964,"longitude":10.13714,"phone":"+390521890143","c":3716},
+{"id":"ov-f81b88f613aa408c","name":"Agriturismo Ca' D'archimede","categoria":"Ristorante","address":"Piazza Fontana di Mezzo, 10","latitude":44.39759,"longitude":10.10498,"facebook":"164293406918362","c":3716},
+{"id":"ov-5ddcd9af03cd46ba","name":"Trattoria Pizzeria Mirca","categoria":"Pizza","address":"Sp74, 177","latitude":44.37043,"longitude":10.1362,"tags":["italiana"],"websiteURL":"http://www.comune.monchio-delle-corti.pr.it/index.php?option=com_content&view=article&id=94%3Arigoso-bar-trattoria-pizzeria-qmircaq&catid=50%3Abar-e-ristoranti&Itemid=76","facebook":"349349295419152","phone":"+390521890127","c":3716},
+{"id":"ov-931a53b2d9f44176","name":"Ostaria Dl'andrea","categoria":"Ristorante","address":"Strada Provinciale del Confine Massese 123","latitude":44.39572,"longitude":10.12015,"tags":["italiana"],"instagramHandle":"ostaria_dl_andrea","websiteURL":"https://www.visitmonchiodellecorti.it/ostaria-dl-andrea/","phone":"+393401784266","c":3716},
+{"id":"osm-n575732774","name":"Agriturismo Valle dei Cavalieri","categoria":"Ristorante","address":"Via Caduti 25 novembre 46","latitude":44.36274,"longitude":10.19341,"instagramHandle":"coopvalledeicavalieri","websiteURL":"https://valledeicavalieri.it","facebook":"451536834902626","phone":"+390522892346","c":3781},
+{"id":"ov-35e24582edc9483c","name":"La Baràca - Lagastrello","categoria":"Ristorante","address":"Via Lagastrello, 6","latitude":44.34278,"longitude":10.13284,"facebook":"981000505095339","phone":"+393297449240","c":4142},
+{"id":"osm-n13300362318","name":"Circolo Arci Il Capriolo","categoria":"Ristorante","address":"Via dei Cavalieri, 6","latitude":44.39818,"longitude":10.10635,"facebook":"399642210093677","phone":"+3905211627345","c":3716},
+{"id":"osm-w168389666","name":"Ristorante La Montanara","categoria":"Ristorante","address":"Via della Pianella, 2","latitude":44.37695,"longitude":10.1748,"tags":["italiana"],"websiteURL":"http://maidireviaggi.forumfree.it/?t=8631740","facebook":"203525033035608","phone":"+390522892103","c":3781}
+]

@@ -1,0 +1,14 @@
+[
+{"id":"osm-n13243575834","name":"Venilà","categoria":"Ristorante","latitude":43.22183,"longitude":12.92992,"tags":["regionale"],"c":4064},
+{"id":"ov-368eb65e2fb0497a","name":"Panetteria Bar Pizzeria Pasticceria LA SPIGA","categoria":"Pasticceria","latitude":43.25312,"longitude":12.94954,"facebook":"1577509629138387","phone":"+390737889657","c":4064},
+{"id":"ov-f387c9a7f6de43a0","name":"“Ristorante La Cantinella” (Esanatoglia)","categoria":"Ristorante","address":"Corso Italia, 9","latitude":43.25446,"longitude":12.94933,"tags":["italiana"],"facebook":"795927880482685","phone":"+390737889585","c":4064},
+{"id":"ov-b8775b6542c64e34","name":"Pizzeria Sibylla","categoria":"Pizza","address":"LOC, Località Bresciano, snc","latitude":43.25188,"longitude":12.96523,"tags":["italiana"],"facebook":"496017520411037","phone":"+390737889140","c":4064},
+{"id":"ov-3eff1bf043b34ca7","name":"Bar Dello Sport","categoria":"Ristorante","address":"Largo Portanuova 9","latitude":43.25232,"longitude":12.94952,"phone":"+393404927843","c":4064},
+{"id":"ov-1c68bf56b20d4ccf","name":"IL Baretto","categoria":"Bar","address":"Località Bresciano","latitude":43.2504,"longitude":12.97039,"facebook":"1449536208662185","phone":"+390737881154","c":4064},
+{"id":"ov-895b8f6ad6664679","name":"Agriturismo \"Il Casato\"","categoria":"Ristorante","address":"Località Vasconi, 11A","latitude":43.22051,"longitude":12.99299,"websiteURL":"http://www.agriturismo-marche-il-casato.it/","facebook":"407848949420873","phone":"+390737642077","c":4057},
+{"id":"ov-d5e5866a9c3e452d","name":"Tevi's Bar","categoria":"Bar","address":"Piazza Giuseppe Garibaldi, 22","latitude":43.25262,"longitude":12.94899,"facebook":"1900634876687102","c":4064},
+{"id":"ov-ce2e729304fb40d6","name":"Bar Centrale Esa","categoria":"Cocktail Bar","address":"Piazza Giuseppe Garibaldi, 8","latitude":43.25251,"longitude":12.94888,"facebook":"878074135563709","phone":"+390737889166","c":4064},
+{"id":"ov-ddfb2e4bf3874ec6","name":"Pizzeria Provenza","categoria":"Pizza","address":"Via Roma, 19","latitude":43.25234,"longitude":12.95045,"tags":["pizza"],"instagramHandle":"pizzeria_provenza_ristorante","websiteURL":"https://pizzeriaprovenza.com/","facebook":"924275510987370","phone":"+390737889614","c":4064},
+{"id":"ov-e579d786b2f54693","name":"Monte Corsegno","categoria":"Bar","address":"Via Roma, 57","latitude":43.25258,"longitude":12.95337,"facebook":"925033114230333","c":4064},
+{"id":"ov-d37de2dc5c504501","name":"Le Vene, Pesce & Piu","categoria":"Ristorante","address":"Via san' Ubaldo, 34","latitude":43.24542,"longitude":12.93554,"websiteURL":"http://www.levene.eu/","facebook":"368638779663861","phone":"+393701608855","c":4064}
+]

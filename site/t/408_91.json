@@ -1,0 +1,20 @@
+[
+{"id":"osm-n590910474","name":"Albergo Vallicciola","categoria":"Ristorante","latitude":40.85032,"longitude":9.15286,"c":7609},
+{"id":"ov-b44187ddeba74eb1","name":"Ristorante Li Mulini","categoria":"Ristorante","address":"Loc. Li Mulini","latitude":40.8823,"longitude":9.14423,"tags":["italiana"],"facebook":"207352519878261","phone":"+393771375309","c":7609},
+{"id":"ov-0d1a2941a6d24ef0","name":"Ristorante Park Hotel","categoria":"Ristorante","address":"Parco Delle Rimembranze","latitude":40.89871,"longitude":9.1043,"phone":"+390796391425","c":7609},
+{"id":"ov-4a9bd144b67b4083","name":"Li Tre Funtani","categoria":"Ristorante","address":"Sv","latitude":40.88746,"longitude":9.13859,"tags":["italiana"],"facebook":"196195877211954","phone":"+393402151702","c":7609},
+{"id":"ov-9d8827d7dc6f49aa","name":"VANILLAdelights&coffee","categoria":"Caffè","address":"Via Asilo, 24","latitude":40.89977,"longitude":9.10291,"facebook":"1636227316437650","c":7609},
+{"id":"ov-6f3a5ef6f37949b8","name":"Panificio Manconi di Manconi Pietro & C.","categoria":"Panetteria","address":"Via Deledda Grazia","latitude":40.89759,"longitude":9.10029,"phone":"+39079670913","c":7609},
+{"id":"ov-e5aef32dfd2040dd","name":"Pizzeria Xxi Secolo","categoria":"Pizza","address":"Via Giovanni Maria Angioj 25","latitude":40.89765,"longitude":9.10059,"tags":["pizza"],"phone":"+39079660918","c":7609},
+{"id":"ov-cf7810c337454df2","name":"Soledirena","categoria":"Ristorante","address":"Via Mannucciu - Località Rena Majore","latitude":40.88237,"longitude":9.11865,"tags":["italiana"],"facebook":"102534842128837","phone":"+393920750504","c":7609},
+{"id":"ov-b8680f003535413e","name":"Ristobottega Licosiboni didaniela","categoria":"Ristorante","address":"Via Monsignor Morera, 12","latitude":40.89856,"longitude":9.10123,"facebook":"108313707370612","phone":"+390794130879","c":7609},
+{"id":"ov-4fff4bcdd9d1494d","name":"Ristorante La Lampara","categoria":"Ristorante","address":"Via Sandro Pertini 20","latitude":40.89448,"longitude":9.11164,"tags":["pesce"],"phone":"+390789741093","c":7609},
+{"id":"ov-37701809ef2147a1","name":"Glimmer Caffè Bistrot","categoria":"Caffè","address":"Via Stazione Vecchia","latitude":40.89811,"longitude":9.10401,"websiteURL":"http://www.overplace.com/glimmer-caffe-bistrot-bar-tempio-pausania","phone":"+39079670257","c":7609},
+{"id":"ov-4e69921d5e254683","name":"Bonvicino Ristorante Pizzeria Di Quargenti Francesco","categoria":"Pizza","address":"Via Tempio, 39","latitude":40.8927,"longitude":9.10615,"tags":["italiana"],"facebook":"611939448819038","phone":"+39079674065","c":7609},
+{"id":"ov-5c3fe4a75b074991","name":"La Locanda","categoria":"Ristorante","address":"Via Vittorio Bachelet 12","latitude":40.8956,"longitude":9.10419,"tags":["italiana"],"phone":"+39079400131","c":7609},
+{"id":"ov-e0a8f0212e42453e","name":"Avenida","categoria":"Bar","address":"Viale Don Luigi Sturzo, 28","latitude":40.89825,"longitude":9.10816,"facebook":"101900871947016","phone":"+393407994938","c":7609},
+{"id":"ov-ba5786896a314b23","name":"Il Pizzicotto","categoria":"Pizza","address":"Viale Don Sturzo, 22","latitude":40.89891,"longitude":9.10831,"tags":["pizza"],"websiteURL":"http://www.pizzatempiopausania.com/","facebook":"602673776467772","phone":"+393475046372","c":7609},
+{"id":"ov-85498190bdb14b47","name":"La Baita Limbara","categoria":"Ristorante","address":"Viale dell'Arma Azzurra, Monte Limbara, SP51","latitude":40.85171,"longitude":9.15222,"tags":["italiana"],"facebook":"102883994656160","phone":"+393938019224","c":7609},
+{"id":"ov-3727e0c381ae42fc","name":"La Quercia Cafè","categoria":"Bar","address":"Zona Industriale","latitude":40.89565,"longitude":9.14416,"facebook":"124810637874051","phone":"+39079648032","c":7609},
+{"id":"ov-6dad60db6ea14bbe","name":"Shardamisu","categoria":"Pasticceria","address":"Zona Industriale lotto, 650","latitude":40.89302,"longitude":9.14198,"facebook":"106181354308596","phone":"+393472437180","c":7609}
+]

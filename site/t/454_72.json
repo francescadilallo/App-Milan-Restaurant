@@ -1,0 +1,17 @@
+[
+{"id":"osm-w195931835","name":"Il Casotto","categoria":"Bar","latitude":45.43135,"longitude":7.24095,"tags":["dehor"],"hours":["07:30-20:30","07:30-20:30","07:30-20:30","07:30-20:30","07:30-20:30","07:30-20:30","07:30-20:30"],"c":71},
+{"id":"osm-n4342975239","name":"Posto Tappa GTA - Pizzeria Fonti Minerali","categoria":"Pizza","latitude":45.43006,"longitude":7.25049,"c":71},
+{"id":"ov-0fd35cac5de1412d","name":"Ristorante Le Tre Levanne","categoria":"Ristorante","latitude":45.43247,"longitude":7.231,"tags":["italiana"],"facebook":"220797064716630","c":71},
+{"id":"osm-n3722725574","name":"Bar Casa Bianca","categoria":"Caffè","address":"10","latitude":45.43142,"longitude":7.25288,"tags":["regionale"],"c":71},
+{"id":"osm-w195932004","name":"Chalet del Lago","categoria":"Ristorante","address":"10","latitude":45.43211,"longitude":7.23654,"tags":["dehor"],"instagramHandle":"chalet_del_lago_ceresole","websiteURL":"https://chalet-ceresolereale.it/","facebook":"ChaletdelLagoCeresoleReale","phone":"+390124953128","hoursText":"Apr28-Nov29","c":71},
+{"id":"osm-n4397509010","name":"Caffè Moretti","categoria":"Caffè","address":"12","latitude":45.43235,"longitude":7.23249,"phone":"+393518176895","c":71},
+{"id":"osm-n11053292202","name":"Caffè Gelateria Blanchetti","categoria":"Gelateria","address":"13","latitude":45.43352,"longitude":7.25788,"tags":["regionale","panini","gelato","caffetteria","dessert","breakfast"],"c":71},
+{"id":"osm-w68642766","name":"La Genzianella","categoria":"Ristorante","address":"18","latitude":45.43185,"longitude":7.24702,"tags":["italiana","regionale","accessibile"],"facebook":"522591237816081","phone":"+390124953131","c":71},
+{"id":"ov-e726203a9c7b4a6b","name":"Stella Alpina - Pensione Ristorante","categoria":"Ristorante","address":"Borgata Crose, 1","latitude":45.43132,"longitude":7.24876,"websiteURL":"http://pensionestellalpina.wordpress.com/","facebook":"240895766031278","phone":"+390124953132","c":71},
+{"id":"ov-9df2964028e24094","name":"Rifugio Le Fonti Minerali","categoria":"Pizza","address":"Borgata Fonti Minerali 1","latitude":45.43011,"longitude":7.25083,"tags":["pizza"],"instagramHandle":"lefontiminerali","websiteURL":"http://www.fontiminerali.com/","phone":"+393477110309","c":71},
+{"id":"ov-6a8f293138ba4933","name":"Ristorante La Genzianella Ceresole Reale","categoria":"Ristorante","address":"Borgata Montone 18","latitude":45.43348,"longitude":7.25722,"phone":"+390124953110","c":71},
+{"id":"ov-6b9b066b17d14d10","name":"Baretto Summer Camp","categoria":"Ristorante","address":"Borgata Pian della Balma","latitude":45.4314,"longitude":7.24095,"facebook":"104978242299159","phone":"+393396910240","c":71},
+{"id":"osm-n4343009603","name":"La Lanterna del Duca","categoria":"Ristorante","address":"Borgata Villa 11","latitude":45.44129,"longitude":7.21011,"phone":"+393445713936","c":71},
+{"id":"osm-n12617744864","name":"Stella Alpina","categoria":"Ristorante","address":"Borgata Villa 13","latitude":45.44227,"longitude":7.20921,"websiteURL":"http://pensionestellalpina.wordpress.com/","phone":"+390124953154","c":71},
+{"id":"osm-w68528058","name":"Bar Ristorante Pizzeria \"La Baita\"","categoria":"Pizza","address":"Località Foiere","latitude":45.44938,"longitude":7.20005,"facebook":"LaBaitadiCeresoleReale","phone":"+393409394374","c":71}
+]

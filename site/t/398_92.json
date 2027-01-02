@@ -1,0 +1,20 @@
+[
+{"id":"osm-w1222539851","name":"Presetu Agrifood","categoria":"Ristorante","latitude":39.86984,"longitude":9.23585,"c":7655},
+{"id":"osm-w295159026","name":"Agriturismo Su Zippiri","categoria":"Ristorante","latitude":39.8606,"longitude":9.21359,"c":7655},
+{"id":"ov-237b79f76c324dcf","name":"Sadali , Strada Statale 198","categoria":"Bar","latitude":39.81753,"longitude":9.27139,"facebook":"334719530342729","c":7841},
+{"id":"osm-w295510268","name":"Al Bar di Su","categoria":"Ristorante","address":"Ca It","latitude":39.8174,"longitude":9.27154,"facebook":"133070177374457","phone":"+393404706479","c":7841},
+{"id":"ov-0f9bac7677204d4e","name":"Miramonti Seulo","categoria":"Ristorante","address":"Localita.Gennesaluna Number 1","latitude":39.86997,"longitude":9.23567,"instagramHandle":"hotelmiramontiseulo","websiteURL":"http://www.hotelmiramontiseulo.it","phone":"+39078258130","c":7655},
+{"id":"ov-80613ba7151b4aee","name":"Agriturismo S'Armidda","categoria":"Ristorante","address":"Località Bau Asei","latitude":39.88826,"longitude":9.21936,"phone":"+39078258308","c":7655},
+{"id":"ov-a80e555eef0f42d6","name":"Panedolci SECCI Stefano","categoria":"Panetteria","address":"Via Ospitone, 107","latitude":39.86864,"longitude":9.23822,"facebook":"626028614268643","phone":"+393332500389","c":7655},
+{"id":"ov-566786ac6bb245c4","name":"Kòru Agri Risto Pizzeria","categoria":"Pizza","address":"Via Piave 3","latitude":39.81417,"longitude":9.27317,"phone":"+393461240842","c":7841},
+{"id":"osm-n11465343383","name":"Bar Gelateria Locci Giancarlo","categoria":"Gelateria","address":"Via Roma 4","latitude":39.87096,"longitude":9.23343,"phone":"+39078258343","c":7655},
+{"id":"ov-656b9ee5508f46d0","name":"Ristorante Pizzeria Da Salvatore","categoria":"Pizza","address":"Via Roma 5","latitude":39.81765,"longitude":9.27716,"phone":"+39078254636","c":7841},
+{"id":"osm-n11401184177","name":"Bar Santino","categoria":"Caffè","address":"Via Roma, 159","latitude":39.86962,"longitude":9.23933,"facebook":"126632944071846","phone":"+393290867486","c":7655},
+{"id":"osm-n11401184178","name":"La Terrazza Da Francesca","categoria":"Ristorante","address":"Via Roma, 159","latitude":39.86966,"longitude":9.23927,"facebook":"102859425882027","c":7655},
+{"id":"ov-7d30279739344917","name":"Pizzeria - Trattoria Perdedu","categoria":"Pizza","address":"Via Roma, 159b","latitude":39.8696,"longitude":9.23933,"tags":["pizza"],"facebook":"300697950555754","phone":"+393893188435","c":7655},
+{"id":"ov-e129eb02562e428d","name":"Presutu","categoria":"Ristorante","address":"Via Roma, 73","latitude":39.86988,"longitude":9.23577,"websiteURL":"http://www.presutu.it/","facebook":"1210992292391614","phone":"+393333278265","c":7655},
+{"id":"ov-aaaa7958770d4ff9","name":"Bar Centrale","categoria":"Bar","address":"Via Roma, 97","latitude":39.81458,"longitude":9.27397,"facebook":"1484601928283371","phone":"+393403450755","c":7841},
+{"id":"ov-e89fbd81e8614dbe","name":"Bar Punto 198","categoria":"Bar","address":"Via Roma, 97","latitude":39.81448,"longitude":9.27385,"facebook":"2362384440452655","c":7841},
+{"id":"osm-n11418469949","name":"Pizzeria I Nuraghi","categoria":"Pizza","address":"Via Torino, 12","latitude":39.86777,"longitude":9.23756,"tags":["pizza"],"facebook":"341680049359534","phone":"+393334978440","c":7655},
+{"id":"ov-75eb51ab5f2f4ce8","name":"Bar Caffe da Andrea Ligas","categoria":"Bar","address":"Via Torino, 12","latitude":39.86803,"longitude":9.23752,"facebook":"2122574544675685","phone":"+393291108529","c":7655}
+]

@@ -1,0 +1,11 @@
+[
+{"id":"osm-n3779198358","name":"Bar del cacciatore","categoria":"Caffè","latitude":42.69154,"longitude":13.50283,"c":5567},
+{"id":"osm-w438991830","name":"Bar Trattoria Bosco Martese Di Pacchioli","categoria":"Osteria","latitude":42.67848,"longitude":13.52189,"tags":["trattoria"],"c":5567},
+{"id":"ov-c52b768752d54a0a","name":"Trattoria Donna Francesca","categoria":"Osteria","latitude":42.6577,"longitude":13.58471,"facebook":"136306003059350","phone":"+393452704086","c":5574},
+{"id":"ov-334cd857a2734d7f","name":"Il Rifugio dell'Alpino","categoria":"Ristorante","address":"Frazione Belvedere, 30","latitude":42.67581,"longitude":13.52935,"facebook":"1732638910285529","phone":"+393279540650","c":5567},
+{"id":"osm-n1362209500","name":"Il rifugio dei sapori","categoria":"Ristorante","address":"Frazione Paranesi","latitude":42.68814,"longitude":13.50084,"facebook":"553709957984606","phone":"+393471121084","c":5567},
+{"id":"osm-n13257547901","name":"Anna e Ninocc","categoria":"Ristorante","address":"Sp48, 39","latitude":42.68722,"longitude":13.50128,"facebook":"589343644426409","phone":"+393478915575","c":5567},
+{"id":"ov-6bec55ff88494557","name":"Terrazza Gran Sasso","categoria":"Ristorante","address":"Sp48, 51","latitude":42.64782,"longitude":13.59779,"tags":["italiana"],"facebook":"152047173649862","phone":"+393493443750","c":5574},
+{"id":"ov-5c51dfecc9354712","name":"Panificio Di Pietro e Figli","categoria":"Panetteria","address":"Via Imposte, 25","latitude":42.68613,"longitude":13.52675,"facebook":"1137227013068821","phone":"+39086163152","c":5567},
+{"id":"osm-n2565309348","name":"La locanda della laga","categoria":"Caffè","address":"piazza del comune","latitude":42.68619,"longitude":13.52833,"facebook":"240932296284477","phone":"+393881614082","c":5567}
+]

@@ -1,0 +1,7 @@
+[
+{"id":"osm-w304305333","name":"Snack Bar Mesu 'e Rios","categoria":"Caffè","latitude":40.63303,"longitude":8.87293,"facebook":"100054474429345","hours":["05:00-20:30","05:00-20:30","05:00-20:30","05:00-20:30","05:00-20:30","05:00-20:30",null],"c":7558},
+{"id":"osm-n5368785307","name":"Torres","categoria":"Caffè","address":"Piazza Torres, 1","latitude":40.62297,"longitude":8.80964,"facebook":"317509561698551","phone":"+393471443940","c":7521},
+{"id":"ov-fa6cdb5ece954a00","name":"La Locanda","categoria":"Ristorante","address":"Via Bachelet 12","latitude":40.61863,"longitude":8.80867,"websiteURL":"https://www.hosteras.it/it/sardegna.html","phone":"+39079400131","c":7521},
+{"id":"ov-c6761f49ab7a4f5e","name":"La 'Ndreseca","categoria":"Ristorante","address":"Via G. Marconi","latitude":40.62321,"longitude":8.80866,"facebook":"162599520602103","phone":"+390775231299","c":7521},
+{"id":"osm-w304304775","name":"Sa Tanca 'e Muros Rujos","categoria":"Ristorante","address":"strada statale 579","latitude":40.63141,"longitude":8.88726,"tags":["regionale","italiana","sardinian"],"facebook":"SaTancaDeMurosRujos","phone":"+393460079109","c":7558}
+]

@@ -1,0 +1,6 @@
+[
+{"id":"ov-a4c77fac6a574127","name":"Masseria Cicerone","categoria":"Ristorante","address":"Contrada Cernera 57","latitude":40.67037,"longitude":17.14588,"phone":"+390998857002","c":5929},
+{"id":"ov-32629059014b4307","name":"Tenuta la Ginestra","categoria":"Ristorante","address":"Contrada Citignano Cernera, 63","latitude":40.65006,"longitude":17.16684,"tags":["italiana"],"websiteURL":"http://Www.tenutalaginestra.it/","facebook":"104349951061638","phone":"+393403552212","c":5929},
+{"id":"ov-dda2311da1544113","name":"Vini Biologici Speziale","categoria":"Vineria","address":"Sp43","latitude":40.60428,"longitude":17.18481,"websiteURL":"https://www.vinibiospeziale.com/","phone":"+393933718850","c":5918},
+{"id":"ov-07fcb17aa2ed4efb","name":"Ramses RistoPub","categoria":"Pub","address":"Via Sergente Maggiore Nicola Capurso, 24","latitude":40.66953,"longitude":17.10938,"facebook":"101909435033400","phone":"+393208882779","c":5933}
+]

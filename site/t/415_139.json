@@ -1,0 +1,11 @@
+[
+{"id":"osm-n13664673562","name":"Storico Bar di Gabriella","categoria":"Bar","address":"Piazza dei Caduti 2","latitude":41.52461,"longitude":13.97106,"c":4873},
+{"id":"ov-f3179bb645e24639","name":"Vittoria Ristorante Albergo","categoria":"Ristorante","address":"Piazza dei Caduti, 1","latitude":41.54312,"longitude":13.95233,"facebook":"60719094670","phone":"+390776584419","c":4783},
+{"id":"ov-b1db985e31eb4780","name":"La Fenice","categoria":"Ristorante","address":"Via Croce, 4","latitude":41.55356,"longitude":13.91378,"facebook":"912966075535601","phone":"+390776587160","c":4866},
+{"id":"ov-025752f2d60c4ef0","name":"La Fenice","categoria":"Caffè","address":"Via Crocecerreto, 4","latitude":41.54514,"longitude":13.90213,"facebook":"912966075535601","phone":"+3907761977201","c":4866},
+{"id":"ov-41fdad6f7f5442bd","name":"Ristorante Del Lupo","categoria":"Ristorante","address":"Via Noci Di Dario, 14","latitude":41.54332,"longitude":13.95085,"tags":["italiana"],"facebook":"1680631972172370","phone":"+3907761934051","c":4783},
+{"id":"ov-583ebe5cdc424bf2","name":"Ristorante Albergo L'Aquilone","categoria":"Pizza","address":"Via Sant`Antonino, 3","latitude":41.52526,"longitude":13.96894,"tags":["pizza"],"websiteURL":"http://www.aziende.it/viticuso/alberghi/ristorante-albergo-laquilone-di-coletta-aldo-ristorante/","facebook":"116272681899211","phone":"+390776577572","c":4873},
+{"id":"ov-5730fc15ac784865","name":"Bar Pizzeria Il Drugo","categoria":"Pizza","address":"Via Valle Amaseno","latitude":41.54954,"longitude":13.91511,"phone":"+390775863630","c":4866},
+{"id":"ov-4df0bef728c04467","name":"Ristorante Da Antonino","categoria":"Ristorante","address":"Via Venafro, 26","latitude":41.52422,"longitude":13.97149,"tags":["italiana"],"facebook":"946908162064482","phone":"+393331127623","c":4873},
+{"id":"osm-n14276923866","name":"Rifugio Le Mainarde","categoria":"Ristorante","address":"via Forcella 2","latitude":41.55944,"longitude":13.92005,"tags":["regionale"],"phone":"+390776587490","c":4866}
+]

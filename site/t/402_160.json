@@ -1,0 +1,6 @@
+[
+{"id":"osm-n5931162704","name":"Agriturismo Zia Elena","categoria":"Ristorante","address":"S.S 598 Val D’Agri Km 64,900","latitude":40.25908,"longitude":16.0906,"tags":["italiana","dehor","accessibile"],"websiteURL":"http://www.agriturismoziaelena.it/","facebook":"610754955624178","phone":"+390971751381","hours":["13:00-15:30,20:00-23:30","13:00-15:30,20:00-23:30","13:00-15:30,20:00-23:30","13:00-15:30,20:00-23:30",null,"13:00-15:30,20:00-23:30","13:00-15:30,20:00-23:30"],"c":6064},
+{"id":"ov-1660ae225ce34c55","name":"Bar del Sole","categoria":"Bar","address":"Piazza Plebiscito, 15","latitude":40.24024,"longitude":16.05363,"facebook":"105939484235282","c":6136},
+{"id":"osm-n10356976862","name":"Bar ristorante pizzeria trattoria da tempesta","categoria":"Pizza","address":"Strada Provinciale Agri-Sinni","latitude":40.23811,"longitude":16.05278,"c":6136},
+{"id":"ov-cbf71f60edde4f83","name":"Home Restaurant Sotto L'arco","categoria":"Ristorante","address":"Via Camillo Benso di Cavour 12","latitude":40.24049,"longitude":16.05365,"phone":"+393501558031","c":6136}
+]

@@ -1,0 +1,13 @@
+[
+{"id":"osm-n10899036703","name":"Bar Ristorante Ceresola","categoria":"Bar","latitude":45.97812,"longitude":9.50856,"c":2052},
+{"id":"osm-n1649279178","name":"Pizzeria del Ponte","categoria":"Pizza","latitude":45.97808,"longitude":9.55057,"tags":["pizza"],"c":2052},
+{"id":"osm-n9917974814","name":"Punto Ristoro","categoria":"Bar","latitude":45.90006,"longitude":9.5674,"c":2034},
+{"id":"osm-w71338916","name":"Bar Arcobaleno","categoria":"Bar","latitude":45.97742,"longitude":9.5123,"c":2052},
+{"id":"osm-w71377687","name":"Rifugio Lecco","categoria":"Ristorante","latitude":45.95602,"longitude":9.5024,"tags":["dehor"],"instagramHandle":"cailecco","websiteURL":"https://www.cai.lecco.it/?page_id=prodotti&idcontenuto=279&idparent=455&LID=0","phone":"+390341910669","c":7091},
+{"id":"osm-w899517778","name":"Chalet Heidi","categoria":"Caffè","latitude":45.93398,"longitude":9.52666,"c":7133},
+{"id":"ov-07272cb6c7b048df","name":"Bar Noleggio Arcobaleno","categoria":"Bar","address":"Ceresola ( Piazzale impianti )","latitude":45.97757,"longitude":9.53136,"facebook":"1712432652320017","phone":"+393280424981","c":2052},
+{"id":"ov-6f51585a147148e1","name":"RistoBar Ceresola","categoria":"Ristorante","address":"Valtorta località Ceresola","latitude":45.97756,"longitude":9.53136,"facebook":"105183588072219","phone":"+13393777056","c":2052},
+{"id":"ov-7e856b7bd6314039","name":"Ruffoni Da Marta","categoria":"Ristorante","address":"Via Fratelli Calvi, 47","latitude":45.98886,"longitude":9.57862,"tags":["italiana"],"facebook":"1140526659444026","phone":"+39034589024","c":1977},
+{"id":"osm-n8038380218","name":"Albergo Pizzo Tre Signori","categoria":"Ristorante","address":"Via Roma 25","latitude":45.97721,"longitude":9.53557,"tags":["italiana","regionale","dehor","asporto","accessibile"],"websiteURL":"https://www.albergotresignori.it","phone":"+39034587712","c":2052},
+{"id":"ov-57fd3c2136be4032","name":"Pizzo Tre Signori Valtorta","categoria":"Ristorante","address":"Via Roma, 25","latitude":45.97717,"longitude":9.53556,"websiteURL":"http://www.albergotresignori.it/","facebook":"1402844279771572","phone":"+13397311184","c":2052}
+]

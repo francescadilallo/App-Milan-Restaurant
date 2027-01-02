@@ -1,0 +1,13 @@
+[
+{"id":"osm-n6288270733","name":"Bar","categoria":"Caffè","latitude":42.81199,"longitude":11.97284,"c":4464},
+{"id":"ov-f0fe72e822fb4925","name":"Ristorante Il Felcino","categoria":"Ristorante","address":"Fraz. Salci","latitude":42.86573,"longitude":11.96201,"tags":["italiana"],"websiteURL":"http://www.agriturismoilfelcino.it/","facebook":"968617726528112","phone":"+393356161722","c":4415},
+{"id":"osm-w235576795","name":"La Monaldesca","categoria":"Ristorante","address":"Loc. Monaldesca, 44","latitude":42.82446,"longitude":11.9047,"tags":["regionale"],"facebook":"795724783826548","phone":"+390763717130","c":4496},
+{"id":"osm-n12123138819","name":"Ristorante Castello di Fighine","categoria":"Ristorante","address":"Località Fighine 123","latitude":42.88634,"longitude":11.9162,"instagramHandle":"castello_di_fighine","websiteURL":"https://www.fighine.it/","facebook":"2280984261921447","phone":"+39057856158","c":4366},
+{"id":"osm-w653573236","name":"Osteria di Villalba","categoria":"Osteria","address":"Sp50","latitude":42.83059,"longitude":11.91199,"websiteURL":"http://www.hosteriadivillalba.it/","facebook":"1166612056690554","phone":"+393921584805","c":4464},
+{"id":"ov-82db12bc3e814c46","name":"Punjab Grill & Bar - Vegan&Vegetarian Friendly","categoria":"Ristorante","address":"Via Bergamo 92","latitude":42.89743,"longitude":11.95312,"tags":["indiana"],"websiteURL":"https://www.punjabgrillbar.com/","facebook":"105952438079459","phone":"+3903721666695","c":4348},
+{"id":"ov-20185b6437314825","name":"Borgo Antico Bar","categoria":"Bar","address":"Via Centrale, 70","latitude":42.81207,"longitude":11.97279,"facebook":"1433296600325892","phone":"+390763628355","c":4464},
+{"id":"ov-75cb1c25410d4123","name":"Ristorante San Pietro Aquaeortus","categoria":"Ristorante","address":"Via Vocabolo Leprara 24, 05011","latitude":42.84246,"longitude":11.92898,"facebook":"1472203289676116","phone":"+393939920655","c":4464},
+{"id":"ov-923c6dd76091416f","name":"Madonna del Carmine","categoria":"Ristorante","address":"Via XXV Aprile, 31","latitude":42.88252,"longitude":11.93425,"tags":["italiana"],"websiteURL":"http://www.madonnacarmine.it","facebook":"488949751136943","phone":"+39057856210","c":4366},
+{"id":"ov-193e852c47e047e9","name":"La Panatella","categoria":"Ristorante","address":"Via della Madonnina, 48","latitude":42.81158,"longitude":11.97253,"tags":["italiana"],"facebook":"455558574540390","phone":"+390763628253","c":4464},
+{"id":"ov-2e6aca5952ea46d6","name":"L'Povecchio","categoria":"Bar","address":"Vocabolo Madonna Del Poggio, 111","latitude":42.80853,"longitude":11.97969,"facebook":"920089238075412","phone":"+393520415229","c":4464}
+]

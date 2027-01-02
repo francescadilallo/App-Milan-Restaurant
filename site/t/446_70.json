@@ -1,0 +1,20 @@
+[
+{"id":"osm-n1845886588","name":"Serre Gianfranco","categoria":"Panetteria","address":"Frazione Maddalena 49","latitude":44.62228,"longitude":7.02973,"hours":["08:30-12:30,15:30-19:30","08:30-12:30,15:30-19:30","08:30-12:30,15:30-19:30","08:30-12:30,15:30-19:30","08:30-12:30,15:30-19:30","08:30-12:30,15:00-19:30","08:30-12:30,15:00-19:30"],"c":650},
+{"id":"osm-n1872476397","name":"Aury's Bar","categoria":"Bar","latitude":44.62005,"longitude":7.0338,"c":650},
+{"id":"osm-n1872476403","name":"La Buca di Bacco","categoria":"Pub","latitude":44.62246,"longitude":7.0292,"tags":["gelato"],"c":650},
+{"id":"osm-n1872476409","name":"Ristorante Pizzeria Quetzal","categoria":"Pizza","latitude":44.6224,"longitude":7.02921,"tags":["pizza","italiana"],"c":650},
+{"id":"osm-n2954938701","name":"Ristorante Castello","categoria":"Ristorante","latitude":44.6143,"longitude":7.04965,"tags":["italiana"],"c":650},
+{"id":"osm-n5035357233","name":"Ristorante Chalet Seggiovia","categoria":"Ristorante","latitude":44.62332,"longitude":7.02901,"tags":["gelato","italiana","regionale"],"c":650},
+{"id":"ov-cc3d8f8f7f154de9","name":"Rifugio Helios","categoria":"Ristorante","address":"Fraz","latitude":44.63669,"longitude":7.04258,"facebook":"111005081283929","phone":"+393890246145","c":650},
+{"id":"osm-n1872476487","name":"Bar Pizzeria La Fusino","categoria":"Pizza","address":"Fraz, Borgata Maddalena, 38","latitude":44.62206,"longitude":7.02785,"tags":["dehor"],"facebook":"1438819689542425","phone":"+390175950142","c":650},
+{"id":"ov-5a0c0a9c8ba04cf8","name":"Miralago","categoria":"Ristorante","address":"Frazione Castello 3","latitude":44.61438,"longitude":7.04982,"facebook":"ristorantemiralago","phone":"+393389830225","c":650},
+{"id":"ov-8e625eca88604d32","name":"Rifugio Aleve","categoria":"Ristorante","address":"Frazione Castello, 60","latitude":44.61323,"longitude":7.05329,"websiteURL":"http://www.rifugioaleve.it/","facebook":"265838797135554","phone":"+393929491493","c":650},
+{"id":"osm-n1872476405","name":"Locanda La Peiro Groso","categoria":"Ristorante","address":"Frazione Chianale, 3","latitude":44.64617,"longitude":7.00019,"instagramHandle":"lapeirogroso","websiteURL":"http://lapeirogroso.com/","facebook":"360633637646925","phone":"+393713203301","c":650},
+{"id":"ov-a3e8456b949a43d6","name":"Bar Pineta Nord","categoria":"Ristorante","address":"Frazione Maddalena, 41","latitude":44.62189,"longitude":7.02873,"facebook":"406742410123687","phone":"+390175950133","c":650},
+{"id":"ov-61cfa4cc4d9f438e","name":"Stella Alpina bar ristorante","categoria":"Bar","address":"Frazione Maddalena, 56","latitude":44.62296,"longitude":7.02848,"facebook":"101495041826141","c":650},
+{"id":"ov-db10763dadac447a","name":"Pontechianale sci","categoria":"Ristorante","address":"Frazione Maddalena, 70","latitude":44.62442,"longitude":7.02727,"instagramHandle":"pontechianale_sci_helios","websiteURL":"http://www.pontechianalesci.it/","facebook":"1199703316797735","phone":"+393486833167","c":650},
+{"id":"osm-n1872476398","name":"Bar Monviso","categoria":"Bar","address":"Frazione, Borgata Maddalena, 5","latitude":44.6219,"longitude":7.02876,"facebook":"739388846237667","phone":"+393716521264","c":650},
+{"id":"ov-e2af05a3ccb64a9b","name":"Rifugio Helios","categoria":"Ristorante","address":"Località Forest, 1","latitude":44.62357,"longitude":7.02644,"websiteURL":"http://www.rifugioaleve.it","facebook":"427597258069018","phone":"+393477193878","c":650},
+{"id":"ov-eb576de6381942e0","name":"Playa Alpina","categoria":"Bar","address":"Sp251","latitude":44.62022,"longitude":7.03403,"facebook":"111239501213458","phone":"+393716413555","c":650},
+{"id":"ov-5c4faf1d456b4bc1","name":"Rifugio Vallanta","categoria":"Bar","address":"vallone di vallanta","latitude":44.63333,"longitude":7.05051,"instagramHandle":"rifugio.vallanta","websiteURL":"http://rifugiovallanta.it/","facebook":"1732554490333554","phone":"+390175956025","c":650}
+]

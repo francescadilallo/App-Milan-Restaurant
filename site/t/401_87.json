@@ -1,0 +1,10 @@
+[
+{"id":"osm-w305622935","name":"Oasi Losa Lato Est","categoria":"Caffè","latitude":40.10966,"longitude":8.79348,"hours":["03:15-20:00","03:15-20:00","03:15-20:00","03:15-20:00","03:15-20:00","03:15-20:00","04:00-20:00"],"c":7664},
+{"id":"osm-w164253236","name":"Oasi Losa Lato Ovest","categoria":"Gelateria","address":"Strada Statale 131 Carlo Felice","latitude":40.11003,"longitude":8.79184,"tags":["gelato","dehor"],"facebook":"1891806861118472","phone":"+39078553165","hours":["05:30-21:00","05:30-21:00","05:30-21:00","05:30-21:00","05:30-21:00","06:00-22:15","06:00-22:15"],"c":7664},
+{"id":"osm-w156679883","name":"Ristorante pizzeria Arzola e Lepore","categoria":"Pizza","latitude":40.1388,"longitude":8.77667,"tags":["pizza","regionale"],"c":7664},
+{"id":"osm-n9083753746","name":"Nuraghe Losa","categoria":"Caffè","address":"SS131 Km 123+500","latitude":40.11625,"longitude":8.79274,"tags":["dehor"],"phone":"+39078552302","c":7664},
+{"id":"ov-43ceb8c41ef44a0e","name":"Ristorante/Pizzeria Arzola 'e Leperes","categoria":"Pizza","address":"Strada Per Santulussurgiu","latitude":40.13886,"longitude":8.77327,"facebook":"434389486687240","phone":"+39078552535","c":7664},
+{"id":"ov-f816da9fa5ea4b9c","name":"Ristorante/Pizzeria Arzola 'e Leperes","categoria":"Pizza","address":"Strada Per Santulussurgiu","latitude":40.13765,"longitude":8.77982,"facebook":"434389486687240","phone":"+39078552535","c":7664},
+{"id":"ov-0d20333155f04e08","name":"Autogrill Abbasanta","categoria":"Bar","address":"ss 131 km 122,700","latitude":40.10984,"longitude":8.79246,"facebook":"251465314938536","phone":"+39078553165","c":7664},
+{"id":"ov-c97020589f1c4bf5","name":"Stazione Di Servizio Abbasanta","categoria":"Caffè","address":"via t.tasso","latitude":40.10981,"longitude":8.79245,"facebook":"117296264997511","c":7664}
+]

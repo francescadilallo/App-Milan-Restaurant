@@ -1,0 +1,9 @@
+[
+{"id":"ov-7ab90ac7e4d745f4","name":"Il Ristoro del Canneto","categoria":"Bar","address":"Canneto sul Trigno, Km 48, 500","latitude":41.85873,"longitude":14.60429,"phone":"+390874875209","c":5788},
+{"id":"ov-0e3b0d516ca7473c","name":"Bar il 7 e l'8","categoria":"Ristorante","address":"Contrada Canneto","latitude":41.85416,"longitude":14.60178,"phone":"+3908741863808","c":5788},
+{"id":"ov-c0f965a8f59c4750","name":"Hotel Lo Smeraldo","categoria":"Ristorante","address":"Contrada Canneto","latitude":41.85415,"longitude":14.6056,"instagramHandle":"losmeraldo22","websiteURL":"http://www.hotelricevimentilosmeraldo.it/","facebook":"104578395787674","phone":"+393336182267","c":5788},
+{"id":"osm-w664451358","name":"Al Vecchio Tratturo","categoria":"Ristorante","address":"Contrada Macchia del Lago","latitude":41.8728,"longitude":14.65839,"tags":["italiana","dehor"],"websiteURL":"https://ristorantealvecchiotratturo.it/","facebook":"671305162897561","phone":"+390874877955","c":5771},
+{"id":"ov-6a89c760d44d4d51","name":"La Bigoncia Agri Bistrot","categoria":"Ristorante","address":"Contrada Montagna, 27","latitude":41.86845,"longitude":14.69714,"facebook":"109568971577493","phone":"+393519022353","c":5792},
+{"id":"osm-n11160425068","name":"Al Convento","categoria":"Caffè","address":"Corso Vittorio Emanuele Secondo 214","latitude":41.86886,"longitude":14.63858,"facebook":"1619424638280656","phone":"+390874887018","c":5771},
+{"id":"ov-3ffa4084329c4602","name":"Ristorante La Briglia Sciolta","categoria":"Ristorante","address":"Via San Pietro","latitude":41.85997,"longitude":14.64002,"facebook":"561163053929227","phone":"+393889337825","c":5771}
+]

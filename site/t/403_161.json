@@ -1,0 +1,9 @@
+[
+{"id":"ov-74c722725f1c4603","name":"Bar Del Corso","categoria":"Bar","latitude":40.3944,"longitude":16.14441,"facebook":"105885511017585","c":6169},
+{"id":"ov-76c764f28de84f40","name":"Bistrot 142","categoria":"Ristorante","address":"Sp103, 148","latitude":40.39489,"longitude":16.14325,"tags":["italiana"],"facebook":"107425157729138","phone":"+393791223926","c":6169},
+{"id":"ov-1d3bdfb96c9f4933","name":"Il Rustichello","categoria":"Ristorante","address":"Via Aldo Moro 18","latitude":40.39444,"longitude":16.14496,"tags":["italiana"],"facebook":"127327324057662","c":6169},
+{"id":"ov-18b76c53a5934492","name":"Il Mulino","categoria":"Ristorante","address":"Via Fontana, 59","latitude":40.39328,"longitude":16.17139,"tags":["italiana"],"instagramHandle":"ristorante_ilmulino","websiteURL":"http://Www.ristorantilucani.it/","facebook":"229744694028994","phone":"+393477202352","c":6164},
+{"id":"osm-n9225167483","name":"Bar Leone","categoria":"Bar","address":"Via Roma 134","latitude":40.39469,"longitude":16.14375,"facebook":"219552344761452","c":6169},
+{"id":"ov-618f5be1fcdd4f1b","name":"Ristorante acqua furr","categoria":"Ristorante","address":"località cesinale bosco montepiano","latitude":40.39999,"longitude":16.1667,"facebook":"248782101972421","phone":"+393475360106","c":6164},
+{"id":"ov-8fe30a56ec794efb","name":"Oliver Ristorante Senise","categoria":"Ristorante","address":"via S. Antonio, 108","latitude":40.33699,"longitude":16.16551,"tags":["italiana"],"websiteURL":"http://urly.it/3yzc1","facebook":"162662057271595","phone":"+393489305403","c":6108}
+]

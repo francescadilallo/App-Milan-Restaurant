@@ -1,0 +1,14 @@
+[
+{"id":"osm-n11070006100","name":"Osteria da Stella","categoria":"Osteria","latitude":44.24017,"longitude":10.34575,"instagramHandle":"osteria_dastella","phone":"+393465162287","c":4187},
+{"id":"osm-n12841751001","name":"Sillano","categoria":"Bar","latitude":44.22401,"longitude":10.30176,"c":4187},
+{"id":"osm-n1792306733","name":"Il Fungo","categoria":"Ristorante","latitude":44.20753,"longitude":10.39552,"tags":["regionale"],"c":4185},
+{"id":"osm-n2132737960","name":"La Greppia","categoria":"Ristorante","latitude":44.21096,"longitude":10.35328,"tags":["regionale"],"c":4179},
+{"id":"ov-37df4c800e7e4281","name":"Rifugio Rio Re","categoria":"Bar","address":"Il Forno di Ligonchio, Via Enzo Bagnoli, 5","latitude":44.28661,"longitude":10.3284,"facebook":"1792580587628644","phone":"+393388284628","c":3781},
+{"id":"ov-85ec034b26ac48f5","name":"Rifugio Isera Orecchiella","categoria":"Ristorante","address":"Località Isera","latitude":44.20486,"longitude":10.36892,"instagramHandle":"rifugioisera","websiteURL":"http://www.rifugioisera.com/","facebook":"332315370663155","phone":"+393336431313","c":4185},
+{"id":"ov-6fb97b4fc2914221","name":"Metello City","categoria":"Caffè","address":"Metello","latitude":44.24021,"longitude":10.34571,"facebook":"151126368302916","c":4187},
+{"id":"ov-381b41d8aa3245e2","name":"Rifugio Bargetana","categoria":"Ristorante","address":"Via Bargetana, 1","latitude":44.26078,"longitude":10.39802,"facebook":"25794784994","phone":"+393282612737","c":3781},
+{"id":"osm-n1943359729","name":"La Baracchina","categoria":"Ristorante","address":"Via Cavalieri di Vittorio Veneto","latitude":44.25816,"longitude":10.30987,"facebook":"387450074954823","phone":"+393792574107","c":4187},
+{"id":"ov-85e08c3456734faf","name":"Ristorante Tini","categoria":"Ristorante","address":"Via Del Passo Pradarena","latitude":44.29739,"longitude":10.31535,"facebook":"1837013746584921","phone":"+390522899138","c":3781},
+{"id":"ov-4cb63cb602924735","name":"Bar Centrale","categoria":"Bar","address":"Via Emilia, 9","latitude":44.22314,"longitude":10.30194,"facebook":"1202128239850997","phone":"+390583616052","c":4187},
+{"id":"ov-03e3d4a6b9e248e6","name":"Ristorante da Concetta","categoria":"Ristorante","address":"Via Santa Cristina, 8","latitude":44.23843,"longitude":10.34193,"instagramHandle":"ristorantedaconcetta","facebook":"707223559706458","phone":"+390583614029","c":4187}
+]

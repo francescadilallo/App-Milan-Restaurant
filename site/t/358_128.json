@@ -1,0 +1,12 @@
+[
+{"id":"osm-n7872133487","name":"Panificio","categoria":"Panetteria","address":"Via Re Umberto 24","latitude":35.85956,"longitude":12.86271,"hours":["08:30-13:30,17:30-20:30","08:30-13:30,17:30-20:30","08:30-13:30,17:30-20:30","08:30-13:30,17:30-20:30","08:30-13:30,17:30-20:30","08:30-13:30,17:30-20:30","08:30-13:30,17:30-20:30"],"c":6752},
+{"id":"osm-n7872133488","name":"Dammuso wine bar","categoria":"Vineria","address":"Via Vittorio Alfieri 8","latitude":35.85983,"longitude":12.86261,"tags":["dehor"],"facebook":"470178016390920","phone":"+390931835786","hours":["18:00-03:30","10:30-13:20,17:25-03:00","10:30-13:20,17:25-03:30","10:30-13:20,17:25-03:30","10:30-13:20,17:25-03:30","10:30-13:20,17:25-24:00","00:00-24:00"],"c":6752},
+{"id":"osm-n7869756285","name":"The Black Planet","categoria":"Ristorante","latitude":35.86213,"longitude":12.85422,"facebook":"1585458621699966","phone":"+393389198769","c":6752},
+{"id":"ov-bcc5cf64e17443c2","name":"Trattoria Anna","categoria":"Osteria","address":"Lampedusa E Linosa 82","latitude":35.86075,"longitude":12.86254,"tags":["italiana"],"websiteURL":"http://www.linosavacanze.it/","facebook":"186343835588761","phone":"+390922972048","c":6752},
+{"id":"ov-0743f715c933464a","name":"Mannarazza Linosa","categoria":"Bar","address":"Via Mannarazza","latitude":35.85989,"longitude":12.863,"facebook":"123359737761006","c":6752},
+{"id":"osm-n7872133486","name":"Bar del Centro","categoria":"Bar","address":"Via Regina Elena","latitude":35.85974,"longitude":12.86282,"c":6752},
+{"id":"osm-w227113888","name":"Bar Errera","categoria":"Bar","address":"Via Scalo Vecchio, 1","latitude":35.85692,"longitude":12.8641,"websiteURL":"http://www.linosaerrera.it/","facebook":"237492073038235","phone":"+393335058720","c":6752},
+{"id":"ov-1cee7f50dc294f25","name":"Bar del Porto","categoria":"Bar","address":"Via Scalo Vecchio, 1","latitude":35.85664,"longitude":12.86348,"facebook":"314438369408535","phone":"+390922975768","c":6752},
+{"id":"osm-n7872145187","name":"Anciuluzzu food Cruderie di pesce","categoria":"Ristorante","address":"Via Vittorio Alfieri","latitude":35.85989,"longitude":12.86358,"tags":["pasta","pesce","pollo","regionale","dehor","asporto"],"facebook":"683239065097106","phone":"+393383592940","c":6752},
+{"id":"ov-0f8ef84f315347f7","name":"La Loggia","categoria":"Ristorante","address":"Via principe Umberto","latitude":35.86029,"longitude":12.86278,"tags":["italiana"],"websiteURL":"http://laloggialinosa.it","c":6752}
+]

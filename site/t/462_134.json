@@ -1,0 +1,7 @@
+[
+{"id":"osm-w592452286","name":"Eco Kmetija Robidisce","categoria":"Ristorante","address":"Robidišče 3","latitude":46.21596,"longitude":13.41497,"instagramHandle":"siol.net_novice","websiteURL":"https://siol.net/trendi/kulinarika/eko-kmetija-robidisce-pojedina-na-koncu-slovenije-444528","phone":"+38653849858","hours":["10:00-22:00","10:00-22:00","10:00-22:00","10:00-22:00","09:30-22:00","09:30-23:00","09:30-23:00"],"c":3593},
+{"id":"osm-n10753437231","name":"Osteria Al Centro","categoria":"Osteria","latitude":46.22562,"longitude":13.40511,"tags":["italiana"],"facebook":"102256741130997","phone":"+390432788180","c":3593},
+{"id":"osm-w36052154","name":"Agriturismo Zaro","categoria":"Ristorante","latitude":46.20264,"longitude":13.40221,"tags":["local"],"instagramHandle":"agri.turismozaro","websiteURL":"https://agriturismozaro.it/","phone":"+390432788187","c":3519},
+{"id":"osm-n10753437211","name":"Brez Mej","categoria":"Ristorante","address":"Frazione Prossenicco, 3","latitude":46.22706,"longitude":13.4073,"websiteURL":"http://www.agriturismobrezmej.com/","facebook":"241356232606705","phone":"+393397190406","c":3593},
+{"id":"osm-n5065162655","name":"Postaja Poljana","categoria":"Ristorante","address":"Robič 24","latitude":46.21776,"longitude":13.49767,"tags":["regionale","accessibile"],"phone":"+386059947532","c":3567}
+]

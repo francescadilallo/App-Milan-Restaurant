@@ -1,0 +1,10 @@
+[
+{"id":"osm-n3099143493","name":"Locanda Alla Vetta Del Capezzone","categoria":"Ristorante","latitude":45.93594,"longitude":8.23718,"tags":["regionale"],"c":7404},
+{"id":"osm-n9369534016","name":"Trattoria da Marcella","categoria":"Osteria","address":"Piazza San Marco 2","latitude":45.99357,"longitude":8.28698,"facebook":"1409820812602682","phone":"+393299630761","c":7390},
+{"id":"osm-n4174356412","name":"Locanda Il Tiglio","categoria":"Ristorante","address":"Via Monte Grappa 12","latitude":45.93601,"longitude":8.29149,"tags":["regionale"],"websiteURL":"https://www.iltiglio-valstrona.it/","phone":"+393392988893","c":7404},
+{"id":"ov-928f980dec994c64","name":"Circolo Operaio Forno","categoria":"Ristorante","address":"Via Principale Forno 7","latitude":45.93593,"longitude":8.2879,"phone":"+390323885013","c":7404},
+{"id":"osm-w668588704","name":"Circolo ARCI Rumianca","categoria":"Caffè","address":"Via Roma 21","latitude":45.99378,"longitude":8.28962,"facebook":"310174409876020","phone":"+39032486401","c":7390},
+{"id":"osm-n6261057988","name":"Il Baretto","categoria":"Caffè","address":"Via Roma 32","latitude":45.9933,"longitude":8.29005,"facebook":"1684468415131166","phone":"+390324260639","c":7390},
+{"id":"osm-n9369945428","name":"Osteria Sant'Anna","categoria":"Osteria","address":"Via Torino 20","latitude":45.99885,"longitude":8.27957,"phone":"+390324347643","c":7390},
+{"id":"osm-n5120627575","name":"Bar pizzeria Il Rododendro","categoria":"Pizza","address":"Via Valle Strona 1","latitude":45.93926,"longitude":8.27865,"tags":["pizza","regionale","dehor"],"phone":"+393392479202","c":7404}
+]

@@ -1,0 +1,19 @@
+[
+{"id":"osm-w200785772","name":"Ristorante Alla Baita","categoria":"Ristorante","latitude":46.58778,"longitude":12.25831,"phone":"+39043539039","hours":["07:30-22:00","07:30-22:00","07:30-22:00","07:30-22:00","07:30-22:00","07:30-22:00","07:30-22:00"],"c":3139},
+{"id":"osm-n11175545277","name":"Bar Caffé Hausbrandt","categoria":"Caffè","latitude":46.5842,"longitude":12.25352,"tags":["dehor"],"c":3139},
+{"id":"osm-n14162288293","name":"Bar Vendelli","categoria":"Street Food","latitude":46.52169,"longitude":12.22683,"c":3149},
+{"id":"osm-w1205562271","name":"Agriturismo Malga Maraia","categoria":"Ristorante","latitude":46.55081,"longitude":12.28539,"tags":["regionale","dehor"],"instagramHandle":"malgamaraia","websiteURL":"https://www.malghemaraiapopena.it/","phone":"+393296739687","c":3139},
+{"id":"osm-w200785535","name":"Rifugio Fonda Savio","categoria":"Ristorante","latitude":46.58529,"longitude":12.28741,"tags":["alpine hut"],"instagramHandle":"fondasavio","websiteURL":"https://www.fonda-savio.it/","phone":"+39043539036","c":3139},
+{"id":"osm-w200785539","name":"Quinz","categoria":"Ristorante","latitude":46.58387,"longitude":12.25595,"tags":["italiana","dehor"],"websiteURL":"http://www.quinz.net","phone":"+39043539222","c":3139},
+{"id":"ov-f42e83907ebc4882","name":"Bar Bistrot Tre Croci","categoria":"Pub","address":"Sr48","latitude":46.55666,"longitude":12.20203,"phone":"+3904361996180","c":3149},
+{"id":"ov-fa2c124d1c6a4c5f","name":"Ristorante Bar Campeggio Alla Baita","categoria":"Ristorante","address":"Via Col S. Angelo 4","latitude":46.58441,"longitude":12.25578,"phone":"+39043539039","c":3139},
+{"id":"ov-5b15f6021c3747a1","name":"Ristorante Miralago","categoria":"Ristorante","address":"Via Guide Alpine, 3","latitude":46.58641,"longitude":12.25836,"websiteURL":"http://www.albergomiralago.it/","facebook":"1719670968346117","phone":"+39043539123","c":3139},
+{"id":"ov-3d2b84c782f8463b","name":"Ristorante Bar Genzianella","categoria":"Street Food","address":"Via Monte Piana 30","latitude":46.59271,"longitude":12.25867,"phone":"+393494112556","c":3139},
+{"id":"osm-w200785768","name":"Pizzeria Edelweiss","categoria":"Pizza","address":"Via Monte Piana, 12","latitude":46.58087,"longitude":12.25153,"tags":["pizza","dehor"],"phone":"+39043539025","c":3139},
+{"id":"osm-w200785806","name":"Ristorante Bar Genzianella","categoria":"Ristorante","address":"Via Monte Piana, 31","latitude":46.58856,"longitude":12.25794,"facebook":"438600823597377","phone":"+393494112556","c":3139},
+{"id":"ov-d8eb512cdb644fa8","name":"Ristorante largo antorno","categoria":"Ristorante","address":"Via Monte Piana, 33","latitude":46.5945,"longitude":12.26376,"tags":["italiana"],"facebook":"476180972419356","c":3139},
+{"id":"osm-w200795442","name":"Malga Misurina","categoria":"Ristorante","address":"Via Monte Piana, 5","latitude":46.57861,"longitude":12.24748,"tags":["regionale"],"websiteURL":"https://malgamisurina.com/","facebook":"177727878919787","phone":"+393274547191","c":3139},
+{"id":"ov-5647cf4307ab4816","name":"Corte's Ranch Azienda Agrituristica","categoria":"Ristorante","address":"Via Palus San Marco","latitude":46.53645,"longitude":12.29665,"websiteURL":"http://www.cortesranch.com","c":3139},
+{"id":"osm-n11832544764","name":"Agriturismo Corte's Ranch","categoria":"Ristorante","address":"Via Valle Ansiei 33","latitude":46.5367,"longitude":12.29689,"websiteURL":"https://www.cortesranch.com/","facebook":"197941736954794","phone":"+390435497060","c":3139},
+{"id":"ov-bba2d72e0602463a","name":"Hotelgnomogoloso","categoria":"Ristorante","address":"Via Valle Ansiei, 92","latitude":46.55039,"longitude":12.24737,"tags":["italiana"],"instagramHandle":"hotelgnomogoloso","websiteURL":"https://hotelgnomogoloso.it/","facebook":"109382763112157","phone":"+393278035955","c":3139}
+]

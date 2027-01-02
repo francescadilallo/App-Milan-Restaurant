@@ -1,0 +1,7 @@
+[
+{"id":"ov-7d6322acb8a8428f","name":"Agriturismo Calatamauro","categoria":"Ristorante","address":"Contrada Bagnitelle","latitude":37.72863,"longitude":13.15103,"tags":["italiana"],"instagramHandle":"agriturismocalatamauro","websiteURL":"http://www.agriturismocalatamauro.it/","facebook":"291812747342940","phone":"+393381759664","c":6575},
+{"id":"ov-8035d485e84242e3","name":"Bar del Centro","categoria":"Bar","address":"Piazza Matrice, 8","latitude":37.72988,"longitude":13.18496,"facebook":"221508394650112","phone":"+390923921220","c":6575},
+{"id":"ov-0ddf08cfa7b34ac9","name":"Bar Stassi","categoria":"Bar","address":"Via Musiche","latitude":37.73055,"longitude":13.18605,"facebook":"355675437864716","c":6575},
+{"id":"ov-0c66bdb54cc145f6","name":"Pizzeria-trattoria La Favara","categoria":"Pizza","address":"Via Primo Maggio 27","latitude":37.73092,"longitude":13.18083,"tags":["pizza"],"phone":"+393297092559","c":6575},
+{"id":"ov-3ec9403d87a4421d","name":"Ristorante - Pizzeria 6 Senso","categoria":"Pizza","address":"Via Roma, 4","latitude":37.72822,"longitude":13.1842,"tags":["italiana"],"facebook":"104695991080973","phone":"+393917722628","c":6575}
+]

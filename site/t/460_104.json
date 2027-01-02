@@ -1,0 +1,10 @@
+[
+{"id":"osm-w1311274661","name":"Agriturismo Il Ginepro","categoria":"Ristorante","latitude":46.07109,"longitude":10.41367,"tags":["regionale"],"c":2249},
+{"id":"osm-w239247063","name":"Albergo Rifugio Stella Alpina","categoria":"Ristorante","latitude":46.09443,"longitude":10.43694,"c":2249},
+{"id":"osm-w436883836","name":"Ristorante Pizzeria Al Cervo","categoria":"Pizza","latitude":46.07239,"longitude":10.46436,"tags":["regionale","griglia"],"phone":"+393208311648","c":2249},
+{"id":"osm-w436883844","name":"Bar Ristorante Stella Alpina","categoria":"Ristorante","latitude":46.07386,"longitude":10.47241,"tags":["regionale"],"c":2126},
+{"id":"ov-ea05e481aa6e49a6","name":"Cima Barbignaga","categoria":"Bar","latitude":46.04802,"longitude":10.40492,"facebook":"173454289923111","c":2210},
+{"id":"ov-3294c2daac4c480a","name":"Agriturismo Canöa da Vasco & Monica","categoria":"Ristorante","address":"Località Nöa","latitude":46.08372,"longitude":10.40935,"facebook":"1431909773749251","phone":"+393476494907","c":2249},
+{"id":"osm-n12498396234","name":"Osteria66","categoria":"Caffè","address":"Via  Fresine 36","latitude":46.07297,"longitude":10.40599,"c":2249},
+{"id":"osm-n12110509752","name":"Campo Base","categoria":"Caffè","address":"Via Trento 45","latitude":46.06849,"longitude":10.42957,"c":2249}
+]

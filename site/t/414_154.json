@@ -1,0 +1,11 @@
+[
+{"id":"ov-c552b1fe273d49fd","name":"Masseria Pietrafitta","categoria":"Ristorante","address":"Via Napoli, bivio per Troia, prima traversa a destra","latitude":41.44834,"longitude":15.49059,"tags":["italiana"],"instagramHandle":"borgopietrafittaeventi","websiteURL":"http://www.borgopietrafitta.it/","facebook":"167913893377686","phone":"+390881746412","c":5836,"hours":["09:00-18:00","09:00-18:00","09:00-18:00","09:00-18:00","09:00-18:00","09:00-18:00",null],"hoursFrom":"site"},
+{"id":"osm-n411907696","name":"Contry Bar","categoria":"Bar","latitude":41.4287,"longitude":15.4056,"c":5840},
+{"id":"osm-n4841207674","name":"Posta di Pietrafitta Ricevimenti e Resort","categoria":"Ristorante","address":"1ª traversa bivio via Napoli-via Troia","latitude":41.44784,"longitude":15.49144,"tags":["italiana"],"phone":"+393920341858","c":5836},
+{"id":"ov-838959a074db4336","name":"Settimo Apostolo Luca","categoria":"Ristorante","address":"Borgo San Giusto","latitude":41.43104,"longitude":15.40227,"facebook":"790685767775163","phone":"+390881545354","c":5840},
+{"id":"ov-4eeb1985f7ec490f","name":"L'altro bar","categoria":"Bar","address":"L'altro barviavittorioveneto15@gmail.com","latitude":41.48971,"longitude":15.42305,"facebook":"2010476819163949","c":5840},
+{"id":"ov-bfd3594550e84e10","name":"Villa Lucullo","categoria":"Ristorante","address":"Sp117","latitude":41.47145,"longitude":15.46715,"facebook":"148560741896367","phone":"+393200462945","c":5840},
+{"id":"ov-f006a636dddf4676","name":"Il covo del gusto","categoria":"Ristorante","address":"Str. Vicinale S. Giusto","latitude":41.42783,"longitude":15.40121,"facebook":"352766335294042","phone":"+393498860332","c":5840},
+{"id":"ov-3708a3b3ad584191","name":"Anama Complex","categoria":"Ristorante","address":"Strada statale 17, Km 8 Lucera Foggia","latitude":41.48306,"longitude":15.44855,"websiteURL":"http://www.anamacomplex.it/","facebook":"1032764270078528","phone":"+390881520203","c":5840},
+{"id":"ov-84415027e76d4193","name":"Agriturismo Masseria Palumbo","categoria":"Ristorante","address":"via Troia (s.p.115)","latitude":41.4259,"longitude":15.46948,"tags":["italiana"],"facebook":"1394560454207281","c":5836}
+]

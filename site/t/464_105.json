@@ -1,0 +1,9 @@
+[
+{"id":"ov-f63db83828b443e3","name":"rifugio K2","categoria":"Ristorante","address":"Al Culmine Della Seggiovia Orso","latitude":46.49307,"longitude":10.53839,"facebook":"150707575010353","c":2735},
+{"id":"ov-4f7bf864c2ca413a","name":"Rifugio Quinto Alpini","categoria":"Ristorante","address":"Localita' Val Zebru","latitude":46.48167,"longitude":10.53833,"instagramHandle":"quintoalpini","websiteURL":"http://www.rifugioquintoalpini.it","facebook":"1394007784192130","phone":"+390342929170","c":1694},
+{"id":"ov-d6a911eb5877483d","name":"Rifugio Stella Alpina","categoria":"Ristorante","address":"Località Campel, Via Forni, snc","latitude":46.4185,"longitude":10.54533,"facebook":"287639621379662","phone":"+393714343425","c":1694},
+{"id":"ov-7dd3f8d549574903","name":"Rifugio Branca","categoria":"Ristorante","address":"Località Lago Delle Rosole Snc","latitude":46.4148,"longitude":10.58394,"instagramHandle":"rifugiobranca","websiteURL":"http://www.rifugiobranca.it","facebook":"328169657610032","phone":"+390342935501","c":1694},
+{"id":"ov-e06c062ba6c34b4e","name":"Rifugio Città di Milano 2581m- Solda","categoria":"Ristorante","address":"Stelvio","latitude":46.49072,"longitude":10.59752,"facebook":"215486715165606","c":2735},
+{"id":"osm-n10816138647","name":"Agriturismo Ables","categoria":"Caffè","address":"Valfurva, Santa Caterina, Località Ables","latitude":46.4203,"longitude":10.50425,"facebook":"2132014553553842","phone":"+393397039222","c":1694},
+{"id":"ov-042c1299f098402f","name":"Agriturismo La Casetta della Zia Edda","categoria":"Ristorante","address":"Via Forni, 29","latitude":46.41048,"longitude":10.50944,"facebook":"145424882284518","phone":"+393383730450","c":1694}
+]

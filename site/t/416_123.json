@@ -1,0 +1,13 @@
+[
+{"id":"ov-88c18b7fc02449d5","name":"Riserva Natural Experience","categoria":"Ristorante","address":"Via Litoranea","latitude":41.67108,"longitude":12.3958,"instagramHandle":"riservanaturalexperience","websiteURL":"https://riserva-natural-experience-capocotta.pages.dev/","facebook":"1139369905926434","phone":"+390689810216","c":4719,"hours":["12:00-15:30","12:00-15:30","12:00-15:30","12:00-15:30","12:00-15:30","12:00-15:30","12:00-15:30"],"hoursFrom":"site"},
+{"id":"osm-w174373911","name":"Ristorante Free Beach","categoria":"Pizza","latitude":41.68116,"longitude":12.38077,"tags":["regionale","pizza","dessert","vegetariano","dehor","asporto"],"phone":"+390656470538","hoursText":"Oct-Apr: Tu-Su 12:00-15:00; Oct-Apr: Fr,Sa 12:00-15:00,18:00-23:00; May-Sep: Tu-Su 12:00-15:00,18:00-23:00; May-Sep: Mo 12:00-15:00","c":4719},
+{"id":"osm-w174373912","name":"Da Mario","categoria":"Ristorante","latitude":41.68253,"longitude":12.37872,"tags":["vegetariano","dehor","accessibile"],"c":4719},
+{"id":"osm-w174373914","name":"Gate 7","categoria":"Ristorante","latitude":41.67424,"longitude":12.39134,"tags":["italiana"],"phone":"+390656471133","c":4719},
+{"id":"ov-28cd864973f840ec","name":"Torvaianica - Mediterraneo","categoria":"Ristorante","latitude":41.66941,"longitude":12.3979,"facebook":"330688163688856","c":4719},
+{"id":"ov-b64b65e3965e4253","name":"Torvaianica - Mediterraneo","categoria":"Ristorante","latitude":41.67414,"longitude":12.39127,"facebook":"330688163688856","c":4719},
+{"id":"osm-n2775382251","name":"Chiosco Bar","categoria":"Bar","address":"Via Litoranea 1350","latitude":41.68124,"longitude":12.38087,"tags":["dehor","accessibile"],"c":4719},
+{"id":"ov-d843ba0b3c7746c5","name":"Ristorante Del 6 Cancello","categoria":"Ristorante","address":"Via Litoranea, 1450","latitude":41.67558,"longitude":12.38919,"facebook":"274857145941948","c":4719},
+{"id":"ov-d5d0f0c974fb4b6d","name":"Seven Gate","categoria":"Ristorante","address":"Via Litoranea, 7","latitude":41.67226,"longitude":12.39532,"facebook":"1750496868365407","phone":"+390656471133","c":4719},
+{"id":"ov-eb78eeb310294960","name":"Dar Zagaia","categoria":"Ristorante","address":"Via Litoranea, 7","latitude":41.67091,"longitude":12.39563,"tags":["pesce"],"facebook":"Beach","phone":"+393792019945","c":4719},
+{"id":"ov-e489dedab6594fb8","name":"Mediterranea","categoria":"Ristorante","address":"Via Litoranea, Km. 8/00","latitude":41.66936,"longitude":12.39793,"facebook":"493365627812552","phone":"+390656470041","c":4719}
+]

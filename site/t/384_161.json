@@ -1,0 +1,16 @@
+[
+{"id":"ov-d8d0335d72744e8c","name":"Bar da Franco","categoria":"Caffè","latitude":38.46124,"longitude":16.10834,"facebook":"1902803799804486","c":6455},
+{"id":"ov-f293a69b4b394b9b","name":"Il Chiosco La Villetta","categoria":"Bar","address":"89021","latitude":38.40863,"longitude":16.13195,"facebook":"287540068430165","phone":"+393472282722","c":6447},
+{"id":"ov-8dfdcc18c7574015","name":"Bar La Ginestra","categoria":"Bar","address":"Contrada Ginestra, 46-48 89023","latitude":38.49676,"longitude":16.114,"facebook":"204643059664156","phone":"+393355857728","c":6462},
+{"id":"ov-b209a031807c408d","name":"Il Piccolo Mondo","categoria":"Ristorante","address":"Contrada Prateria, 2","latitude":38.48182,"longitude":16.19683,"websiteURL":"https://www.ilpiccolomondo.it","facebook":"395403404380239","phone":"+390966905284","c":6495},
+{"id":"osm-n3737225675","name":"San Michele","categoria":"Ristorante","address":"Contrada Talaiello","latitude":38.48909,"longitude":16.14969,"tags":["italiana","regionale"],"instagramHandle":"ristorante_sanmichele","websiteURL":"http://www.ristorante-sanmichele.it","facebook":"73811264149","phone":"+390966905373","c":6455},
+{"id":"ov-31a2fb7392b94890","name":"Agriturismo il mulino Galatro","categoria":"Ristorante","address":"Galatro, Calabria, Italia","latitude":38.45738,"longitude":16.11544,"tags":["italiana"],"facebook":"109992864591011","phone":"+393335324012","c":6455},
+{"id":"ov-f8dafb0d94f346e5","name":"Plaza Cafè","categoria":"Bar","address":"Piazza Nassiriya Anoia (RC)","latitude":38.43914,"longitude":16.14969,"facebook":"103515149448703","c":6457},
+{"id":"ov-eb7292c7a0874e28","name":"Bar Pizzeria “Spiffi”","categoria":"Pizza","address":"Via Dottor Giuseppe Lombardi, 6","latitude":38.43912,"longitude":16.14917,"facebook":"1400766970148067","phone":"+390966254756","c":6457},
+{"id":"ov-60be4e2cf18944f2","name":"Le Delizie","categoria":"Bar","address":"Via Giovanni Falcone","latitude":38.43933,"longitude":16.14718,"facebook":"347092018730977","c":6457},
+{"id":"ov-ec45b0cf917d4fea","name":"Panificio \"l'antico forno\" di Lamanna Maddalena","categoria":"Pizza","address":"Via Giuseppe Garibaldi, 86","latitude":38.4591,"longitude":16.11096,"tags":["pizza"],"facebook":"1490187077942430","phone":"+393661880367","c":6455},
+{"id":"ov-d758fe4fb80d41de","name":"Eurobar","categoria":"Bar","address":"Via Lungo Metramo","latitude":38.46097,"longitude":16.11064,"facebook":"112164511112543","phone":"+393465042116","c":6455},
+{"id":"ov-49b9bb9f94804784","name":"Sant'Anna di Laureana di Borrello","categoria":"Bar","address":"Via Provinciale","latitude":38.49627,"longitude":16.11363,"facebook":"642922429085915","c":6462},
+{"id":"ov-24950d18f9dc4d8b","name":"Morrison's Pub","categoria":"Pub","address":"Via dei Campi, 12","latitude":38.44012,"longitude":16.15487,"facebook":"626062280750545","phone":"+390966934366","c":6457},
+{"id":"ov-e290b9e6b3f04139","name":"Suvaj","categoria":"Ristorante","address":"Via della Pace 4","latitude":38.46111,"longitude":16.10776,"instagramHandle":"inside.calabria","websiteURL":"https://www.insidecalabria.com/","phone":"+393933051709","c":6455}
+]

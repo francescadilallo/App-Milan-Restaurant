@@ -1,0 +1,9 @@
+[
+{"id":"osm-n9917556569","name":"Brixner Hütte - Rifugio Bressanone","categoria":"Ristorante","latitude":46.91295,"longitude":11.62041,"websiteURL":"http://www.brixnerhuette.it","phone":"+393275329944","c":2716},
+{"id":"osm-w1419357381","name":"Rotbachlhütte","categoria":"Ristorante","latitude":46.98337,"longitude":11.677,"tags":["bavarian","dehor"],"c":2747},
+{"id":"osm-w174032384","name":"Gasthof Neuwirt","categoria":"Ristorante","latitude":46.96962,"longitude":11.60328,"tags":["regionale"],"websiteURL":"https://www.gasthof-neuwirt.com/","phone":"+390472630113","c":2747},
+{"id":"osm-w33754478","name":"Weitenbergalm","categoria":"Ristorante","latitude":46.92943,"longitude":11.64495,"tags":["regionale"],"websiteURL":"https://weitenberg-alm.com/","phone":"+393332257640","hoursText":"Jul-Sep: open","c":2750},
+{"id":"osm-w174032370","name":"Hotel Dorfwirt","categoria":"Ristorante","address":"59","latitude":46.96853,"longitude":11.60257,"tags":["regionale"],"instagramHandle":"hoteldorfwirt","websiteURL":"https://www.dorfwirt.it","phone":"+390472630131","c":2747},
+{"id":"osm-n2911048215","name":"Bodenalm","categoria":"Ristorante","address":"Dun","latitude":46.92156,"longitude":11.69825,"tags":["kaiserschmarren","kasnockerl"],"websiteURL":"http://www.bodenalm.com/","facebook":"508985755899417","phone":"+393335844445","c":2750},
+{"id":"osm-n4876428372","name":"Bäckerei Panificio Volgger","categoria":"Panetteria","address":"St. Jakob - San Giacomo 49","latitude":46.96933,"longitude":11.6012,"tags":["dehor"],"websiteURL":"https://baeckerei-volgger.com/","facebook":"1416596395302527","phone":"+390472630120","c":2747}
+]

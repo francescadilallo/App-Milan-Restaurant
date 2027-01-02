@@ -1,0 +1,22 @@
+[
+{"id":"osm-n287504020","name":"Circolo Comunale Polifunzionale \"Paglia\"","categoria":"Bar","latitude":44.51875,"longitude":10.20128,"c":3730},
+{"id":"osm-n3724561438","name":"Bar Ristorante La Costa","categoria":"Ristorante","latitude":44.52989,"longitude":10.20993,"c":3730},
+{"id":"osm-n3725403788","name":"Paglia","categoria":"Bar","latitude":44.51843,"longitude":10.20057,"c":3730},
+{"id":"osm-n3725770762","name":"Bar Baffo","categoria":"Caffè","latitude":44.5607,"longitude":10.2291,"c":3730},
+{"id":"osm-w179725634","name":"Bar Trattoria La Curva","categoria":"Osteria","latitude":44.53363,"longitude":10.22822,"c":3730},
+{"id":"ov-2e5af3bbada8430d","name":"Bar Tabaccheria La Gasia","categoria":"Bar","address":"Località Ariolla, 299","latitude":44.50785,"longitude":10.29833,"facebook":"667589553253532","phone":"+390521840126","c":3718},
+{"id":"ov-c4ef5b27fe0c471b","name":"Agriturismo Redeo","categoria":"Ristorante","address":"Località Prada 100","latitude":44.51305,"longitude":10.24943,"phone":"+393472987691","c":3718},
+{"id":"osm-n3725773077","name":"Pizzeria Ristorante Il Cartoccio","categoria":"Pizza","address":"Strada Monchio, 17","latitude":44.5655,"longitude":10.2277,"websiteURL":"http://www.turismo.comune.parma.it/it/canali-tematici/ospitalita/dove-mangiare/ristoranti-pizzerie-agriturismi/pizzeria-cartoccio","facebook":"275484745955864","phone":"+393343986440","c":3713},
+{"id":"ov-039d486ffec74048","name":"L'OFFICINA DEL GUSTO di Comelli Lorenza","categoria":"Ristorante","address":"Strada Per Mussatico, 8","latitude":44.52907,"longitude":10.2583,"instagramHandle":"lofficinadelgusto.pr","websiteURL":"http://www.lofficinadelgusto.net/","facebook":"855687404479350","phone":"+393491813771","c":3718},
+{"id":"ov-2e5b6541700643a1","name":"Agriturismo Casanuova","categoria":"Ristorante","address":"Strada Provinciale di Carobbio 11","latitude":44.53014,"longitude":10.21065,"tags":["italiana"],"instagramHandle":"agriturismo_casanuova","websiteURL":"http://www.agriturismocasanuova.com/","phone":"+390521868278","c":3730},
+{"id":"osm-n3524160498","name":"Salumificio La Perla Di Lanfranchi","categoria":"Ristorante","address":"Strada Quinzano Sotto 3","latitude":44.5877,"longitude":10.23814,"tags":["italiana"],"websiteURL":"https://www.salumificiolaperla.it/","phone":"+390521853572","c":3713},
+{"id":"ov-0359ce210c004201","name":"Agriturismo Il Salice","categoria":"Ristorante","address":"Strada della Val Parma 42","latitude":44.53062,"longitude":10.20873,"tags":["italiana"],"websiteURL":"http://www.agriturismoilsalice.com/","phone":"+393496462169","c":3730},
+{"id":"osm-n6418878185","name":"Trattoria Rossini","categoria":"Osteria","address":"Strada provinciale per Cozzano","latitude":44.57418,"longitude":10.20062,"facebook":"102086451292478","phone":"+390521975650","c":3713},
+{"id":"ov-d7fc1bb2e745414d","name":"Agriturismo Il Salice","categoria":"Ristorante","address":"Val Parma, 45","latitude":44.55686,"longitude":10.21276,"tags":["italiana"],"websiteURL":"http://www.agriturismoilsalice.com/","facebook":"745073315601200","phone":"+393496462169","c":3730},
+{"id":"osm-n3385916571","name":"Pasticceria Rosticceria","categoria":"Pasticceria","address":"Via Aldo Moro","latitude":44.51916,"longitude":10.2004,"c":3730},
+{"id":"ov-e0c8b2f7cbd54aed","name":"Pasticceria - Pizzeria - Pasta Fresca Maghenzani","categoria":"Pasticceria","address":"Via Aldo Moro","latitude":44.51915,"longitude":10.20048,"facebook":"152962118520261","phone":"+393342674326","c":3730},
+{"id":"ov-e418aa3604c1450c","name":"Trattoria Rossini","categoria":"Osteria","address":"Via Monchio, 8","latitude":44.5655,"longitude":10.2274,"facebook":"102086451292478","phone":"+393474352997","c":3713},
+{"id":"osm-n685338524","name":"Bar Belvedere","categoria":"Caffè","address":"Via Provinciale, 10","latitude":44.57267,"longitude":10.23715,"facebook":"551816828167302","phone":"+390521854157","c":3713},
+{"id":"osm-n12419262003","name":"Locanda del Sale","categoria":"Ristorante","address":"Via San Michele Cavana 5","latitude":44.58923,"longitude":10.26519,"websiteURL":"http://www.locandadelsale.it","phone":"+390521857170","c":3714},
+{"id":"osm-n3724545086","name":"Gelateria Coppa d'Oro","categoria":"Gelateria","address":"viale Europa Unita 25","latitude":44.52091,"longitude":10.20004,"c":3730}
+]

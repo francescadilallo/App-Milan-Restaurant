@@ -1,0 +1,19 @@
+[
+{"id":"osm-w1279701982","name":"Antichi salumi","categoria":"Ristorante","latitude":44.55839,"longitude":11.92192,"c":3905},
+{"id":"ov-19797e3c2fae4b44","name":"Filo Di Argenta","categoria":"Ristorante","address":"Argenta 45","latitude":44.58736,"longitude":11.92711,"facebook":"783585865009187","c":3884},
+{"id":"ov-ea0b69c599c146f6","name":"Ca'Vecchia Summer","categoria":"Ristorante","address":"Piazza Teseo guerra","latitude":44.53789,"longitude":11.9307,"facebook":"100330839348085","phone":"+393495168115","c":3916},
+{"id":"osm-n4752428867","name":"Pizzeria degli Artisti","categoria":"Pizza","address":"Piazza dell'Unità 1","latitude":44.5424,"longitude":11.93511,"websiteURL":"https://pnssm.pro/5zifjo8","facebook":"2237865766301764","phone":"+393397904427","c":3916},
+{"id":"ov-11da8603c1f94a67","name":"Bar Del Portico","categoria":"Bar","address":"Via 8 Settembre 1944, 11 b","latitude":44.58788,"longitude":11.92882,"facebook":"100323185737698","phone":"+393911365795","c":3884},
+{"id":"ov-4987ec01115346d5","name":"Il Ristorantino","categoria":"Ristorante","address":"Via 8 Settembre 1944, 95","latitude":44.58659,"longitude":11.92252,"tags":["italiana"],"facebook":"1761938294064660","phone":"+393356078592","c":3884},
+{"id":"ov-9502bb655e7d4380","name":"Ai Dossi Ristorante Albergo","categoria":"Ristorante","address":"Via 8 Settembre, 28","latitude":44.58755,"longitude":11.92513,"facebook":"309319102790","phone":"+390532856241","c":3884},
+{"id":"ov-209648c6ae0d4f36","name":"L'Angolo Del Pane di Tarroni Paolo","categoria":"Panetteria","address":"Via Antonellini Vincenzo 15","latitude":44.58754,"longitude":11.92993,"phone":"+390532802227","c":3884},
+{"id":"osm-n3320486984","name":"Blue Village Café","categoria":"Bar","address":"Via Fiumazzo 391","latitude":44.50471,"longitude":11.91072,"facebook":"154103451289130","phone":"+39054574237","c":3916},
+{"id":"ov-d8c24d5e563d4ffe","name":"Panificio Maccanti Massimo e C.","categoria":"Panetteria","address":"Via Fiumazzo 663","latitude":44.5411,"longitude":11.93395,"phone":"+39054572704","c":3916},
+{"id":"ov-f62d738fecbe4a48","name":"Agrilocanda Val Campotto","categoria":"Ristorante","address":"Via Maria Margotti 2","latitude":44.58805,"longitude":11.93012,"instagramHandle":"agrilocanda.valcampotto","websiteURL":"https://agrilocandavalcampotto.it/","phone":"+393770849073","c":3884},
+{"id":"ov-c4821e3d95684c49","name":"Sorriso Caffe","categoria":"Caffè","address":"Via Maria Margotti, 148","latitude":44.59224,"longitude":11.95406,"facebook":"554929654686889","phone":"+393405896087","c":3884},
+{"id":"ov-5fb9b1ac150e4ebc","name":"Trattoria Ponte di Veja","categoria":"Osteria","address":"Via Ponte di Veja, 1","latitude":44.59047,"longitude":11.95312,"tags":["italiana"],"instagramHandle":"trattoriapontediveja","websiteURL":"http://www.pontediveja.com/","facebook":"943404812484576","phone":"+390457545048","c":3905},
+{"id":"ov-a9dada9519a64b4b","name":"Haus Bier","categoria":"Pizza","address":"Via Reale 28","latitude":44.54904,"longitude":11.96069,"tags":["pizza"],"phone":"+393384200426","c":3905},
+{"id":"ov-510246c98d644a95","name":"Azienda Agricola Le Terre Del Bio","categoria":"Ristorante","address":"Via Reale Lavezzola 43","latitude":44.55832,"longitude":11.92232,"instagramHandle":"antichisalumi","websiteURL":"https://www.antichisalumi.it/","phone":"+393357723315","c":3905},
+{"id":"ov-1d3b614008ca4a83","name":"AL RANCH Ristorante Pizzeria","categoria":"Pizza","address":"Via Reale Lavezzola, 1","latitude":44.55571,"longitude":11.93014,"tags":["italiana"],"facebook":"501554200055912","phone":"+393478932451","c":3916},
+{"id":"ov-73eb17a7ed4f4697","name":"Bar Stazione","categoria":"Bar","address":"Viale della Stazione, 12/2","latitude":44.54068,"longitude":11.9359,"facebook":"209351510113","phone":"+39054572944","c":3916}
+]

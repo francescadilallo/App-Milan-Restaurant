@@ -1,0 +1,7 @@
+[
+{"id":"osm-n2492815210","name":"Bar Secci Tabacchi - Pizzeria \"Ziu Mundiccu\"","categoria":"Pizza","latitude":39.87161,"longitude":8.94624,"c":7672},
+{"id":"ov-3894cc22ab344b94","name":"Osteria del Borgo","categoria":"Pizza","address":"Via Laconi 11","latitude":39.82359,"longitude":8.97587,"tags":["pizza"],"facebook":"154978037890826","phone":"+39078396647","c":7706},
+{"id":"osm-n13512727116","name":"Bristol Bar","categoria":"Caffè","address":"Via Roma, 2","latitude":39.80947,"longitude":8.91919,"facebook":"290204967848136","phone":"+390783969030","c":7671},
+{"id":"ov-aff2df5c57f041f6","name":"Agriturismo Corda Saserra","categoria":"Ristorante","address":"Via Sant'Elia 18","latitude":39.80868,"longitude":8.92167,"phone":"+393389843937","c":7671},
+{"id":"ov-f853670c0ebd42c0","name":"Bar Pizzeria Ziu Mundicu","categoria":"Pizza","address":"Via Vittorio Emanuele 6","latitude":39.87146,"longitude":8.94633,"tags":["pizza"],"phone":"+393450242864","c":7672}
+]

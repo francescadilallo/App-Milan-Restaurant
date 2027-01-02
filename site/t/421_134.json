@@ -1,0 +1,17 @@
+[
+{"id":"osm-n14085747116","name":"Ristorante Gio-Ric","categoria":"Ristorante","latitude":42.10785,"longitude":13.43961,"c":5477},
+{"id":"osm-w117807956","name":"Rifugio del Lupo","categoria":"Ristorante","latitude":42.18119,"longitude":13.48365,"tags":["regionale"],"c":5505},
+{"id":"osm-w203805177","name":"Chalet Montefreddo","categoria":"Ristorante","latitude":42.13836,"longitude":13.47854,"facebook":"508184409300356","phone":"+393479436402","c":5488},
+{"id":"osm-w203805186","name":"Rifugio Belvedere","categoria":"Ristorante","latitude":42.14453,"longitude":13.47982,"c":5488},
+{"id":"osm-w657650994","name":"La Baracca","categoria":"Ristorante","latitude":42.14798,"longitude":13.49532,"c":5488},
+{"id":"ov-eabd5a02bdd34850","name":"Chalet Montefreddo","categoria":"Ristorante","latitude":42.13515,"longitude":13.47349,"facebook":"508184409300356","phone":"+393479436402","c":5477},
+{"id":"osm-w203805180","name":"Rifugio Anfiteatro","categoria":"Ristorante","address":"Monte Magnola Impianti","latitude":42.14435,"longitude":13.47904,"websiteURL":"https://www.ovindolichaletanfiteatro.it","facebook":"126685294163871","c":5488},
+{"id":"ov-3d2a21f8a125467a","name":"Mickey Mouse-Bar Ristorante-Ovindoli","categoria":"Ristorante","address":"P.le della Magnola","latitude":42.14885,"longitude":13.49813,"facebook":"157105231487650","phone":"+393282621875","c":5488},
+{"id":"ov-5b03ce89e78e4cb4","name":"Birreria la grolla","categoria":"Pub","address":"Piazza folla chiesa, 6","latitude":42.11256,"longitude":13.44489,"instagramHandle":"birrerialagrolla","facebook":"106344521141921","phone":"+393277782862","c":5477},
+{"id":"ov-ffe55df5672c4f5a","name":"Ristorante Pizzeria Bar IL Cristallo","categoria":"Pizza","address":"Piazzale della Magnola, 69","latitude":42.14526,"longitude":13.49511,"facebook":"105050318963980","phone":"+390863710232","c":5488},
+{"id":"ov-e269254cb7ef40a3","name":"Il Rifugio del Lupo","categoria":"Bar","address":"Rocca di Mezzo, Abruzzo, Italia","latitude":42.16581,"longitude":13.4845,"facebook":"108430321835083","phone":"+3908621965376","c":5488},
+{"id":"ov-319c90ff0438456f","name":"L'Are Colle","categoria":"Pizza","address":"Via Are Colle, 14","latitude":42.11301,"longitude":13.44689,"tags":["pizza"],"facebook":"763280770192828","phone":"+390863304009","c":5477},
+{"id":"ov-b347c6d77c2f4698","name":"Cibivacco","categoria":"Ristorante","address":"Via Monte Magnola","latitude":42.14569,"longitude":13.49654,"facebook":"1957045321187442","phone":"+393482859559","c":5488},
+{"id":"ov-f1ac111d1bce4098","name":"Ristorante Pizzeria Bar Del Parco","categoria":"Pizza","address":"Via Umberto I, 22","latitude":42.11084,"longitude":13.44231,"tags":["italiana"],"facebook":"181717031860355","phone":"+390863510501","c":5477},
+{"id":"osm-n13136538111","name":"Vecchia Fattoria","categoria":"Ristorante","address":"Via Valle Lama, 12","latitude":42.11307,"longitude":13.44439,"facebook":"1566247396926890","phone":"+390863510398","c":5477}
+]

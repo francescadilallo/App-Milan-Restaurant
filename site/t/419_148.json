@@ -1,0 +1,15 @@
+[
+{"id":"osm-n1144654618","name":"Pizzeria","categoria":"Pizza","latitude":41.90184,"longitude":14.83717,"tags":["pizza"],"c":5770},
+{"id":"osm-n1144654624","name":"Caffetteria Ranelli","categoria":"Caffè","latitude":41.90173,"longitude":14.83663,"c":5770},
+{"id":"osm-n1144654632","name":"Bar da Gino","categoria":"Bar","latitude":41.90205,"longitude":14.83639,"c":5770},
+{"id":"osm-n1144654674","name":"Bar dello Sport","categoria":"Bar","latitude":41.90172,"longitude":14.83609,"c":5770},
+{"id":"ov-efabc213f7cf4105","name":"Il chiosco nel bosco","categoria":"Ristorante","address":"Bosco Corundoli","latitude":41.90405,"longitude":14.8354,"websiteURL":"http://www.chiosconelbosco.wordpress.com/","facebook":"232011140505","phone":"+393285783847","c":5770},
+{"id":"ov-2e47369d8f83412e","name":"Pizzeria Paposceria Il Giardino Di Bacco","categoria":"Pizza","address":"Contrada Difesa 1","latitude":41.91302,"longitude":14.84248,"tags":["pizza"],"websiteURL":"http://www.ilgiardinodibacco.cb.it/","phone":"+393396517674","c":5770},
+{"id":"ov-78c149c0e6c14b05","name":"Masseria La Guardata","categoria":"Ristorante","address":"Contrada Guardata, 1","latitude":41.96224,"longitude":14.88327,"websiteURL":"http://www.laguardata.com/","facebook":"150692548376801","phone":"+393290965426","c":5757},
+{"id":"ov-f21e4e203cdc4bef","name":"Masseria La Guardata","categoria":"Ristorante","address":"Contrada guardata, 2","latitude":41.96251,"longitude":14.89865,"websiteURL":"https://www.laguardata.it","facebook":"439959553403272","phone":"+390875682072","c":5757},
+{"id":"ov-1cbed1413f594422","name":"Panificio S. Giorgio di Benedetto Nicola","categoria":"Panetteria","address":"Via F.Crispi 5","latitude":41.90458,"longitude":14.8376,"phone":"+390875979720","c":5770},
+{"id":"ov-bb478b8a04d14904","name":"Alter","categoria":"Ristorante","address":"Via Francesco Crispi 2","latitude":41.90411,"longitude":14.83734,"websiteURL":"http://www.alter-store.it/","phone":"+393890117246","c":5770},
+{"id":"ov-5b02a68ae9034dad","name":"S.Michaelion Bar Paninoteca","categoria":"Bar","address":"Via Gabriele D'Annunzio, 31","latitude":41.90297,"longitude":14.83581,"facebook":"1855996947970385","phone":"+393283192753","c":5770},
+{"id":"ov-b6057ac203514a1c","name":"Bar Di Lisio","categoria":"Bar","address":"Via Roma, 80","latitude":41.90182,"longitude":14.83702,"facebook":"192544400609524","phone":"+393484502386","c":5770},
+{"id":"ov-d292476ea8b349a1","name":"Pizzeria Pasticceria Magie di grano montecilfone","categoria":"Pasticceria","address":"Via Roma, 92","latitude":41.90198,"longitude":14.83788,"facebook":"141325746501734","phone":"+393928693435","c":5770}
+]

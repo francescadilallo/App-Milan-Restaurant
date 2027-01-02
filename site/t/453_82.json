@@ -1,0 +1,19 @@
+[
+{"id":"osm-n10294856950","name":"Bar Centrale Bistrò","categoria":"Ristorante","latitude":45.34954,"longitude":8.24983,"c":377},
+{"id":"osm-n14170436108","name":"L'Armistizio 1848","categoria":"Ristorante","latitude":45.32527,"longitude":8.2639,"tags":["sardinian","pesce"],"phone":"+3901611532066","c":374},
+{"id":"osm-n1841428092","name":"Albergo delle Miniere","categoria":"Pub","latitude":45.34998,"longitude":8.24667,"c":377},
+{"id":"osm-n1841428095","name":"Bar2001","categoria":"Caffè","latitude":45.35065,"longitude":8.2496,"c":377},
+{"id":"osm-n2097093741","name":"Biletta Vanna","categoria":"Panetteria","latitude":45.35034,"longitude":8.2493,"c":377},
+{"id":"osm-n8598391046","name":"Osteria del Viandante","categoria":"Osteria","latitude":45.35031,"longitude":8.24975,"c":377},
+{"id":"osm-n8598391047","name":"Bar della Stazione","categoria":"Caffè","latitude":45.35249,"longitude":8.24936,"c":377},
+{"id":"osm-w243714612","name":"L'Armistizio 1848","categoria":"Pizza","latitude":45.3255,"longitude":8.25848,"tags":["italiana","pizza"],"instagramHandle":"ristorante_armistizio_1848_","websiteURL":"https://armistizio1848.wixsite.com/website","phone":"+390161091189","c":374},
+{"id":"ov-12b22a11dcc34ce6","name":"Punto G Bistrot","categoria":"Cocktail Bar","address":"Corso Giacomo Matteotti 5","latitude":45.34948,"longitude":8.24985,"phone":"+393453361724","c":377},
+{"id":"osm-n2382151292","name":"La Scaletta","categoria":"Ristorante","address":"Corso Ventuno Aprile 34","latitude":45.32978,"longitude":8.21277,"tags":["italiana"],"facebook":"948451185020053","phone":"+393454120496","c":339},
+{"id":"osm-n1841428101","name":"Locanda del Leon d'oro","categoria":"Caffè","address":"Piazza Giuseppe Garibaldi 8","latitude":45.3495,"longitude":8.25046,"tags":["dehor"],"phone":"+390161933110","c":377},
+{"id":"osm-n6485053062","name":"Sorsi e Morsi","categoria":"Caffè","address":"Sp11","latitude":45.34465,"longitude":8.26968,"facebook":"106527935591123","phone":"+393491788329","c":377},
+{"id":"ov-2812e9fff2154036","name":"L'Armistizio di Salasco - Vc","categoria":"Ristorante","address":"Via Filiberto Avogadro di Collobiano, 18","latitude":45.32506,"longitude":8.26372,"tags":["italiana"],"instagramHandle":"ristorante_armistizio_1848_","websiteURL":"http://www.armistizio1848.it/","facebook":"1409575189256690","phone":"+39016195910","c":374},
+{"id":"osm-n1841428099","name":"Mairone","categoria":"Panetteria","address":"Via Modesto Cugnolio 2","latitude":45.35106,"longitude":8.24815,"c":377},
+{"id":"ov-4257137affc64864","name":"Speed Coffee di Vigato Giuseppe","categoria":"Bar","address":"Via XXVI Giugno 2010, 21","latitude":45.3514,"longitude":8.23976,"phone":"+393339112645","c":377},
+{"id":"ov-b1b6b2fefc854448","name":"Ristorante pizzeria L’Armistizio 1848","categoria":"Pizza","address":"Via per Crova, 4","latitude":45.32415,"longitude":8.25123,"tags":["pizza"],"instagramHandle":"ristorante_armistizio_1848_","websiteURL":"http://www.armistizio1848.it/","facebook":"101149318152926","phone":"+393914057031","c":339},
+{"id":"osm-n778673448","name":"Agiturismo Il Nespolo","categoria":"Ristorante","address":"strada per vettignè","latitude":45.3747,"longitude":8.20218,"facebook":"353762834829844","phone":"+393456355559","c":378}
+]

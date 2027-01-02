@@ -1,0 +1,10 @@
+[
+{"id":"ov-1605635e4bfa4fc8","name":"Bar La Mongolfiera Z Gas","categoria":"Ristorante","address":"Contrada San Leo","latitude":39.51614,"longitude":16.91175,"facebook":"716377128481593","phone":"+393347553152","c":6215},
+{"id":"ov-0d2a9afc81ee43c0","name":"Home Restaurant Antichi Sapori Cariati cs","categoria":"Ristorante","address":"Via G. Verga SN","latitude":39.50066,"longitude":16.93298,"facebook":"659929981291382","phone":"+393457875369","c":6215},
+{"id":"ov-5f78a8007a994f05","name":"Lido SA.RO.","categoria":"Pizza","address":"Via Lungomare S. Cataldo","latitude":39.50869,"longitude":16.93358,"tags":["pizza"],"facebook":"252465251443176","phone":"+393441152255","c":6215},
+{"id":"ov-dacb5ac088e340e0","name":"Onde Blu","categoria":"Ristorante","address":"Via Lungomare S. Cataldo, 38","latitude":39.50786,"longitude":16.93632,"facebook":"100263025411204","phone":"+393338230317","c":6215},
+{"id":"ov-d28c3113f0864097","name":"Elida Resort","categoria":"Pizza","address":"Via S. Cataldo, 70","latitude":39.50299,"longitude":16.94177,"tags":["pizza"],"instagramHandle":"elidaresort","facebook":"104257321934597","phone":"+393480682037","c":6215},
+{"id":"ov-9f68e3ae77dd49e0","name":"Lido La Perla","categoria":"Ristorante","address":"Via S. Cataldo, 74","latitude":39.50229,"longitude":16.94265,"tags":["italiana"],"facebook":"145479925652732","phone":"+393394516175","c":6215},
+{"id":"ov-a636ce50d0104940","name":"Pedro's","categoria":"Ristorante","address":"Via Stefano Patrizi, 2","latitude":39.50592,"longitude":16.93785,"tags":["italiana"],"instagramHandle":"pedrosofficialpage","websiteURL":"http://www.pizzeriapedros.it/","facebook":"448641168550283","phone":"+390983969311","c":6215},
+{"id":"ov-59f446b5f7f84a2f","name":"Panificio Santoro","categoria":"Panetteria","address":"via De Gasperi","latitude":39.50262,"longitude":16.94142,"phone":"+393381032507","c":6215}
+]

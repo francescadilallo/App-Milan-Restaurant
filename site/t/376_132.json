@@ -1,0 +1,18 @@
+[
+{"id":"osm-w835187390","name":"Max Bar","categoria":"Bar","latitude":37.60198,"longitude":13.28675,"c":6737},
+{"id":"ov-d029c88ec84b42e5","name":"La Sosta da Antonella","categoria":"Bar","latitude":37.62433,"longitude":13.25258,"facebook":"108134335538433","phone":"+393894255969","c":6571},
+{"id":"ov-3c34cdb600604e70","name":"L'oscar dei sapori ristorante pizzeria b&b","categoria":"Pizza","address":"Contrada Calcara","latitude":37.676,"longitude":13.27271,"tags":["italiana"],"facebook":"147284228659298","phone":"+390918353145","c":6571},
+{"id":"ov-cdb804277eb24197","name":"Il Noce Antico","categoria":"Ristorante","address":"Contrada Quaranta, Snc, Chiusa Sclafani","latitude":37.6786,"longitude":13.27038,"tags":["italiana"],"websiteURL":"https://ilnoceantico.it/","facebook":"91424213937","phone":"+393471978290","c":6571},
+{"id":"ov-baa8e9811d2947f7","name":"La Collinetta","categoria":"Ristorante","address":"Contrada Rizza","latitude":37.68248,"longitude":13.28108,"tags":["italiana"],"websiteURL":"https://goo.gl/maps/NHxpEVZaK7T2","facebook":"1601962230038285","phone":"+393386812512","c":6571},
+{"id":"ov-d41cb2df3d484b38","name":"Pompei90030 Giuliana - Pa","categoria":"Pizza","address":"Largo Madonna Pompei, 8","latitude":37.67413,"longitude":13.23791,"tags":["pizza"],"websiteURL":"https://pompei90030.food.blog/","facebook":"780302212087304","phone":"+393761049939","c":6581},
+{"id":"ov-317df7c470bd4377","name":"Bar Caronia","categoria":"Bar","address":"Piazza Castello, 20","latitude":37.67694,"longitude":13.26949,"websiteURL":"http://locator.sisal.com","facebook":"120079274434792","phone":"+390918353324","c":6571},
+{"id":"ov-c3ef438486de4a84","name":"Assatrasi - Allegria Sicana","categoria":"Ristorante","address":"Via Madonna di Pompei, 8","latitude":37.67422,"longitude":13.23805,"tags":["italiana"],"websiteURL":"http://www.assatrasi.it/","facebook":"625597660627159","phone":"+393761049939","c":6581},
+{"id":"ov-c65bbb72ba1245ae","name":"Snack Bar","categoria":"Bar","address":"Via Nazionale","latitude":37.60125,"longitude":13.28714,"facebook":"993825370713073","phone":"+39092564198","c":6737},
+{"id":"osm-n11766290553","name":"Panificio al Castello","categoria":"Panetteria","address":"Via Nazionale, 34","latitude":37.60046,"longitude":13.28793,"websiteURL":"https://g.co/kgs/8XkaJh","facebook":"110132851611117","phone":"+393339463524","c":6737},
+{"id":"ov-6e773f74a60147b2","name":"Dolci Tentazioni","categoria":"Panetteria","address":"Via Roma, 23","latitude":37.67004,"longitude":13.23741,"facebook":"666900693416766","phone":"+390918249665","c":6581},
+{"id":"ov-a00424041a964e26","name":"Bar Belvedere","categoria":"Bar","address":"Via Salvatore Quasimodo, 10","latitude":37.6733,"longitude":13.23856,"facebook":"1087993711233650","phone":"+390918356353","c":6581},
+{"id":"ov-e53c11d2df2a4307","name":"Da Nino Ristorante Pizzeria","categoria":"Pizza","address":"Via Saponeria, 17/19","latitude":37.67899,"longitude":13.27111,"tags":["italiana"],"facebook":"863043123712676","phone":"+390918353439","c":6571},
+{"id":"ov-4a45f872348d4f44","name":"Caffe Del Course Colletti Antonino","categoria":"Caffè","address":"Via Ungheria, 21","latitude":37.67839,"longitude":13.27077,"facebook":"182607229319464","phone":"+390918353210","c":6571},
+{"id":"ov-ee5f6f0ca4cb468d","name":"Extra Bar - La Pineta","categoria":"Bar","address":"Via Ungheria, 65","latitude":37.68009,"longitude":13.26934,"facebook":"1004785672908113","phone":"+393501124841","c":6571},
+{"id":"ov-5f34a2b6de0f48f4","name":"La Fortezza","categoria":"Ristorante","address":"Via Vincenzo Russo","latitude":37.67499,"longitude":13.23515,"tags":["italiana"],"facebook":"1056208291157556","phone":"+393291579032","c":6581}
+]

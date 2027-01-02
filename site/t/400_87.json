@@ -1,0 +1,6 @@
+[
+{"id":"osm-n2061905252","name":"Ristoria da Gianky","categoria":"Pizza","address":"Km 115 SS131","latitude":40.06132,"longitude":8.73097,"tags":["italiana","pizza","asporto","accessibile"],"facebook":"370944269623834","phone":"+393663837941","hours":["12:30-14:30,19:30-22:30",null,"12:30-14:30,19:30-22:30","12:30-14:30,19:30-22:30","12:30-14:30,19:30-22:30","12:30-14:30,19:30-22:30","12:30-14:30,19:30-22:30"],"c":7711},
+{"id":"osm-n2031543971","name":"Bar Vortice","categoria":"Caffè","address":"Piazza Indipendenza 4","latitude":40.08382,"longitude":8.76403,"phone":"+393473942841","c":7711},
+{"id":"osm-n3318017861","name":"La Spiga d'Oro","categoria":"Pasticceria","address":"Via P. Carboni, 13","latitude":40.08385,"longitude":8.76476,"websiteURL":"http://web.tiscali.it/","facebook":"250737091640599","phone":"+39078555796","c":7711},
+{"id":"ov-d0cb9fd327a04502","name":"Revo","categoria":"Caffè","address":"Viale della Libertà","latitude":40.08546,"longitude":8.76181,"facebook":"107322811038179","phone":"+393501620097","c":7711}
+]

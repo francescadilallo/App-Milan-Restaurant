@@ -1,0 +1,11 @@
+[
+{"id":"osm-n5077213647","name":"Hotel Villa Cedrino","categoria":"Ristorante","address":"Strada Provinciale 38","latitude":40.30415,"longitude":9.54148,"tags":["regionale","pesce","italiana","accessibile"],"websiteURL":"https://www.hotelvillacedrino.it","facebook":"106106417817579","phone":"+3907841876271","hours":["00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00"],"holidayHours":"00:00-24:00","c":7621},
+{"id":"osm-n563303855","name":"Agriturismo Iloghe","categoria":"Ristorante","address":"località Iloghe","latitude":40.337,"longitude":9.52687,"tags":["regionale"],"facebook":"Agriturismo-Iloghe-726981960683226","phone":"+393473091960","hours":["00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00"],"holidayHours":"00:00-24:00","c":7621},
+{"id":"osm-n5076888489","name":"Agriturismo Biriddo","categoria":"Ristorante","latitude":40.34216,"longitude":9.5426,"phone":"+393382110395","c":7621},
+{"id":"osm-n5076888557","name":"Agriturismo bio-farm Cucchè","categoria":"Ristorante","latitude":40.32316,"longitude":9.57434,"tags":["regionale","dehor","asporto"],"instagramHandle":"agriturismo_bio_farm_cucche","websiteURL":"http://www.biofarmcucche.it","phone":"+393475129501","c":7621},
+{"id":"osm-n5077009752","name":"Agriturismo Canales","categoria":"Ristorante","latitude":40.3013,"longitude":9.53498,"instagramHandle":"agriturismo_canales","websiteURL":"http://www.canales.it","facebook":"agriturismo.canales.dorgali","phone":"+39078496760","c":7621},
+{"id":"ov-885dc2fada2e4362","name":"Panificio Artigiano Lai","categoria":"Ristorante","address":"Sp38","latitude":40.30674,"longitude":9.55905,"phone":"+39078496456","c":7621},
+{"id":"ov-afd6c38031ee42f1","name":"Bar Paninoteca Serra Orrios","categoria":"Ristorante","address":"Strada Provinciale 38","latitude":40.32471,"longitude":9.53456,"phone":"+393478813732","c":7621},
+{"id":"ov-348d424ca0cc490f","name":"Bar Serra","categoria":"Caffè","address":"Strada Provinciale 38 Km","latitude":40.33324,"longitude":9.53129,"facebook":"732651876848178","phone":"+393478813732","c":7621},
+{"id":"ov-51c1a370bb824687","name":"Iriai Carburante","categoria":"Bar","address":"Strada Provinciale 38 km 30 piu 200","latitude":40.30709,"longitude":9.55242,"facebook":"647815978954185","phone":"+393939210080","c":7621}
+]

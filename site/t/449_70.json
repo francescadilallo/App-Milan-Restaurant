@@ -1,0 +1,9 @@
+[
+{"id":"ov-6435e790fea842f0","name":"Trattoria Pizzeria Didier","categoria":"Pizza","address":"Borgata Didiero, 24","latitude":44.94055,"longitude":7.05299,"tags":["pizza"],"websiteURL":"https://trattoriapizzeriadidier.eatbu.com/","facebook":"111894556924802","phone":"+393389781820","c":229,"hours":["09:00-14:00","09:00-23:00","09:00-23:00","09:00-23:00","09:00-23:00","09:00-23:00","09:00-23:00"],"hoursFrom":"site"},
+{"id":"osm-n4353158838","name":"Osteria Lo zio Gil","categoria":"Osteria","latitude":44.91924,"longitude":7.05324,"c":197},
+{"id":"osm-n9074257658","name":"La Mianda","categoria":"Ristorante","address":"16","latitude":44.94034,"longitude":7.05232,"websiteURL":"https://www.agriturismo.it/it/agriturismi/piemonte/torino/LaMiandodal1989-9540027/index.html","phone":"+3901211880034","c":229},
+{"id":"ov-a779f4774b434156","name":"Agriturismo La Miando dal 1989","categoria":"Ristorante","address":"Borgata Didiero, 16","latitude":44.94134,"longitude":7.05442,"facebook":"409325692740872","phone":"+393488145311","c":229},
+{"id":"ov-ce8c3f8cc5bf42a6","name":"Trattoria Fontane","categoria":"Osteria","address":"Borgata Fontane","latitude":44.93119,"longitude":7.07129,"facebook":"162223904379723","phone":"+393703186819","c":229},
+{"id":"ov-66c93b6d37974700","name":"Beer Garden del minatore","categoria":"Pub","address":"Località Paola presso Ecomuseo delle MIniere della Val Germanasca","latitude":44.92537,"longitude":7.06602,"instagramHandle":"drollebirra","websiteURL":"http://www.drolle.it/","facebook":"119048964542827","phone":"+393791601905","c":229},
+{"id":"osm-n1984377081","name":"Foresteria Massello","categoria":"Ristorante","address":"via Molino 4","latitude":44.95487,"longitude":7.05932,"websiteURL":"http://www.foresteriamassello.com/","phone":"+390121808678","c":142}
+]

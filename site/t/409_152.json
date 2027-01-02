@@ -1,0 +1,21 @@
+[
+{"id":"osm-n12707953323","name":"Acoustic Cafè","categoria":"Caffè","latitude":40.92677,"longitude":15.24249,"c":5208},
+{"id":"osm-n1333828756","name":"Sapori d'Italia","categoria":"Ristorante","latitude":40.96435,"longitude":15.2244,"tags":["italiana"],"c":5187},
+{"id":"ov-eb0856fc46194dfe","name":"Il borgo - ristorante pizzeria","categoria":"Pizza","address":"Area borgo","latitude":40.95835,"longitude":15.20365,"tags":["pizza"],"websiteURL":"https://pizzeria-il-borgo-restaurant.eatbu.com/","facebook":"1529888077070139","phone":"+39082741803","c":5187},
+{"id":"ov-2b41256fd29f41b7","name":"Panificio Irpino","categoria":"Panetteria","address":"Contrada Frassino 10","latitude":40.97019,"longitude":15.23124,"phone":"+39082741148","c":5187},
+{"id":"ov-45fc70e87fd441b4","name":"Pane Irpino","categoria":"Panetteria","address":"Contrada Frassino, 15","latitude":40.97311,"longitude":15.23098,"websiteURL":"http://www.paneirpino.it/","facebook":"119542734870310","phone":"+393497429665","c":5187},
+{"id":"ov-d1142588027f4c47","name":"Pane Irpino","categoria":"Panetteria","address":"Contrada Frassino, 31","latitude":40.98053,"longitude":15.23315,"websiteURL":"http://www.paneirpino.it/","facebook":"119542734870310","phone":"+393497429665","c":5187},
+{"id":"ov-7ecb3c27a31d45f1","name":"La Playa","categoria":"Ristorante","address":"Contrada Orcomone","latitude":40.9234,"longitude":15.27855,"phone":"+39082743336","c":5208},
+{"id":"ov-1d31f68cd92f4575","name":"Agriturismo Amico Mio","categoria":"Ristorante","address":"Contrada Paschi 7","latitude":40.96035,"longitude":15.22321,"tags":["italiana"],"websiteURL":"https://agriturismoamicomio.it/","facebook":"524037667762505","phone":"+393475156630","c":5187},
+{"id":"ov-bb636eb5e3dd45f4","name":"Life Cafe` Di Di Leo Vita","categoria":"Bar","address":"Largo Vittoria, 30","latitude":40.9533,"longitude":15.20933,"facebook":"262687097450550","phone":"+39082741142","c":5187},
+{"id":"osm-n12707953324","name":"De Sanctis Cafè","categoria":"Bar","address":"Piazza de Sanctis","latitude":40.92933,"longitude":15.24304,"facebook":"184801088050342","phone":"+393331824257","c":5208},
+{"id":"ov-de525d3f0f5c4f6f","name":"Follow Me Wine Bar","categoria":"Vineria","address":"Piazza della Vittoria, 20","latitude":40.95361,"longitude":15.20937,"facebook":"268069977219274","phone":"+393470993180","c":5187},
+{"id":"ov-90a6f80f7ffe4fef","name":"La Sosta Gastro Bar","categoria":"Bar","address":"S statale ofantina km 6","latitude":40.9268,"longitude":15.24344,"facebook":"103239134436480","phone":"+393500828300","c":5208},
+{"id":"ov-af69000e4aa54adc","name":"Ristorante Il Cacciatore","categoria":"Ristorante","address":"Ss303, 33","latitude":40.97207,"longitude":15.23969,"tags":["griglia"],"facebook":"204298233543135","phone":"+39082741019","c":5187},
+{"id":"ov-245ff4a6aac14cf7","name":"Backstair Pub","categoria":"Pub","address":"Via Coste, 69","latitude":40.95112,"longitude":15.20819,"websiteURL":"http://leggimenu.it/menu/backstair","facebook":"171993872671739","phone":"+393488559883","c":5187},
+{"id":"osm-w1372449154","name":"Pizzeria Bar Sport \"Mastututto\"","categoria":"Pizza","address":"Via Montecalvario 64","latitude":40.9324,"longitude":15.24402,"tags":["pizza"],"phone":"+39082743485","c":5208},
+{"id":"ov-1004d6b6f12b4edb","name":"Bar La Villa","categoria":"Pub","address":"Via Roma, 69","latitude":40.95516,"longitude":15.20765,"facebook":"1512164312387389","phone":"+39082741220","c":5187},
+{"id":"osm-w1155891363","name":"Ristorante La Playa","categoria":"Ristorante","address":"Via Varnicola","latitude":40.92864,"longitude":15.25617,"facebook":"312612782657111","phone":"+39082743336","c":5208},
+{"id":"ov-ac127a9f3ba641b1","name":"Bar Vittoria","categoria":"Bar","address":"Vico Vittoria","latitude":40.95386,"longitude":15.20974,"facebook":"108998384618570","c":5187},
+{"id":"ov-c3da7f568a1644ed","name":"Ristorante \"Il Cacciatore\" - Guardia Lombardi","categoria":"Ristorante","address":"via Forche 10","latitude":40.96935,"longitude":15.23154,"facebook":"518417738223551","phone":"+39082741019","c":5187}
+]

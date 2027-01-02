@@ -1,0 +1,16 @@
+[
+{"id":"osm-n12836462480","name":"Lory B Strò","categoria":"Ristorante","latitude":43.44165,"longitude":13.21371,"c":4048},
+{"id":"ov-612baca28a8e4c7e","name":"Lacasabianca - Ristorante Bistrot CocktailBar","categoria":"Cocktail Bar","latitude":43.47741,"longitude":13.20364,"facebook":"108796597530619","phone":"+390731288037","c":4029},
+{"id":"ov-4d2a0b865ed848bd","name":"Ristorante Taverna La Staffa","categoria":"Pizza","address":"Contrada Coste 12","latitude":43.44151,"longitude":13.21374,"tags":["pizza"],"phone":"+390731779430","c":4048},
+{"id":"ov-7e1b5aabc566493a","name":"Da Antonia","categoria":"Ristorante","address":"Località Bachero, 3","latitude":43.41432,"longitude":13.21411,"tags":["italiana"],"facebook":"1741596042723355","phone":"+390733616354","c":4060},
+{"id":"ov-8de7a9aa95014179","name":"Nero Cafe","categoria":"Caffè","address":"Località Cerrete Collicelli, 1","latitude":43.4021,"longitude":13.20403,"instagramHandle":"nerocafe_cingoli","facebook":"1550609781893753","phone":"+3907331651529","c":4060},
+{"id":"ov-a54a703264d94434","name":"Braciandojesi","categoria":"Ristorante","address":"Via Bagnatora 30","latitude":43.49896,"longitude":13.21757,"tags":["griglia"],"phone":"+393534278198","c":4022},
+{"id":"osm-n9972381391","name":"Bar Torre","categoria":"Caffè","address":"Via Macerata 4","latitude":43.4874,"longitude":13.29231,"websiteURL":"https://venere.pw/bar-torre-lld9pv8.html","facebook":"509141359105643","phone":"+390731246135","c":4022},
+{"id":"osm-w360455506","name":"Oasi","categoria":"Ristorante","address":"Via Marco Biagi 1","latitude":43.43911,"longitude":13.21241,"instagramHandle":"ristoranteoasistaffolo","websiteURL":"https://www.oasistaffolo.it/","facebook":"698267033652871","phone":"+390731779303","c":4048},
+{"id":"ov-2e0dfb100e8644d3","name":"44 fanti","categoria":"Bar","address":"Via Piandelmedico, 60035 Jesi AN, Italia","latitude":43.49436,"longitude":13.2323,"facebook":"100939994970671","phone":"+393332850268","c":4022},
+{"id":"ov-4036d60a29f1476b","name":"Villa Della Rovere","categoria":"Ristorante","address":"Via Virgilio","latitude":43.43812,"longitude":13.24352,"facebook":"1405494229662129","c":4060},
+{"id":"ov-e45f6f1f0e0b4619","name":"Bar Pizzeria Rita","categoria":"Pizza","address":"Via Virgilio 8","latitude":43.43444,"longitude":13.2488,"phone":"+390733617115","c":4060},
+{"id":"ov-b6aadaa20374425f","name":"Panificio Compagnucci F.lli","categoria":"Panetteria","address":"Via Virgilio, 28","latitude":43.43646,"longitude":13.24409,"facebook":"228965790778275","phone":"+390733617108","c":4060},
+{"id":"ov-f245d28090194027","name":"Road Caffè di Emanuele Massera","categoria":"Bar","address":"Via del Cantalupo, 12A","latitude":43.44873,"longitude":13.2901,"facebook":"188590211562568","phone":"+393465224920","c":4020},
+{"id":"ov-6785816c54f04fc9","name":"Ristorante Villa D'este","categoria":"Ristorante","address":"Via di Jesi 3","latitude":43.49145,"longitude":13.2994,"tags":["italiana"],"websiteURL":"http://www.ristorantevilladeste.it","phone":"+390731246300","c":4042}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"osm-w36707575","name":"Trattoria \"Ai Ciodi\"","categoria":"Osteria","latitude":45.71731,"longitude":13.2554,"tags":["italiana"],"websiteURL":"http://www.portobusoaiciodi.it","facebook":"463546843701319","phone":"+393357522209","c":3627},
+{"id":"ov-ef13702013564395","name":"Birra Castello","categoria":"Pub","address":"\"36, San Giorgio Di Nogaro\"","latitude":45.7951,"longitude":13.22585,"instagramHandle":"birra_castello","websiteURL":"http://www.birracastello.it/","facebook":"122302781125421","phone":"+390431626811","c":3580},
+{"id":"osm-n845844203","name":"Agriturismo Fiuri De Tapo","categoria":"Ristorante","address":"Vecchia Litoranea Veneta","latitude":45.71665,"longitude":13.27756,"tags":["regionale"],"facebook":"166578943504088","phone":"+393475008284","c":3627},
+{"id":"ov-68c8ee4211124aff","name":"La Darsena","categoria":"Ristorante","address":"Via Enrico Fermi 19","latitude":45.78875,"longitude":13.23216,"tags":["pesce"],"phone":"+390431620002","c":3580},
+{"id":"ov-20137d4bd4c143e1","name":"Trattoria Aussa Corno","categoria":"Osteria","address":"Via Enrico Fermi 39","latitude":45.76158,"longitude":13.24089,"phone":"+3904311990466","c":3580},
+{"id":"osm-w36709909","name":"Trattoria Aussa Corno","categoria":"Osteria","address":"Via Enrico Fermi, 39","latitude":45.77726,"longitude":13.23416,"websiteURL":"http://www.trattoriaaussacorno.com","facebook":"342425215799954","phone":"+3904311990466","c":3580},
+{"id":"osm-n1273083583","name":"Stella di Mare","categoria":"Ristorante","address":"Via Enrico Fermi, 51","latitude":45.76556,"longitude":13.24274,"instagramHandle":"ristorante.stella.di.mare","websiteURL":"https://www.ristorantestelladimare.com/","facebook":"215187175003641","phone":"+390431362684","c":3580},
+{"id":"ov-79832bd8201c4f45","name":"Stella di Mare Bar Ristorante","categoria":"Ristorante","address":"Via Enrico Fermi, 51","latitude":45.76157,"longitude":13.24089,"tags":["pesce"],"instagramHandle":"ristorante.stella.di.mare","websiteURL":"https://www.ristorantestelladimare.com/","facebook":"215187175003641","phone":"+390431362684","c":3580},
+{"id":"ov-21ea7df11a46435d","name":"La rosa dei venti","categoria":"Ristorante","address":"Viale Enrico Fermi, 51","latitude":45.76564,"longitude":13.24279,"phone":"+393913251936","c":3580},
+{"id":"osm-w36708756","name":"Casa al Traghetto","categoria":"Ristorante","address":"casali di Sotto Località Baiana","latitude":45.77689,"longitude":13.27736,"facebook":"2076679979228624","phone":"+393355244130","c":3601}
+]

@@ -1,0 +1,10 @@
+[
+{"id":"ov-ad3d675dd2df406c","name":"BAR Ristorante La Tana Del Lupo Castroregio","categoria":"Street Food","address":"Bar/ Ristorante la Tana del Lupo Chidichimo, Salita Monte Grappa, 36","latitude":39.99344,"longitude":16.47893,"facebook":"329939501077270","phone":"+393487085867","c":6221},
+{"id":"ov-b32fa6cc0ed846c0","name":"Terre Di Levidonia - Albidona","categoria":"Ristorante","address":"Contrada Trodio Sp 153 Trebisacce - Albidona","latitude":39.91141,"longitude":16.49607,"tags":["italiana"],"websiteURL":"https://www.terredilevidonia.it","facebook":"161427174057599","phone":"+39098152376","c":6196},
+{"id":"ov-87f2aac19ca840b6","name":"La Vecchia Osteria","categoria":"Osteria","address":"Corso Vittorio Emanuele III, 6","latitude":39.9249,"longitude":16.47065,"facebook":"113997279971205","phone":"+393461760158","c":6196},
+{"id":"ov-e6e7e5c2159a4c53","name":"Pane E Golosita","categoria":"Ristorante","address":"Piazza Dante Alighieri 15","latitude":39.90098,"longitude":16.43217,"phone":"+393403440028","c":6287},
+{"id":"ov-55146c05498d4812","name":"Dolce Mimma","categoria":"Caffè","address":"Via Circonvallazione, 291","latitude":39.92084,"longitude":16.46859,"facebook":"562721367259612","phone":"+393923983412","c":6196},
+{"id":"ov-9040c16466bf4006","name":"De Paola Maria Panificio","categoria":"Panetteria","address":"Via Napoli 4","latitude":39.90077,"longitude":16.43162,"phone":"+39098154140","c":6287},
+{"id":"ov-e95b3c4ae9f34dc0","name":"La Piccola Bottega del Gusto","categoria":"Ristorante","address":"Via Sparviero, Strada per Zagaria, snc","latitude":39.90498,"longitude":16.42939,"tags":["italiana"],"facebook":"447415625846829","phone":"+393331175218","c":6287},
+{"id":"ov-60c9b0a92f7f4ceb","name":"La Piccola Bottega del Gusto","categoria":"Ristorante","address":"Viale Sparviero","latitude":39.9002,"longitude":16.42993,"facebook":"135524830505590","phone":"+393331175218","c":6287}
+]

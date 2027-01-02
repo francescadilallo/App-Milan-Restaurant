@@ -1,0 +1,7 @@
+[
+{"id":"osm-w36021020","name":"Bar Trattoria Genziana","categoria":"Pizza","address":"Via Cadorna 73","latitude":46.49571,"longitude":13.65679,"tags":["pizza","caffetteria"],"facebook":"281098966162786","phone":"+393662572401","hours":["07:00-20:30","07:00-20:30","07:00-20:30","07:00-20:30","07:00-20:30","07:00-20:30","07:00-20:30"],"c":3596},
+{"id":"osm-w36021505","name":"Ai Sette Nani","categoria":"Ristorante","address":"Via dei Laghi 10","latitude":46.47293,"longitude":13.6709,"tags":["dehor"],"facebook":"AiSetteNaniFusine","phone":"+393451421398","hours":["09:00-18:00","09:00-18:00","09:00-18:00","09:00-18:00","09:00-18:00","09:00-18:00","09:00-18:00"],"c":3596},
+{"id":"osm-w36021508","name":"Belvedere","categoria":"Pub","address":"Via Laghi","latitude":46.48239,"longitude":13.67326,"facebook":"112962200202297","c":3596},
+{"id":"osm-w36021507","name":"Edelweiss","categoria":"Ristorante","address":"Via dei Laghi 8","latitude":46.48046,"longitude":13.67318,"tags":["dehor"],"phone":"+39042861050","c":3596},
+{"id":"ov-a5408d69dc694afb","name":"Locanda Mandi","categoria":"Pub","address":"Via dei laghi","latitude":46.49466,"longitude":13.66436,"phone":"+393406039612","c":3596}
+]

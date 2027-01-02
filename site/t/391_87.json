@@ -1,0 +1,12 @@
+[
+{"id":"osm-w545952469","name":"Bar Acquacadda","categoria":"Caffè","latitude":39.17397,"longitude":8.75105,"tags":["dehor"],"c":7884},
+{"id":"ov-49ee598262f24313","name":"Panificio Sais Andrea e Simone","categoria":"Panetteria","address":"Santadi 88","latitude":39.10005,"longitude":8.7041,"facebook":"104423274590812","phone":"+393519878147","c":7889},
+{"id":"ov-9daead5c1818459b","name":"Pizzeria da Mattia","categoria":"Pizza","address":"Via Cagliari 20","latitude":39.15396,"longitude":8.73985,"tags":["pizza"],"phone":"+393274955378","c":7884},
+{"id":"ov-00465ac81d8349bc","name":"PizzAndrea","categoria":"Pizza","address":"Via Cagliari, 20","latitude":39.15393,"longitude":8.73978,"tags":["pizza"],"facebook":"117377864638407","phone":"+393807671927","c":7884},
+{"id":"osm-n12222996868","name":"Panificio Artigianale Forno a Legna","categoria":"Panetteria","address":"Via Is Pinnas 6","latitude":39.10213,"longitude":8.70336,"c":7889},
+{"id":"ov-8da9a3d18ed44a2e","name":"Frantoio Rubiu - Olio da Olive","categoria":"Ristorante","address":"Via Is Pinnas, 3","latitude":39.10239,"longitude":8.7022,"websiteURL":"https://frantoiorubiu.it/","facebook":"1874757729430435","phone":"+393474916266","c":7889},
+{"id":"ov-52f5a3911e6a4e4f","name":"MonkeyBar","categoria":"Bar","address":"Via Nazionale, 103","latitude":39.17997,"longitude":8.70655,"facebook":"104401018549651","phone":"+3907811884543","c":7883},
+{"id":"ov-4c6d6dafe2a144f5","name":"Bar Pizzeria Agorà","categoria":"Pizza","address":"Via Nazionale, 105","latitude":39.18027,"longitude":8.70715,"tags":["pizza"],"facebook":"684504475028129","phone":"+390781959688","c":7883},
+{"id":"ov-4b616d1a049045f5","name":"Alec Pub","categoria":"Pub","address":"Via Pubusa, 26","latitude":39.15868,"longitude":8.74189,"facebook":"388453681701763","phone":"+393479390439","c":7884},
+{"id":"ov-d03f00051281409d","name":"Ristorante Letizia Nuxis","categoria":"Ristorante","address":"Via San Pietro, 14","latitude":39.15353,"longitude":8.7402,"tags":["italiana"],"facebook":"234188156626189","phone":"+390781957021","c":7884}
+]

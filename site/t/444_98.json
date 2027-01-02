@@ -1,0 +1,9 @@
+[
+{"id":"osm-n1362684331","name":"Sarni","categoria":"Ristorante","latitude":44.41472,"longitude":9.87087,"c":4151},
+{"id":"osm-n1362684333","name":"Sarni Montaio ovest","categoria":"Caffè","latitude":44.41478,"longitude":9.87091,"c":4151},
+{"id":"osm-w696014968","name":"Cooperativa di Comunità \"La Guinadese dal 1919\"","categoria":"Ristorante","latitude":44.42905,"longitude":9.83873,"tags":["regionale"],"websiteURL":"https://www.laguinadese.it/","c":4151},
+{"id":"ov-4d6780c9a75d4d02","name":"Area di Servizio Montaio Ovest","categoria":"Ristorante","address":"A15 Area Di Servizio Montaio Ovest","latitude":44.41465,"longitude":9.87083,"facebook":"222905871066098","phone":"+390187027101","c":4151},
+{"id":"osm-w696014822","name":"Cooperativa di comunità \"La Guinadese dal 1919\"","categoria":"Caffè","address":"Località Guinadi San Rocco 110","latitude":44.4297,"longitude":9.83584,"tags":["italiana","dehor"],"websiteURL":"https://www.laguinadese.it/","facebook":"451786391673458","c":4151},
+{"id":"osm-n5455050897","name":"Ferrari Camilla","categoria":"Ristorante","address":"Località Succisa, 38","latitude":44.43646,"longitude":9.89292,"facebook":"114034889361106","phone":"+390187874020","c":4151},
+{"id":"ov-a8cf5be5b18e4794","name":"Circolo ARCI Torrano","categoria":"Bar","address":"Torrano, Località Valle, 17","latitude":44.43198,"longitude":9.8194,"facebook":"1078627878835549","c":4151}
+]

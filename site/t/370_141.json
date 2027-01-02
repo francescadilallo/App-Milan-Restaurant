@@ -1,0 +1,11 @@
+[
+{"id":"osm-w301205596","name":"Malibù","categoria":"Pizza","latitude":37.09765,"longitude":14.16872,"tags":["pizza","pesce","senza glutine"],"c":6782},
+{"id":"ov-d036b99dd6aa4e7b","name":"La baia di joan","categoria":"Bar","address":"Contrada Roccazzelle","latitude":37.09476,"longitude":14.16834,"facebook":"394591817602491","c":6782},
+{"id":"osm-n10022615971","name":"Bar Pisano","categoria":"Ristorante","address":"Ss 115 Gela-Licata km 256","latitude":37.09576,"longitude":14.17166,"tags":["dehor"],"facebook":"2377509155841237","phone":"+393491962041","c":6782},
+{"id":"ov-5354dfefdc904c86","name":"Accidia Village","categoria":"Caffè","address":"Via Stella Del Mare","latitude":37.09438,"longitude":14.15999,"websiteURL":"http://accidiavillage.beepworld.it","facebook":"148284248522199","phone":"+393479013550","c":6782},
+{"id":"ov-580bc80fd8984a37","name":"Conza e Sconza","categoria":"Pizza","address":"Via degli Ulivi, 10","latitude":37.09745,"longitude":14.15716,"tags":["pizza"],"facebook":"666627143777428","phone":"+393473301105","c":6782},
+{"id":"ov-5aacae7173444833","name":"Boomerang","categoria":"Ristorante","address":"Via dei Gerani","latitude":37.09808,"longitude":14.14924,"tags":["italiana"],"facebook":"203286823114669","phone":"+390933909042","c":6782},
+{"id":"osm-w301205610","name":"3P","categoria":"Bar","address":"Via della Menta","latitude":37.09995,"longitude":14.16124,"facebook":"243897672453587","phone":"+393476768260","c":6782},
+{"id":"ov-243d01ad6af04201","name":"Villa Ventura","categoria":"Ristorante","address":"Via delle Sorbe, 11","latitude":37.09914,"longitude":14.1577,"tags":["italiana"],"facebook":"343260558861825","phone":"+393890539220","c":6782},
+{"id":"ov-972ee08131df4650","name":"Bar Controsenso","categoria":"Bar","address":"c. da roccazzelle (ex bar roccazzelle)","latitude":37.09476,"longitude":14.16834,"facebook":"197148830932932","c":6782}
+]

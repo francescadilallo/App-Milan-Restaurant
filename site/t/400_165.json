@@ -1,0 +1,13 @@
+[
+{"id":"ov-615805fd7e4b4890","name":"Ristorante La terrazza","categoria":"Ristorante","address":"Lungomare G. Liguori, 40","latitude":40.03931,"longitude":16.59863,"tags":["italiana"],"facebook":"158220820698236","phone":"+393717730867","c":6270},
+{"id":"ov-c3913f3a08214f16","name":"Il Trullo","categoria":"Ristorante","address":"Lungomare Giorgio Liguori, 38","latitude":40.03919,"longitude":16.59855,"facebook":"644048272367412","phone":"+390981935479","c":6270},
+{"id":"ov-19e4ab451fd0490c","name":"Bar Derby","categoria":"Bar","address":"Piazza Tarsia Vittorio, 4","latitude":40.04282,"longitude":16.53514,"facebook":"256931278355342","phone":"+393396231129","c":6270},
+{"id":"ov-9bad7e9958a8445f","name":"Bar Villa - Montegiordano","categoria":"Cocktail Bar","address":"Via Lungomare Liguori","latitude":40.03093,"longitude":16.59466,"facebook":"1078271975599615","phone":"+393807620580","c":6270},
+{"id":"ov-fe68a0c8d86a4b28","name":"Lido Silene","categoria":"Ristorante","address":"Via Lungomare SNC","latitude":40.04359,"longitude":16.53148,"facebook":"110173867382563","phone":"+393389179320","c":6270},
+{"id":"ov-137c22b35eda417c","name":"Ristorante Pizzeria La Perla Del Mare Fratelli Varlaro di Ilaria Perla","categoria":"Pizza","address":"Via Nazionale","latitude":40.00631,"longitude":16.59359,"phone":"+390981915352","c":6294},
+{"id":"ov-5ff8db97cc2340c2","name":"L'Isola degli Artisti","categoria":"Bar","address":"Via Pitrelli G. B, 5","latitude":40.0945,"longitude":16.50531,"facebook":"1613764682249116","phone":"+390981934003","c":6214},
+{"id":"ov-9ae270290ba24f00","name":"Frija Trebisacce","categoria":"Cocktail Bar","address":"Via Riviera dei Saraceni","latitude":40.04069,"longitude":16.59856,"facebook":"105353668491049","c":6270},
+{"id":"ov-e253e5b9747d4598","name":"FrAlé Ristoro - Pettorano sul Gizio","categoria":"Vineria","address":"Via Roma","latitude":40.07421,"longitude":16.59455,"facebook":"105292805251740","phone":"+393348303700","c":6290},
+{"id":"ov-d047ff1d69b94fa3","name":"Dulcinea Del Toboso","categoria":"Pub","address":"Via Roma 1","latitude":40.04303,"longitude":16.53517,"websiteURL":"http://www.sisal.com","phone":"+393454099259","c":6270},
+{"id":"ov-eb01a84ca88a4c85","name":"Osteria Le Logge","categoria":"Osteria","address":"Via Roma, 24","latitude":40.09391,"longitude":16.50484,"facebook":"60835639358","phone":"+393346978184","c":6214}
+]

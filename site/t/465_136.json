@@ -1,0 +1,11 @@
+[
+{"id":"osm-n817648329","name":"Bar Cinzano","categoria":"Pub","latitude":46.53379,"longitude":13.63921,"c":3596},
+{"id":"ov-0ab471efd4034c08","name":"Ristorante Trattoria Ex-Posta","categoria":"Osteria","latitude":46.53225,"longitude":13.64045,"tags":["italiana"],"facebook":"251371735794967","c":3596},
+{"id":"ov-6cbeed52deea4d26","name":"Bar da Clelia","categoria":"Bar","latitude":46.533,"longitude":13.63809,"facebook":"1374390409450182","phone":"+3904283044","c":3596},
+{"id":"ov-f55bc856146f4da1","name":"Ciclo-Chiosco","categoria":"Bar","address":"Ss13, 13","latitude":46.51658,"longitude":13.60693,"facebook":"515713332313428","c":3596},
+{"id":"ov-1ed70c84bed942d7","name":"Pizzeria bei Stella","categoria":"Pizza","address":"Ss13, 31","latitude":46.53442,"longitude":13.63856,"tags":["pizza"],"facebook":"119164844949823","phone":"+390428871204","c":3596},
+{"id":"ov-e9df570b6ea7477c","name":"Alla Stazione Bar Ristorante","categoria":"Ristorante","address":"Tarvisio Boscoverde Train Station","latitude":46.5064,"longitude":13.60775,"tags":["italiana"],"facebook":"351353112271084","c":3596},
+{"id":"osm-n1964891874","name":"Ex Posta","categoria":"Ristorante","address":"Via Friuli 55","latitude":46.52581,"longitude":13.62327,"tags":["italiana","regionale","accessibile"],"websiteURL":"http://www.exposta.it","facebook":"1435719740082718","phone":"+390428644055","c":3596},
+{"id":"ov-b1763a972871406b","name":"Pizzeria Bar Italia","categoria":"Pizza","address":"Via Friuli 87","latitude":46.53451,"longitude":13.63848,"tags":["pizza"],"phone":"+390428871204","c":3596},
+{"id":"ov-1aadf5637bd144b9","name":"Birrificio Valcanale","categoria":"Pub","address":"Via Friuli, 17","latitude":46.51146,"longitude":13.6047,"facebook":"1450905488504039","phone":"+393482667827","c":3596}
+]

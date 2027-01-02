@@ -1,0 +1,7 @@
+[
+{"id":"osm-w713024495","name":"La Baita","categoria":"Pizza","address":"via Pescara","latitude":41.89945,"longitude":13.87691,"tags":["italiana","pizza","abruzzese","dehor","asporto"],"facebook":"462489510556928","phone":"+390864747826","hours":["12:30-15:30,19:30-24:00","12:30-15:30,19:30-24:00","12:30-15:30,19:30-24:00","12:30-15:30,19:30-24:00","12:30-15:30,19:30-24:00","12:30-15:30,19:30-24:00","12:30-15:30,19:30-24:00"],"c":5516},
+{"id":"osm-n12093418974","name":"Il Ranch","categoria":"Ristorante","latitude":41.87628,"longitude":13.88956,"tags":["italiana","abruzzese","local"],"phone":"+393683312385","c":5516},
+{"id":"ov-db06b314bba34bb0","name":"Il Ranch Scanno","categoria":"Ristorante","address":"Località Le Prata","latitude":41.83999,"longitude":13.89156,"facebook":"105672551233027","phone":"+393884781275","c":5516},
+{"id":"ov-2d8755af8c054f48","name":"Bio Agriturismo Valle Scannese da Gregorio","categoria":"Ristorante","address":"Località Valle Scannese","latitude":41.86742,"longitude":13.89464,"instagramHandle":"gregoriorotolo","websiteURL":"http://www.vallescannese.com/","facebook":"807441082683992","phone":"+390864576043","c":5516},
+{"id":"ov-c5bcc4e7c2c24726","name":"Il Caminetto","categoria":"Ristorante","address":"Via Napoli, 123","latitude":41.9,"longitude":13.88379,"tags":["italiana"],"facebook":"272468132777690","phone":"+393471067043","c":5516}
+]

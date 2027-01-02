@@ -1,0 +1,18 @@
+[
+{"id":"ov-35dea5649bcd4bd1","name":"Bar Sette","categoria":"Bar","address":"Corso Sallustio","latitude":42.43617,"longitude":13.29631,"facebook":"1812785678860740","phone":"+390862976119","c":5495},
+{"id":"ov-9068d374b08d42ac","name":"THE MEX -Beer&food","categoria":"Pub","address":"Corso Sallustio n°5","latitude":42.43609,"longitude":13.29757,"facebook":"420232140040","phone":"+393478655727","c":5495},
+{"id":"ov-c04c750fe32349a4","name":"Pasticceria Giuliana Mancini","categoria":"Pasticceria","address":"Corso Sallustio, 186","latitude":42.43612,"longitude":13.29567,"facebook":"758894287479517","phone":"+390862977080","c":5495},
+{"id":"ov-eefc278064824281","name":"La Delizia","categoria":"Panetteria","address":"Ss260, 2701","latitude":42.43556,"longitude":13.2906,"facebook":"143801785808899","phone":"+393403650672","c":5495},
+{"id":"ov-7565ffe076ad4bec","name":"Agriturismo Cupello","categoria":"Ristorante","address":"Via Amiternum, 1","latitude":42.45412,"longitude":13.23097,"instagramHandle":"agricupello","websiteURL":"http://www.agricupello.it/","facebook":"480352472093416","phone":"+393348239379","c":5436},
+{"id":"ov-9ce3b0ccae304662","name":"Bar Sebastiani","categoria":"Bar","address":"Via Nazionale, 51","latitude":42.49563,"longitude":13.22424,"facebook":"482423425125487","phone":"+393929219203","c":5479},
+{"id":"osm-n7936599130","name":"Insieme Caffè","categoria":"Caffè","address":"Via Picente","latitude":42.49525,"longitude":13.22493,"phone":"+393451365381","c":5479},
+{"id":"ov-25822d2d47bc4f95","name":"Barete La Via dei Carrettieri","categoria":"Ristorante","address":"Via Picente","latitude":42.44839,"longitude":13.28031,"tags":["italiana"],"facebook":"271474409725400","phone":"+390862977960","c":5431},
+{"id":"ov-4e27aa5f96bb46a5","name":"BUCA 12","categoria":"Bar","address":"Via Preturo, 30","latitude":42.40147,"longitude":13.24522,"facebook":"140048013389037","c":5472},
+{"id":"ov-92bb34fed0c4434d","name":"Bar Arduino di Salvatore Annalisa & Antonella","categoria":"Bar","address":"Via S. Cosimo 1","latitude":42.45438,"longitude":13.23284,"phone":"+390862978008","c":5436},
+{"id":"osm-n13834179812","name":"Bar Arduino","categoria":"Caffè","address":"Via Sallustio","latitude":42.4584,"longitude":13.23186,"tags":["dehor","accessibile"],"c":5436},
+{"id":"ov-fa5c784eeebb4887","name":"Bar Tom & Jerry","categoria":"Bar","address":"Via San Rocco 3","latitude":42.45549,"longitude":13.23072,"websiteURL":"http://bartabacchitomejerry.myadj.it/v/bartabacchitomejerry","c":5436},
+{"id":"ov-fa0bbd92cb5b40f8","name":"NightClub Blue Moon","categoria":"Vineria","address":"Via della Stazione, 6","latitude":42.44732,"longitude":13.27906,"facebook":"100499312701832","phone":"+393738306852","c":5431},
+{"id":"ov-afbca94642824592","name":"Hotel Ristorante Pizzeria Il Giardino","categoria":"Pizza","address":"Via delle Selve 8","latitude":42.45986,"longitude":13.22479,"tags":["pizza"],"phone":"+393498142720","c":5436},
+{"id":"ov-5ce526b44dd14677","name":"Bar Il Chiosco Aielli","categoria":"Bar","address":"Via di Pentima","latitude":42.49991,"longitude":13.28202,"phone":"+390863789598","c":5479},
+{"id":"ov-598d719c137946c5","name":"Stop & Go","categoria":"Bar","address":"Zona Industriale, 1N","latitude":42.42943,"longitude":13.29857,"facebook":"104015535203237","phone":"+393491397797","c":5495}
+]

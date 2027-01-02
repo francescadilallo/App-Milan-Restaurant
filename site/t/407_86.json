@@ -1,0 +1,18 @@
+[
+{"id":"osm-n2198030917","name":"Agriturismo Antonello Ruiu","categoria":"Ristorante","latitude":40.71649,"longitude":8.69181,"c":7562},
+{"id":"osm-w284744130","name":"Parco di Bunnari","categoria":"Ristorante","latitude":40.72667,"longitude":8.64154,"c":7568},
+{"id":"ov-aec8a82c6f494042","name":"Agriturismo S'Ammutu","categoria":"Ristorante","address":"Localita Sos Paris Strada Provincial 2","latitude":40.77014,"longitude":8.6792,"facebook":"103840411954454","phone":"+393393325690","c":7556},
+{"id":"osm-n2596625310","name":"Camarillo Brillo","categoria":"Caffè","address":"Piazza San Valentino 21","latitude":40.74107,"longitude":8.67437,"websiteURL":"https://myselforder.lasersoft.it/Public/Home?Id=48766","facebook":"2005029186443003","phone":"+3907942499","c":7556},
+{"id":"ov-36594d75421e4e16","name":"Panificio Turritano di Lai e Cherchi","categoria":"Panetteria","address":"Via Azuni 57","latitude":40.74374,"longitude":8.66948,"phone":"+39079512680","c":7556},
+{"id":"osm-n2198013793","name":"Sonik Disco Pub","categoria":"Pub","address":"Via Duca degli Abruzzi","latitude":40.74406,"longitude":8.66937,"c":7556},
+{"id":"ov-279c9e6fd8c8439d","name":"Bar Mannu di Mannu Antonio","categoria":"Bar","address":"Via Lunga S. Lorenzo 3","latitude":40.77274,"longitude":8.6713,"phone":"+39079328016","c":7556},
+{"id":"ov-24793007b6794198","name":"Il Castello Osteria Caffè","categoria":"Osteria","address":"Via Monte Granatico 30","latitude":40.74442,"longitude":8.67216,"tags":["italiana"],"websiteURL":"https://osteriailcastello.eatbu.com/?lang=it","phone":"+39397942176","c":7556},
+{"id":"osm-n2197970769","name":"Bar Mirage","categoria":"Caffè","address":"Via Roma 1","latitude":40.7421,"longitude":8.67026,"instagramHandle":"bar_mirage","facebook":"216633301727406","phone":"+3907942249","c":7556},
+{"id":"ov-238fd86c7f734fbe","name":"Ristorante Pizzeria Malaspina","categoria":"Pizza","address":"Via Roma 34","latitude":40.74221,"longitude":8.67183,"tags":["pizza"],"phone":"+393907942457","c":7556},
+{"id":"ov-2dee151bd6434c72","name":"Snack Bar Km114","categoria":"Bar","address":"Via Roma, 42","latitude":40.74205,"longitude":8.6725,"facebook":"484729011900111","phone":"+393494912007","c":7556},
+{"id":"ov-d2f16d80e37d42cc","name":"Bar Moro","categoria":"Bar","address":"Via Roma, 7","latitude":40.74214,"longitude":8.67098,"instagramHandle":"bar_mirage","facebook":"272622306527355","phone":"+393927716641","c":7556},
+{"id":"ov-3948467522f4461d","name":"Pizzeria Faine Shardana","categoria":"Pizza","address":"Via Roma, 8","latitude":40.74218,"longitude":8.67026,"tags":["pizza"],"websiteURL":"https://www.leggimenu.it/menu/pizzeriashardana","facebook":"113001826738340","phone":"+390797000264","c":7556},
+{"id":"ov-997177dfedd846a6","name":"Margot Caffetteria","categoria":"Caffè","address":"Via Santa Vittoria 3","latitude":40.74263,"longitude":8.66862,"phone":"+393669924750","c":7556},
+{"id":"ov-a9de18753bd64a19","name":"La Locanda Del Mare","categoria":"Ristorante","address":"Via Ugo Foscolo 11","latitude":40.78936,"longitude":8.60046,"websiteURL":"https://locandadelmare.plateform.app/","phone":"+39079584144","c":7571},
+{"id":"osm-n2197938176","name":"Bar da Gigi","categoria":"Caffè","address":"Via roma","latitude":40.7419,"longitude":8.67484,"c":7556}
+]

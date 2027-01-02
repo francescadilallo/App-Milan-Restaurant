@@ -1,0 +1,14 @@
+[
+{"id":"osm-n6780847702","name":"Ristoro Mucciante","categoria":"Ristorante","address":"Loc. Fonte Vetica","latitude":42.4072,"longitude":13.74514,"tags":["regionale","asporto"],"instagramHandle":"ristoromucciante","websiteURL":"https://www.ristoromucciante.com/","facebook":"203561919705933","phone":"+393398855751","hours":["09:00-18:30","09:00-18:30","09:00-18:30","09:00-18:30","09:00-18:30","09:00-18:30","09:00-18:00"],"c":5449},
+{"id":"osm-n12022710114","name":"Punto Ristoro Tito Acerbo","categoria":"Ristorante","latitude":42.43163,"longitude":13.78121,"tags":["italiana","dehor"],"hoursText":"Jun-Aug","c":5597},
+{"id":"ov-8e99eb7924074323","name":"Ristorante Pineta","categoria":"Ristorante","address":"Contrada Convento 1","latitude":42.48569,"longitude":13.71193,"phone":"+390861979222","c":5543},
+{"id":"osm-n12022710115","name":"La Tana del Lupo","categoria":"Ristorante","address":"Contrada Rigopiano","latitude":42.43112,"longitude":13.78057,"tags":["italiana","dehor"],"facebook":"731151993607767","phone":"+393387421345","hoursText":"Jun-Aug","c":5597},
+{"id":"ov-86ff3494998e4ea4","name":"Green Bar - Bazar","categoria":"Bar","address":"Contrada Rigopiano, 65010 Farindola PE","latitude":42.43015,"longitude":13.78305,"facebook":"381490008374814","c":5597},
+{"id":"osm-n5835646869","name":"4 Vadi","categoria":"Ristorante","address":"Contrada San Rocco 27","latitude":42.477,"longitude":13.71408,"tags":["local","italiana"],"websiteURL":"http://www.4vadi.com","facebook":"393644557500864","phone":"+390861979558","c":5543},
+{"id":"ov-cce6ca0565884105","name":"Collina Dei Cacciatori","categoria":"Ristorante","address":"Contrada Sant Antonio, 1","latitude":42.49695,"longitude":13.7899,"tags":["italiana"],"facebook":"701753803325666","phone":"+393312528770","c":5534},
+{"id":"ov-2825b20cce7e4af7","name":"La Baita della Sceriffa","categoria":"Street Food","address":"Sp37","latitude":42.43761,"longitude":13.77222,"facebook":"1436175306635615","phone":"+390861995720","c":5597},
+{"id":"osm-n6726300808","name":"Ristorante da Iolanda","categoria":"Ristorante","address":"Via Barnabei Felice","latitude":42.48996,"longitude":13.71191,"facebook":"1822668631280598","phone":"+390861979208","c":5543},
+{"id":"ov-91408957e4f04b5c","name":"Bar Ristorante 5 Sensi Di Crescia Emiliano","categoria":"Ristorante","address":"Via Silvio Antoniano 7","latitude":42.48904,"longitude":13.71137,"phone":"+390861979015","c":5543},
+{"id":"ov-fc38601bde2043eb","name":"La Cantina del Vasaio-Alterum Iter","categoria":"Bar","address":"Via del Giardino, 19","latitude":42.48861,"longitude":13.71219,"facebook":"354310671657958","phone":"+393425523087","c":5543},
+{"id":"osm-w318564687","name":"Ristoro Macelleria Giuliani","categoria":"Street Food","address":"Via di Campo Imperatore","latitude":42.40546,"longitude":13.74348,"tags":["regionale"],"facebook":"347011105473280","phone":"+393279274266","c":5449}
+]

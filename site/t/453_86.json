@@ -1,0 +1,23 @@
+[
+{"id":"osm-n11609866772","name":"Circolo ARCI","categoria":"Caffè","latitude":45.37233,"longitude":8.65813,"c":449},
+{"id":"ov-6c0e77c622214e50","name":"La Pantera Rosa","categoria":"Pizza","address":"Corso Camillo Benso di Cavour 49","latitude":45.34911,"longitude":8.66718,"tags":["pizza"],"phone":"+393492669519","c":477},
+{"id":"ov-da8be64cd83a4e19","name":"Pasticceria Caffetteria Gelateria Millevoglie","categoria":"Gelateria","address":"Corso Camillo Benso di Cavour, 48","latitude":45.34922,"longitude":8.66715,"facebook":"109669241795812","phone":"+390321882299","c":477},
+{"id":"ov-3b90710722344087","name":"La Tavernetta","categoria":"Ristorante","address":"Corso Camillo Cavour, 7","latitude":45.34911,"longitude":8.66881,"tags":["italiana"],"facebook":"1457803471186324","phone":"+393479644120","c":477},
+{"id":"ov-aea786eb9a8f47db","name":"Trattoria Del Popolo","categoria":"Osteria","address":"Corso Giuseppe Mazzini 18","latitude":45.349,"longitude":8.66988,"tags":["italiana"],"websiteURL":"http://www.trattoriadelpopolo.weebly.com/","phone":"+393384363655","c":477},
+{"id":"ov-bd2d15ef8681492c","name":"Pazza Pizza Di Andria Espedito","categoria":"Pizza","address":"Corso Giuseppe Mazzini 8","latitude":45.34907,"longitude":8.67077,"tags":["pizza"],"phone":"+390321882439","c":477},
+{"id":"ov-63dd4286842a4dd3","name":"Antica Osteria Della Stazione","categoria":"Osteria","address":"Garbagna Novarese","latitude":45.3721,"longitude":8.65804,"facebook":"442876482522321","phone":"+390321845125","c":449},
+{"id":"ov-c8580693c116455e","name":"Al Cinin Ristopub","categoria":"Ristorante","address":"Largo Giacomo Matteotti, 20","latitude":45.34972,"longitude":8.66784,"facebook":"229118357126277","phone":"+393384458360","c":477},
+{"id":"ov-38620b0d1bc7437c","name":"Hysterical Sisters","categoria":"Pub","address":"Largo Giacomo Matteotti, 21","latitude":45.34974,"longitude":8.66803,"facebook":"1467806526620473","phone":"+393492984927","c":477},
+{"id":"ov-236c2b92ff494d95","name":"AB Gelateria Caffetteria","categoria":"Gelateria","address":"Parco dell'Italia Unita","latitude":45.37238,"longitude":8.65445,"facebook":"490170030839959","phone":"+393333009404","c":449},
+{"id":"ov-61cd6976d1514dd2","name":"Trattoria dell'Amicizia","categoria":"Osteria","address":"Piazza Genestrone, 2","latitude":45.37164,"longitude":8.65674,"tags":["italiana"],"facebook":"trattoriadellamicizia","phone":"+393387051149","c":449},
+{"id":"ov-1e2ac928e13e4f6f","name":"Gelateria Caffetteria La Piazza di Chiodini Vito","categoria":"Gelateria","address":"Piazza Libertà 7","latitude":45.31842,"longitude":8.69966,"phone":"+390321885558","c":404},
+{"id":"ov-cdf8c4196ce047a8","name":"Oasi bar Borgolavezzaro","categoria":"Bar","address":"Piazza Libertà, 7","latitude":45.31813,"longitude":8.69949,"facebook":"635932526445593","phone":"+393318081357","c":404},
+{"id":"ov-013201dd56e54d95","name":"Il Nespolo","categoria":"Ristorante","address":"Piazza Martiri della Libertà, 16","latitude":45.3493,"longitude":8.6688,"tags":["italiana"],"facebook":"102048411340574","phone":"+390321882390","c":477},
+{"id":"ov-1e04eceae6dc4e22","name":"Tenuta Calzavacca","categoria":"Ristorante","address":"Tenuta Calzavacca","latitude":45.3883,"longitude":8.68838,"tags":["italiana"],"facebook":"108711176712480","phone":"+390321843018","c":472},
+{"id":"ov-81eb7f2ba5084b79","name":"Trattoria Ernesto Borgolavezzaro","categoria":"Osteria","address":"Via Cavour, 13","latitude":45.31782,"longitude":8.69988,"tags":["italiana"],"websiteURL":"http://www.trattoriastigianadaernesto.it","facebook":"117251728351518","phone":"+390321885294","c":404},
+{"id":"ov-6c2ae83ef5a64cbe","name":"La Buca degli Artisti","categoria":"Ristorante","address":"Via G. Matteotti, 8","latitude":45.38519,"longitude":8.66055,"facebook":"104482508980067","phone":"+3903211591536","c":431},
+{"id":"ov-4e3a76e4e1014e9e","name":"La Torre Tra i Carpini","categoria":"Ristorante","address":"Via IV Novembre, 2","latitude":45.388,"longitude":8.65978,"tags":["italiana"],"facebook":"500305919828536","phone":"+3903211441786","c":431},
+{"id":"ov-392fc3d635b64e1d","name":"Al castello","categoria":"Ristorante","address":"Via Libertà, 2","latitude":45.37689,"longitude":8.69547,"websiteURL":"https://g.page/Trattoria-Bar-AlCastello?gm","facebook":"106410070953062","phone":"+393756569767","c":472},
+{"id":"ov-b6ca99d5a161408a","name":"Caffè del Borgo","categoria":"Caffè","address":"Via Roma, 79","latitude":45.32091,"longitude":8.69847,"facebook":"1109270649259724","phone":"+393491691332","c":404},
+{"id":"ov-19b2c13bbb8041a0","name":"Bar Cristallo","categoria":"Bar","address":"Viale Rimembranze, 1","latitude":45.35089,"longitude":8.66962,"facebook":"112077605518530","phone":"+393391023168","c":477}
+]

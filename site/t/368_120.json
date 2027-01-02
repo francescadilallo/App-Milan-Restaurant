@@ -1,0 +1,10 @@
+[
+{"id":"osm-n445821490","name":"La Favarotta","categoria":"Ristorante","address":"Via Favarotta","latitude":36.80724,"longitude":12.01113,"tags":["regionale"],"facebook":"894076420609922","phone":"+390923915446","hours":["16:00-02:00","16:00-02:00","16:00-02:00","16:00-02:00","16:00-02:00","16:00-02:00","16:00-02:00"],"c":6531},
+{"id":"osm-n7869714685","name":"Da Andrea","categoria":"Ristorante","latitude":36.81197,"longitude":12.02484,"c":6531},
+{"id":"osm-n8285896395","name":"'U Truscio","categoria":"Street Food","latitude":36.82282,"longitude":12.00944,"tags":["regionale"],"phone":"+393274599926","c":6531},
+{"id":"osm-n13799586701","name":"Trattoria Runcune","categoria":"Osteria","address":"+39 0923 418161","latitude":36.80419,"longitude":12.02253,"facebook":"1376982079107812","phone":"+390923418161","c":6531},
+{"id":"ov-3f4d4137299d43c0","name":"Tipico Pantesco","categoria":"Ristorante","address":"Località Gadir","latitude":36.81368,"longitude":12.0234,"facebook":"2651379724872193","phone":"+393118112597","c":6531},
+{"id":"ov-bb835482790147ee","name":"Il Principe e il Pirata","categoria":"Ristorante","address":"Località Punta Karace, 5","latitude":36.80883,"longitude":12.03084,"tags":["italiana"],"instagramHandle":"osteriailprincipeilpirata","websiteURL":"http://www.ilprincipeeilpirata.it/","facebook":"259886257501659","phone":"+390923691108","c":6531},
+{"id":"ov-b23f08250b3a4ae1","name":"Panificio Terremoto","categoria":"Panetteria","address":"Via Khamma, 12","latitude":36.8019,"longitude":12.02717,"websiteURL":"https://www.panificioterremotopnl.webnode.it","phone":"+390923915039","c":6531},
+{"id":"ov-44ca1dd43a3349a9","name":"La Favarotta","categoria":"Ristorante","address":"kamma fuori favarotta","latitude":36.81305,"longitude":12.01454,"tags":["italiana"],"facebook":"894076420609922","phone":"+390923915446","c":6531}
+]

@@ -1,0 +1,18 @@
+[
+{"id":"osm-n4512453196","name":"Pizzeria Gastronomia da Forno \"La Burcerese\"","categoria":"Pizza","address":"Via Roma 65","latitude":39.34459,"longitude":9.36068,"tags":["pizza","italiana","regionale"],"facebook":"1526029974289614","phone":"+393497387322","hours":[null,"11:00-13:30",null,"11:00-13:30","17:00-22:30","17:00-22:30","17:00-22:30"],"c":7806},
+{"id":"osm-n6387626541","name":"Cafe' Vintage","categoria":"Caffè","address":"Via Torino 1","latitude":39.34651,"longitude":9.36251,"tags":["dehor"],"hours":["08:00-23:00","08:00-23:00","08:00-23:00","08:00-23:00","08:00-23:00","08:00-23:00","08:00-23:00"],"c":7806},
+{"id":"osm-n4851876381","name":"Ex Dispensa Biagio","categoria":"Ristorante","latitude":39.30817,"longitude":9.39916,"c":7858},
+{"id":"osm-w245782536","name":"Su Passu","categoria":"Ristorante","address":"SS 125 Loc. S. Gregorio","latitude":39.30013,"longitude":9.36523,"tags":["regionale"],"websiteURL":"http://supassu.it/","facebook":"408132062708002","phone":"+39070758611","c":7858},
+{"id":"ov-5c9bb3e13bac4082","name":"Kris Eight","categoria":"Ristorante","address":"Via A. Moro, 19","latitude":39.34239,"longitude":9.35934,"tags":["italiana"],"facebook":"110317351962989","phone":"+393337312582","c":7806},
+{"id":"osm-n4512447738","name":"Antico Panificio Artigiano Snc di Urru Carlo e Fiorino Manuela","categoria":"Panetteria","address":"Via Giuseppe Garibaldi 17","latitude":39.34631,"longitude":9.36027,"phone":"+39070738686","c":7806},
+{"id":"osm-n6395728802","name":"Non Solo Caffe'","categoria":"Caffè","address":"Via Progresso 32","latitude":39.34569,"longitude":9.36248,"c":7806},
+{"id":"osm-n4512453114","name":"Panificio Artigianale forno a legna dal 1960","categoria":"Panetteria","address":"Via Rettorale 48","latitude":39.34478,"longitude":9.36001,"facebook":"100459668429646","phone":"+393408710026","c":7806},
+{"id":"osm-n4511957565","name":"Bar Pit Stop","categoria":"Caffè","address":"Via Roma 198","latitude":39.33878,"longitude":9.36159,"phone":"+393453758073","c":7806},
+{"id":"osm-n4512450957","name":"IL NOSTRO BAR","categoria":"Caffè","address":"Via Roma 20","latitude":39.34566,"longitude":9.36085,"tags":["dehor"],"facebook":"529448080465458","phone":"+39070738025","c":7806},
+{"id":"osm-n6394487870","name":"Caffe' Burcei","categoria":"Caffè","address":"Via Roma 89","latitude":39.34367,"longitude":9.3603,"c":7806},
+{"id":"ov-3430ac99240d4cf6","name":"CAFFè Vintage","categoria":"Caffè","address":"Via Torino, 9","latitude":39.34296,"longitude":9.36353,"facebook":"1322974141138141","phone":"+393403237602","c":7806},
+{"id":"osm-n4512582310","name":"Sa Dom' 'e Malloru","categoria":"Ristorante","address":"Via delle Ciliegie, SNC","latitude":39.34671,"longitude":9.38545,"tags":["regionale"],"facebook":"sadomemalloru","phone":"+393405083141","c":7806},
+{"id":"osm-n4512448005","name":"A.S.D. Circolo Camilla","categoria":"Caffè","address":"Vico Primo di Via Monserrato 2","latitude":39.34626,"longitude":9.3612,"c":7806},
+{"id":"osm-n4512446614","name":"Panificio Sterina - Zuncheddu & C. s.n.c.","categoria":"Panetteria","address":"Vico delle Ciliegie 11","latitude":39.34683,"longitude":9.36161,"phone":"+39070738365","c":7806},
+{"id":"osm-n4512446455","name":"Pizzeria La Montanara","categoria":"Pizza","address":"Vico delle Ciliegie 5","latitude":39.34699,"longitude":9.36144,"tags":["pizza"],"facebook":"385218541861904","phone":"+393476289334","c":7806}
+]

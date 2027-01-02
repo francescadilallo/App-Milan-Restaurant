@@ -1,0 +1,10 @@
+[
+{"id":"osm-w584615911","name":"Bar Ristorante Alle Grotte","categoria":"Ristorante","latitude":46.24618,"longitude":12.88904,"c":6923},
+{"id":"ov-7446d0a6fb2f43c7","name":"Rifugio Valinis","categoria":"Ristorante","latitude":46.23438,"longitude":12.80785,"facebook":"496162340797436","phone":"+393496443947","c":6932},
+{"id":"osm-n2203219191","name":"Verdi Colline Da Cesco","categoria":"Ristorante","address":"Piazza 24 Maggio, 9","latitude":46.20149,"longitude":12.83065,"facebook":"963427577020761","phone":"+39042790122","c":6953},
+{"id":"ov-cc53594c883c478f","name":"Il Chioschetto Valinis","categoria":"Caffè","address":"Via Castello, 50","latitude":46.2053,"longitude":12.81856,"facebook":"412602489084189","phone":"+393459847602","c":6953},
+{"id":"ov-1c3969f9b7154273","name":"Agriturismo alle Genziane di Bertin Doriana","categoria":"Ristorante","address":"Via Pra Forte 30","latitude":46.20323,"longitude":12.87181,"phone":"+39042790013","c":6953},
+{"id":"osm-n12806283217","name":"Bar Terrazza Ammore","categoria":"Bar","address":"Via Sghittosa, 3","latitude":46.26027,"longitude":12.83175,"facebook":"1526736214055228","phone":"+393474851296","c":6952},
+{"id":"osm-w36677497","name":"Ai Pradons","categoria":"Ristorante","address":"Via Tomba, 11","latitude":46.2088,"longitude":12.81359,"tags":["italiana","regionale"],"websiteURL":"http://www.agriturismoaipradons.it/","facebook":"1514374962126896","phone":"+393397974326","c":6932},
+{"id":"osm-n2031749142","name":"Ai Mulinars","categoria":"Ristorante","address":"Via della Val Cosa, 83","latitude":46.21675,"longitude":12.89688,"websiteURL":"http://www.ristoranteaimulinars.it/","facebook":"462879227203666","phone":"+39042780684","c":6918}
+]

@@ -1,0 +1,11 @@
+[
+{"id":"ov-44bcff706a3445b1","name":"Anzi Pz","categoria":"Bar","address":"Anzi 77","latitude":40.517,"longitude":15.92192,"facebook":"102080182426896","c":6063},
+{"id":"ov-9e86d3e27fb74b14","name":"Bar Pizzeria Ristorante “San Donato”","categoria":"Pizza","address":"Contrada San Donato","latitude":40.52183,"longitude":15.90914,"tags":["pizza"],"facebook":"455452947958745","phone":"+390971962313","c":6063},
+{"id":"ov-3d70f2c8aa034aa1","name":"Natural","categoria":"Bar","address":"Via Armando Diaz, 19","latitude":40.57992,"longitude":15.9898,"facebook":"404246856113561","phone":"+3909711803108","c":6152},
+{"id":"ov-f9fd955a611649c5","name":"Bar Gelateria Pasticceria F.lli Laginestra","categoria":"Gelateria","address":"Via Indipendenza, 4","latitude":40.51673,"longitude":15.92547,"tags":["italiana"],"facebook":"875925805847125","phone":"+390971962624","c":6063},
+{"id":"ov-df06438cfb2e4fc7","name":"Ristorante Pizzeria IRIS","categoria":"Pizza","address":"Via Madonna delle Grazie","latitude":40.51778,"longitude":15.9266,"tags":["italiana"],"websiteURL":"https://ristoranteiris.my.canva.site/lanostracucina","facebook":"1878705885699502","phone":"+390971962044","c":6063},
+{"id":"ov-3b6ff65700484ce6","name":"Marimbo Caffè","categoria":"Caffè","address":"Via Scalo Ferroviario","latitude":40.58042,"longitude":15.98818,"phone":"+390971981290","c":6152},
+{"id":"ov-5d58e7d7f9244b22","name":"Botros Hanna Restaurant & Lounge Bar","categoria":"Ristorante","address":"Via Umberto I 48","latitude":40.51702,"longitude":15.92304,"phone":"+393288099125","c":6063},
+{"id":"ov-cc1217dc33c34844","name":"Ristorante Agrisarli","categoria":"Ristorante","address":"c.da macinile","latitude":40.51587,"longitude":15.92376,"facebook":"271341399652187","phone":"+390971962810","c":6063},
+{"id":"ov-27729df7481443e7","name":"Agrisarli","categoria":"Bar","address":"cdamacinile Anzi","latitude":40.53326,"longitude":15.98292,"facebook":"374988006672762","phone":"+390971962810","c":6063}
+]

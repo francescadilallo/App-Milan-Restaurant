@@ -1,0 +1,21 @@
+[
+{"id":"osm-n9554825840","name":"Black Monkey","categoria":"Pub","latitude":40.49268,"longitude":16.15835,"c":6160},
+{"id":"osm-n9554825849","name":"Le Delizie della Spiga","categoria":"Panetteria","latitude":40.49215,"longitude":16.15726,"c":6160},
+{"id":"osm-n9554828239","name":"Panifico Biscottifico Dimilta","categoria":"Panetteria","latitude":40.48982,"longitude":16.1581,"c":6160},
+{"id":"osm-n9554828250","name":"Bar Centrale","categoria":"Bar","latitude":40.49112,"longitude":16.15758,"c":6160},
+{"id":"osm-n9554828252","name":"Locanda Pezzolla","categoria":"Ristorante","latitude":40.49142,"longitude":16.1579,"c":6160},
+{"id":"osm-n9554828256","name":"Caffè Presidente","categoria":"Bar","latitude":40.49189,"longitude":16.15812,"c":6160},
+{"id":"ov-bc70e4f4fc194a9b","name":"Acqua Furr","categoria":"Ristorante","address":"Contrada Cesinale Snc bosco di montepiano","latitude":40.44515,"longitude":16.13746,"facebook":"948568422140758","phone":"+393475360106","c":6164},
+{"id":"ov-2786c2038b064dd7","name":"Ristorante di Fiore","categoria":"Ristorante","address":"Montepiano","latitude":40.46424,"longitude":16.15211,"tags":["italiana"],"facebook":"564684510256131","phone":"+390835675417","c":6160},
+{"id":"osm-n9554825838","name":"Bar K3","categoria":"Bar","address":"P.zza del Popolo, 2","latitude":40.49249,"longitude":16.15846,"facebook":"533230886834793","phone":"+393343688571","c":6160},
+{"id":"ov-46e6d7344934422d","name":"Snach bar Oasigrill","categoria":"Ristorante","address":"Rione Del Nord, 20","latitude":40.49246,"longitude":16.15801,"facebook":"785056035204129","phone":"+393395895306","c":6160},
+{"id":"ov-e78df2d9ff264654","name":"Caseificio L'Antico Casaro","categoria":"Ristorante","address":"Via Calata Fontana Terra, 5","latitude":40.49084,"longitude":16.15715,"websiteURL":"http://twitter.com/lanticocasaro","facebook":"407797662628966","phone":"+393483250514","c":6160},
+{"id":"osm-n9554825843","name":"Manuelito","categoria":"Pub","address":"Via Circolo Garibaldi, 80","latitude":40.49434,"longitude":16.15664,"websiteURL":"http://www.manuelito.it/","facebook":"357971247584935","phone":"+390835675085","c":6160},
+{"id":"ov-db923aa686d4484f","name":"Bar Pick Pack","categoria":"Caffè","address":"Via Convento 3","latitude":40.49368,"longitude":16.15626,"phone":"+390835841260","c":6160},
+{"id":"ov-4690847a8d5443ca","name":"Palermo Vending","categoria":"Caffè","address":"Via Fratelli Dibiase, 79","latitude":40.49079,"longitude":16.15717,"websiteURL":"http://www.palermovending.it/","facebook":"962461043832945","phone":"+393711126260","c":6160},
+{"id":"ov-cc1a4ef674aa4e01","name":"Pezzolla Vincenzo","categoria":"Ristorante","address":"Via Roma, 21","latitude":40.49134,"longitude":16.15782,"websiteURL":"https://www.ristorantepezzolla.it","facebook":"134057806641811","phone":"+390835675008","c":6160},
+{"id":"ov-fbb85bf1c6264633","name":"Santa Lucia Maccarese","categoria":"Ristorante","address":"Via della Luna","latitude":40.49009,"longitude":16.15819,"instagramHandle":"santalucia_maccarese","websiteURL":"http://www.santaluciamaccarese.it/","phone":"+39068540230","c":6160},
+{"id":"osm-n9554828243","name":"Delizie&Sapori","categoria":"Pasticceria","address":"Via della Vittoria 7","latitude":40.49063,"longitude":16.15709,"phone":"+393392568118","c":6160},
+{"id":"osm-n9554828238","name":"Bar Vittoria","categoria":"Bar","address":"Via della Vittoria, 47","latitude":40.48976,"longitude":16.15789,"facebook":"550269775039728","phone":"+3908351850240","c":6160},
+{"id":"osm-n12005785777","name":"I piaceri dell'arrosto","categoria":"Ristorante","address":"acqua di Rienzi, SP277 Bosco di Montepiano Località","latitude":40.44712,"longitude":16.15101,"facebook":"1386182171635214","phone":"+393403654293","c":6160}
+]

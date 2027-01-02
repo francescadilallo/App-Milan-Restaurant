@@ -1,0 +1,10 @@
+[
+{"id":"osm-n6702667985","name":"Agriturismo Crescente","categoria":"Ristorante","latitude":39.99266,"longitude":16.16477,"facebook":"1756859114597889","phone":"+393472494805","c":6137},
+{"id":"osm-w1089907726","name":"Bar Piano Ruggio","categoria":"Caffè","latitude":39.91351,"longitude":16.12404,"c":6156},
+{"id":"ov-7308d9e1c8f344ff","name":"Torre Vecchia","categoria":"Ristorante","latitude":39.98606,"longitude":16.1715,"tags":["italiana"],"facebook":"613086982103119","phone":"+390973570174","c":6137},
+{"id":"ov-cde88309b6b043fc","name":"A Mezzana Salice","categoria":"Street Food","address":"Mezzana Salice","latitude":39.98154,"longitude":16.17454,"facebook":"104487623010424","c":6137},
+{"id":"ov-e247974276064e69","name":"Bar \"Piano Ruggio\"","categoria":"Bar","address":"Piano Ruggio","latitude":39.92083,"longitude":16.14161,"facebook":"274837225940366","phone":"+393475812209","c":6156},
+{"id":"osm-w1552401097","name":"RIFUGIO PINO LORICATO","categoria":"Ristorante","address":"Santuario Madonna del Pollino","latitude":39.94885,"longitude":16.17804,"websiteURL":"https://whatsapp.com/channel/0029VbBg1P98qIzx4o2wHl0p","facebook":"138510483415316","phone":"+393491495760","c":6137},
+{"id":"ov-34b0be89688740eb","name":"Bar del Borgo","categoria":"Bar","address":"Via Mezzana Salice","latitude":39.98242,"longitude":16.17662,"facebook":"861863050597705","phone":"+393400651116","c":6137},
+{"id":"osm-n4697355170","name":"La Baita","categoria":"Caffè","address":"Viggianello, Piano Visitone","latitude":39.94085,"longitude":16.14747,"websiteURL":"http://www.locandasanfrancesco.com/","facebook":"115745378465442","phone":"+393774507320","c":6156}
+]

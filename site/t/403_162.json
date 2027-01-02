@@ -1,0 +1,14 @@
+[
+{"id":"osm-n12879342501","name":"La Perla dei Calanchi","categoria":"Pizza","address":"Via Cisterna 9","latitude":40.31003,"longitude":16.23249,"tags":["pizza","accessibile"],"phone":"+393420904489","hours":["19:00-01:00",null,"19:00-01:00","19:00-01:00","12:00-15:30,19:00-01:00","12:00-15:30,19:00-01:00","12:00-15:30,19:00-01:00"],"c":6161},
+{"id":"ov-7d2e06c79f2e4d3d","name":"Bar Road House di Mario e Giusy","categoria":"Bar","address":"Contrada Acinello ( Z.I.)","latitude":40.3396,"longitude":16.23753,"facebook":"147471092008712","phone":"+393493635255","c":6186},
+{"id":"ov-dad94443065a44c5","name":"Agriturismo Alla Palazzina","categoria":"Ristorante","address":"Contrada Santo Spirito, 1","latitude":40.39939,"longitude":16.28675,"facebook":"127498487854070","phone":"+393338440978","c":6186},
+{"id":"osm-n10687121043","name":"Il Grillo Parlante","categoria":"Bar","address":"Str. Provinciale Aliano - Alianello, 30","latitude":40.31295,"longitude":16.23033,"facebook":"506303766162072","c":6161},
+{"id":"ov-fec8cacab9204ee4","name":"Panificio Ungolo Teresa e Ciancia Giuseppina","categoria":"Panetteria","address":"Via Aldo Moro 4","latitude":40.39898,"longitude":16.23024,"phone":"+390835561437","c":6186},
+{"id":"osm-n10689906954","name":"La Locanda con gli Occhi","categoria":"Ristorante","address":"Via Martiri D'Ungheria 4","latitude":40.31427,"longitude":16.23068,"facebook":"419659788187846","phone":"+393298773403","c":6161},
+{"id":"osm-n4496383789","name":"Panificio Villone","categoria":"Panetteria","address":"Via Plebiscito, 19","latitude":40.3137,"longitude":16.23037,"facebook":"287634571909473","c":6161},
+{"id":"ov-e38b7d6111fa42bb","name":"Ristorante Pizzeria \"Amici di Levi\"","categoria":"Pizza","address":"Via Rocco Scotellaro, 9","latitude":40.31065,"longitude":16.232,"tags":["pizza"],"facebook":"147327865969137","c":6161},
+{"id":"osm-n12880349303","name":"Bar Motte","categoria":"Bar","address":"Via Roma 10","latitude":40.31301,"longitude":16.23055,"c":6161},
+{"id":"osm-n14243225202","name":"Bar Centrale","categoria":"Gelateria","address":"Via Roma 13","latitude":40.31335,"longitude":16.23036,"tags":["gelato","dehor"],"c":6161},
+{"id":"osm-n10689906953","name":"Bar Capriccio","categoria":"Caffè","address":"Via Roma, 9","latitude":40.31353,"longitude":16.23033,"facebook":"245693742127526","phone":"+390835568480","c":6161},
+{"id":"ov-bc3452e1b86a4482","name":"Taverna La Contadina Sisina","categoria":"Ristorante","address":"Via Stella","latitude":40.31328,"longitude":16.23059,"tags":["italiana"],"websiteURL":"https://www.lacontadinasisina.com/","facebook":"627482377377647","phone":"+390835568239","c":6161}
+]

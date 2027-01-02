@@ -1,0 +1,17 @@
+[
+{"id":"osm-n8944415117","name":"Il pirata","categoria":"Ristorante","address":"Favignana 82","latitude":37.96884,"longitude":12.07288,"websiteURL":"http://ilpiratamarettimo.it","facebook":"2187028664851381","phone":"+390923923027","c":6526,"hours":["12:00-14:00,17:00-23:00","12:00-14:00,17:00-23:00","12:00-14:00,17:00-23:00","12:00-14:00,17:00-23:00","12:00-14:00,17:00-23:00","12:00-14:00,17:00-23:00","12:00-14:00,17:00-23:00"],"hoursFrom":"site"},
+{"id":"ov-3e3b774d25e542bf","name":"Al Carrubo MARETTIMO","categoria":"Ristorante","address":"Contrada Pelosa, 3","latitude":37.96835,"longitude":12.07091,"facebook":"1499902743578225","phone":"+393338290654","c":6526},
+{"id":"osm-n8943599317","name":"Bar Onda blu","categoria":"Bar","address":"Corso Umberto I","latitude":37.96789,"longitude":12.07387,"facebook":"2141384762851916","phone":"+390923923102","c":6526},
+{"id":"osm-n8944415017","name":"Bar scirocco","categoria":"Caffè","address":"Scalo Nuovo","latitude":37.96741,"longitude":12.07499,"facebook":"278176096220141","c":6526},
+{"id":"ov-d82a660f11804784","name":"Ristorante Bar Romano","categoria":"Ristorante","address":"Via Calvario 5","latitude":37.96614,"longitude":12.07334,"phone":"+390923924001","c":6526},
+{"id":"osm-n12017318467","name":"Caffè Tramontana","categoria":"Ristorante","address":"Via Campi 9","latitude":37.96906,"longitude":12.07239,"websiteURL":"http://www.caffetramontana.axeleroweb.it","phone":"+393899612272","c":6526},
+{"id":"osm-n8943622320","name":"Pizzeria La Lampara","categoria":"Pizza","address":"Via Chiusa, 35","latitude":37.96715,"longitude":12.07398,"facebook":"1008991142447427","phone":"+393470873742","c":6526},
+{"id":"ov-de7bf039fdfd4608","name":"Panificio Incaviglia - Marettimo","categoria":"Panetteria","address":"Via Cocco, 2","latitude":37.96838,"longitude":12.07407,"facebook":"1822369934645833","phone":"+390923923012","c":6526},
+{"id":"ov-1a9aac6fe47e4532","name":"Marettimo i Freschi - Street Food 37.2.2 e Wine Bar","categoria":"Vineria","address":"Via Custonaci, 5","latitude":37.96785,"longitude":12.07421,"facebook":"103033727748390","phone":"+393402496144","c":6526},
+{"id":"ov-7da6a045371049e9","name":"Ristorante Pizzeria Hiera","categoria":"Pizza","address":"Via Gaetano Maiorana, 10","latitude":37.96777,"longitude":12.07371,"websiteURL":"https://www.ristorantepizzeriahiera.it/","facebook":"49999678363","phone":"+390923923017","c":6526},
+{"id":"ov-e15511818fa444e5","name":"Cala Cala Sicilian Poke","categoria":"Ristorante","address":"Via Giuseppe Garibaldi 10","latitude":37.96862,"longitude":12.07346,"phone":"+393277768307","c":6526},
+{"id":"ov-ba11d827c7be4af8","name":"La Corte Ristorante Favignana","categoria":"Ristorante","address":"Via Giuseppe Garibaldi, 11","latitude":37.96849,"longitude":12.07336,"tags":["italiana"],"facebook":"605536435978879","phone":"+393792222968","c":6526},
+{"id":"ov-85d1b5dc42c5404e","name":"La Cambusa","categoria":"Ristorante","address":"Via Giuseppe Garibaldi, 5","latitude":37.96852,"longitude":12.07356,"tags":["italiana"],"facebook":"1642514382631082","phone":"+393383178711","c":6526},
+{"id":"osm-n12018164547","name":"La Scaletta","categoria":"Ristorante","address":"Via Telegrafo, 2","latitude":37.96722,"longitude":12.07416,"facebook":"101040593563236","phone":"+390923923233","c":6526},
+{"id":"osm-n12017532655","name":"Il Veliero","categoria":"Ristorante","address":"Via scalo di mezzo","latitude":37.96858,"longitude":12.07418,"facebook":"103809908082051","c":6526}
+]

@@ -1,0 +1,11 @@
+[
+{"id":"osm-n5702861227","name":"London Bus Pub","categoria":"Pub","latitude":39.79576,"longitude":15.79264,"tags":["dehor"],"c":6324},
+{"id":"ov-afb192b0ffeb42e5","name":"Lungo Mare Mediterraneo Scalea","categoria":"Ristorante","latitude":39.77242,"longitude":15.7989,"facebook":"158681584199404","c":6324},
+{"id":"ov-05c23fd237e14d98","name":"Tokyo sushi","categoria":"Sushi","address":"Corso Mediterraneo, 553","latitude":39.79876,"longitude":15.79215,"tags":["sushi"],"facebook":"108392081684477","phone":"+390985806611","c":6324},
+{"id":"ov-35058832df3542fc","name":"Ristorante Nausicaa Stabilimento Balneare","categoria":"Ristorante","address":"Corso Mediterraneo, SS 18 Tirrena Inferiore, km 262","latitude":39.7918,"longitude":15.79226,"facebook":"518311251977732","phone":"+393385652239","c":6324},
+{"id":"ov-9664f689dc3b48d6","name":"La Perla del Tirreno","categoria":"Ristorante","address":"Corso Mediterraneo, snc","latitude":39.79441,"longitude":15.79185,"tags":["pesce"],"facebook":"131460866935325","phone":"+393899679391","c":6324},
+{"id":"ov-72b6bb7b18a84f2a","name":"Clifftop","categoria":"Cocktail Bar","address":"S.S. 18 Km 258,5","latitude":39.79579,"longitude":15.79313,"facebook":"104722901852158","phone":"+393279688725","c":6324},
+{"id":"ov-609ab6c82fbe46f0","name":"La Vecchia Fattoria","categoria":"Pizza","address":"Via Fiume Lao, 150","latitude":39.79739,"longitude":15.79618,"tags":["pizza"],"facebook":"1749029788682736","phone":"+393803578986","c":6324},
+{"id":"osm-n12095648428","name":"Al Mattatoio","categoria":"Hamburgheria","address":"Via Lauro, 315","latitude":39.79774,"longitude":15.79865,"tags":["burger"],"facebook":"105129072489736","phone":"+393284177481","c":6324},
+{"id":"ov-21724df2adc340c5","name":"Lido e rimessaggio barche El Puente","categoria":"Bar","address":"Via del mare","latitude":39.78037,"longitude":15.79431,"facebook":"1549023688687544","phone":"+393318613470","c":6324}
+]

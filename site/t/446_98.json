@@ -1,0 +1,11 @@
+[
+{"id":"osm-n4359850310","name":"Al posto giusto","categoria":"Ristorante","address":"Piazza Monumento 14","latitude":44.66259,"longitude":9.84434,"tags":["regionale"],"facebook":"www.alpostogiusto.it","phone":"+390525751023","hours":[null,"07:30-23:00","13:45-23:00","13:45-23:00","13:45-23:00","13:45-23:00","13:45-23:00"],"c":3736},
+{"id":"osm-n1456251024","name":"Mary","categoria":"Bar","latitude":44.66194,"longitude":9.84461,"c":3736},
+{"id":"osm-n3959818758","name":"Papaya","categoria":"Bar","latitude":44.65174,"longitude":9.81436,"c":3736},
+{"id":"osm-n1458904307","name":"Il Falco","categoria":"Bar","address":"Località Pessola, 110","latitude":44.62498,"longitude":9.86375,"tags":["pizza"],"websiteURL":"https://villaggioturisticoilfalco.com/","facebook":"398917183902716","phone":"+393498633807","c":3736},
+{"id":"ov-80059432212d4c48","name":"Panificio Monte Dosso di Raboni Gianluca & C.","categoria":"Panetteria","address":"Piazza Monumento 14","latitude":44.66259,"longitude":9.84439,"phone":"+390525751023","c":3736},
+{"id":"osm-n1454714250","name":"Città d'Umbria","categoria":"Ristorante","address":"Via Molinazzo, Località Tosca, 26/A","latitude":44.62254,"longitude":9.81578,"tags":["regionale"],"facebook":"108118692583896","phone":"+393386113683","c":3736},
+{"id":"ov-be655e9e06bd4220","name":"Scuola Italiana Pizzaioli","categoria":"Pizza","address":"Via Monte Nero, 107","latitude":44.69382,"longitude":9.81934,"tags":["pizza"],"instagramHandle":"scuolaitalianapizzaioli","websiteURL":"http://www.scuolaitalianapizzaioli.it/","facebook":"144159228940759","phone":"+390499624665","c":3700},
+{"id":"osm-n1456251034","name":"Bar Centrale","categoria":"Bar","address":"Via Roma 31","latitude":44.66335,"longitude":9.84634,"facebook":"119980069618492","phone":"+39052574221","c":3736},
+{"id":"osm-n1456251035","name":"Bar Trattoria dai Frèr","categoria":"Osteria","address":"Via Roma 49","latitude":44.66362,"longitude":9.84685,"tags":["regionale"],"phone":"+39052574521","c":3736}
+]

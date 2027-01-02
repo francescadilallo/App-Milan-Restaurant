@@ -1,0 +1,13 @@
+[
+{"id":"osm-n14102482154","name":"La Porta dei Parchi","categoria":"Ristorante","latitude":42.00023,"longitude":13.79915,"tags":["dehor"],"c":5427},
+{"id":"osm-n6665258472","name":"Bar Centrale","categoria":"Bar","latitude":42.07999,"longitude":13.77459,"c":5470},
+{"id":"osm-w619252973","name":"Antico Forno","categoria":"Panetteria","latitude":42.02741,"longitude":13.72278,"c":5486},
+{"id":"osm-n5038222296","name":"Il Girasole","categoria":"Pizza","address":"Via C.M.Colangelo","latitude":42.08142,"longitude":13.77004,"tags":["pizza"],"facebook":"1487372888219561","phone":"+393348444514","c":5470},
+{"id":"ov-e83bc49f0aea4844","name":"La Piccola Corte","categoria":"Ristorante","address":"Via Della Scuola, 4","latitude":42.0151,"longitude":13.7885,"facebook":"386966308826072","phone":"+393381317848","c":5460},
+{"id":"ov-da797a23643c4994","name":"Birra Agricola Gorianese","categoria":"Pub","address":"Via Giovanni Paolucci, 111","latitude":42.08069,"longitude":13.77625,"facebook":"115346072137603","phone":"+393384714233","c":5470},
+{"id":"ov-bfd33b09c2aa4099","name":"Pasticceria La Bottega Del Dolce","categoria":"Pasticceria","address":"Via Piano Le Casette 1","latitude":42.01535,"longitude":13.78824,"phone":"+393200775017","c":5460},
+{"id":"ov-30ad9e61955f4497","name":"La cantina dei Colangelo","categoria":"Pub","address":"Via Roma, 14","latitude":42.08044,"longitude":13.77496,"facebook":"1560016080730144","phone":"+393347516926","c":5470},
+{"id":"osm-n6665258471","name":"Forno Sarra","categoria":"Pasticceria","address":"Via S. Gemma, 3","latitude":42.08094,"longitude":13.77254,"facebook":"729493463874387","phone":"+390864720005","c":5470},
+{"id":"ov-d792cb7b17264fc7","name":"Ristorante Lo Chalet CARRITO","categoria":"Ristorante","address":"Via S. Nicola, 2","latitude":42.029,"longitude":13.71784,"tags":["italiana"],"facebook":"100262028343938","phone":"+393791497235","c":5486},
+{"id":"osm-w545390007","name":"RistoBar Lo Chalet","categoria":"Ristorante","address":"Via San Nicola","latitude":42.02897,"longitude":13.71799,"c":5486}
+]

@@ -1,0 +1,18 @@
+[
+{"id":"osm-n13230381114","name":"Agricampeggio Gole di Tiberio","categoria":"Ristorante","latitude":37.9526,"longitude":14.14073,"instagramHandle":"agricampeggiogoleditiberio","websiteURL":"https://www.agricampeggiogoleditiberio.it/","phone":"+393516595551","c":6564},
+{"id":"ov-f5355d01531a429f","name":"Pollina Pietra Rosa","categoria":"Ristorante","latitude":37.99266,"longitude":14.14337,"tags":["pollo"],"facebook":"254461807906735","c":6601},
+{"id":"ov-da26f9112035429f","name":"Contrada Tortorello","categoria":"Bar","address":"Castelbuono","latitude":37.947,"longitude":14.1119,"facebook":"172406572857918","c":6564},
+{"id":"osm-n12783406276","name":"La Posada","categoria":"Ristorante","address":"Contrada Karsa","latitude":37.92495,"longitude":14.15487,"websiteURL":"http://WWW.LAPOSADA.IT/","facebook":"231354626902425","phone":"+390921674097","c":6607},
+{"id":"ov-247b4427d10143ea","name":"Agriturismo Bergi","categoria":"Ristorante","address":"SS 286, Km 17, 60","latitude":37.91928,"longitude":14.11038,"tags":["italiana"],"instagramHandle":"agriturismobergi","websiteURL":"http://www.agriturismobergi.com/","facebook":"1663987873857670","phone":"+390921672045","c":6564},
+{"id":"ov-bf0e352ae2794a34","name":"Al Convento","categoria":"Ristorante","address":"Sp52","latitude":37.91765,"longitude":14.1922,"instagramHandle":"alconvento","facebook":"296394560829305","phone":"+393272358933","c":6607},
+{"id":"osm-n3455172567","name":"Ristorante Pizzeria Alla Torre","categoria":"Pizza","address":"Via Castello 27","latitude":37.99279,"longitude":14.14378,"tags":["italiana"],"phone":"+390921425006","c":6601},
+{"id":"ov-a5b43ea6f14e4376","name":"Lumière Kafè","categoria":"Caffè","address":"Via Giuseppe Garibaldi, 34","latitude":37.91499,"longitude":14.19086,"facebook":"230938110435817","phone":"+393204767119","c":6607},
+{"id":"ov-cbfc0c7d7ded4683","name":"Cilento Caffè","categoria":"Caffè","address":"Via Umberto 25","latitude":37.91398,"longitude":14.18799,"phone":"+393381052646","c":6607},
+{"id":"ov-cfb8c42830fa4461","name":"Antico Bar Del Corso","categoria":"Bar","address":"Via Umberto, 108","latitude":37.91446,"longitude":14.18919,"facebook":"207105390069573","phone":"+390921674671","c":6607},
+{"id":"ov-5cbd90a1a1704b0e","name":"Antico Forno Madonia Punto Vendita","categoria":"Panetteria","address":"Via Umberto, 86","latitude":37.9142,"longitude":14.18891,"websiteURL":"http://www.anticofornomadonia.com/","facebook":"457207134392692","phone":"+390921674001","c":6607},
+{"id":"ov-e2cbcfe6b0884a56","name":"Il Borgovecchio","categoria":"Ristorante","address":"Via Vittorio Emanuele III, 2","latitude":37.9145,"longitude":14.18973,"tags":["italiana"],"websiteURL":"https://ristoranteilborgovecchio.it/","facebook":"940053429436333","phone":"+390921674340","c":6607},
+{"id":"ov-77ae1b0303ee46fb","name":"Bar Tavola Calda di Cortina Giuliano","categoria":"Ristorante","address":"Via dei Caduti in Guerra, 79","latitude":37.99311,"longitude":14.14669,"facebook":"573430816436607","phone":"+390921994760","c":6601},
+{"id":"ov-999988e64cb84707","name":"A Vecchia Funtana","categoria":"Bar","address":"Viale Alfredo Musotto, 90010 Pollina PA, Italia","latitude":37.9924,"longitude":14.14349,"facebook":"102342428768982","c":6601},
+{"id":"ov-10d4f49a491949c5","name":"Commerciale Borrello - bibite","categoria":"Bar","address":"contrada Borrello Alto","latitude":37.96105,"longitude":14.16829,"facebook":"331730734283158","phone":"+390921674094","c":6607},
+{"id":"ov-a41590a6aa4e421f","name":"Biondo cafè","categoria":"Caffè","address":"via piano san mauro","latitude":37.91322,"longitude":14.18676,"facebook":"234609080021542","phone":"+390921674079","c":6607}
+]

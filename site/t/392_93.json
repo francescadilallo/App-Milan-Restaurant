@@ -1,0 +1,15 @@
+[
+{"id":"osm-n12713755660","name":"Montecresia","categoria":"Ristorante","latitude":39.27224,"longitude":9.39707,"c":7858},
+{"id":"osm-n1327199685","name":"Ice Coffee","categoria":"Caffè","latitude":39.20573,"longitude":9.31899,"c":7839},
+{"id":"ov-eb1caae952f041df","name":"Agriturismo Monte Cresia","categoria":"Ristorante","address":"Località Monte Cresia, Sette Fratelli","latitude":39.27924,"longitude":9.39095,"tags":["italiana"],"facebook":"840567512705565","phone":"+393475893547","c":7858},
+{"id":"ov-cec2894ece9f4c73","name":"Tenuta Tuska","categoria":"Bar","address":"Monte Cresia","latitude":39.28267,"longitude":9.38608,"facebook":"1375171385921275","c":7858},
+{"id":"osm-w295521266","name":"Il Frutteto","categoria":"Pizza","address":"Nuova Strada ANAS 371 ex Strada Statale 125","latitude":39.27786,"longitude":9.32126,"tags":["pizza","italiana"],"websiteURL":"https://www.ristorantepizzeriailfrutteto.it/","phone":"+39070755064","c":7827},
+{"id":"ov-0eb6732e08f2463c","name":"SKY BEACH Sardegna","categoria":"Bar","address":"Piazza Santa Maria, 17","latitude":39.20958,"longitude":9.30026,"facebook":"490326117671179","phone":"+393478106243","c":7839},
+{"id":"osm-n12384151344","name":"Agriturismo Montecresia","categoria":"Ristorante","address":"Strada Monte Cresia","latitude":39.27174,"longitude":9.39511,"tags":["regionale","italiana"],"c":7858},
+{"id":"ov-f397d6ef1ef04e9e","name":"Primo Piano","categoria":"Ristorante","address":"Via Liri 2","latitude":39.21214,"longitude":9.30417,"tags":["pesce"],"websiteURL":"http://www.ristoranteprimopiano.com","phone":"+393970870059","c":7839},
+{"id":"ov-46994c0f11c445d4","name":"Grim Caffe","categoria":"Caffè","address":"Via Liri, 2","latitude":39.21183,"longitude":9.30461,"facebook":"1942770579308932","phone":"+390708080455","c":7839},
+{"id":"osm-n7554165089","name":"Victory By Lord Nelson","categoria":"Pizza","address":"Via Serchio 137","latitude":39.20757,"longitude":9.30352,"tags":["italian pizza"],"phone":"+393461562849","c":7839},
+{"id":"osm-w276946950","name":"Mammai","categoria":"Ristorante","address":"Via Tirso, 2","latitude":39.21293,"longitude":9.30357,"websiteURL":"https://lounge.dishmenu.it/restaurant/mammai","facebook":"110193753709213","phone":"+393347672210","c":7839},
+{"id":"osm-n14059830001","name":"Green House Pizza & Cucina","categoria":"Ristorante","address":"Viale Leonardo da Vinci 259","latitude":39.21001,"longitude":9.30897,"facebook":"105642378262263","phone":"+393283354427","c":7839},
+{"id":"ov-0ab4f35cea6b4497","name":"MissPizza","categoria":"Pizza","address":"via Fadda 19","latitude":39.21033,"longitude":9.30535,"tags":["pizza"],"facebook":"107389649012778","phone":"+390702047895","c":7839}
+]

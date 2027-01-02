@@ -1,0 +1,9 @@
+[
+{"id":"osm-n13061845901","name":"Snack L'Isolien","categoria":"Street Food","latitude":44.20241,"longitude":7.14908,"hours":["08:30-19:00","08:30-19:00","08:30-19:00","08:30-19:00","08:30-19:00","08:30-19:00","08:30-19:00"],"c":725},
+{"id":"osm-n14073626467","name":"Snack l'Isolien","categoria":"Street Food","latitude":44.20232,"longitude":7.1497,"c":725},
+{"id":"osm-n2399841993","name":"San Gioachino","categoria":"Ristorante","latitude":44.23195,"longitude":7.10509,"c":725},
+{"id":"osm-n3053964020","name":"Bar Sant'Anna","categoria":"Caffè","latitude":44.23116,"longitude":7.10596,"c":725},
+{"id":"osm-n3053964021","name":"Rifugio Lausfer","categoria":"Caffè","latitude":44.23258,"longitude":7.10486,"c":725},
+{"id":"osm-n3053964022","name":"Rifugio Tesina","categoria":"Caffè","latitude":44.23271,"longitude":7.10484,"c":725},
+{"id":"osm-n3053964023","name":"Rifugio Bravaria","categoria":"Caffè","latitude":44.23281,"longitude":7.10482,"c":725}
+]

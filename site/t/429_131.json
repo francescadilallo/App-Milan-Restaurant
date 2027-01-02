@@ -1,0 +1,15 @@
+[
+{"id":"osm-n13339151596","name":"Rifugio Saliere - Saliere Mountain Lounge","categoria":"Ristorante","latitude":42.91402,"longitude":13.17169,"c":4102},
+{"id":"osm-n814758304","name":"Schulzmania","categoria":"Caffè","latitude":42.9432,"longitude":13.13875,"c":4102},
+{"id":"osm-n820452073","name":"Trattoria Il Quercione","categoria":"Osteria","latitude":42.93811,"longitude":13.15161,"c":4102},
+{"id":"osm-n859523492","name":"La Mezzaluna","categoria":"Ristorante","latitude":42.94256,"longitude":13.13779,"c":4102},
+{"id":"osm-n859523799","name":"La Fonte","categoria":"Ristorante","latitude":42.95109,"longitude":13.17504,"c":4102},
+{"id":"osm-w1467094163","name":"Bar Due Monti di Ussita","categoria":"Caffè","latitude":42.94282,"longitude":13.13922,"c":4102},
+{"id":"osm-w1467269475","name":"Ristorante Crystal Ussita","categoria":"Ristorante","latitude":42.94375,"longitude":13.13157,"c":4102},
+{"id":"ov-21e4cbfe406a4dcb","name":"Fontanile Hotel Felycita - Fonte di Frontignano","categoria":"Bar","latitude":42.91957,"longitude":13.16525,"facebook":"216516341778179","c":4102},
+{"id":"osm-n814758299","name":"Bar Due Monti","categoria":"Caffè","address":"Piazza dei Cavallari, 1","latitude":42.94282,"longitude":13.13916,"websiteURL":"http://bar-due-monti.jany.io","facebook":"175159139707304","phone":"+39073799333","c":4102},
+{"id":"ov-7244f1a86d3545b4","name":"Albergo Ristorante Monte Bove","categoria":"Ristorante","address":"Via Capovallazza","latitude":42.94534,"longitude":13.15074,"tags":["italiana"],"phone":"+393973799361","c":4102},
+{"id":"ov-163ee741945b473e","name":"Rifugio Escursionistico Di Cupi","categoria":"Ristorante","address":"Via Piana 9","latitude":42.99863,"longitude":13.11208,"tags":["italiana"],"websiteURL":"http://www.rifugiocupi.it/","phone":"+390737971041","c":4103},
+{"id":"ov-9b2ec02a52004723","name":"Rifugio Casali","categoria":"Ristorante","address":"Via Sant'anastasio","latitude":42.95073,"longitude":13.17485,"instagramHandle":"rifugiocasali","websiteURL":"http://www.rifugiocasali.it/","facebook":"288767274789605","phone":"+393518256163","c":4102},
+{"id":"osm-w1467967736","name":"Cotto e Mangiato","categoria":"Ristorante","address":"Via del Ginepro, 8","latitude":42.91991,"longitude":13.16288,"instagramHandle":"cottoemangiato_frontignano","facebook":"108513031311466","phone":"+393339492560","c":4102}
+]

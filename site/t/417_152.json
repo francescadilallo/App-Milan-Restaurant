@@ -1,0 +1,22 @@
+[
+{"id":"ov-89111850c0684743","name":"Bar Bernardo","categoria":"Bar","latitude":41.74006,"longitude":15.26056,"facebook":"287624878489955","phone":"+390804971997","c":5860},
+{"id":"ov-c3ea6b8c67c34d6c","name":"Coffee Time","categoria":"Caffè","latitude":41.74008,"longitude":15.25847,"facebook":"103228588605706","phone":"+393204557026","c":5860},
+{"id":"ov-5ccaff3ed4d84d42","name":"Mad Beer & Food","categoria":"Ristorante","address":"Corso 20 Settembre","latitude":41.7395,"longitude":15.26089,"facebook":"203813389478238","phone":"+393349171430","c":5860},
+{"id":"ov-2eebdbd094934f32","name":"LUDWIG PUB da Antonella","categoria":"Pub","address":"Corso 20 Settembre, 46","latitude":41.73917,"longitude":15.26123,"facebook":"207073392735582","phone":"+390882551007","c":5860},
+{"id":"ov-1e65e35d9c6b460b","name":"Onil","categoria":"Bar","address":"Corso 20 Settembre, 62","latitude":41.73866,"longitude":15.2617,"facebook":"125201527573129","phone":"+390882301643","c":5860},
+{"id":"ov-9c0747571da5416e","name":"Fragema","categoria":"Bar","address":"Largo Municipio, 15","latitude":41.7401,"longitude":15.25934,"facebook":"146679328688392","phone":"+390882552577","c":5860},
+{"id":"ov-ca929febebdc4a3d","name":"Trattoria Del Buongustaio","categoria":"Osteria","address":"Piazza Aldo Moro 9","latitude":41.74002,"longitude":15.2607,"phone":"+390882551944","c":5860},
+{"id":"ov-426a21f21d504828","name":"Lievitiamo","categoria":"Pizza","address":"Piazza Aldo Moro, 24","latitude":41.7398,"longitude":15.26064,"tags":["pizza"],"facebook":"111431654659294","phone":"+390882301548","c":5860},
+{"id":"ov-4c02eb687d9244df","name":"Pizzeria Mitho Nista Enricho","categoria":"Pizza","address":"Piazza Municipio 1","latitude":41.74036,"longitude":15.26016,"tags":["pizza"],"phone":"+393533842849","c":5860},
+{"id":"ov-6928475b592c4566","name":"L'Elite del Gusto","categoria":"Pizza","address":"Piazza Sant'Antonio","latitude":41.74044,"longitude":15.25831,"tags":["pizza"],"facebook":"169840396984256","phone":"+393286433423","c":5860},
+{"id":"ov-b33c68188dc149ae","name":"L'imperium","categoria":"Ristorante","address":"Piazza Sant'Antonio 5","latitude":41.74033,"longitude":15.25859,"websiteURL":"https://imperium-it.webnode.it","phone":"+393343459438","c":5860},
+{"id":"ov-7d313f8d4bf44c26","name":"Pizzeria Il Ritrovo","categoria":"Pizza","address":"Strada San Nicola, 18","latitude":41.73982,"longitude":15.26051,"tags":["pizza"],"facebook":"549905351750865","phone":"+390882553179","c":5860},
+{"id":"ov-543599fdbb264f08","name":"Agriturismo Masseria Difensola","categoria":"Ristorante","address":"Strada vicinale casalemi bassi","latitude":41.77949,"longitude":15.2487,"facebook":"1496265757261991","phone":"+393475252766","c":5860},
+{"id":"ov-bbe5b3f470b14aae","name":"Pizza E Sfizi","categoria":"Pizza","address":"Via 20 Settembre 62","latitude":41.73868,"longitude":15.26164,"tags":["pizza"],"phone":"+393246337014","c":5860},
+{"id":"ov-c2507fe23a4946ad","name":"Drink House F.lli Corrado","categoria":"Bar","address":"Via Alessandro Manzoni SNC","latitude":41.74271,"longitude":15.26309,"facebook":"102362365090892","phone":"+393899652331","c":5860},
+{"id":"osm-w404908867","name":"Bar Ll Chioschetto","categoria":"Caffè","address":"Via G. Leopardi","latitude":41.73444,"longitude":15.26136,"c":5860},
+{"id":"ov-d920f6643e0d4aa1","name":"Pizzeria La Civetta","categoria":"Pizza","address":"Via Guglielmo Marconi 3","latitude":41.7399,"longitude":15.26112,"tags":["pizza"],"phone":"+390882551201","c":5860},
+{"id":"ov-0ca9628685d84be0","name":"Bar delle Vergini","categoria":"Bar","address":"Via XX Settembre 60","latitude":41.73878,"longitude":15.26146,"websiteURL":"https://negozi.sisal.com/punto-vendita/san-paolo-di-civitate-via-xx-settembre-48-bar-delle-vergini","phone":"+390882551007","c":5860},
+{"id":"ov-5a44e6df051c4b29","name":"Bar della Villa","categoria":"Bar","address":"Villa Comunale, Via G. Orazio","latitude":41.74129,"longitude":15.25942,"facebook":"105623134378767","phone":"+393207523768","c":5860},
+{"id":"ov-f44c4b4fbb714d88","name":"Masseria difensola","categoria":"Ristorante","address":"contrada difensola","latitude":41.75441,"longitude":15.23529,"facebook":"1496265757261991","phone":"+393475252766","c":5860}
+]

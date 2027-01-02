@@ -1,0 +1,10 @@
+[
+{"id":"osm-n5855994423","name":"Cooperativa Antronese","categoria":"Caffè","latitude":46.06033,"longitude":8.11426,"tags":["dehor"],"hours":["07:00-23:00","07:00-23:00","07:00-23:00","07:00-23:00","07:00-23:00","07:00-23:00","07:00-23:00"],"c":7340},
+{"id":"osm-n6186008121","name":"Bar Centrale","categoria":"Caffè","latitude":46.00396,"longitude":8.17066,"c":7353},
+{"id":"ov-8a0e095442834d95","name":"Caffè Del Moro","categoria":"Bar","address":"Borgo Castiglione 64","latitude":46.00341,"longitude":8.16706,"phone":"+39032483181","c":7353},
+{"id":"osm-n885555665","name":"Locanda Albergo Ristorante del Tiglio","categoria":"Ristorante","address":"Loc. Gurva 7/b","latitude":46.00755,"longitude":8.18458,"websiteURL":"https://www.rifugidellossola.it/locanda-del-tiglio/","phone":"+39032481122","c":7353},
+{"id":"osm-n5873217208","name":"Albergo Alpino Cheggio","categoria":"Ristorante","address":"Localita' Cheggio","latitude":46.08618,"longitude":8.11633,"websiteURL":"https://albergoalpinocheggio.it/","facebook":"174160179622408","phone":"+393382785327","c":7340},
+{"id":"ov-6b07afe27fbe458e","name":"La Locanda di San Pietro","categoria":"Pizza","address":"Via Balzardi","latitude":46.04427,"longitude":8.15697,"tags":["pizza"],"facebook":"100152179313732","phone":"+390324346318","c":7340},
+{"id":"osm-w257067274","name":"Chalet Antrona","categoria":"Ristorante","address":"Via Cimallegra 3","latitude":46.06141,"longitude":8.11127,"tags":["regionale"],"phone":"+393930460044","c":7340},
+{"id":"ov-5d0529aa477844f3","name":"Locanda Di San Pietro | Pizzeria","categoria":"Pizza","address":"Via Provinciale 67","latitude":46.05797,"longitude":8.11731,"phone":"+390324346318","c":7340}
+]

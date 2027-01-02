@@ -1,0 +1,18 @@
+[
+{"id":"osm-n12415604300","name":"Gio Bar","categoria":"Bar","latitude":39.99623,"longitude":15.86696,"c":6101},
+{"id":"osm-n2972710565","name":"Le Due Lanterne","categoria":"Ristorante","latitude":39.92835,"longitude":15.8248,"c":6195},
+{"id":"ov-b929939e49b7417e","name":"Trattoria Da Maria","categoria":"Osteria","address":"7 Piazza Comm. Rea, Aieta, CS 87020","latitude":39.92855,"longitude":15.82314,"tags":["italiana"],"facebook":"534382660024567","phone":"+393298591670","c":6195},
+{"id":"ov-083ef4349d5a4e3a","name":"Ristorante La Baita","categoria":"Ristorante","address":"Contrada Ciromolo","latitude":39.92664,"longitude":15.82165,"tags":["italiana"],"phone":"+39098571042","c":6195},
+{"id":"ov-363241e2219246c3","name":"Panificio A e B di Lippo Antonio e C.","categoria":"Panetteria","address":"Contrada Poiarelli","latitude":39.94206,"longitude":15.80369,"phone":"+390985764027","c":6333},
+{"id":"ov-e1b32a8b076a4c0e","name":"Panificio Santa Rosa","categoria":"Panetteria","address":"Contrada Poiarelli","latitude":39.94206,"longitude":15.80369,"phone":"+390985765348","c":6333},
+{"id":"ov-234789bba71a4773","name":"Panificio San Quaranta","categoria":"Panetteria","address":"Contrada San Quaranta","latitude":39.97016,"longitude":15.81504,"instagramHandle":"panificiosanquaranta","websiteURL":"https://www.panificiosanquaranta.it/","facebook":"916793658400760","phone":"+393248271607","c":6333},
+{"id":"ov-eb94299c7e084871","name":"Agriturismo Pernia","categoria":"Ristorante","address":"Contrada sarre","latitude":39.94365,"longitude":15.81058,"websiteURL":"http://www.agripernia.it/","facebook":"1634122326811399","phone":"+390985764210","c":6333},
+{"id":"ov-d2f7fc734952406d","name":"Gino's American Bar","categoria":"Bar","address":"Corso Aldo Moro 36","latitude":39.94206,"longitude":15.80369,"phone":"+393998573582","c":6333},
+{"id":"ov-868f5884ad474124","name":"Convito Home Restaurant","categoria":"Ristorante","address":"Loc 18","latitude":39.9414,"longitude":15.80536,"websiteURL":"http://www.convito.it/","phone":"+39098296333","c":6333},
+{"id":"osm-w847053438","name":"Ristorante al Caminetto","categoria":"Ristorante","address":"Piazza Papa Pio XII","latitude":39.94237,"longitude":15.80359,"tags":["italiana"],"facebook":"101449289540882","phone":"+393454586262","c":6333},
+{"id":"ov-7a87416c7de641f9","name":"Bar L'Incontro","categoria":"Bar","address":"Piazza Papa Pio XII, 28","latitude":39.9419,"longitude":15.80371,"facebook":"243387829181601","phone":"+393477425168","c":6333},
+{"id":"ov-d1a921a0c5fd49df","name":"Bar Barcollo","categoria":"Bar","address":"Via Roma","latitude":39.92821,"longitude":15.82306,"facebook":"116083513117200","phone":"+393460530176","c":6195},
+{"id":"ov-9eae64c6ffd3450f","name":"Ristorante Tartufo di Mare","categoria":"Ristorante","address":"Via Santa Maria, 24","latitude":39.92818,"longitude":15.82478,"facebook":"672446239767192","phone":"+393402124817","c":6195},
+{"id":"ov-daa21d2aeca24750","name":"Radici Di Calabria","categoria":"Ristorante","address":"Via caroselli","latitude":39.92833,"longitude":15.8239,"tags":["italiana"],"facebook":"101745444983623","phone":"+393533661329","c":6195},
+{"id":"osm-n2972710507","name":"Agriturismo Terre Rosse Di Massadita","categoria":"Ristorante","address":"ctr. Massadita","latitude":39.93955,"longitude":15.84093,"websiteURL":"https://www.terrerossedimassadita.it/","phone":"+393489297336","c":6195}
+]

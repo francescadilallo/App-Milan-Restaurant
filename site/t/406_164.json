@@ -1,0 +1,7 @@
+[
+{"id":"osm-n10072633199","name":"DA Cecilia","categoria":"Ristorante","latitude":40.65667,"longitude":16.47409,"c":6173},
+{"id":"osm-n8948687546","name":"Podus Mangio dunque sono","categoria":"Ristorante","address":"Contrada Bosco Coste","latitude":40.62094,"longitude":16.41114,"tags":["italiana"],"phone":"+393495455873","c":6171},
+{"id":"ov-af48d32919984948","name":"Agriturismo Tempa Bianca - Matera, Basilicata","categoria":"Ristorante","address":"Contrada Rifeccia Strada Provinciale Matera/Grassano","latitude":40.66604,"longitude":16.43898,"websiteURL":"http://www.tempabianca.com/","facebook":"1508001769474547","phone":"+393773100309","c":6173},
+{"id":"ov-54cba2968c644215","name":"Verde Colle Timmari","categoria":"Ristorante","address":"Contrada Timmari","latitude":40.65574,"longitude":16.47441,"tags":["griglia"],"facebook":"585492451861221","phone":"+390835307013","c":6173},
+{"id":"ov-b9a7e62e86814c98","name":"Pizzeria Verde Colle Timmari","categoria":"Pizza","address":"Contrada Timmari, Strada Provinciale Timmari - Santa Chiara","latitude":40.66779,"longitude":16.48747,"tags":["pizza"],"facebook":"101261252640990","phone":"+390835302948","c":6173}
+]

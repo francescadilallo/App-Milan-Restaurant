@@ -1,0 +1,10 @@
+[
+{"id":"ov-5bd0dfeb0a0f411f","name":"Rifugio Cavallera","categoria":"Ristorante","address":"Localita’ Cavallera","latitude":46.22865,"longitude":11.95608,"instagramHandle":"rifugiocavallera","websiteURL":"http://rifugiocavallera.it/","facebook":"110442198678011","phone":"+393518150470","c":3156},
+{"id":"ov-864ca15065884e6e","name":"Col Di Pra","categoria":"Bar","address":"Taibon","latitude":46.29624,"longitude":11.93459,"facebook":"101801846634920","c":3183},
+{"id":"ov-cf3723e14c53485a","name":"Agriturismo La Busca","categoria":"Ristorante","address":"Via Lambroi 8","latitude":46.22081,"longitude":11.99456,"phone":"+393381398378","c":3156},
+{"id":"osm-n8998454403","name":"Pizzeria Miravalli","categoria":"Pizza","address":"Via Passo Cereda 2","latitude":46.20551,"longitude":11.9275,"tags":["italiana","regionale","pizza"],"facebook":"Miravallisagronmis","phone":"+39043965048","c":2862},
+{"id":"osm-w199056257","name":"Al Rustico Ristorante","categoria":"Ristorante","address":"Via San Lucano - Località Mezzavalle 3","latitude":46.29604,"longitude":11.95895,"facebook":"100066728594671","phone":"+390437660829","c":3183},
+{"id":"ov-a3ad5cb5d84d423a","name":"Ristorante Al Rustico","categoria":"Ristorante","address":"Via San Lucano, 3","latitude":46.29678,"longitude":11.95112,"facebook":"103176218551218","phone":"+390437660829","c":3183},
+{"id":"ov-019aacfb36584ca3","name":"Bar Dal Vecia Di Masoch Morena","categoria":"Bar","address":"Via Sarasin, 11","latitude":46.20691,"longitude":11.93829,"facebook":"287419911382472","phone":"+39043768413","c":3156},
+{"id":"ov-b03a9d8151884e5d","name":"Bar Alpino","categoria":"Bar","address":"Viale Della Vittoria 9","latitude":46.25629,"longitude":11.98469,"phone":"+393943767030","c":3189}
+]

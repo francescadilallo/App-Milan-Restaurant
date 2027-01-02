@@ -1,0 +1,16 @@
+[
+{"id":"osm-n7328509841","name":"Bar Perrone","categoria":"Caffè","address":"Via Garibaldi 6","latitude":37.78131,"longitude":13.71398,"tags":["dehor"],"facebook":"110605188165287","phone":"+390918214009","hours":["08:00-22:00","08:00-22:00","08:00-22:00","08:00-22:00","08:00-22:00","08:00-22:00","08:00-22:00"],"c":6543},
+{"id":"osm-w686408429","name":"Villa Dafne","categoria":"Ristorante","latitude":37.76771,"longitude":13.70322,"c":6543},
+{"id":"osm-w686408435","name":"Villa Dafne Azienda Agrituristica","categoria":"Ristorante","latitude":37.76769,"longitude":13.70095,"c":6543},
+{"id":"ov-6210df747d384b4f","name":"Sikania Agrirelais","categoria":"Ristorante","address":"Contrada Portella di Palma snc","latitude":37.7969,"longitude":13.71936,"facebook":"904367119418359","phone":"+393274096534","c":6556},
+{"id":"ov-a74406ab71904b71","name":"Chaplin 2","categoria":"Ristorante","address":"Sp53","latitude":37.77281,"longitude":13.72843,"tags":["pesce"],"facebook":"347494388643302","phone":"+390918219368","c":6543},
+{"id":"ov-f0388246036e479d","name":"Panificio Minnuto & Randazzo","categoria":"Panetteria","address":"Via Alessandro Manzoni, 10","latitude":37.77997,"longitude":13.71273,"websiteURL":"http://panificio-minnuto-e-randazzo.webnode.it/","facebook":"238743796651491","phone":"+390918219045","c":6543},
+{"id":"ov-c8e46f5776b14297","name":"Sutta L'Archi","categoria":"Ristorante","address":"Via Archi, 23","latitude":37.7811,"longitude":13.71363,"facebook":"163166510479222","phone":"+390918214300","c":6543},
+{"id":"ov-e315670b9feb4f4c","name":"Briciole Di Tradizioni","categoria":"Ristorante","address":"Via Giuseppe Garibaldi 75","latitude":37.78012,"longitude":13.71394,"facebook":"bricioleditradizionerocca","phone":"+393246377479","c":6543},
+{"id":"ov-0782e9158d784852","name":"Bar Centrale Messina Enzo-Scaccia Antonino","categoria":"Caffè","address":"Via Giuseppe Garibaldi, 32","latitude":37.78054,"longitude":13.71407,"websiteURL":"http://www.postacentrale.com/","facebook":"1605918436292921","phone":"+390918486257","c":6543},
+{"id":"ov-5e0902506bca427f","name":"La Fenice","categoria":"Bar","address":"Via Giuseppe Garibaldi, 78","latitude":37.77953,"longitude":13.7142,"facebook":"110324090459742","phone":"+390915086510","c":6543},
+{"id":"ov-d1768f1d1a2c4a2e","name":"Ci Vediamo al Pub","categoria":"Pub","address":"Via Giuseppe Garibaldi, 86","latitude":37.77932,"longitude":13.71428,"facebook":"323555774459278","phone":"+393286126845","c":6543},
+{"id":"ov-6e26d995f39645df","name":"Da Fabrizio","categoria":"Ristorante","address":"Via Giuseppe Garibaldi, 91","latitude":37.77984,"longitude":13.71387,"facebook":"102730959342435","phone":"+390917840991","c":6543},
+{"id":"ov-4f41f0075a494dbf","name":"Panificio Esposto","categoria":"Panetteria","address":"Via Ugo Foscolo, 19","latitude":37.77573,"longitude":13.7142,"facebook":"402757573216400","phone":"+390918214675","c":6543},
+{"id":"ov-73574f100cd44466","name":"Ma Pane Ne Abbiamo Di Genovese Damiano","categoria":"Panetteria","address":"Via Ugo, Via U. Bassi, 19","latitude":37.78139,"longitude":13.71329,"facebook":"153784515297204","phone":"+390918219830","c":6543}
+]

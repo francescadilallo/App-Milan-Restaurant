@@ -1,0 +1,10 @@
+[
+{"id":"osm-n4919801140","name":"Ristorante Il Frantoio Monterivoso","categoria":"Ristorante","address":"Località Case Sparse, 5","latitude":42.61598,"longitude":12.80259,"tags":["regionale"],"websiteURL":"http://www.monterivoso.it/intro.aspx","facebook":"499639803421805","phone":"+390744780456","c":4474},
+{"id":"osm-n2271551022","name":"Albergo Ristorante Ai tre Archi","categoria":"Ristorante","address":"Strada Regionale 209 Valnerina 29","latitude":42.64586,"longitude":12.82474,"facebook":"103941599961081","phone":"+393392543731","c":4474},
+{"id":"osm-n6988407474","name":"Locanda il Ruscello","categoria":"Ristorante","address":"Via Contaglia 19","latitude":42.68739,"longitude":12.81327,"facebook":"137561832963142","phone":"+390743618064","c":4450},
+{"id":"ov-3ac1c371ce5543ae","name":"Ristorante Pizzeria Ninfa del Nera","categoria":"Pizza","address":"Via del Monastero, 1/3","latitude":42.65214,"longitude":12.82691,"facebook":"105262309100337","phone":"+393667391032","c":4474},
+{"id":"ov-2d25540784ca4b81","name":"Arcobaleno Due","categoria":"Ristorante","address":"Via del Monastero,3 - KM 22 della s.s. 209 Valnerina Sambucheto","latitude":42.65202,"longitude":12.82702,"facebook":"911720242278902","phone":"+390744780854","c":4474},
+{"id":"ov-3c5bb5b1197e4b2a","name":"Alloro Ristorante in Abbazia","categoria":"Ristorante","address":"Via dell'Abbazia","latitude":42.64514,"longitude":12.81132,"websiteURL":"https://www.sanpietroinvalle.com/","phone":"+393333016551","c":4474},
+{"id":"ov-48840c2332a84007","name":"Alloro","categoria":"Ristorante","address":"Via dell'Abbazia, 1","latitude":42.64666,"longitude":12.82332,"facebook":"106368714980971","c":4474},
+{"id":"ov-643792a6140e4401","name":"Il Forno Del Procoio","categoria":"Ristorante","address":"via dell'Abbazia, 1","latitude":42.64644,"longitude":12.82306,"tags":["italiana"],"instagramHandle":"laforesteriailforno","websiteURL":"http://fossanova.it/","phone":"+3907731767068","c":4474}
+]

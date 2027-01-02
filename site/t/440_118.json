@@ -1,0 +1,16 @@
+[
+{"id":"osm-n9013250016","name":"Alla Vecchia Osteria","categoria":"Osteria","address":"Strada Provinciale 3 del Rabbi 62","latitude":44.02233,"longitude":11.87931,"tags":["regionale"],"facebook":"Alla-Vecchia-Osteria-144969495629950","phone":"+393332319445","hours":["11:00-15:00,18:00-24:00",null,"11:00-15:00,18:00-24:00","11:00-15:00,18:00-24:00","11:00-15:00,18:00-24:00","11:00-15:00,18:00-24:00","11:00-15:00,18:00-24:00"],"c":3933},
+{"id":"osm-n11775278672","name":"Da Pasqui","categoria":"Ristorante","latitude":44.06049,"longitude":11.8446,"c":3944},
+{"id":"osm-n1921463878","name":"Café Antigua","categoria":"Gelateria","latitude":44.0613,"longitude":11.84315,"c":3944},
+{"id":"osm-n1921463934","name":"Caffè Caprera","categoria":"Bar","latitude":44.0601,"longitude":11.84265,"tags":["dehor"],"phone":"+390543071142","c":3944},
+{"id":"osm-n1921463970","name":"Il Chiosco","categoria":"Bar","latitude":44.06404,"longitude":11.84272,"c":3944},
+{"id":"ov-90abeb07326749f9","name":"Trattoria La Pace","categoria":"Osteria","address":"Piazza Giuseppe Garibaldi, 16","latitude":44.06,"longitude":11.84257,"tags":["italiana"],"websiteURL":"http://trattorialapace1.placeweb.site","facebook":"188922887798960","phone":"+393473940409","c":3944},
+{"id":"ov-61ab920011274b23","name":"La Barroccia","categoria":"Ristorante","address":"Strada San Zeno, 4","latitude":44.01941,"longitude":11.8852,"tags":["italiana"],"facebook":"1712655285667899","phone":"+390543970633","c":3933},
+{"id":"ov-1443f57e653a48e9","name":"Panificio Casamenti Massimo","categoria":"Panetteria","address":"Via Cairoli 20 22","latitude":44.06079,"longitude":11.84214,"phone":"+390543965389","c":3944},
+{"id":"ov-7c28a58121c94088","name":"La Betulla Pizzeria","categoria":"Pizza","address":"Via Camillo Benso di Cavour 22","latitude":44.06034,"longitude":11.84405,"tags":["pizza"],"phone":"+390543951350","c":3944},
+{"id":"osm-n9311124366","name":"Agriturismo La Cerreta","categoria":"Ristorante","address":"Via Cerreta 6","latitude":44.04943,"longitude":11.80981,"c":3944},
+{"id":"ov-480c032c69174f03","name":"Dolciaria Rocca","categoria":"Pasticceria","address":"Via Guerrazzi 34","latitude":44.05825,"longitude":11.84382,"phone":"+390543960162","c":3944},
+{"id":"ov-24df2e7cf9674406","name":"Rione Mercato","categoria":"Bar","address":"Via Mazzini","latitude":44.06122,"longitude":11.84346,"facebook":"276892405736911","c":3944},
+{"id":"ov-13de73794875448c","name":"Chiosco - MotorChiosco","categoria":"Ristorante","address":"Via Silvio Corbari, 15","latitude":44.06216,"longitude":11.84251,"tags":["italiana"],"facebook":"288080084983752","phone":"+390543960431","c":3944},
+{"id":"osm-n12842797531","name":"Pizzeria \"Le Forche\"","categoria":"Pizza","address":"Via strada San zeno, 32","latitude":44.02097,"longitude":11.88145,"facebook":"pizzerialeforche","phone":"+393313265838","c":3933}
+]

@@ -1,0 +1,6 @@
+[
+{"id":"osm-n598237143","name":"Madritschhütte","categoria":"Ristorante","latitude":46.49674,"longitude":10.61334,"c":2735},
+{"id":"osm-w210650180","name":"Rudi's Würstelbude - Chiosco Würstel Rudi","categoria":"Street Food","latitude":46.48736,"longitude":10.68598,"c":2691},
+{"id":"osm-w122266665","name":"Zufallhütte - Rifugio Nino Corsi","categoria":"Ristorante","address":"197","latitude":46.4815,"longitude":10.67921,"tags":["dehor"],"websiteURL":"https://zufallhuette.com/","phone":"+390473744785","c":2691},
+{"id":"osm-w122050841","name":"Alpengasthof Enzian - Albergo Alpino Enzian","categoria":"Ristorante","address":"200","latitude":46.48913,"longitude":10.68745,"tags":["regionale"],"websiteURL":"http://www.gasthof-enzian.it/","phone":"+390473744755","c":2691}
+]

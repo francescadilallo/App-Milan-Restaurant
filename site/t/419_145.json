@@ -1,0 +1,15 @@
+[
+{"id":"osm-n7945575630","name":"Bar in Piazza","categoria":"Bar","latitude":41.9804,"longitude":14.56992,"c":5703},
+{"id":"osm-n7945575631","name":"Bar Di Nardo","categoria":"Bar","latitude":41.9806,"longitude":14.57028,"c":5703},
+{"id":"ov-cfb402e492e84b56","name":"Caffeteria e Tabaccheria Di Nardo","categoria":"Caffè","latitude":41.98241,"longitude":14.56771,"facebook":"106122251140930","phone":"+390873930367","c":5703},
+{"id":"ov-32c1a82d81f2443c","name":"Kilimangiamo","categoria":"Pizza","address":"Largo San Rocco, 9","latitude":41.95427,"longitude":14.55668,"tags":["pizza"],"facebook":"2072216703052325","phone":"+393661662891","c":5673},
+{"id":"ov-c2d96fe7a36b437f","name":"Hosteria Baldo Vino","categoria":"Vineria","address":"Piazza della Vittoria 4","latitude":41.98068,"longitude":14.57042,"phone":"+393284842833","c":5703},
+{"id":"ov-43020d0d32cf4776","name":"Sisters Bar","categoria":"Bar","address":"Piazza della Vittoria, 2","latitude":41.98067,"longitude":14.57057,"facebook":"765532650480768","c":5703},
+{"id":"ov-e94f3e7f54a64219","name":"Bar Il Ritrovo","categoria":"Bar","address":"Via Calvario, 9","latitude":41.95464,"longitude":14.55647,"facebook":"218061284727435","phone":"+393400758344","c":5673},
+{"id":"ov-f6313ec76a174863","name":"Pinseria i 2 Mori","categoria":"Bar","address":"Via Camillo Benso di Cavour, 36","latitude":41.93671,"longitude":14.58015,"facebook":"303923156987597","phone":"+393895734009","c":5685},
+{"id":"ov-b06353a89eb6418e","name":"In Villa 2.0 Bar Ristorante Pizzeria","categoria":"Pizza","address":"Via Camillo Benso di Cavour, 4","latitude":41.93671,"longitude":14.58015,"tags":["pizza"],"facebook":"1562524207142644","phone":"+393403659075","c":5685},
+{"id":"ov-519d9bc5907a4a3b","name":"Bar Il Grottino","categoria":"Bar","address":"Via G. Verdi, 1","latitude":41.9401,"longitude":14.58172,"facebook":"428359164289557","phone":"+390873955191","c":5685},
+{"id":"ov-cb445b121ffc4ff5","name":"Pizzeria Angolo dei Capricci","categoria":"Pizza","address":"Via S. Nicola, 14","latitude":41.93821,"longitude":14.58061,"tags":["italiana"],"facebook":"101474018873753","phone":"+393475107109","c":5685},
+{"id":"ov-8b617fa28a3e4155","name":"Panificio Sandra","categoria":"Panetteria","address":"Viale Adriatico 6","latitude":41.95565,"longitude":14.55586,"phone":"+390873935002","c":5673},
+{"id":"ov-f44e861b2a104a29","name":"Il Girasole Di Masciulli Aureliano","categoria":"Ristorante","address":"Zona Industriale 3","latitude":41.93219,"longitude":14.52165,"phone":"+390873956414","c":5636}
+]

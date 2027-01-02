@@ -1,0 +1,11 @@
+[
+{"id":"osm-n5325729468","name":"Agriturismo su Niu de s'Achili","categoria":"Ristorante","address":"Agriturismo su Niu De S'Achili, Vico 2 Camillo Benso di Cavour, 1","latitude":39.46836,"longitude":9.31729,"tags":["italiana","sardinian"],"websiteURL":"http://web.tiscali.it/","facebook":"554648061660459","phone":"+39070950316","c":7844},
+{"id":"ov-f8d76eba1df64e12","name":"Su Niu De S'achili","categoria":"Ristorante","address":"Agriturismo su Niu De S'Achili, Vico 2 Camillo Benso di Cavour, 1","latitude":39.49651,"longitude":9.30724,"facebook":"554648061660459","phone":"+39070950316","c":7844},
+{"id":"ov-965d1e6bfb344be6","name":"Su Sazzagoni - Pizzeria da asporto.","categoria":"Pizza","address":"Corso Repubblica, 58","latitude":39.49377,"longitude":9.39015,"tags":["pizza"],"facebook":"1409843815990519","phone":"+393277826069","c":7868},
+{"id":"osm-n5986743409","name":"Antico Caffè","categoria":"Caffè","address":"Corso della Repubblica, 54","latitude":39.49374,"longitude":9.39026,"facebook":"97395596090","phone":"+393487213059","c":7868},
+{"id":"ov-36ac49b51d9843d2","name":"Muresinas","categoria":"Ristorante","address":"Via Guglielmo Marconi, 9","latitude":39.49217,"longitude":9.39412,"facebook":"580822452022781","phone":"+393884921450","c":7868},
+{"id":"ov-467adb6ed6224d54","name":"Ristorante Pizzeria Su Crogallu","categoria":"Pizza","address":"Via Indipendenza 25","latitude":39.49258,"longitude":9.39427,"tags":["pesce"],"phone":"+390702049720","c":7868},
+{"id":"osm-n431616087","name":"Pizzeria Gerrei","categoria":"Pizza","address":"Via Umberto 1°","latitude":39.49606,"longitude":9.30282,"tags":["pizza"],"facebook":"683251345158582","phone":"+393207751762","c":7844},
+{"id":"osm-n13662233213","name":"Caffetteria Taccori","categoria":"Caffè","address":"Via Umberto 1°, 8","latitude":39.4959,"longitude":9.30242,"websiteURL":"http://locator.sisal.com","facebook":"1553646964899359","phone":"+390709509026","c":7844},
+{"id":"ov-3b0661c5f2ea4d7c","name":"Ristorante Flamingo","categoria":"Ristorante","address":"Via grazia Deledda","latitude":39.4951,"longitude":9.30376,"facebook":"140278433508304","phone":"+390784866223","c":7844}
+]

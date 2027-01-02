@@ -1,0 +1,21 @@
+[
+{"id":"ov-32944c5284d54e54","name":"Ristoranti di Reschio","categoria":"Bar","address":"Località Reschio, Lisciano Niccone","latitude":43.27275,"longitude":12.19675,"instagramHandle":"reschio","websiteURL":"https://www.reschio.it/ristorante-alle-scuderie","facebook":"100950642429838","phone":"+39075844362","c":4428,"hours":["12:00-22:00","12:00-22:00","12:00-22:00","12:00-22:00","12:00-22:00","12:00-22:00","12:00-22:00"],"hoursFrom":"site"},
+{"id":"osm-n14005066902","name":"Pizzaria","categoria":"Ristorante","latitude":43.24753,"longitude":12.14199,"c":4428},
+{"id":"osm-n1818748553","name":"Bar Garibaldi","categoria":"Caffè","latitude":43.24633,"longitude":12.14376,"c":4428},
+{"id":"osm-n1818748554","name":"Bar Rist. Pizzeria","categoria":"Pizza","latitude":43.24625,"longitude":12.1439,"tags":["italiana"],"c":4428},
+{"id":"osm-n3617284538","name":"La Cima Trasimena","categoria":"Ristorante","latitude":43.23466,"longitude":12.10748,"c":4428},
+{"id":"osm-n5018689842","name":"Di Mimmi","categoria":"Ristorante","latitude":43.25525,"longitude":12.13803,"phone":"+390575619029","c":4320},
+{"id":"osm-n627184886","name":"La Taverna de Ori","categoria":"Caffè","latitude":43.25534,"longitude":12.13902,"c":4320},
+{"id":"ov-0bd95da71322438c","name":"Osteria Bar Il Pino","categoria":"Osteria","address":"C A Sant'Andrea Di Sorbello","latitude":43.27798,"longitude":12.18506,"websiteURL":"https://img.italiaonline.it/0WO0N0000022Yp7WAE_logo.png","facebook":"160640881241516","phone":"+393334761255","c":4320},
+{"id":"ov-85a74d89fb244802","name":"Agriturismo la Primula","categoria":"Ristorante","address":"Case Sparse Val di Pierle, 45","latitude":43.27028,"longitude":12.15686,"facebook":"103749519252274","phone":"+393347606976","c":4320},
+{"id":"ov-10679e7efce3481e","name":"Il Torale Frantoio","categoria":"Ristorante","address":"Loc Pischiello","latitude":43.21248,"longitude":12.13447,"facebook":"1479245305669371","phone":"+393397968507","c":4441},
+{"id":"osm-w85121152","name":"Bar Ristorante Lo Scoiattolo","categoria":"Ristorante","address":"Località Gosparini, 17","latitude":43.23423,"longitude":12.10693,"tags":["italiana","dehor","accessibile"],"websiteURL":"http://www.loscoiattololisciano.it/","facebook":"244145979033921","phone":"+39075844119","c":4428},
+{"id":"ov-3761a04cfc3141e6","name":"Villa la Cima Events & Rooms","categoria":"Pizza","address":"Località Gosparini, 20","latitude":43.23484,"longitude":12.10727,"tags":["pizza"],"facebook":"485356821537944","phone":"+393791036210","c":4428},
+{"id":"ov-fe8b8c09caec4091","name":"Al Castello di Reschio","categoria":"Ristorante","address":"Località Reschio","latitude":43.27605,"longitude":12.19869,"websiteURL":"https://www.reschio.com/","facebook":"1386036324992520","phone":"+39075844362","c":4428},
+{"id":"ov-7d92b6fe12f5491f","name":"Bar Mg di Carnevali Mafalda","categoria":"Bar","address":"Piazza Centrale, 62","latitude":43.24626,"longitude":12.14364,"facebook":"306835480155154","phone":"+39075844135","c":4428},
+{"id":"ov-a62c6bfc6ee34e24","name":"Osteria - Bar IL PINO","categoria":"Osteria","address":"Piazza Sant'Antonio, 18","latitude":43.25552,"longitude":12.13872,"facebook":"1948831748698746","phone":"+393334761255","c":4320},
+{"id":"osm-n5150754204","name":"I Giardini","categoria":"Bar","address":"Via Giuseppe Mazzini, 44","latitude":43.25541,"longitude":12.14106,"websiteURL":"http://www.sisal.com","facebook":"361992350828441","phone":"+390575619051","c":4320},
+{"id":"ov-e40ec3bd05fc4ef8","name":"Dolce Forno","categoria":"Panetteria","address":"Via Pietro da Cortona","latitude":43.25549,"longitude":12.1372,"facebook":"379579158816891","phone":"+390575619303","c":4320},
+{"id":"ov-abfbd45af9c14add","name":"Agriturismo Marilena La Casella","categoria":"Ristorante","address":"Via San Martino 5","latitude":43.25489,"longitude":12.16986,"tags":["italiana"],"instagramHandle":"marilenalacasella","websiteURL":"https://www.marilenalacasella.com/","phone":"+393394513245","c":4428},
+{"id":"ov-d3131945f179420f","name":"Pizzeria Bar De Licius","categoria":"Pizza","address":"Via della Liberazione, 29/B","latitude":43.2475,"longitude":12.14164,"facebook":"480123345345228","phone":"+393388116012","c":4428}
+]

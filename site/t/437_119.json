@@ -1,0 +1,13 @@
+[
+{"id":"osm-n13451803384","name":"Le Gualanciole","categoria":"Ristorante","latitude":43.74027,"longitude":11.98623,"c":4330},
+{"id":"osm-n5599100974","name":"Bar circolo della Vallesanta","categoria":"Bar","latitude":43.75019,"longitude":11.93463,"c":4318},
+{"id":"osm-w115601558","name":"Ristorante Corazzesi","categoria":"Ristorante","latitude":43.76924,"longitude":11.91873,"tags":["regionale"],"phone":"+390575518012","hoursText":"Tu off","c":4318},
+{"id":"ov-6b8c1a5dd1cc4c43","name":"Podere Fatucchio","categoria":"Pub","address":"43.758707, 11.932563 Pod. Fatucchio - Loc. Fatucchio","latitude":43.75867,"longitude":11.9326,"instagramHandle":"poderefatucchio","websiteURL":"http://www.fatucchio.it/","facebook":"104005235355123","phone":"+393936592706","c":4318},
+{"id":"osm-n4799699423","name":"Panificio di Rimbocchi","categoria":"Panetteria","address":"Loc. Rimbocchi 41","latitude":43.74644,"longitude":11.92448,"facebook":"452634661442380","phone":"+390575518000","c":4318},
+{"id":"osm-n4799679563","name":"Osteria il vecchio Ponte","categoria":"Osteria","address":"Loc. Rimbocchi 44","latitude":43.74683,"longitude":11.92384,"tags":["italiana"],"c":4318},
+{"id":"osm-n4799610310","name":"Il Sassone","categoria":"Ristorante","address":"Località Giampereta 23","latitude":43.72877,"longitude":11.95941,"tags":["regionale","dehor"],"facebook":"394462510631503","phone":"+393331245772","c":4318},
+{"id":"ov-fea32769df324e33","name":"Ristorante Pizzeria Vallesanta","categoria":"Pizza","address":"Località Rimbocchi, 44","latitude":43.74606,"longitude":11.92551,"tags":["italiana"],"websiteURL":"https://ilovecasentino.it/ristorante-vallesanta.php","facebook":"794739347300634","phone":"+390575518269","c":4318},
+{"id":"ov-ad2dc2eab2334503","name":"Birrificio Agricolo Fatucchio","categoria":"Pub","address":"Località fatucchio","latitude":43.75866,"longitude":11.93285,"instagramHandle":"poderefatucchio","websiteURL":"https://www.fatucchio.it","phone":"+393762577908","c":4318},
+{"id":"osm-n11946143904","name":"Bar Pizzeria Stop and Go","categoria":"Pizza","address":"Valico Dello Spino","latitude":43.70004,"longitude":11.95857,"facebook":"144166515670628","phone":"+393534566354","c":4318},
+{"id":"osm-n4866602313","name":"La Melosa","categoria":"Ristorante","address":"Via del santuario","latitude":43.70757,"longitude":11.93714,"tags":["italiana","panini","gelato","caffetteria"],"facebook":"302113067386335","phone":"+390575599238","c":4318}
+]

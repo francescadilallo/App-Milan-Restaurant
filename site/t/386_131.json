@@ -1,0 +1,7 @@
+[
+{"id":"osm-n5032916126","name":"La Rosa dei Venti Ristorante Lounge Bar","categoria":"Ristorante","latitude":38.69515,"longitude":13.15576,"c":6617},
+{"id":"osm-w515324094","name":"L'acquario","categoria":"Bar","latitude":38.69998,"longitude":13.15498,"c":6617},
+{"id":"ov-9c44a72bd018432c","name":"Il Fruttino Ustica","categoria":"Bar","address":"Contrada Spalmatore","latitude":38.69978,"longitude":13.15404,"websiteURL":"http://www.usticamare.it/","facebook":"1943518195936898","phone":"+393762846056","c":6617},
+{"id":"ov-b5975c0ff105495d","name":"Il Faro Ustica","categoria":"Ristorante","address":"Contrada Spalmatore","latitude":38.69513,"longitude":13.15515,"tags":["pesce"],"websiteURL":"http://www.ustica.com/","facebook":"527507810624306","phone":"+393312467644","c":6617},
+{"id":"ov-1f1b2403922749cc","name":"La Rosa d'Eventi - Yacht & Fishing Club","categoria":"Ristorante","address":"Località Punta Cavazzi","latitude":38.69503,"longitude":13.15575,"tags":["pesce"],"facebook":"213601222034900","phone":"+393337721555","c":6617}
+]

@@ -1,0 +1,6 @@
+[
+{"id":"osm-n4355625290","name":"Osteria di Frosini","categoria":"Caffè","address":"Chiusdino 52","latitude":43.20623,"longitude":11.1485,"tags":["regionale","asporto"],"facebook":"2202234503431314","c":4350},
+{"id":"osm-n12047993103","name":"La Sosta di Montebello","categoria":"Ristorante","address":"Località Montebello 68","latitude":43.22117,"longitude":11.16329,"phone":"+393662722485","c":4350},
+{"id":"ov-2ea1e44423244b4c","name":"La Cantina Del Poggiaccio","categoria":"Ristorante","address":"Strada provinciale maremmana 541","latitude":43.27136,"longitude":11.15005,"facebook":"100416432568343","phone":"+393209275512","c":4372},
+{"id":"osm-n460478477","name":"La Montagnola","categoria":"Ristorante","address":"Via Molli, 22","latitude":43.27804,"longitude":11.19875,"tags":["regionale"],"facebook":"301204499928464","phone":"+390577314549","c":4372}
+]

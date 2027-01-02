@@ -1,0 +1,23 @@
+[
+{"id":"osm-n2927955332","name":"Tipicamente","categoria":"Ristorante","latitude":40.81558,"longitude":15.53903,"tags":["italiana"],"c":6135},
+{"id":"osm-n3596061382","name":"La Locanda del Borgo","categoria":"Bar","latitude":40.84632,"longitude":15.50332,"tags":["dehor"],"c":6124},
+{"id":"osm-n3596062195","name":"Tetris","categoria":"Bar","latitude":40.84759,"longitude":15.50132,"c":6124},
+{"id":"osm-n963070117","name":"Bar Centrale","categoria":"Bar","latitude":40.84639,"longitude":15.50023,"c":6124},
+{"id":"ov-1ce58364ed3c4dc4","name":"Pizzeria New Golden","categoria":"Pizza","latitude":40.81511,"longitude":15.54037,"tags":["pizza"],"facebook":"365824226823577","phone":"+393335943655","c":6135},
+{"id":"ov-5dfd5fe1dbe046b9","name":"Locanda al Giglio d'Oro","categoria":"Ristorante","address":"Contrada Serra S. Andrea, 2","latitude":40.8432,"longitude":15.53347,"websiteURL":"http://www.gigliodoro.altervista.org/","facebook":"406731189501118","phone":"+393886196389","c":6131},
+{"id":"ov-1565cad63ec34435","name":"Locanda Al Giglio D' Oro di Armiento Maria","categoria":"Ristorante","address":"Contrada Serre Sant' Andrea","latitude":40.84916,"longitude":15.54133,"phone":"+39097697516","c":6131},
+{"id":"ov-200f7481a46746ef","name":"Panificio Lucia&Ciampa","categoria":"Panetteria","address":"Corso Italia, 79, 85020 Ruvo del Monte PZ, Italia","latitude":40.84895,"longitude":15.54152,"facebook":"668604416889144","phone":"+39097697061","c":6131},
+{"id":"ov-ccd6cddb98c84d57","name":"Caffe 91","categoria":"Caffè","address":"Corso Umberto I 91","latitude":40.81648,"longitude":15.53892,"phone":"+393282878539","c":6135},
+{"id":"ov-68bc7470378d4182","name":"Cafè Blues 4.0","categoria":"Caffè","address":"Corso Umberto I, 40","latitude":40.81581,"longitude":15.53917,"facebook":"1086166954791700","phone":"+393384683350","c":6135},
+{"id":"ov-fe827968d62c401b","name":"CaffèBlues","categoria":"Ristorante","address":"Corso Umberto I, 40","latitude":40.8157,"longitude":15.53904,"facebook":"1086166954791700","phone":"+390976509910","c":6135},
+{"id":"ov-4816cdec450d4362","name":"The Oliver St. John","categoria":"Pub","address":"Corso Umberto I, 45","latitude":40.81488,"longitude":15.53913,"facebook":"631211530349408","phone":"+39097694830","c":6135},
+{"id":"ov-884609d7a4804e36","name":"Peccati Di Gola","categoria":"Panetteria","address":"Corso italia","latitude":40.84864,"longitude":15.5407,"facebook":"147135835746013","phone":"+393457215880","c":6131},
+{"id":"ov-c2ea3e292139430c","name":"La Tettoia Ristorante di San Fele","categoria":"Ristorante","address":"Frazione Difesa 17","latitude":40.81924,"longitude":15.54036,"phone":"+393891718395","c":6135},
+{"id":"ov-33909372f9264042","name":"Ristorante La Tettoia \"Nuova gestione\".","categoria":"Ristorante","address":"Località difesa 17","latitude":40.82623,"longitude":15.59306,"facebook":"110413001626517","phone":"+393293874216","c":6135},
+{"id":"ov-e3f1f78a31d44b17","name":"Pasticceria Florida di Russo Sebastiano","categoria":"Pasticceria","address":"Piazza Garibaldi 8","latitude":40.8205,"longitude":15.53996,"instagramHandle":"pasticceria_florida","websiteURL":"http://www.pasticceriaflorida.it","phone":"+390976995022","c":6135},
+{"id":"ov-c16d8898a1404cb5","name":"L’officina arte & gusto","categoria":"Bar","address":"Str. in Costruzione, 105","latitude":40.81561,"longitude":15.53931,"facebook":"165439789986914","phone":"+393477513047","c":6135},
+{"id":"ov-711e04bf7d1143ee","name":"Bar Fasanella","categoria":"Bar","address":"Str. in Costruzione, 20","latitude":40.81659,"longitude":15.54835,"facebook":"208328465845258","phone":"+39097694592","c":6135},
+{"id":"ov-3b771070f6824939","name":"Albergo Ristorante Bar L'usignolo","categoria":"Ristorante","address":"Via D'Addezio 4","latitude":40.81959,"longitude":15.53945,"phone":"+390976862015","c":6135},
+{"id":"ov-38f0d433608145ca","name":"Ristorante L'Usignolo","categoria":"Ristorante","address":"Via Michele D'Addezio, 4","latitude":40.81414,"longitude":15.54274,"tags":["italiana"],"websiteURL":"http://www.sanfele.net/","facebook":"1768996519985109","phone":"+390976862015","c":6135},
+{"id":"ov-42fbcab8dff24cc6","name":"La Pizza Dei Desideri","categoria":"Pizza","address":"Viale della Repubblica 52","latitude":40.84661,"longitude":15.54067,"tags":["pizza"],"phone":"+39097697418","c":6131}
+]

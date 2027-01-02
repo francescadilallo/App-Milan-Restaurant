@@ -1,0 +1,21 @@
+[
+{"id":"osm-w640655636","name":"Agriturismo Terranostra","categoria":"Ristorante","latitude":40.42215,"longitude":15.34902,"c":5313},
+{"id":"osm-w642971339","name":"Agriturismo La Rocca degli Ulivi","categoria":"Ristorante","latitude":40.45046,"longitude":15.35663,"websiteURL":"https://www.laroccadegliulivi.com/web/","facebook":"115921751929825","phone":"+390828961102","c":5393},
+{"id":"ov-271baf50f61a44e9","name":"O Cafe Messina","categoria":"Caffè","address":"Corso Garibaldi, 31","latitude":40.42292,"longitude":15.31071,"facebook":"493093227493066","phone":"+390828965563","c":5280},
+{"id":"ov-4877e27cae034604","name":"BAR Petredda's","categoria":"Bar","address":"Corso Vittorio Emanuele, 2","latitude":40.42275,"longitude":15.31293,"facebook":"353053078442103","c":5280},
+{"id":"ov-4cdf2363641548fb","name":"Rifugio Ausoneto","categoria":"Ristorante","address":"Località Aresta","latitude":40.45671,"longitude":15.3442,"tags":["italiana"],"facebook":"112032033473104","c":5393},
+{"id":"ov-74dbfc35443b43fe","name":"Bar Young Pub","categoria":"Pub","address":"Piazza Municipio, 14","latitude":40.43682,"longitude":15.38142,"facebook":"129838263734343","phone":"+390828964241","c":5313},
+{"id":"ov-37dfef9865a84fa3","name":"Pizza Village Roscigno","categoria":"Pizza","address":"Piazza Silvio Resciniti","latitude":40.40067,"longitude":15.34589,"tags":["pizza"],"facebook":"249068672250551","c":5376},
+{"id":"osm-n7112819385","name":"Belmont Saloon Pub","categoria":"Ristorante","address":"Snc, V. Colombo","latitude":40.43411,"longitude":15.38318,"tags":["pub","italiana"],"c":5313},
+{"id":"osm-w640655677","name":"Agriturismo Villa Vea","categoria":"Ristorante","address":"Ss166, 40","latitude":40.42337,"longitude":15.33479,"websiteURL":"http://www.agriturismovillavea.it","facebook":"744883752287815","phone":"+3908281962237","c":5280},
+{"id":"ov-7f210ec3462d4c8a","name":"Le Collinette","categoria":"Panetteria","address":"Strada Pasquale Aquaro, 37","latitude":40.42265,"longitude":15.31407,"facebook":"321594914681451","phone":"+393395671507","c":5280},
+{"id":"ov-d5060e4062e9418c","name":"Sapori & Tradizioni","categoria":"Panetteria","address":"Strada Provinciale, 3","latitude":40.45054,"longitude":15.35661,"facebook":"493851497629758","phone":"+390971997235","c":5393},
+{"id":"ov-124d060519cc4a15","name":"Belmont Saloon Greco Antonio","categoria":"Ristorante","address":"Via Cristoforo Colombo, 3","latitude":40.43409,"longitude":15.38302,"tags":["italiana"],"facebook":"260860876085","phone":"+3908281897707","c":5313},
+{"id":"ov-ffe187df339a4212","name":"Panificio Capozzolo","categoria":"Panetteria","address":"Via G. Morrone, 48","latitude":40.42203,"longitude":15.31189,"facebook":"1997448893853966","phone":"+393920581944","c":5280},
+{"id":"ov-58238d062d864768","name":"Palazzo De Philippis","categoria":"Ristorante","address":"Via Giuseppe Mazzini, SNC","latitude":40.42294,"longitude":15.31343,"tags":["italiana"],"instagramHandle":"palazzodephilippis","websiteURL":"http://www.palazzodephilippis.it/","facebook":"283936281464683","phone":"+393287538503","c":5280},
+{"id":"ov-36fda4e0ad424129","name":"Ristorante Cristal di Resciniti Angelina","categoria":"Ristorante","address":"Via Papa Luciani 4","latitude":40.40114,"longitude":15.34428,"facebook":"163887210292932","phone":"+390828963298","c":5376},
+{"id":"ov-21d2832a69384924","name":"Tenuta Nonno Luigi","categoria":"Ristorante","address":"Via morrone","latitude":40.42107,"longitude":15.312,"facebook":"1757731751177994","phone":"+393387547314","c":5280},
+{"id":"osm-n7017420988","name":"Il CIRCOLO","categoria":"Ristorante","address":"Viale 1 Maggio, 20","latitude":40.42388,"longitude":15.31324,"facebook":"314137182623400","phone":"+3908281817715","c":5280},
+{"id":"ov-53db76b22e2040dc","name":"L’incontro braceria e pizzeria cilentana","categoria":"Pizza","address":"Viale Primo Maggio","latitude":40.42386,"longitude":15.3134,"facebook":"259114193959174","phone":"+393501613152","c":5280},
+{"id":"ov-fe810035803a4840","name":"Rifugio Panormo","categoria":"Ristorante","address":"loc Campo dei farina","latitude":40.46262,"longitude":15.31881,"tags":["italiana"],"facebook":"526416964067406","phone":"+393297203870","c":5351}
+]

@@ -1,0 +1,14 @@
+[
+{"id":"ov-9f324115559346bf","name":"Ristorante I Tre Archi","categoria":"Ristorante","address":"Piazza Giuseppe Garibaldi, 7","latitude":43.08327,"longitude":10.9876,"phone":"+390566902274","c":4390},
+{"id":"osm-n2094732412","name":"Bar Pizzeria Il Pianello","categoria":"Pizza","address":"Piazza Guerrazzi, 10","latitude":43.08419,"longitude":10.98559,"tags":["italiana","pizza"],"facebook":"638389096271739","phone":"+390566914338","c":4390},
+{"id":"ov-9db7e67ae9d744ab","name":"Pan di Prata","categoria":"Panetteria","address":"Piazza Guerrazzi, 3","latitude":43.08434,"longitude":10.98558,"websiteURL":"http://www.flickr.com/photos/35474105@N05/","facebook":"42230982803","phone":"+390566913010","c":4390},
+{"id":"ov-9781ad354c4649e4","name":"Locanda della Fattora","categoria":"Ristorante","address":"Podere Santa Patrizia 13","latitude":43.08506,"longitude":10.92453,"phone":"+393478456452","c":4390},
+{"id":"osm-n836277230","name":"La Schiusa","categoria":"Ristorante","address":"Via Basilicata","latitude":43.08391,"longitude":10.98517,"tags":["regionale"],"c":4390},
+{"id":"ov-f26cc3c1cefe4997","name":"Gelateria Sogni Golosi","categoria":"Gelateria","address":"Via Fratti 12","latitude":43.08353,"longitude":10.98486,"instagramHandle":"sogni.golosi","websiteURL":"http://www.sognigolosi.it/","phone":"+3905661903634","c":4390},
+{"id":"ov-0b944e293c8b48d6","name":"La Mandriana Restaurant Info 3317298984","categoria":"Ristorante","address":"Via Nuova 11","latitude":43.08268,"longitude":10.98527,"phone":"+393317298984","c":4390},
+{"id":"osm-n7683605656","name":"Da Sbrana","categoria":"Ristorante","address":"Via di Perolla 100","latitude":43.05626,"longitude":10.90215,"tags":["regionale"],"websiteURL":"http://www.trattoriasbrana.it","facebook":"170691739643838","phone":"+390566902704","c":4390},
+{"id":"osm-n7683585928","name":"Bracali","categoria":"Ristorante","address":"Via di Perolla 4","latitude":43.05849,"longitude":10.90028,"tags":["regionale"],"websiteURL":"https://mondobracali.it","phone":"+390566902318","c":4390},
+{"id":"ov-f9ada60b6dec435e","name":"Ristorante Bracali","categoria":"Ristorante","address":"Via di Perolla, 2","latitude":43.05582,"longitude":10.90221,"websiteURL":"http://www.mondobracali.it/","facebook":"141831825909","phone":"+390566902318","c":4390},
+{"id":"osm-n701745549","name":"Osteria Il Cinquino","categoria":"Street Food","address":"pian dei mucini 2","latitude":43.07418,"longitude":10.92119,"tags":["dehor"],"facebook":"344411658977836","phone":"+393297361536","c":4390},
+{"id":"ov-011d6743c31e4ef6","name":"La Tartaruga del Sassone - Ristorante in Maremma","categoria":"Ristorante","address":"strada comunale rurale di casteani","latitude":43.00414,"longitude":10.99251,"tags":["italiana"],"instagramHandle":"tenutailsassone","websiteURL":"https://ilsassone.it/ristorante/","facebook":"106431408130306","phone":"+390566904230","c":4385}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"osm-w175902550","name":"Rifugio Larici da Alessio","categoria":"Ristorante","address":"Località Larici","latitude":45.97081,"longitude":11.41292,"tags":["regionale","dehor","accessibile"],"instagramHandle":"rifugio_larici_da_alessio","websiteURL":"https://www.rifugiolarici.it/","facebook":"103439779766877","phone":"+393496834549","hours":["12:00-14:00",null,null,null,"12:00-14:00","19:00-22:00","12:00-14:00"],"c":3031},
+{"id":"osm-n3089354008","name":"Rifugio Val Formica","categoria":"Ristorante","latitude":45.97295,"longitude":11.40567,"c":3031},
+{"id":"osm-w175901590","name":"Malga Larici di Sotto","categoria":"Ristorante","latitude":45.96614,"longitude":11.41865,"c":3031},
+{"id":"ov-e15e297d4edc483d","name":"Rifugio Forte Verena Di Asiago","categoria":"Ristorante","latitude":45.90635,"longitude":11.47708,"facebook":"133963960444895","c":3031},
+{"id":"osm-w175912379","name":"Rifugio Verena","categoria":"Ristorante","address":"Forte Verena","latitude":45.93055,"longitude":11.41304,"tags":["dehor"],"websiteURL":"https://www.rifugioforteverena.it/","facebook":"754549727988279","phone":"+393488162889","c":3097},
+{"id":"osm-w289361328","name":"Chalet Grizzly","categoria":"Street Food","address":"Località verenetta","latitude":45.91625,"longitude":11.40419,"facebook":"113064782117969","phone":"+393470396561","c":3097},
+{"id":"osm-w175913986","name":"Ristorante Ghertele","categoria":"Ristorante","address":"Via Ghertele 1","latitude":45.94029,"longitude":11.43762,"tags":["regionale"],"websiteURL":"http://www.ristoranteghertele.it","facebook":"1773285716276373","phone":"+39042466396","c":3097},
+{"id":"ov-4d47bd4eb34749e2","name":"Pizzeria Al Turcio Ristorante Turcio","categoria":"Pizza","address":"Via Turchio 2","latitude":45.95526,"longitude":11.49847,"phone":"+390424462200","c":3031},
+{"id":"ov-bec6c958dc834090","name":"Rifugio Verenetta","categoria":"Ristorante","address":"Via Verenetta","latitude":45.91792,"longitude":11.40446,"instagramHandle":"skiverena","websiteURL":"http://www.skiverena.com/","facebook":"1826083447645071","phone":"+393929424841","c":3097},
+{"id":"ov-1816c6522fa443d6","name":"Roana 2000 Verena","categoria":"Ristorante","address":"Via Verenetta, 1","latitude":45.91803,"longitude":11.40447,"instagramHandle":"skiverena","websiteURL":"http://www.skiverena.com","facebook":"187253768839419","phone":"+39042466061","c":3097}
+]

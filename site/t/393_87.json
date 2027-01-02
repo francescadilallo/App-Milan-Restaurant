@@ -1,0 +1,11 @@
+[
+{"id":"osm-n13709003449","name":"Bar Saiu","categoria":"Caffè","latitude":39.36455,"longitude":8.79518,"c":7864},
+{"id":"osm-n3628354257","name":"Il Tulipano","categoria":"Ristorante","address":"Corso Roma","latitude":39.36276,"longitude":8.79737,"c":7864},
+{"id":"ov-d510a5667e284495","name":"Licu E Giuannicu","categoria":"Ristorante","address":"Piazza Repubblica 8","latitude":39.36076,"longitude":8.79889,"tags":["italiana"],"instagramHandle":"licu_giuannicu_ristorante","websiteURL":"http://www.ristorantesantadi.it","phone":"+390781954229","c":7864},
+{"id":"ov-5f2afe07764e48cc","name":"King of 130","categoria":"Ristorante","address":"Strada Statale 130 Iglesiente","latitude":39.30539,"longitude":8.71389,"facebook":"1434157866845802","phone":"+393283094266","c":7882},
+{"id":"ov-c2fc4aa9edb04491","name":"Putzu Maria Cristina","categoria":"Bar","address":"Via Adua 18","latitude":39.36459,"longitude":8.79524,"websiteURL":"http://arst.sardegna.it/index.html","phone":"+390781797008","c":7864},
+{"id":"ov-8c84cc340c0a476c","name":"La Panetteria di Mocci Roberto","categoria":"Panetteria","address":"Via Giuseppe Meazza, 10","latitude":39.30318,"longitude":8.79754,"facebook":"388259134706883","phone":"+39078177128","c":7856},
+{"id":"ov-1a5e0979552949a8","name":"West Station Saloon","categoria":"Pub","address":"Via Roma, 22","latitude":39.36215,"longitude":8.79654,"websiteURL":"https://www.weststationsaloon.it/","facebook":"588166604383795","phone":"+393500455281","c":7864},
+{"id":"ov-c371c19601994064","name":"Sogno Sulcitano Agriturismo","categoria":"Ristorante","address":"Via Roma, 3","latitude":39.3343,"longitude":8.74512,"tags":["italiana"],"instagramHandle":"sognosulcitanoagriturismo","websiteURL":"http://www.sognosulcitano.com/","facebook":"112468339615041","phone":"+393486554239","c":7856},
+{"id":"ov-e683c35f57f14515","name":"Morsi By S’Offelleria","categoria":"Bar","address":"Via Roma, 66","latitude":39.3635,"longitude":8.79878,"facebook":"295434043652982","phone":"+393466344758","c":7864}
+]

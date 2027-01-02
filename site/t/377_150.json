@@ -1,0 +1,6 @@
+[
+{"id":"osm-w623690778","name":"Chiosco Bar Mareneve","categoria":"Caffè","latitude":37.79793,"longitude":15.03689,"c":6838},
+{"id":"osm-w61120775","name":"Ristorante Monte Conca","categoria":"Ristorante","address":"Etna Nord Piano Provenzana","latitude":37.79371,"longitude":15.03651,"tags":["italiana","regionale","sicilian"],"websiteURL":"http://www.ristorantemonteconca.com/","facebook":"348291748573431","phone":"+39360761881","c":6838},
+{"id":"osm-n13774680377","name":"Chiosco Bar Etna Nord","categoria":"Caffè","address":"Piano provenzana","latitude":37.79697,"longitude":15.04105,"tags":["panini","dehor"],"facebook":"110272167006170","phone":"+393496739759","c":6838},
+{"id":"ov-8767c767fae34890","name":"Valí Pizzeria","categoria":"Pizza","address":"Via Martiri d'Ungheria, 93","latitude":37.72633,"longitude":15.05804,"tags":["pizza"],"facebook":"161371817342139","phone":"+954241519","c":6872}
+]

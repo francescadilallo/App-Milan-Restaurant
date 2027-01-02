@@ -1,0 +1,16 @@
+[
+{"id":"osm-n11519253205","name":"La Lanca","categoria":"Ristorante","latitude":46.31501,"longitude":8.25748,"tags":["dehor"],"c":7345},
+{"id":"osm-n448941862","name":"Vini Bibite","categoria":"Vineria","latitude":46.31547,"longitude":8.26071,"c":7345},
+{"id":"osm-n448941866","name":"Ristorante Fizzi","categoria":"Ristorante","latitude":46.32568,"longitude":8.2791,"c":7345},
+{"id":"osm-n7126953162","name":"Bar Ristorante Alpino","categoria":"Bar","latitude":46.31476,"longitude":8.25829,"c":7345},
+{"id":"osm-w263224926","name":"Agriturismo Alpe Crampiolo","categoria":"Ristorante","latitude":46.32719,"longitude":8.28017,"tags":["regionale"],"instagramHandle":"agriturismoalpecrampiolo","websiteURL":"https://www.agriturismoalpecrampiolo.it/","c":7345},
+{"id":"osm-w859755944","name":"Albergo ristorante La Baita","categoria":"Ristorante","address":"21","latitude":46.32643,"longitude":8.27984,"phone":"+390324619190","c":7345},
+{"id":"osm-n7126955816","name":"Bar Funivia","categoria":"Bar","address":"24 Borgo Alpe Devero","latitude":46.31462,"longitude":8.25993,"facebook":"355713585300748","phone":"+393470882993","c":7345},
+{"id":"ov-e99511339eef4035","name":"B&B La Casermetta- Alpe Devero","categoria":"Bar","address":"Baceno 28861","latitude":46.31441,"longitude":8.26059,"facebook":"109642837212170","phone":"+393773108017","c":7345},
+{"id":"osm-w859755943","name":"Agriturismo Alpe Crampiolo","categoria":"Ristorante","address":"Loc. Crampiolo","latitude":46.32604,"longitude":8.27978,"tags":["regionale"],"instagramHandle":"agriturismoalpecrampiolo","websiteURL":"https://www.agriturismoalpecrampiolo.it/","phone":"+393478179494","c":7345},
+{"id":"ov-4f27547373774119","name":"Bar Pensione Fattorini","categoria":"Bar","address":"Localita","latitude":46.31577,"longitude":8.26069,"websiteURL":"http://www.alpedevero.it/","facebook":"274442366794681","phone":"+390324619177","c":7345},
+{"id":"osm-n12841369502","name":"Casa Fontana","categoria":"Ristorante","address":"Località Casa Fontana, 9","latitude":46.3168,"longitude":8.2623,"websiteURL":"http://www.casafontanadevero.it/","facebook":"189138731480548","phone":"+393773108017","c":7345},
+{"id":"ov-297ba8b1e80142eb","name":"Casa Fontana","categoria":"Ristorante","address":"Località Case Fontane 9","latitude":46.32094,"longitude":8.27195,"websiteURL":"http://www.casafontanadevero.it","c":7345},
+{"id":"ov-816105aa5edf4013","name":"Ristorante Bar Punta Fizzi","categoria":"Ristorante","address":"Via Principale 1","latitude":46.3144,"longitude":8.26045,"websiteURL":"http://www.locandapuntafizzi.it","phone":"+390324619108","c":7345},
+{"id":"osm-n7126936228","name":"Ristorante La Baita","categoria":"Ristorante","address":"frazione crampiolo","latitude":46.3264,"longitude":8.27968,"phone":"+390324619190","c":7345}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"osm-n5711309398","name":"Le Delizie del Grano","categoria":"Panetteria","latitude":37.72139,"longitude":13.43918,"c":6602},
+{"id":"osm-n6451264556","name":"Ristorante-Pizzeria Tre Torri","categoria":"Pizza","address":"Contrada Santa Barbara","latitude":37.71375,"longitude":13.45454,"facebook":"1844462138927418","phone":"+393334659265","c":6602},
+{"id":"ov-a6207a158d9d4c4f","name":"Trattoria Del Corso","categoria":"Osteria","address":"Corso Umberto I, 39","latitude":37.72166,"longitude":13.43111,"instagramHandle":"trattoriadelcorsoprizzi","websiteURL":"https://trattoriadelcorso.com/","facebook":"881025258683170","phone":"+393314044838","c":6602},
+{"id":"ov-ca4440a6de6540ea","name":"Pasticceria Siragusa","categoria":"Pasticceria","address":"Piazza Vittorio Emanuele Orlando, 2","latitude":37.72031,"longitude":13.43593,"websiteURL":"http://www.ledolcezzediziomario.com/","facebook":"1732173397003924","phone":"+390918344495","c":6602},
+{"id":"ov-57a5efe1b6374afa","name":"Insomnia Lounge Bar","categoria":"Bar","address":"SP82, 5 Viale S.Pertini","latitude":37.72136,"longitude":13.43889,"facebook":"1608550042719670","phone":"+393202522695","c":6602},
+{"id":"ov-06a1dbbe85cd4c98","name":"L'Agora","categoria":"Ristorante","address":"Sp82, 5","latitude":37.72025,"longitude":13.44283,"tags":["italiana"],"websiteURL":"http://www.ristorantelagora.it/","facebook":"1496144260603681","phone":"+390918346144","c":6602},
+{"id":"ov-a5a5ad08f5fa4ae3","name":"Pizza e Vai","categoria":"Ristorante","address":"Via Chiaravalle 12","latitude":37.72169,"longitude":13.43225,"phone":"+393248337886","c":6602},
+{"id":"ov-c8876cc6b8814fea","name":"Emporio Caffe","categoria":"Caffè","address":"Via Libertà","latitude":37.72031,"longitude":13.43724,"facebook":"102103938454828","c":6602},
+{"id":"ov-ffce1befdcae4b16","name":"Insomnia pub","categoria":"Pub","address":"Viale Sandro Pertini","latitude":37.72072,"longitude":13.44505,"facebook":"2183196261715531","phone":"+393205773963","c":6602},
+{"id":"ov-60e40ea003514441","name":"Blue Games Bar Panineria","categoria":"Ristorante","address":"corso umberto I","latitude":37.72167,"longitude":13.43104,"facebook":"114064583372670","phone":"+393314044838","c":6602}
+]

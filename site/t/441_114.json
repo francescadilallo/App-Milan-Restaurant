@@ -1,0 +1,13 @@
+[
+{"id":"osm-n800579108","name":"Ristorante La Cascata","categoria":"Ristorante","address":"Via Moraduccio, 8","latitude":44.17486,"longitude":11.48692,"facebook":"386405874846696","phone":"+39055816198","hours":[null,"12:00-15:00,19:00-21:00","12:00-15:00,19:00-21:00","12:00-15:00,19:00-21:00","12:00-15:00,19:00-21:00","12:00-15:00,19:00-21:00","12:00-15:00,19:00-21:00"],"c":4221},
+{"id":"osm-n13075012491","name":"Da Iaia","categoria":"Street Food","latitude":44.1455,"longitude":11.45427,"tags":["piadina","ficattola"],"c":4221},
+{"id":"osm-n2456474938","name":"Lido Serena","categoria":"Bar","latitude":44.14129,"longitude":11.44738,"c":4221},
+{"id":"osm-n403872071","name":"Da Iolanda","categoria":"Ristorante","latitude":44.12168,"longitude":11.43547,"tags":["regionale"],"c":4221},
+{"id":"osm-n6699987921","name":"Gli orti di Nathan","categoria":"Ristorante","latitude":44.1229,"longitude":11.44729,"c":4221},
+{"id":"osm-n12154244757","name":"Gli orti di Nathan","categoria":"Ristorante","address":"Ferniana n. 1651","latitude":44.12967,"longitude":11.43975,"facebook":"113116615177957","phone":"+393791249779","c":4221},
+{"id":"ov-e29596ba24ac4484","name":"Agriturismo Calcinaia","categoria":"Ristorante","address":"Via Bordignano Ca Nova, 15a","latitude":44.17052,"longitude":11.40966,"tags":["italiana"],"facebook":"611495405682308","phone":"+393398681129","c":4221},
+{"id":"osm-n849873767","name":"Osteria La Faina","categoria":"Osteria","address":"Via Coniale 348","latitude":44.15403,"longitude":11.45814,"tags":["dehor","asporto"],"facebook":"129599680551399","phone":"+390550511412","c":4221},
+{"id":"ov-351b41d899fd47fe","name":"Brenzone","categoria":"Ristorante","address":"Via Coniale Cerreta, 1658A","latitude":44.14648,"longitude":11.43692,"tags":["italiana"],"facebook":"1608197296076219","phone":"+393338937354","c":4221},
+{"id":"ov-283e35a5feda4d5e","name":"La Botteghina","categoria":"Caffè","address":"Via S. Pellegrino, 466","latitude":44.12374,"longitude":11.43629,"facebook":"516807881691498","phone":"+393398290319","c":4221},
+{"id":"ov-5c08f6b697384199","name":"Chiosco Pieve di Cà Maggiore","categoria":"Street Food","address":"di Ca'Maggiore, Via Coniale Pieve","latitude":44.14555,"longitude":11.45406,"facebook":"100393226095862","phone":"+393474916211","c":4221}
+]

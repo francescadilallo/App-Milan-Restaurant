@@ -1,0 +1,20 @@
+[
+{"id":"osm-n2316911828","name":"Bar Memole","categoria":"Caffè","latitude":42.8805,"longitude":13.04026,"c":4446},
+{"id":"osm-n2316931521","name":"Agli Scacchi rist.","categoria":"Ristorante","latitude":42.87807,"longitude":13.0389,"c":4446},
+{"id":"osm-n2318005162","name":"Il Collaccio","categoria":"Ristorante","latitude":42.88816,"longitude":13.01456,"c":4446},
+{"id":"osm-w449609407","name":"Azienda agricola e agriturismo Camperato","categoria":"Ristorante","address":"1","latitude":42.88348,"longitude":13.01124,"c":4446},
+{"id":"ov-33d42bf2cf2d40a5","name":"Al Porcello Felice","categoria":"Ristorante","address":"Loc Castelvecchio","latitude":42.88811,"longitude":13.01444,"instagramHandle":"agriturismo.ilcollaccio","websiteURL":"http://www.ilcollaccio.com","facebook":"509772986067624","phone":"+390743939005","c":4446},
+{"id":"ov-813e3e40dc49498d","name":"Al Porcello Felice","categoria":"Ristorante","address":"Loc Castelvecchio","latitude":42.89093,"longitude":13.01952,"instagramHandle":"agriturismo.ilcollaccio","websiteURL":"http://www.ilcollaccio.com","facebook":"509772986067624","phone":"+390743939005","c":4446},
+{"id":"ov-e4df71c46fb0460a","name":"Ristorante Guaita Sant'Eutizio","categoria":"Ristorante","address":"Loc Sant'Eutizio","latitude":42.87035,"longitude":13.06588,"instagramHandle":"ristoranteguaitasanteutizio","websiteURL":"http://www.ristoranteguaita.it/","facebook":"305089239566861","phone":"+393319462803","c":4446},
+{"id":"ov-5600267827584ba0","name":"Bar Carosello","categoria":"Bar","address":"Piazza Umberto I Bugnara","latitude":42.85,"longitude":13.0167,"facebook":"117187124714908","c":4446},
+{"id":"ov-4c4372d0877d4768","name":"Hotel Agli Scacchi","categoria":"Ristorante","address":"Quartiere Sacchi, 12","latitude":42.87824,"longitude":13.03908,"websiteURL":"http://www.hotelagliscacchi.it/","facebook":"578783782238354","phone":"+39074399221","c":4446},
+{"id":"ov-4f8dd26c8f7e4cbb","name":"Hostaria Nonna Stella","categoria":"Ristorante","address":"Via Giuseppe Verdi, 10","latitude":42.89124,"longitude":13.02011,"tags":["italiana"],"facebook":"600424413461895","phone":"+393459784827","c":4446},
+{"id":"ov-1b2778fbc7a844d3","name":"Osteria Degusteria \"lu Soccio\"","categoria":"Osteria","address":"Via Libia 6","latitude":42.88023,"longitude":13.04069,"tags":["italiana"],"phone":"+390743821193","c":4446},
+{"id":"ov-4899aa52f4d649c6","name":"Trattoria da Damiano","categoria":"Osteria","address":"Via Madonna della carità","latitude":42.83329,"longitude":13.1,"tags":["italiana"],"websiteURL":"http://www.dadamiano.it/","facebook":"539312752799195","phone":"+39086186121","c":4438},
+{"id":"osm-n6032725285","name":"La taverna del ponte","categoria":"Hamburgheria","address":"Via Norcia","latitude":42.88058,"longitude":13.04113,"tags":["carne","burger","pizza"],"facebook":"LaTavernaDelPontePizzeria","phone":"+393382630228","c":4446},
+{"id":"osm-n2316929515","name":"Il Castoro","categoria":"Ristorante","address":"Via Roma, 27","latitude":42.88307,"longitude":13.03465,"websiteURL":"https://ristoranteilcastoro.it/","facebook":"164993700217691","phone":"+390743939248","c":4446},
+{"id":"osm-w449660403","name":"Il Castoro","categoria":"Bar","address":"Via Roma, 27","latitude":42.88076,"longitude":13.03905,"facebook":"84288516412","phone":"+390743939248","c":4446},
+{"id":"osm-w372988861","name":"Il Bar di Campi","categoria":"Bar","address":"Via dei Casali 53","latitude":42.85054,"longitude":13.09324,"tags":["accessibile"],"c":4438},
+{"id":"ov-61c1b5cc3bb748d5","name":"Dolciaria Severini","categoria":"Panetteria","address":"Zona Industriale Loc. Il Lago 2","latitude":42.88309,"longitude":13.02288,"websiteURL":"http://www.dolciariaseverini.it/","facebook":"317151578322443","phone":"+39074399245","c":4446},
+{"id":"osm-n4277491709","name":"Mattia Bar","categoria":"Bar","address":"via Campiana","latitude":42.88349,"longitude":13.01262,"c":4446}
+]

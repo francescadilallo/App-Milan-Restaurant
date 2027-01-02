@@ -1,0 +1,23 @@
+[
+{"id":"osm-w1297727462","name":"Baglio Soria","categoria":"Ristorante","address":"Contrada Soria","latitude":37.97837,"longitude":12.60367,"instagramHandle":"BaglioSoria","websiteURL":"http://www.bagliosoria.it/","facebook":"105855299748055","phone":"+390923861679","c":6538},
+{"id":"ov-319863ff62d842a1","name":"La Piola Restaurant a Baglio Nuovo","categoria":"Panetteria","address":"Località Baglio Nuovo 12","latitude":37.94011,"longitude":12.6996,"phone":"+393516735819","c":6538},
+{"id":"ov-f61465d02cca45ee","name":"Spalla Country Home Restaurant","categoria":"Ristorante","address":"Sp34, 72","latitude":37.99662,"longitude":12.6287,"facebook":"388776231594500","c":6525},
+{"id":"ov-f5ffe502b04c4779","name":"Ristorante Baglio Nuovo","categoria":"Pizza","address":"Strada Baglio Nuovo 12","latitude":37.91939,"longitude":12.69774,"tags":["pizza"],"phone":"+393475979730","c":6538},
+{"id":"ov-07dcbe21d4734ed1","name":"Agriturismo \"Piana di Borromeo\"","categoria":"Ristorante","address":"Strada Marsala, 4","latitude":37.94425,"longitude":12.69581,"facebook":"1738033463087839","phone":"+39330379849","c":6538},
+{"id":"ov-81e93a9233d445c2","name":"Agriturismo-Fattoria didattica Piana di Borromeo","categoria":"Ristorante","address":"Strada Provinciale 35","latitude":37.92046,"longitude":12.64943,"phone":"+39330379849","c":6538},
+{"id":"ov-6397f2b914eb4896","name":"Home Restaurant La Taverna Di Re Federico","categoria":"Ristorante","address":"Via Baldarotta, 2","latitude":37.96289,"longitude":12.65577,"facebook":"1247480201997706","phone":"+393317751213","c":6530},
+{"id":"osm-n7179643302","name":"Il Frutto della Passione","categoria":"Ristorante","address":"Via Canalotti 34","latitude":37.96984,"longitude":12.68332,"tags":["regionale"],"phone":"+390923575012","c":6525},
+{"id":"ov-d14dad77a77245c5","name":"Pizzeria Deliziosa","categoria":"Pizza","address":"Via Cap. A. Rizzo, 177","latitude":37.94711,"longitude":12.69328,"tags":["pizza"],"facebook":"101727674597549","phone":"+393801759104","c":6538},
+{"id":"osm-w1525846283","name":"Bar Vultaggio Fulgatore","categoria":"Caffè","address":"Via Capitano Antonino Rizzo 276","latitude":37.94463,"longitude":12.69622,"websiteURL":"http://www.barvultaggio.com/","facebook":"132541440697027","phone":"+390923811508","c":6538},
+{"id":"ov-3a69c512182345bb","name":"BAR Sorriso Fulgatore","categoria":"Bar","address":"Via Capitano Antonino Rizzo, 151","latitude":37.94868,"longitude":12.69129,"facebook":"1507098289540979","phone":"+390923811075","c":6538},
+{"id":"ov-5beceb2cfa2841f5","name":"Ristorante Pizzeria U Pittusu","categoria":"Pizza","address":"Via Fazio, 48","latitude":37.98024,"longitude":12.69479,"facebook":"462060887542346","c":6525},
+{"id":"ov-76d6b9b2367e473a","name":"Le Mariè Cafè","categoria":"Caffè","address":"Via Federico de Roberto","latitude":37.99083,"longitude":12.63053,"facebook":"102097888393839","phone":"+393288562389","c":6525},
+{"id":"osm-n5849518620","name":"Euro Bar","categoria":"Caffè","address":"Via Garibaldi, 11/13","latitude":37.9693,"longitude":12.63928,"facebook":"170050670204123","phone":"+390923861434","c":6530},
+{"id":"ov-2f2ee8a6254e4d16","name":"Birrificio Baroni Birra","categoria":"Pub","address":"Via Gencheria","latitude":37.96687,"longitude":12.64072,"instagramHandle":"baronibirra","websiteURL":"https://baronibirra.it/","facebook":"104134794792082","phone":"+3909231987208","c":6530},
+{"id":"ov-fa04fb66a8b647ed","name":"Eurobar, Dattilo, Italy","categoria":"Pasticceria","address":"Via Giuseppe Garibaldi, 11","latitude":37.96946,"longitude":12.63919,"facebook":"170050670204123","c":6530},
+{"id":"ov-d7302f844761428a","name":"Dami Coffee Shop","categoria":"Caffè","address":"Via Milano, 216a","latitude":37.98941,"longitude":12.63226,"phone":"+393791689098","c":6525},
+{"id":"ov-e9d521155ead4381","name":"Bar Erice","categoria":"Bar","address":"Via Milano, 295","latitude":37.9886,"longitude":12.63374,"facebook":"107492964086866","phone":"+390923861302","c":6525},
+{"id":"ov-bc588c04912f4e95","name":"La Sala Nicolo' Panificio","categoria":"Panetteria","address":"Via Milano, 305","latitude":37.98833,"longitude":12.63415,"facebook":"1632106060410203","phone":"+390923861451","c":6525},
+{"id":"ov-ae89a8b0be4945c7","name":"MiraMonte ristorante pizzeria","categoria":"Pizza","address":"Via SP Valderice - Napola, 68","latitude":37.99871,"longitude":12.6267,"tags":["italiana"],"instagramHandle":"ignaziovitaggio","websiteURL":"http://www.vitaggio.it","facebook":"186860558042757","phone":"+393496039246","c":6525},
+{"id":"ov-b64fb8afb3224b0e","name":"Kaleidos ristouliveto","categoria":"Ristorante","address":"Via salemi","latitude":37.96328,"longitude":12.61952,"facebook":"434984493360830","phone":"+393391993661","c":6530}
+]

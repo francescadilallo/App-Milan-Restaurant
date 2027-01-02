@@ -1,0 +1,7 @@
+[
+{"id":"osm-w181353077","name":"Locanda Val Grosina","categoria":"Ristorante","latitude":46.32272,"longitude":10.24854,"phone":"+3903356502735","c":1655},
+{"id":"ov-d38a9c1aae4b4312","name":"Rifugio Malghera","categoria":"Ristorante","address":"Località Malghera","latitude":46.30005,"longitude":10.2768,"websiteURL":"http://www.rifugiomalghera.it","phone":"+393339258966","c":1655},
+{"id":"ov-cc3eaf8fe1ae49b9","name":"Ristorante La Trentina","categoria":"Pizza","address":"Via Martiri della Libertà 65","latitude":46.30366,"longitude":10.28021,"tags":["pizza"],"phone":"+390342848117","c":1655},
+{"id":"osm-n13009522233","name":"La Locanda Di Giovanna","categoria":"Ristorante","address":"Via Roma 94","latitude":46.3004,"longitude":10.27709,"phone":"+393356502735","c":1655},
+{"id":"ov-493f616cf6f5437d","name":"Caffe Piantini","categoria":"Caffè","address":"Via Roma, 173","latitude":46.30337,"longitude":10.28413,"facebook":"120697524744419","phone":"+390342847166","c":1655}
+]

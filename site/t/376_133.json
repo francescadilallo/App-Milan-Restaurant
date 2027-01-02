@@ -1,0 +1,11 @@
+[
+{"id":"osm-n2422459456","name":"Albergo del Viale","categoria":"Ristorante","latitude":37.68102,"longitude":13.38008,"tags":["regionale"],"c":6594},
+{"id":"osm-n5491081980","name":"Vetrano Salvatrice Rosa","categoria":"Panetteria","latitude":37.68013,"longitude":13.38,"c":6594},
+{"id":"osm-n5492003276","name":"Cafè Flor","categoria":"Panetteria","latitude":37.68154,"longitude":13.37824,"c":6594},
+{"id":"ov-ac4cf96593e948a1","name":"La Collinetta","categoria":"Vineria","address":"Contrada Rizza","latitude":37.68046,"longitude":13.37851,"websiteURL":"https://goo.gl/maps/NHxpEVZaK7T2","phone":"+393386812512","c":6594},
+{"id":"osm-n5491291620","name":"Cafè Re Umberto","categoria":"Caffè","address":"Piazza Umberto I","latitude":37.68127,"longitude":13.37936,"facebook":"2059964017654799","phone":"+393248384112","c":6594},
+{"id":"ov-b6c89fb57d42417d","name":"Bar Barbata","categoria":"Bar","address":"Piazza Umberto I","latitude":37.68105,"longitude":13.37904,"facebook":"689999721347443","phone":"+39389545934","c":6594},
+{"id":"ov-c653ac8721ec4638","name":"Bar Spighe D'Oro D'Amico","categoria":"Caffè","address":"Via Bivio","latitude":37.68053,"longitude":13.37907,"phone":"+390918724026","c":6594},
+{"id":"ov-c479930fe9184ba0","name":"Panineria ina","categoria":"Street Food","address":"Viale Vittorio Veneto","latitude":37.68103,"longitude":13.38029,"tags":["panini"],"facebook":"550959185009385","phone":"+393381713241","c":6594},
+{"id":"ov-efb7d29abb9246b8","name":"A Casa Vecchia","categoria":"Ristorante","address":"Vicolo Cartiera","latitude":37.67943,"longitude":13.3798,"tags":["italiana"],"facebook":"113074095398046","phone":"+390918348716","c":6594}
+]

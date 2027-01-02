@@ -1,0 +1,10 @@
+[
+{"id":"osm-n13710922706","name":"Bar Italia","categoria":"Caffè","latitude":39.30001,"longitude":8.8092,"c":7856},
+{"id":"ov-5a73f09032154bc2","name":"Caffe del Corso","categoria":"Caffè","address":"Corso Repubblica, 137","latitude":39.30006,"longitude":8.80813,"instagramHandle":"caffeedelcorso","facebook":"116164251421005","phone":"+393515342596","c":7856},
+{"id":"ov-0c90d091872442e2","name":"West Station","categoria":"Pizza","address":"SS 293 km 22.00","latitude":39.36878,"longitude":8.80226,"tags":["pizza"],"facebook":"105398592255618","phone":"+393491550633","c":7864},
+{"id":"ov-dc6176964afd465e","name":"Da Piero Siliqua","categoria":"Pizza","address":"Via Flavio Gioia, 10","latitude":39.30027,"longitude":8.8085,"tags":["pizza"],"facebook":"785612995172899","phone":"+39078173395","c":7856},
+{"id":"ov-af2e2d99efaf4015","name":"Glemerald Ristorante","categoria":"Ristorante","address":"Via Giovanni Pascoli 7","latitude":39.30175,"longitude":8.80233,"instagramHandle":"glemerald_ristorante_hostel","websiteURL":"http://www.glemeraldhostel.it/","phone":"+393713339821","c":7856},
+{"id":"ov-11ed0e2849334ffe","name":"Panificio Pasta Fresca","categoria":"Panetteria","address":"Via Mannu, 8","latitude":39.30018,"longitude":8.81102,"facebook":"388278647706817","phone":"+393292670397","c":7856},
+{"id":"ov-a35eb82f52b443b3","name":"Pizzeria Ristorante L'Angolo","categoria":"Pizza","address":"Via Sassari, 9","latitude":39.3008,"longitude":8.81126,"tags":["pizza"],"phone":"+390781966326","c":7856},
+{"id":"ov-213ca51bf27b459e","name":"Ristorante La Spiga Bionda","categoria":"Ristorante","address":"località Sa Doda","latitude":39.36424,"longitude":8.86566,"tags":["italiana"],"websiteURL":"http://www.ristorantelaspigabionda.it/","facebook":"1427927117536198","phone":"+393483522258","c":7811}
+]

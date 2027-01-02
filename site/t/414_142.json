@@ -1,0 +1,18 @@
+[
+{"id":"osm-n13107566868","name":"Kalispera","categoria":"Pub","latitude":41.42854,"longitude":14.20176,"hours":[null,"08:00-13:00,18:00-03:00","08:00-13:00,18:00-03:00","08:00-13:00,18:00-03:00","08:00-13:00,18:00-03:00","08:00-13:00,18:00-03:00","08:00-13:00,18:00-03:00"],"holidayHours":"08:00-13:00,18:00-03:00","c":4936},
+{"id":"osm-n9749264560","name":"Agorà","categoria":"Bar","latitude":41.45311,"longitude":14.25393,"c":4917},
+{"id":"osm-w479951870","name":"Il Chioshetto","categoria":"Ristorante","latitude":41.44713,"longitude":14.24179,"c":4917},
+{"id":"osm-w489957722","name":"Franco","categoria":"Bar","latitude":41.46381,"longitude":14.22389,"c":4911},
+{"id":"osm-w616184089","name":"Masseria Mastrangelo","categoria":"Ristorante","latitude":41.42784,"longitude":14.20414,"hoursText":"\"Su prenotazione\"","c":4936},
+{"id":"ov-59709a0cd1c440fb","name":"Chiosco Al Ponte","categoria":"Bar","latitude":41.42466,"longitude":14.20403,"facebook":"427197887637494","phone":"+393338599386","c":4936},
+{"id":"osm-w616182656","name":"Le Trote","categoria":"Ristorante","address":"Contrada Calonica, 1","latitude":41.4241,"longitude":14.20025,"websiteURL":"http://www.trattorialetrote.it/","facebook":"476948495769463","phone":"+390823941646","c":4936},
+{"id":"ov-04ffc0ef4fc14ec7","name":"I Briganti Letino","categoria":"Ristorante","address":"Letino 72","latitude":41.45079,"longitude":14.26252,"facebook":"744229442443411","c":4917},
+{"id":"ov-33cc3e41c7b94dcd","name":"Masseria Margherita - Letino","categoria":"Ristorante","address":"Masseria Margherita - Letino","latitude":41.45038,"longitude":14.28742,"facebook":"287681524582103","phone":"+393331841502","c":4917},
+{"id":"ov-f55e09af6b374078","name":"Jeman Bar","categoria":"Bar","address":"Piazza S. Pancrazio, 9-12","latitude":41.43202,"longitude":14.20359,"facebook":"1445488599085175","phone":"+393249936020","c":4936},
+{"id":"ov-ce061749741f432e","name":"L'Aperitivo","categoria":"Bar","address":"Piazza XX Settembre","latitude":41.4245,"longitude":14.25473,"facebook":"1152442508175267","c":4969},
+{"id":"osm-n11576255779","name":"I Briganti Pizzeria/Ristorante","categoria":"Pizza","address":"Via G. Marconi","latitude":41.45277,"longitude":14.25507,"facebook":"744229442443411","phone":"+393802451333","c":4917},
+{"id":"ov-43be95eb34744da5","name":"Sapori di Forno di Izzo Stefania","categoria":"Panetteria","address":"Via Gelso 15 23","latitude":41.42384,"longitude":14.25413,"websiteURL":"https://www.saporidiforno.it","phone":"+390823942059","c":4969},
+{"id":"ov-890586f32c484f72","name":"Lo sfizio di Pulcinella","categoria":"Pizza","address":"Via Guglielmo Marconi, 72","latitude":41.43114,"longitude":14.20262,"tags":["pizza"],"facebook":"233538067171640","phone":"+393291056078","c":4936},
+{"id":"ov-bebd2ae8fc384b34","name":"Caffè del Colle","categoria":"Caffè","address":"Via Roma, 51","latitude":41.46379,"longitude":14.22386,"facebook":"199441836774661","c":4911},
+{"id":"ov-f751fd6ebf4d4255","name":"Ristorante Pizzeria Matese","categoria":"Pizza","address":"via Ponte","latitude":41.4696,"longitude":14.22471,"tags":["pizza"],"facebook":"704485669638737","phone":"+393278626723","c":4911}
+]

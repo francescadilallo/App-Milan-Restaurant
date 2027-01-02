@@ -1,0 +1,8 @@
+[
+{"id":"osm-n4986280501","name":"Circolo ANSPI","categoria":"Bar","latitude":43.2939,"longitude":10.72715,"c":4282},
+{"id":"osm-n9768393041","name":"bar alimentari La Gabella","categoria":"Caffè","latitude":43.26809,"longitude":10.70657,"c":4282},
+{"id":"osm-n4986280500","name":"Locanda del Sole","categoria":"Ristorante","address":"Via Francesca 9","latitude":43.29432,"longitude":10.72723,"tags":["italiana","regionale"],"instagramHandle":"castelloginoridiquerceto","websiteURL":"http://www.castelloginoridiquerceto.it/","facebook":"423640824506978","phone":"+393471348965","c":4282},
+{"id":"ov-51d4ccc394a14dec","name":"Agriturismo La Bandita","categoria":"Ristorante","address":"Via Lisci, 30","latitude":43.2943,"longitude":10.72774,"facebook":"840436422694656","phone":"+393331913871","c":4282},
+{"id":"osm-n6553996753","name":"La Botteghina","categoria":"Pizza","address":"Via V. Emanuele III, 8","latitude":43.20075,"longitude":10.73667,"tags":["pizza"],"facebook":"866866140002960","phone":"+390565784432","c":4284},
+{"id":"ov-0dd4ea5143984109","name":"La Baracchina Ponteginori","categoria":"Ristorante","address":"Via Volterrana, 20","latitude":43.24639,"longitude":10.7112,"tags":["italiana"],"facebook":"154808464267","phone":"+393923488540","c":4282}
+]

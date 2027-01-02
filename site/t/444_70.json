@@ -1,0 +1,20 @@
+[
+{"id":"osm-n11091334980","name":"Al Bramito","categoria":"Bar","latitude":44.45529,"longitude":7.0818,"facebook":"al.bramito","c":517},
+{"id":"osm-n13200442399","name":"Agriturismo La Meja","categoria":"Ristorante","latitude":44.40395,"longitude":7.04089,"c":517},
+{"id":"osm-n1490337277","name":"Trattoria La Barmo","categoria":"Osteria","latitude":44.45802,"longitude":7.00272,"phone":"+39017199454","c":481},
+{"id":"osm-n443032777","name":"La Carlina (Posto Tappa Ussolo)","categoria":"Ristorante","latitude":44.4824,"longitude":7.04013,"c":652},
+{"id":"osm-n5728555215","name":"Rifugio Locanda Lou Lindal","categoria":"Ristorante","latitude":44.43539,"longitude":7.05656,"c":517},
+{"id":"osm-n5838221673","name":"La Gentil Locanda","categoria":"Ristorante","latitude":44.48949,"longitude":7.09338,"websiteURL":"https://www.ghironda.com/valmaira/pages/99139.htm","phone":"+39017199139","c":597},
+{"id":"osm-w316715570","name":"Lou Pitavin (Posto Tappa)","categoria":"Ristorante","latitude":44.45493,"longitude":7.0972,"c":597},
+{"id":"ov-3b844a62e37c4cae","name":"La Locanda Di Chialvetta","categoria":"Ristorante","address":"Borgata Chialuetta, 18","latitude":44.4497,"longitude":7.0002,"websiteURL":"http://www.locandadichialvetta.com/","facebook":"1617201788568874","phone":"+393760043402","c":481},
+{"id":"ov-fc0f7ea0c262436d","name":"Locanda Lou Pitavin di Andreis Marco","categoria":"Ristorante","address":"Borgata Finello 2","latitude":44.45391,"longitude":7.09756,"instagramHandle":"locandaloupitavin","websiteURL":"http://www.loupitavin.it","phone":"+390171998188","c":597},
+{"id":"ov-ae66550e5dec4dac","name":"Alp - Birrificio Valle Maira","categoria":"Ristorante","address":"Borgata Frere 55","latitude":44.47089,"longitude":7.0041,"instagramHandle":"birrificioalp","websiteURL":"https://birrificioalp.it/","facebook":"117057993430726","phone":"+393466842712","c":481},
+{"id":"ov-13055d550bd74c41","name":"Gentil Locanda","categoria":"Ristorante","address":"Borgata Ponte Marmora 4","latitude":44.46387,"longitude":7.09999,"websiteURL":"http://www.gentillocanda.com/","phone":"+39017199139","c":597},
+{"id":"ov-21c9fa9f70704b8f","name":"Mascha Parpaja","categoria":"Ristorante","address":"Borgata Preit 33","latitude":44.4562,"longitude":7.08304,"websiteURL":"http://www.turismabile.it/","phone":"+390171998206","c":517},
+{"id":"osm-n6751014904","name":"Osteria Croce Bianca","categoria":"Osteria","address":"Borgata Vernetti, 18","latitude":44.45784,"longitude":7.09437,"websiteURL":"http://www.lamarmu.com/","facebook":"311856562666692","phone":"+393428070565","c":597},
+{"id":"osm-n5169836310","name":"La Tano di Grich","categoria":"Ristorante","address":"Borgo Chiesa, 3","latitude":44.49944,"longitude":7.06771,"tags":["regionale","italiana","dehor"],"websiteURL":"https://latanodigrich.it/","facebook":"632049313332425","phone":"+390171996010","c":652},
+{"id":"ov-ba4afb830a9a42fc","name":"Rifugio \"la carlina\"","categoria":"Ristorante","address":"Frazione Ussolo, 18","latitude":44.48182,"longitude":7.04024,"tags":["italiana"],"instagramHandle":"rifugio_lacarlina.ussolo","websiteURL":"https://rifugiolacarlina.com/","facebook":"2211910718825536","phone":"+393294775033","c":652},
+{"id":"ov-b46944358b0a4114","name":"Furnel e Pirol","categoria":"Ristorante","address":"Sp422, 46","latitude":44.4828,"longitude":7.05394,"tags":["italiana"],"websiteURL":"http://www.osteriafurnelpirol.it/","facebook":"322037584659240","phone":"+393337862061","c":652},
+{"id":"ov-d7b246575a0b40d7","name":"Borgo Maira Village","categoria":"Ristorante","address":"Via Nazionale 7","latitude":44.48367,"longitude":7.05813,"websiteURL":"http://www.borgomaira.it/","phone":"+393388787310","c":652},
+{"id":"ov-78880ace64224355","name":"Agriturismo La Meja","categoria":"Ristorante","address":"Via Pianesio 1","latitude":44.45526,"longitude":7.08195,"facebook":"109713065359500","phone":"+390171998116","c":517}
+]

@@ -1,0 +1,8 @@
+[
+{"id":"ov-fbfca2ab7f034ce6","name":"Agriturismo Le Querce di Cota","categoria":"Ristorante","address":"C.da Cota S.N.C Bivio Ciappulla (S.S. 575, S.P.55)","latitude":37.73566,"longitude":14.63815,"tags":["italiana"],"websiteURL":"http://www.lequercedicota.it/","facebook":"597090636992582","phone":"+393398430536","c":6815},
+{"id":"ov-8a9f397cef414c41","name":"Casale Carchiola","categoria":"Pizza","address":"Contrada Carchiola","latitude":37.73964,"longitude":14.62123,"tags":["pizza"],"facebook":"1843175199246261","phone":"+393687838415","c":6815},
+{"id":"ov-4bec79e08bb04f0e","name":"Bar Pour Toi","categoria":"Bar","address":"Corso Calabria, 4","latitude":37.78687,"longitude":14.60231,"facebook":"204674642999372","phone":"+390935650189","c":6815},
+{"id":"ov-91a3557ec32d4f84","name":"Ristorante Pizzeria Pescecane","categoria":"Pizza","address":"Corso Vittorio Emanuele II 223","latitude":37.78286,"longitude":14.60029,"websiteURL":"https://www.pescecanelipari.it","phone":"+393665996084","c":6815},
+{"id":"osm-n10940190350","name":"Black and White","categoria":"Pizza","address":"Via Conte Ruggero, 4","latitude":37.78526,"longitude":14.60111,"tags":["italiana","pizza"],"facebook":"323856087798206","phone":"+390935653416","c":6815},
+{"id":"ov-6c6a905a18aa4511","name":"Panificio Fratelli Nasello","categoria":"Panetteria","address":"Via S. Elena 5","latitude":37.77964,"longitude":14.60272,"phone":"+390935958879","c":6815}
+]

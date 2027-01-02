@@ -1,0 +1,23 @@
+[
+{"id":"osm-n852954063","name":"San Rocco","categoria":"Ristorante","latitude":44.69943,"longitude":7.1561,"tags":["regionale"],"c":555},
+{"id":"osm-n852954347","name":"Panetteria Bessone","categoria":"Panetteria","latitude":44.69925,"longitude":7.15679,"c":555},
+{"id":"osm-w223661669","name":"Bistrot San Chiaffredo","categoria":"Ristorante","latitude":44.69843,"longitude":7.16825,"c":555},
+{"id":"osm-w223671687","name":"Rifugio \"La Galaberna\"","categoria":"Ristorante","latitude":44.69293,"longitude":7.18628,"instagramHandle":"galaberna_minjar","websiteURL":"https://www.rifugiogalaberna.com/","c":634},
+{"id":"osm-w64992841","name":"Bar Solarium","categoria":"Bar","latitude":44.69351,"longitude":7.14114,"hoursText":"Dec-Apr; May-Nov off","c":555},
+{"id":"osm-w65048937","name":"Ghincia Pastour","categoria":"Bar","latitude":44.68879,"longitude":7.12154,"hoursText":"Dec-Apr; May-Nov off","c":555},
+{"id":"ov-ccf0137567e04d0f","name":"Rifugio Aquila Nera - Crissolo","categoria":"Ristorante","latitude":44.69999,"longitude":7.15,"facebook":"113601679275922","c":555},
+{"id":"ov-48fa9699a39345b9","name":"Rifugio Le Bianche Bigorie","categoria":"Ristorante","address":"Borgata Ruata, 26","latitude":44.6714,"longitude":7.19138,"facebook":"103592876157225","phone":"+390175576244","c":632},
+{"id":"ov-3ccfbd3472314e15","name":"Le Mulattiere Agriturismo","categoria":"Ristorante","address":"Borgata Sant'Ilario","latitude":44.66493,"longitude":7.18641,"facebook":"1493475607560701","phone":"+393717371969","c":632},
+{"id":"ov-5c87152b58d34cd5","name":"Rifugio Aquila Nera - Crissolo","categoria":"Ristorante","address":"Crissolo","latitude":44.69346,"longitude":7.14125,"facebook":"113601679275922","c":555},
+{"id":"ov-28597c33c9834ddc","name":"Rifugio Galaberna","categoria":"Ristorante","address":"Località Capoluogo Villa 18/A","latitude":44.69244,"longitude":7.18935,"instagramHandle":"galaberna_minjar","websiteURL":"http://www.rifugiogalaberna.com","facebook":"180666785320447","phone":"+390175940310","c":634},
+{"id":"ov-42962f3271eb4091","name":"A Nostro Mizoun - Agriturismo","categoria":"Ristorante","address":"Località Durandin 39","latitude":44.69244,"longitude":7.18935,"tags":["italiana"],"instagramHandle":"agriturismo.anostromizoun","websiteURL":"http://www.anostromizoun.it","phone":"+393397616431","c":634},
+{"id":"ov-55fdd31ef9ac4651","name":"Rifugio Quintino Sella al Monviso","categoria":"Ristorante","address":"Località Lago Grande di Viso","latitude":44.66577,"longitude":7.10985,"websiteURL":"http://www.rifugiosella.it/","facebook":"194377030628121","phone":"+39017594943","c":555},
+{"id":"osm-w224245309","name":"Bar Monviso","categoria":"Bar","address":"Via Pian del Re, 1","latitude":44.69897,"longitude":7.15647,"facebook":"157744868312817","phone":"+39017594918","c":555},
+{"id":"ov-cdc0fcd9077c4083","name":"Ostana, Locanda I Faunet","categoria":"Ristorante","address":"Via Provinciale 17","latitude":44.69288,"longitude":7.18167,"phone":"+393401543186","c":634},
+{"id":"osm-n795544583","name":"Serenella","categoria":"Pizza","address":"Via Provinciale 18","latitude":44.69842,"longitude":7.15951,"tags":["pizza"],"facebook":"2121181101449696","phone":"+393333142936","c":555},
+{"id":"osm-w375868530","name":"La Capanna","categoria":"Ristorante","address":"Via Ruata, 99","latitude":44.69705,"longitude":7.16062,"facebook":"108082654847270","phone":"+393883611177","c":555},
+{"id":"ov-75954a302e134926","name":"Bistrot San Chiaffredo","categoria":"Ristorante","address":"Via San Chiaffredo, 196","latitude":44.6992,"longitude":7.15721,"facebook":"272328152620208","phone":"+393792022868","c":555},
+{"id":"osm-n2327034261","name":"Visolotto","categoria":"Ristorante","address":"Via Umberto I 76","latitude":44.69919,"longitude":7.15733,"tags":["accessibile"],"c":555},
+{"id":"ov-88848f66f2c448d3","name":"Quel Po di Pan","categoria":"Panetteria","address":"Via capoluogo Villa, 27","latitude":44.69262,"longitude":7.18764,"facebook":"335050283884936","phone":"+393494109120","c":634},
+{"id":"ov-02ddf38c29a249bc","name":"Trattoria Punto di Ristoro le Bigorie","categoria":"Osteria","address":"località Bigorie","latitude":44.64867,"longitude":7.1795,"tags":["italiana"],"instagramHandle":"punto_di_ristoro_le_bigorie","websiteURL":"http://www.lebigorie.it/","facebook":"2417384181823660","phone":"+393341010789","c":632}
+]

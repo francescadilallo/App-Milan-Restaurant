@@ -1,0 +1,5 @@
+[
+{"id":"osm-n11387949119","name":"Ristorante La Cioca","categoria":"Ristorante","address":"Via Nazionale 11","latitude":45.00233,"longitude":7.12835,"websiteURL":"http://www.ristorantelacioca.it/","facebook":"171609589589085","phone":"+390121842505","c":222},
+{"id":"osm-n3692978326","name":"Sigmund","categoria":"Bar","address":"Via Nazionale 54","latitude":45.01692,"longitude":7.11372,"tags":["regionale"],"phone":"+393282740767","c":222},
+{"id":"osm-n11387682223","name":"Bar Roma Ristorante Pizzeria","categoria":"Pizza","address":"Villaretto 121","latitude":45.01749,"longitude":7.11274,"c":222}
+]

@@ -1,0 +1,7 @@
+[
+{"id":"osm-n487600618","name":"Evi's Hittl","categoria":"Caffè","address":"2 2","latitude":46.83673,"longitude":10.65584,"tags":["regionale"],"hours":["10:00-18:00","10:00-18:00",null,"10:00-18:00","10:00-18:00","10:00-18:00","10:00-18:00"],"c":2669},
+{"id":"osm-w105949736","name":"Alpenfriede","categoria":"Ristorante","latitude":46.83477,"longitude":10.62332,"c":2669},
+{"id":"osm-w105949746","name":"Melageralm - Malga di Melago","categoria":"Ristorante","latitude":46.82603,"longitude":10.67569,"tags":["regionale"],"c":2669},
+{"id":"osm-w105949679","name":"Berghütte Maseben","categoria":"Ristorante","address":"121","latitude":46.82971,"longitude":10.65039,"instagramHandle":"masebenberge","websiteURL":"https://www.maseben.it/","facebook":"106975651688060","phone":"+390473633106","c":2669},
+{"id":"osm-w105949750","name":"Gletscherblick","categoria":"Ristorante","address":"Kappl, 2","latitude":46.8387,"longitude":10.64005,"tags":["regionale"],"facebook":"632346036866768","phone":"+393485458645","c":2669}
+]

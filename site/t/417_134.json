@@ -1,0 +1,21 @@
+[
+{"id":"osm-n13634662366","name":"Home Restaurant Casa Armonia","categoria":"Ristorante","address":"Via Sasirgia 2","latitude":41.77511,"longitude":13.40814,"tags":["regionale","italiana","panini","breakfast","pasta","grill"],"phone":"+393519938315","hours":["08:00-22:00","08:00-22:00","08:00-22:00","08:00-22:00","08:00-22:00","08:00-22:00","08:00-22:00"],"c":4810},
+{"id":"osm-n13084815548","name":"La Formica","categoria":"Bar","latitude":41.70361,"longitude":13.42364,"c":4867},
+{"id":"osm-n6854952170","name":"Ristorante il Faggio","categoria":"Ristorante","latitude":41.77154,"longitude":13.48821,"c":4867},
+{"id":"ov-ed353c6ea8c74cf2","name":"La Ristorante","categoria":"Ristorante","address":"Contrada Case Squarcione, 37","latitude":41.71787,"longitude":13.46781,"facebook":"382021155265007","phone":"+393388825499","c":4867},
+{"id":"ov-24503892d26a408a","name":"Bar dello Sport","categoria":"Bar","address":"Contrada Currivè, 13","latitude":41.70048,"longitude":13.43168,"facebook":"335133824084786","phone":"+390775237101","c":4867},
+{"id":"ov-4ef9fe6f5c6a4e4a","name":"La Muliera","categoria":"Ristorante","address":"Contrada Santa Maria in Amaseno, 154","latitude":41.73476,"longitude":13.43517,"facebook":"927605697631022","phone":"+390775863037","c":4867},
+{"id":"ov-53105eed59814c5c","name":"Il Paradiso Del Pane Veroli","categoria":"Panetteria","address":"Contrada Scattaruggini, 2","latitude":41.71543,"longitude":13.4482,"facebook":"264578397282323","phone":"+393471706677","c":4867},
+{"id":"ov-909bfb1317524bb0","name":"La Taverna Del Pescatore","categoria":"Ristorante","address":"Contrada Valle Sant'Andrea 2","latitude":41.70012,"longitude":13.43291,"tags":["pesce"],"phone":"+393272922843","c":4867},
+{"id":"ov-1c31983278c84ee7","name":"Ristorante Capofiume","categoria":"Ristorante","address":"Localita' Ponte dei Santi, Snc","latitude":41.7813,"longitude":13.41046,"tags":["italiana"],"facebook":"1655433191335486","phone":"+390775475352","c":4810},
+{"id":"ov-49d03f3405004b61","name":"La Cascina Del Borgo","categoria":"Panetteria","address":"Snc, Via Vado Amaseno, Veroli, FR 03029","latitude":41.70898,"longitude":13.4413,"facebook":"226241680735489","phone":"+390775863585","c":4867},
+{"id":"osm-w1423620917","name":"Le Dolci Tentazioni","categoria":"Pasticceria","address":"Via Crocifisso 197","latitude":41.70321,"longitude":13.42679,"facebook":"511538798957816","phone":"+393664122103","c":4867},
+{"id":"ov-328366f37d8341ff","name":"La Ciocia","categoria":"Ristorante","address":"Via Santa Francesca ,105","latitude":41.71889,"longitude":13.4504,"tags":["italiana"],"facebook":"575181406338742","phone":"+390775863313","c":4867},
+{"id":"ov-fa12b2be74424cff","name":"Bar Pizzeria La Ciocia","categoria":"Pizza","address":"Via Santa Francesca, 105","latitude":41.70182,"longitude":13.49159,"tags":["pizza"],"phone":"+390775863313","c":4867},
+{"id":"ov-3c67bfc527d04bca","name":"Mastro Geppetto","categoria":"Ristorante","address":"Via Scattaruggine, 18","latitude":41.71611,"longitude":13.44878,"tags":["italiana"],"facebook":"591999354229859","phone":"+390775863264","c":4867},
+{"id":"ov-5324e6c52894426c","name":"Hostaria La Ramoraccia","categoria":"Ristorante","address":"Via Scifelli, 2","latitude":41.71291,"longitude":13.46687,"tags":["italiana"],"facebook":"109270314049492","phone":"+393299098111","c":4867},
+{"id":"ov-a1ae70713c474bfe","name":"Baldassarra Bakery","categoria":"Panetteria","address":"Via Vado Amaseno, 26","latitude":41.7082,"longitude":13.44171,"facebook":"100655448081498","phone":"+390775863158","c":4867},
+{"id":"ov-b1e8c87ae6e24047","name":"Pizzeria Il Drugo","categoria":"Pizza","address":"Via Vado Amaseno, 57, Via Vado Amaseno, 61","latitude":41.72477,"longitude":13.43617,"tags":["pizza"],"facebook":"1412238448855450","phone":"+390775863630","c":4867},
+{"id":"ov-4951f768a8f7402d","name":"De Vita Beata Agriturismo","categoria":"Ristorante","address":"Via Valenzano, 183","latitude":41.70161,"longitude":13.40991,"websiteURL":"https://bookingristorante.it/restaurants/de-vita-beata-agriturismo/","facebook":"560567344127747","phone":"+393342902932","c":4867},
+{"id":"ov-f487c6767f7340ff","name":"Bar 4G di De Rocchis Pietro","categoria":"Bar","address":"via santa Francesca","latitude":41.71962,"longitude":13.45205,"facebook":"258233234634846","phone":"+390775368198","c":4867}
+]

@@ -1,0 +1,14 @@
+[
+{"id":"osm-n309296263","name":"Agritur Il Malandrino","categoria":"Ristorante","latitude":40.85705,"longitude":15.83172,"c":6092},
+{"id":"osm-n309296265","name":"Agriturismo Monte Armenia","categoria":"Ristorante","latitude":40.8648,"longitude":15.8448,"tags":["italiana"],"c":6092},
+{"id":"osm-n4027496864","name":"Boomerang PUB","categoria":"Pub","latitude":40.85484,"longitude":15.8622,"c":6092},
+{"id":"ov-1d3929c462d44f99","name":"Basile Daniela","categoria":"Ristorante","address":"Contrada Monte Madonna dell'Armenia, 1","latitude":40.86485,"longitude":15.8449,"facebook":"799196566881062","phone":"+390971773390","c":6092},
+{"id":"osm-n3213319447","name":"Agriturismo SERRA GIARDINO","categoria":"Ristorante","address":"Contrada Serra Giardino 1","latitude":40.85284,"longitude":15.86848,"tags":["italiana"],"phone":"+390971772154","c":6092},
+{"id":"osm-n3213399294","name":"Gran Caffe'","categoria":"Caffè","address":"Piazza Regina Margherita, 20","latitude":40.85945,"longitude":15.85555,"tags":["italiana"],"facebook":"284841698351262","phone":"+390971772141","c":6092},
+{"id":"ov-fb0a39fdd04d459d","name":"Antico Caffè","categoria":"Caffè","address":"Piazza Regina Margherita, 42","latitude":40.85984,"longitude":15.85535,"facebook":"105382894833728","phone":"+393801869689","c":6092},
+{"id":"ov-d3589f5fc3b44bb0","name":"Pasticceria Posca di Posca Filomena & C.","categoria":"Pasticceria","address":"Via Convento","latitude":40.85801,"longitude":15.85656,"phone":"+390971773582","c":6092},
+{"id":"ov-4ce4290761de402e","name":"Panificio Sud di Travascio Antonio e Palma Giuseppina","categoria":"Panetteria","address":"Via Convento 157 A","latitude":40.85858,"longitude":15.85928,"phone":"+390971772032","c":6092},
+{"id":"ov-1e2aa737b3304d42","name":"Bar Pasticceria Posca","categoria":"Pasticceria","address":"Via Convento, 157","latitude":40.85954,"longitude":15.85822,"facebook":"1392769497688666","phone":"+393398413931","c":6092},
+{"id":"ov-5a8dd0f7408e46a5","name":"Agriturismo Masseria Brienza","categoria":"Ristorante","address":"c/da Porcile","latitude":40.85922,"longitude":15.86013,"facebook":"533353140198655","phone":"+393453407093","c":6092},
+{"id":"ov-a62be9c7a3784e98","name":"Agriturismo Masseria Brienza","categoria":"Ristorante","address":"c/da Porcile","latitude":40.86175,"longitude":15.88271,"facebook":"533353140198655","phone":"+393453407093","c":6092}
+]

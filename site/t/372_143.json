@@ -1,0 +1,10 @@
+[
+{"id":"osm-n10647714745","name":"Panificio San Cono","categoria":"Panetteria","latitude":37.29081,"longitude":14.36653,"c":6857},
+{"id":"osm-n10650742658","name":"Night & Day","categoria":"Ristorante","latitude":37.28929,"longitude":14.36596,"c":6857},
+{"id":"ov-6546eb30495d4cff","name":"White Garden - Mazzarrone","categoria":"Bar","latitude":37.28336,"longitude":14.35979,"facebook":"107610307271660","phone":"+393341714675","c":6857},
+{"id":"ov-89c233745a5d4573","name":"Gigliotto Agriturismo","categoria":"Ristorante","address":"Contrada Gigliotto s.s.117 bis Km 60","latitude":37.29048,"longitude":14.38813,"tags":["italiana"],"instagramHandle":"gigliotto_agriturismo","websiteURL":"http://www.gigliotto.com/","facebook":"478622555651853","phone":"+393917340376","c":6860},
+{"id":"ov-5c316f747654479d","name":"Navacita Cafe","categoria":"Bar","address":"Piazza Antonio Gramsci, 12","latitude":37.28995,"longitude":14.36595,"facebook":"319254475193833","phone":"+393392873323","c":6857},
+{"id":"ov-9980757a539a4f70","name":"Onixcafè","categoria":"Bar","address":"Piazza Antonio Gramsci, 6","latitude":37.28987,"longitude":14.36562,"facebook":"535586396486782","phone":"+393930061582","c":6857},
+{"id":"ov-0600d26284dc4d21","name":"La Rustica Di Seggio Rosario","categoria":"Pizza","address":"Via Alessandro Manzoni, 42","latitude":37.2904,"longitude":14.3658,"tags":["pizza"],"websiteURL":"http://larusticasancono.jimdo.com","facebook":"425121388060250","phone":"+390933970966","c":6857},
+{"id":"ov-a6fc1dda37f6493d","name":"Il Gelato","categoria":"Gelateria","address":"Via Libertà 10","latitude":37.28854,"longitude":14.36901,"phone":"+390933970559","c":6857}
+]

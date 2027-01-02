@@ -1,0 +1,17 @@
+[
+{"id":"osm-n448941882","name":"Il Camino","categoria":"Gelateria","latitude":46.37639,"longitude":8.42648,"tags":["gelato","caffetteria","cake","dessert","dehor"],"phone":"+393470837641","hours":["07:30-21:00","07:30-21:00","07:30-21:00","07:30-21:00","07:30-21:00","08:00-21:30","08:00-21:30"],"c":7367},
+{"id":"osm-n448941888","name":"Il Bamino","categoria":"Ristorante","latitude":46.37676,"longitude":8.42697,"c":7367},
+{"id":"osm-n691037506","name":"Rosboda","categoria":"Ristorante","latitude":46.31585,"longitude":8.46533,"tags":["regionale"],"c":7367},
+{"id":"osm-n7862464109","name":"Ristobar Igli","categoria":"Caffè","latitude":46.37481,"longitude":8.42349,"tags":["dehor"],"c":7367},
+{"id":"osm-n9204377750","name":"Bar Alpenrose","categoria":"Caffè","latitude":46.34397,"longitude":8.42852,"phone":"+393403999143","c":7367},
+{"id":"osm-w829966446","name":"Pub Igli 2","categoria":"Pub","latitude":46.37304,"longitude":8.42913,"tags":["dehor"],"c":7367},
+{"id":"ov-9559840705304eae","name":"BAR Souvenir DA VANNA","categoria":"Bar","address":"Cascata del Toce","latitude":46.37687,"longitude":8.4262,"facebook":"203409886687527","phone":"+39032463228","c":7367},
+{"id":"ov-81b488d185a14f2e","name":"Igli Guinness pub","categoria":"Pub","address":"Formazza 21","latitude":46.37427,"longitude":8.42815,"facebook":"102043552192597","phone":"+390324066009","c":7367},
+{"id":"osm-n9219395033","name":"La Baita","categoria":"Ristorante","address":"Frazione Ponte, 83","latitude":46.37654,"longitude":8.4262,"tags":["regionale"],"facebook":"139899456200748","phone":"+393349292905","c":7367},
+{"id":"ov-73346c27c0234383","name":"Agriturismo RossWald","categoria":"Ristorante","address":"Frazione San Michele, 33b","latitude":46.36114,"longitude":8.43363,"instagramHandle":"agriturismorosswald","websiteURL":"https://agriturismorosswald.it/","facebook":"136494826410809","phone":"+393388078072","c":7367},
+{"id":"ov-e35b0e802c624245","name":"Rifugio Claudio e Bruno 2713m","categoria":"Ristorante","address":"Lago dei Sabbioni","latitude":46.3667,"longitude":8.43333,"instagramHandle":"rifugi_omg_formazza","websiteURL":"http://www.rifugi-omg-formazza.it/","facebook":"292994924181972","phone":"+393423513145","c":7367},
+{"id":"ov-ae28a9ab08ad407c","name":"Ristobar Igli","categoria":"Ristorante","address":"Località Seggiovia","latitude":46.37991,"longitude":8.42527,"phone":"+393381930898","c":7367},
+{"id":"ov-aa9f81069d754e1d","name":"Little asian","categoria":"Ristorante","address":"Via Ragno, 19","latitude":46.39146,"longitude":8.40882,"tags":["asiatica"],"facebook":"101357955510747","phone":"+390532472221","c":7367},
+{"id":"osm-n9649456750","name":"Edelweiss","categoria":"Ristorante","address":"Via Roma","latitude":46.37695,"longitude":8.42599,"instagramHandle":"edelweiss.formazza","websiteURL":"http://www.albergoedelweiss.net/ristorante/","phone":"+39032463033","c":7367},
+{"id":"ov-aaf438fcd68a40b7","name":"Rifugio Margaroli Vannino","categoria":"Ristorante","address":"loc. Vannino","latitude":46.37792,"longitude":8.42547,"facebook":"853540264709411","phone":"+393289040431","c":7367}
+]

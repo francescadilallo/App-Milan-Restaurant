@@ -1,0 +1,19 @@
+[
+{"id":"osm-n12906333142","name":"Carruba in una Scatola","categoria":"Ristorante","latitude":38.7094,"longitude":13.19273,"tags":["italiana"],"hours":["08:00-16:00","08:00-16:00","08:00-16:00","08:00-16:00","08:00-16:00","08:00-16:00","08:00-16:00"],"c":6617},
+{"id":"osm-n5033110398","name":"Schiticchio","categoria":"Ristorante","latitude":38.70997,"longitude":13.1903,"c":6617},
+{"id":"osm-n6361189685","name":"Pecora Natale","categoria":"Panetteria","latitude":38.70931,"longitude":13.19317,"c":6617},
+{"id":"osm-n5032663839","name":"Carruba","categoria":"Ristorante","address":"Blue Diving Ustica, Piazza Capitano Vito Longo, 4","latitude":38.71137,"longitude":13.19151,"facebook":"165848636930992","phone":"+393896306378","c":6617},
+{"id":"osm-n4950324424","name":"Carpe Diem","categoria":"Hamburgheria","address":"Largo Padiglione","latitude":38.7084,"longitude":13.19347,"tags":["burger","panini","hotdog","gelato","crepe","tea"],"websiteURL":"http://www.isoladiustica.info/directory/index.php?option=com_sobi2&sobi2Task=sobi2Details&catid=8&sobi2Id=15&Itemid=1","facebook":"860934610647823","c":6617},
+{"id":"ov-242028f72b0d4547","name":"Oasis Bar","categoria":"Bar","address":"Piazza Capitano vito longo, 13","latitude":38.70963,"longitude":13.1933,"facebook":"1458860514357891","phone":"+393347468739","c":6617},
+{"id":"ov-aac28e85ac804c44","name":"Ustica Bar Centrale","categoria":"Caffè","address":"Piazza Umberto I","latitude":38.70923,"longitude":13.19322,"facebook":"235156853187066","c":6617},
+{"id":"ov-cf1f35bcde1c4fd1","name":"Il Terrazzino","categoria":"Ristorante","address":"Piazza Umberto I","latitude":38.70921,"longitude":13.19327,"facebook":"175032856518802","phone":"+393888990301","c":6617},
+{"id":"ov-f093bec2b8444787","name":"Piazza di Ustica","categoria":"Ristorante","address":"Piazza Umberto I","latitude":38.70923,"longitude":13.19324,"facebook":"669278490177869","phone":"+390918449471","c":6617},
+{"id":"osm-n5033132322","name":"Da Umberto","categoria":"Ristorante","address":"Piazza della Vittoria, 7","latitude":38.70926,"longitude":13.19363,"facebook":"Da-Umberto-Ustica-249736935228333","phone":"+393387414970","c":6617},
+{"id":"osm-n6646078295","name":"Kiki's","categoria":"Caffè","address":"Via Cristoforo Colombo, 35","latitude":38.70885,"longitude":13.19442,"facebook":"kikis.bar.3","phone":"+393394294532","c":6617},
+{"id":"ov-32ca77cde3a04a48","name":"Rosso di Sera","categoria":"Ristorante","address":"Via Padiglione, 11","latitude":38.70893,"longitude":13.1937,"tags":["pesce"],"facebook":"733485973374712","phone":"+393478518818","c":6617},
+{"id":"osm-n5034506354","name":"Il Faraglione","categoria":"Ristorante","address":"Via Pio la Torre","latitude":38.70822,"longitude":13.19449,"facebook":"faraglioneUstica","phone":"+393663751213","c":6617},
+{"id":"osm-n5034506375","name":"Pizza La Piazza","categoria":"Ristorante","address":"Via Spezieria, 3","latitude":38.70866,"longitude":13.19329,"facebook":"140497342809765","phone":"+393385604865","c":6617},
+{"id":"osm-n6779070386","name":"Ristorante Sabrina","categoria":"Ristorante","address":"Via vittorio emanuele III","latitude":38.70897,"longitude":13.19357,"websiteURL":"https://www.tripadvisor.fr/Restaurant_Review-g608928-d4610686-Reviews-Ristorante_Sabrina-Ustica_Islands_of_Sicily_Sicily.html","facebook":"111510808948521","phone":"+393334390702","c":6617},
+{"id":"ov-e3ac17d4bdd645bc","name":"Tavernacolo Ustica","categoria":"Ristorante","address":"piazza capitano vito longo, 17","latitude":38.70982,"longitude":13.19321,"instagramHandle":"tavernacolo_ustica","websiteURL":"https://ustica.tavernacolo.it/","facebook":"114107204630227","phone":"+393392749073","c":6617},
+{"id":"osm-n5033110399","name":"L'isolotto","categoria":"Ristorante","address":"v. petriera","latitude":38.71032,"longitude":13.19138,"facebook":"106581779437726","phone":"+390918449012","c":6617}
+]

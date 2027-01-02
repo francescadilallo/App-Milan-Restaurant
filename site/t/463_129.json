@@ -1,0 +1,11 @@
+[
+{"id":"osm-n11234266085","name":"Al Quadrifoglio","categoria":"Pizza","address":"Via Vittorio Cella 12","latitude":46.38797,"longitude":12.99273,"tags":["pizza"],"hours":[null,"09:00-14:30,17:00-22:30","09:00-14:30,17:00-22:30","09:00-14:30,17:00-22:30","09:00-14:30,17:00-22:30","09:00-14:30,17:00-22:30","09:00-14:30,17:00-22:30"],"c":3609},
+{"id":"osm-n1767325535","name":"Al Borgo","categoria":"Ristorante","latitude":46.38384,"longitude":12.97641,"c":3609},
+{"id":"osm-n6766253365","name":"Al Fogolar Rooms & Osteria","categoria":"Osteria","latitude":46.38848,"longitude":12.99129,"tags":["regionale"],"instagramHandle":"alfogolarverzegnis","websiteURL":"https://www.alfogolar.it/","c":3609},
+{"id":"ov-c212ff7a6eb8427c","name":"Panificio Chialina di Pecol Roberto","categoria":"Panetteria","address":"Via Carducci 7","latitude":46.3837,"longitude":12.97699,"facebook":"151826844857208","phone":"+393904332718","c":3609},
+{"id":"ov-5f2b0cd88f614033","name":"Ristorante e camere la polse di san Pieri","categoria":"Ristorante","address":"Via San Pietro, 1","latitude":46.38857,"longitude":12.99267,"facebook":"262737593594069","phone":"+39043392296","c":3609},
+{"id":"osm-w36024645","name":"In Sella","categoria":"Ristorante","address":"Via Sella Chianzutan 7","latitude":46.35902,"longitude":12.94089,"tags":["dehor"],"phone":"+390433320361","c":3609},
+{"id":"ov-fab2a979f14c41c9","name":"Sella Chianzutan","categoria":"Ristorante","address":"Via Sella Chianzutan, 7","latitude":46.3593,"longitude":12.94106,"tags":["italiana"],"facebook":"102196698261260","phone":"+393402937906","c":3609},
+{"id":"osm-n11199232844","name":"Antica Osteria Stella d'Oro","categoria":"Osteria","address":"Via Tolmezzo 6","latitude":46.39436,"longitude":12.97254,"facebook":"381244568730254","phone":"+3904332699","c":3609},
+{"id":"osm-n6438899174","name":"Da Renzo","categoria":"Ristorante","address":"Vicolo Galantz, 2","latitude":46.31234,"longitude":12.93614,"tags":["italiana"],"facebook":"180370329041624","phone":"+39042780123","c":6954}
+]

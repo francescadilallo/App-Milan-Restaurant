@@ -1,0 +1,11 @@
+[
+{"id":"osm-n10914419170","name":"Baia del Sole","categoria":"Street Food","latitude":38.20805,"longitude":13.28242,"tags":["italiana"],"c":6595},
+{"id":"ov-e62851505daa4d58","name":"RoxyBar","categoria":"Cocktail Bar","address":"Iancura, Via Barcarello, 25","latitude":38.20458,"longitude":13.28083,"facebook":"102288092971699","phone":"+393349436558","c":6595},
+{"id":"osm-n12136361487","name":"Agave Eco Bar","categoria":"Bar","address":"Via Barcarello 27","latitude":38.2049,"longitude":13.28146,"facebook":"113439214705868","phone":"+393516424911","c":6595},
+{"id":"osm-n10914587918","name":"Sunset","categoria":"Pizza","address":"Via Barcarello, 35","latitude":38.20646,"longitude":13.28252,"tags":["pizza","dehor"],"facebook":"101299736009925","phone":"+393663329565","c":6595},
+{"id":"osm-n10914419171","name":"La Barca","categoria":"Ristorante","address":"Via Barcarello, 71","latitude":38.20823,"longitude":13.28253,"tags":["pesce"],"facebook":"105939554478836","phone":"+390916911609","c":6595},
+{"id":"ov-32ae43719f8f4b07","name":"Furgone la Delizia","categoria":"Gelateria","address":"Via Dammuso, Via Barcarello","latitude":38.20926,"longitude":13.28259,"facebook":"300154330315933","phone":"+393246853490","c":6595},
+{"id":"ov-78e92e92fd004bad","name":"Kalandria","categoria":"Bar","address":"Via Tito Maccio Plauto, 32","latitude":38.20135,"longitude":13.26686,"websiteURL":"http://www.kalandria.it/","facebook":"299518517105174","phone":"+393775730556","c":6595},
+{"id":"ov-761a8a991ec545cc","name":"Le Pedane - Isola del Vento","categoria":"Bar","address":"Via dei Villini snc","latitude":38.20062,"longitude":13.24632,"websiteURL":"http://www.isoladelvento.org/","facebook":"1708462976063698","c":6585},
+{"id":"ov-768e0db7177c47ca","name":"Barcarello- avampostocapogallo","categoria":"Bar","address":"via barcarello","latitude":38.21151,"longitude":13.28985,"facebook":"163856910822776","c":6595}
+]

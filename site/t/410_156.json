@@ -1,0 +1,18 @@
+[
+{"id":"osm-n3483960502","name":"Pizzeria Big Dream","categoria":"Pizza","latitude":41.00564,"longitude":15.61904,"tags":["accessibile"],"c":6107},
+{"id":"osm-n3486070074","name":"Agriturismo – Tratturo Regio","categoria":"Ristorante","latitude":41.0196,"longitude":15.61213,"tags":["accessibile"],"c":6107},
+{"id":"ov-9495ca2447c8439b","name":"Bar Happy Days","categoria":"Bar","latitude":41.08004,"longitude":15.69281,"facebook":"2255653231349614","phone":"+390972762041","c":6107},
+{"id":"ov-fb1fe5a51d7441ab","name":"Agriturismo La Villa","categoria":"Ristorante","address":"Contrada Cavallerizza","latitude":41.01128,"longitude":15.62498,"tags":["italiana"],"instagramHandle":"la.villa_","websiteURL":"http://www.lavillamelfi.it/","facebook":"294241683927288","phone":"+390972236008","c":6107},
+{"id":"ov-48504557022945ba","name":"Autogrill","categoria":"Ristorante","address":"Contrada Leonessa 2","latitude":41.01399,"longitude":15.6232,"instagramHandle":"autogrill","websiteURL":"https://www.autogrill.it","phone":"+390972750136","c":6107},
+{"id":"ov-335a43a5d325494e","name":"Autogrill","categoria":"Ristorante","address":"Contrada Leonessa, 2","latitude":41.07708,"longitude":15.60393,"instagramHandle":"autogrill","websiteURL":"https://www.autogrill.it/","phone":"+390972750136","c":6107},
+{"id":"ov-c210d9d1c56249b9","name":"Pizzeria Ristorante La Rustica","categoria":"Pizza","address":"Contrada Ponticelli, 1","latitude":41.01009,"longitude":15.62599,"tags":["pizza"],"phone":"+390972238536","c":6107},
+{"id":"osm-n4012371189","name":"Nigro Punto Caffè","categoria":"Bar","address":"Contrada S. Nicola","latitude":41.07978,"longitude":15.68543,"facebook":"1410905782489648","phone":"+39097278894","c":6107},
+{"id":"ov-8e37b570568f4b02","name":"S Nicola Di Melfi","categoria":"Bar","address":"Contrada San Nicola","latitude":41.07543,"longitude":15.66939,"facebook":"382253998518944","c":6107},
+{"id":"ov-1a21aaeebaa8408f","name":"Cantina Paternoster","categoria":"Pub","address":"Contrada Valle del Titolo","latitude":41.00449,"longitude":15.63089,"facebook":"323199528484958","phone":"+390792770224","c":6107},
+{"id":"ov-ac72305759774116","name":"Bar Mood Cafe","categoria":"Caffè","address":"Via Enrico Fermi","latitude":41.00366,"longitude":15.6263,"facebook":"481187175422895","c":6107},
+{"id":"ov-964114f0fefa4350","name":"Il Ponticello","categoria":"Ristorante","address":"Via Foggia","latitude":41.00029,"longitude":15.62929,"tags":["italiana"],"facebook":"155387328140216","phone":"+39097224280","c":6107},
+{"id":"ov-dbd05631ad32429d","name":"La Dolce Vita","categoria":"Bar","address":"Via Foggia, 182","latitude":41.00037,"longitude":15.63142,"facebook":"102820371943379","phone":"+390972207045","c":6107},
+{"id":"osm-n4823482809","name":"Panificio Sportiello","categoria":"Street Food","address":"Via Monteverde","latitude":41.00361,"longitude":15.62545,"facebook":"114988916608098","phone":"+39097223061","c":6107},
+{"id":"ov-147ac3dbdc5a454e","name":"Officina Della Pizza","categoria":"Pizza","address":"Via Rocco Scotellaro 18","latitude":41.00515,"longitude":15.61964,"tags":["pizza"],"phone":"+393338114634","c":6107},
+{"id":"ov-d267d8b945324c48","name":"Di Bernardo Caffè","categoria":"Caffè","address":"Zona P.I.P. - Lotto 9","latitude":41.00442,"longitude":15.62408,"instagramHandle":"dibernardocaffe","websiteURL":"http://www.dibernardocaffe.it/","facebook":"1197145660324240","phone":"+393792981505","c":6107}
+]

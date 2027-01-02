@@ -1,0 +1,8 @@
+[
+{"id":"osm-n1424104325","name":"Bar Lo Fourquin","categoria":"Caffè","latitude":45.59101,"longitude":7.20947,"c":1101},
+{"id":"osm-n1424104327","name":"Hotel Parco Nazionale","categoria":"Ristorante","address":"Frazione Dégioz 160","latitude":45.59229,"longitude":7.20924,"c":1101},
+{"id":"ov-226bcf3468194d93","name":"Albergo Rifugio Bar Ristorante Tetras Lyre","categoria":"Ristorante","address":"Loc. PONT BREUIL (VALSAVARENCHE)","latitude":45.51559,"longitude":7.2059,"instagramHandle":"rifugio_tetraslyre","websiteURL":"http://www.rifugiotetraslyre.it/","facebook":"338323462911272","phone":"+393801851926","c":1101},
+{"id":"osm-n3290454777","name":"Albergo Gran Paradiso","categoria":"Ristorante","address":"Loc. Pont Valsavarenche 25","latitude":45.52431,"longitude":7.20054,"tags":["dehor"],"websiteURL":"https://www.hotelgparadiso.com","c":1101},
+{"id":"osm-n1828051765","name":"Brasserie L'Abro de la leunna","categoria":"Ristorante","address":"Località Degioz, 145","latitude":45.59065,"longitude":7.20925,"tags":["italiana"],"facebook":"421869884618834","phone":"+390165905732","c":1101},
+{"id":"ov-4cac3c9b8c3c4f93","name":"Albergo Rifugio Bar Ristorante Tetras Lyre","categoria":"Ristorante","address":"Località Pont Breuil s.n.c.","latitude":45.52432,"longitude":7.20052,"instagramHandle":"rifugio_tetraslyre","websiteURL":"http://www.rifugiotetraslyre.it","phone":"+393356001921","c":1101}
+]

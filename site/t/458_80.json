@@ -1,0 +1,14 @@
+[
+{"id":"osm-n3826588147","name":"Bar della Posta","categoria":"Caffè","latitude":45.8581,"longitude":8.06286,"c":392},
+{"id":"ov-0577491354a94713","name":"Solivo","categoria":"Ristorante","latitude":45.82714,"longitude":8.08336,"facebook":"229047281257883","phone":"+393456094207","c":320},
+{"id":"ov-1fe00a877a4246c3","name":"Rifugio Alpe Campo di Rimasco","categoria":"Ristorante","latitude":45.85932,"longitude":8.06919,"facebook":"175239833406019","c":392},
+{"id":"ov-a07d9a4acf054d44","name":"Il Laghetto","categoria":"Ristorante","address":"Comune di Alto Sermenza, Via Centro, 10","latitude":45.85975,"longitude":8.06495,"facebook":"845034975581688","phone":"+390163954228","c":392},
+{"id":"osm-n7547711809","name":"Birrificio Z'am Steg","categoria":"Pub","address":"Frazione Casacce","latitude":45.81936,"longitude":8.02596,"websiteURL":"https://www.zamsteg.it/","phone":"+393464947372","c":353},
+{"id":"ov-a876f0919cb14a15","name":"Alpe Campo Rimasco","categoria":"Ristorante","address":"Località Pian della Ratta snc","latitude":45.86294,"longitude":8.05837,"websiteURL":"https://www.alpecamporimasco.it/","facebook":"266280253555571","phone":"+393463519589","c":392},
+{"id":"ov-e702146e938d425d","name":"Alpe Campo Rimasco","categoria":"Ristorante","address":"Località Pian della Ratta snc","latitude":45.85854,"longitude":8.0628,"websiteURL":"https://www.alpecamporimasco.it/","facebook":"266280253555571","phone":"+393463519589","c":392},
+{"id":"ov-e5edf3f1b3264707","name":"BAM - Birrificio Agricolo del Monterosa","categoria":"Pub","address":"SP 299 Frazione Casacce","latitude":45.81945,"longitude":8.02587,"facebook":"511161035651577","phone":"+393313720086","c":353},
+{"id":"osm-n3826729141","name":"Albergo Ristorante Nonaj","categoria":"Ristorante","address":"San Giuseppe Localita' Piemoncucco 1","latitude":45.86616,"longitude":8.02264,"c":392},
+{"id":"osm-n3826588146","name":"Bar-Trattoria La Genzianella","categoria":"Osteria","address":"Via Centro, 8","latitude":45.85842,"longitude":8.06295,"facebook":"866921979987502","phone":"+39016395127","c":392},
+{"id":"osm-n7340157272","name":"Caffè della Mostra","categoria":"Caffè","address":"Via Roma","latitude":45.81553,"longitude":8.03061,"tags":["dehor"],"websiteURL":"http://www.cafedellamostra.it/","facebook":"369749033147884","phone":"+393494946352","c":353},
+{"id":"osm-n7340157273","name":"Unione Molliese","categoria":"Ristorante","address":"Via Roma 20","latitude":45.81563,"longitude":8.03071,"tags":["regionale"],"phone":"+39016377034","c":353}
+]

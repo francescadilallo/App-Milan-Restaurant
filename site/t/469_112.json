@@ -1,0 +1,17 @@
+[
+{"id":"osm-w43136669","name":"Untere Gewingesalm","categoria":"Ristorante","latitude":46.9102,"longitude":11.27719,"hours":[null,null,"09:00-17:00","09:00-17:00","09:00-17:00","09:00-17:00","09:00-17:00"],"c":2712},
+{"id":"osm-n4211039070","name":"Aglsbodenalm","categoria":"Ristorante","latitude":46.94232,"longitude":11.24872,"tags":["regionale"],"phone":"+393471104726","c":2712},
+{"id":"osm-n9917807793","name":"Magdeburger Hütte - Rif. Cremona alla Stua","categoria":"Hamburgheria","latitude":46.97357,"longitude":11.28417,"phone":"+393382428278","c":2652},
+{"id":"osm-w164673945","name":"Stadlalm","categoria":"Ristorante","latitude":46.92344,"longitude":11.25784,"c":2712},
+{"id":"osm-w43082686","name":"Furtalm","categoria":"Ristorante","latitude":46.96496,"longitude":11.29776,"tags":["alm"],"c":2652},
+{"id":"osm-w43131277","name":"Aglsbach (Sennerbodenalm)","categoria":"Ristorante","latitude":46.94235,"longitude":11.24871,"hoursText":"May-Sep","c":2712},
+{"id":"osm-w43131279","name":"Aglsalm","categoria":"Ristorante","latitude":46.94202,"longitude":11.26227,"hoursText":"\"seasonal\"","c":2712},
+{"id":"osm-w43136528","name":"Martalm","categoria":"Ristorante","latitude":46.90945,"longitude":11.25732,"facebook":"129799021059086","c":2712},
+{"id":"osm-w43136529","name":"Obere Gewinges-Alm","categoria":"Ristorante","latitude":46.90918,"longitude":11.26804,"c":2712},
+{"id":"osm-w43137902","name":"Moarerbergalm - Malga Lazzago","categoria":"Ristorante","latitude":46.90049,"longitude":11.22197,"tags":["alpine hut"],"phone":"+393493664532","hoursText":"Jan-Apr; Jun 15-Sep 30","c":2712},
+{"id":"osm-n10648018707","name":"Zum Pfitscher","categoria":"Ristorante","address":"Braunhofe, 2","latitude":46.92001,"longitude":11.29446,"instagramHandle":"zumpfitscher","websiteURL":"https://www.zumpfitscher.it/","facebook":"2149425225088441","phone":"+393793460896","c":2712},
+{"id":"osm-n2755934342","name":"Bäckerei Brunner - Panificio Brunner","categoria":"Panetteria","address":"Maiern - Masseria 3","latitude":46.9209,"longitude":11.28354,"websiteURL":"http://baeckerei-brunner.it","facebook":"304183273116372","phone":"+390472656204","c":2712},
+{"id":"osm-w124154892","name":"Knappenstube","categoria":"Ristorante","address":"Maiern 48","latitude":46.92865,"longitude":11.2713,"instagramHandle":"knappen.stube","websiteURL":"https://www.knappenstube.com/","phone":"+393666258363","c":2712},
+{"id":"ov-f993cb19a55e43de","name":"Pizzeria Lounge Bar Schneeberg","categoria":"Pizza","address":"Maiern, 22","latitude":46.92224,"longitude":11.2809,"tags":["pizza"],"instagramHandle":"hotelschneeberg","websiteURL":"http://www.schneeberg.it/","facebook":"1381732758765042","phone":"+390472656949","c":2712},
+{"id":"ov-71458bdd12c94364","name":"Stadlalm - Ridnaun 1.630 müM","categoria":"Ristorante","address":"Masseria, 43","latitude":46.92233,"longitude":11.28092,"facebook":"318293772388556","phone":"+393488309759","c":2712}
+]

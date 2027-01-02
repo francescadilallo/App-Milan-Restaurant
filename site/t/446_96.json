@@ -1,0 +1,10 @@
+[
+{"id":"osm-n4026156649","name":"Osteria Ponte Lecca","categoria":"Pizza","address":"Località Ponte Lecca 60","latitude":44.60249,"longitude":9.63547,"tags":["pizza","italiana","gelato","breakfast","pasta","insalate"],"facebook":"701907533192178","phone":"+390525757200","hours":[null,"07:30-23:00","07:30-23:00","07:30-23:00","07:30-23:00","07:30-23:00","07:30-23:00"],"c":3698},
+{"id":"osm-n6700535743","name":"Ristorante Bar Monte Lama","categoria":"Ristorante","address":"3","latitude":44.68608,"longitude":9.64826,"phone":"+390523916147","c":3667},
+{"id":"ov-2320b4a98427455f","name":"Riverside Wine Truck","categoria":"Vineria","address":"Località Fornace, 172","latitude":44.63303,"longitude":9.66013,"instagramHandle":"riverside_wine_truck","websiteURL":"http://www.riversidewinetruck.it/","facebook":"1014333191770500","phone":"+393513771264","c":3697},
+{"id":"ov-6dc4fc5125024d1b","name":"Trattoria Figoni","categoria":"Osteria","address":"Località Montereggio, 1","latitude":44.65307,"longitude":9.60345,"tags":["italiana"],"facebook":"152332588208698","phone":"+390523919108","c":3667},
+{"id":"ov-07c313c13d70421e","name":"Trattoria Pane E Vino","categoria":"Vineria","address":"Località Ponteceno 4","latitude":44.60255,"longitude":9.63063,"phone":"+39052587118","c":3698},
+{"id":"ov-1477bfa7b8f148e0","name":"La Grotta","categoria":"Ristorante","address":"Località Teruzzi 16","latitude":44.69597,"longitude":9.68915,"tags":["italiana"],"c":3676},
+{"id":"ov-ca22f449ae5a419c","name":"Dancing Lo Smeraldo","categoria":"Ristorante","address":"Viale Europa, 128","latitude":44.69621,"longitude":9.60035,"facebook":"418885051464478","phone":"+390523916108","c":3667},
+{"id":"osm-n4352417785","name":"Pizzeria trattoria Bonjour","categoria":"Pizza","address":"viale Europa 33","latitude":44.69687,"longitude":9.60157,"c":3667}
+]

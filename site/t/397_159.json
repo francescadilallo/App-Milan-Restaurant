@@ -1,0 +1,19 @@
+[
+{"id":"osm-n2350116990","name":"Ristorante La Costa","categoria":"Ristorante","latitude":39.79745,"longitude":15.91083,"c":6276},
+{"id":"osm-n2350116993","name":"Ristorante Golden Park Ranch","categoria":"Ristorante","latitude":39.79759,"longitude":15.91182,"c":6276},
+{"id":"ov-d2531cead2a84584","name":"Cos'e pazz","categoria":"Ristorante","address":"Piazza Piave","latitude":39.75625,"longitude":15.91181,"facebook":"111013530686166","c":6336},
+{"id":"ov-ac92d4a47876486b","name":"Panificio Germano","categoria":"Panetteria","address":"Via Antonio Gramsci 6 A","latitude":39.76008,"longitude":15.90627,"phone":"+39098560205","c":6336},
+{"id":"ov-17b661c05abf4044","name":"Ristorante Pizzeria B&B \"LaCosta\"","categoria":"Pizza","address":"Via Costa Del Mulino","latitude":39.79749,"longitude":15.91102,"tags":["pizza"],"instagramHandle":"lacosta.ristaffittacamere","websiteURL":"http://lacostaaffittacamere.it/","facebook":"341786642829749","phone":"+393312121318","c":6276},
+{"id":"ov-bcf6e928147f48cd","name":"Panificio Del Castello di Laino Francesco","categoria":"Panetteria","address":"Via Giuseppe Ziccarelli","latitude":39.79897,"longitude":15.90555,"phone":"+39098524129","c":6276},
+{"id":"ov-7c9319f9923744ab","name":"Kalakala","categoria":"Pub","address":"Via Oreste Dito 17","latitude":39.75664,"longitude":15.91439,"websiteURL":"http://www.kala-kala.it/","phone":"+393332797159","c":6336},
+{"id":"ov-4225ff7548b54d3d","name":"U Catuvu","categoria":"Ristorante","address":"Via Pampanara","latitude":39.75584,"longitude":15.91203,"facebook":"342317359237884","phone":"+393289092626","c":6336},
+{"id":"osm-n4406887579","name":"Pub Bar Trinità","categoria":"Bar","address":"Via Roma","latitude":39.75789,"longitude":15.91303,"instagramHandle":"pub_birreria_trinita_2.0","websiteURL":"https://bit.ly/35oYH6H","facebook":"712224698817859","phone":"+393807413603","c":6336},
+{"id":"osm-n4408526276","name":"Panificio","categoria":"Panetteria","address":"Via Roma","latitude":39.75876,"longitude":15.91256,"c":6336},
+{"id":"osm-n4408528166","name":"Pizzeria","categoria":"Pizza","address":"Via Roma","latitude":39.75879,"longitude":15.91266,"c":6336},
+{"id":"ov-ae61748af0f64051","name":"Mille Voglie Pasticceria","categoria":"Pasticceria","address":"Via Roma","latitude":39.75747,"longitude":15.91302,"facebook":"566358876895130","c":6336},
+{"id":"ov-df233d8699ac4f76","name":"Mille Voglie Pasticceria","categoria":"Pasticceria","address":"Via Roma","latitude":39.76049,"longitude":15.90724,"facebook":"566358876895130","c":6336},
+{"id":"ov-0c2a2431f24e4a21","name":"Bar Paris","categoria":"Bar","address":"Via Roma, 14","latitude":39.75684,"longitude":15.91251,"instagramHandle":"barparisverbicaro","facebook":"2055572138093885","phone":"+393387487123","c":6336},
+{"id":"ov-b1ac238dc780452c","name":"Tre80 Food and Drink","categoria":"Ristorante","address":"Via Roma, 151","latitude":39.75881,"longitude":15.91236,"facebook":"157557688034796","phone":"+393273681941","c":6336},
+{"id":"ov-f46a025430254e1d","name":"Bar Paninoteca Pennetteria Black Out","categoria":"Pub","address":"Via Roma, 207","latitude":39.75887,"longitude":15.90889,"facebook":"881893961914931","phone":"+393385487861","c":6336},
+{"id":"ov-5761c423b1224b9a","name":"Pizza Pazza","categoria":"Pizza","address":"Via Roma, 78","latitude":39.75878,"longitude":15.91269,"tags":["pizza"],"facebook":"235437443324093","phone":"+393454033948","c":6336}
+]

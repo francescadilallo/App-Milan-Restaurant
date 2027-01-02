@@ -1,0 +1,8 @@
+[
+{"id":"osm-n11948524987","name":"La Cianalote","categoria":"Pizza","address":"Borgo Tredolo, 185","latitude":46.39424,"longitude":12.67301,"tags":["pizza","panini"],"facebook":"1674742529511222","phone":"+393882545439","hours":["08:00-13:00,17:00-22:00","08:00-13:00,17:00-22:00","08:00-13:00,17:00-22:00","08:00-13:00,17:00-22:00","08:00-13:00,17:00-22:00","08:00-13:00,17:00-22:00",null],"c":3524},
+{"id":"osm-n11948524989","name":"Al Pino","categoria":"Ristorante","latitude":46.39313,"longitude":12.67016,"c":3524},
+{"id":"osm-n3726029097","name":"Panificio Pasticceria Nassivera Boris","categoria":"Pasticceria","address":"202","latitude":46.39404,"longitude":12.67139,"instagramHandle":"dolci_mandi","websiteURL":"https://dolcimandi.it/","phone":"+39043387027","c":3524},
+{"id":"osm-n11948524990","name":"Al Campanile","categoria":"Pizza","address":"Borgo Baselia 20","latitude":46.3929,"longitude":12.66985,"tags":["pizza"],"phone":"+393404977696","c":3524},
+{"id":"osm-n14087801637","name":"Agriturismo La Palote","categoria":"Ristorante","address":"Località Miezevie","latitude":46.39623,"longitude":12.62947,"tags":["regionale","dehor"],"websiteURL":"https://www.lapalote.it","phone":"+393279289098","c":3524},
+{"id":"osm-n11948524986","name":"Alle Alpi","categoria":"Pizza","address":"Via, Borgo Tredolo, 158","latitude":46.39441,"longitude":12.67337,"tags":["pizza","caffetteria","italiana"],"facebook":"112303835497645","phone":"+39043387013","c":3524}
+]

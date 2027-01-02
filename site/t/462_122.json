@@ -1,0 +1,19 @@
+[
+{"id":"osm-n5284237933","name":"Jessy Pub","categoria":"Pub","address":"Via Fortogna, 133","latitude":46.22687,"longitude":12.28767,"facebook":"271726932881878","phone":"+390437573180","hours":["11:30-14:00","11:00-14:00,16:00-02:00","11:00-14:00,16:00-02:00","11:00-14:00,16:00-02:00","11:00-14:00,16:00-02:00","11:00-02:00","11:00-02:00"],"holidayHours":"off","c":3191},
+{"id":"osm-n9462547223","name":"Zama's Bar","categoria":"Caffè","address":"Via Roma, 126","latitude":46.26648,"longitude":12.29978,"websiteURL":"https://zamas-bar.eatbu.com/","facebook":"2082388798462449","phone":"+390437770597","c":3191,"hours":[null,"07:00-01:00","07:00-01:00","07:00-01:00","07:00-01:00","07:00-01:00","07:00-01:00"],"hoursFrom":"site"},
+{"id":"osm-n2490194660","name":"Birroteca","categoria":"Caffè","latitude":46.26252,"longitude":12.29829,"c":3191},
+{"id":"osm-n5804348494","name":"My Chef","categoria":"Caffè","latitude":46.20228,"longitude":12.28827,"c":3167},
+{"id":"osm-n281265837","name":"Trattoria Mezzo canale da Ninetta","categoria":"Osteria","address":"Localita' Mezzocanale, 22","latitude":46.29534,"longitude":12.23665,"facebook":"766291736833191","phone":"+39043778240","c":3191},
+{"id":"ov-d705bd4d8a2840b2","name":"In Autogril","categoria":"Caffè","address":"Località Cadola","latitude":46.20209,"longitude":12.2884,"facebook":"115911078503041","c":3167},
+{"id":"osm-n1383481863","name":"Ristorante Pizzeria \"Quattro valli\"","categoria":"Pizza","address":"Località Faè, 22","latitude":46.24845,"longitude":12.29845,"tags":["italiana"],"facebook":"102488921842522","phone":"+390437760018","c":3191},
+{"id":"osm-n4359427289","name":"Vanilla","categoria":"Caffè","address":"Piazza Umberto I 7","latitude":46.26823,"longitude":12.29994,"tags":["caffetteria","pastry","dehor"],"phone":"+393407308658","c":3191},
+{"id":"ov-ee1b1f70e1224bda","name":"Hotel Dal Cogo","categoria":"Ristorante","address":"Piazza.Za Martiri della Libertà 9","latitude":46.26593,"longitude":12.29968,"websiteURL":"http://www.albergoristorantedalcogo.com","phone":"+390437472006","c":3191},
+{"id":"ov-fbf21c790beb4241","name":"Bistro 51","categoria":"Bar","address":"Strada Statale 51 di Alemagna","latitude":46.22742,"longitude":12.28889,"facebook":"107892811879776","phone":"+390402650811","c":3191},
+{"id":"osm-n1383481862","name":"Ristorante Pizzeria \"Pulcinella\"","categoria":"Pizza","address":"Via Fae', 30","latitude":46.23954,"longitude":12.29512,"tags":["italiana"],"phone":"+390437772303","c":3191},
+{"id":"ov-7dcd0beadc414de8","name":"Pizzeria Ristorante Pulcinella","categoria":"Pizza","address":"Via Faè 30","latitude":46.24916,"longitude":12.29837,"phone":"+390437772303","c":3191},
+{"id":"ov-5e54daf3182b4ae5","name":"Hotel Ristorante 4V","categoria":"Ristorante","address":"Via Faè, 22","latitude":46.24844,"longitude":12.29844,"facebook":"101197298458032","phone":"+390437770370","c":3191},
+{"id":"ov-c3d6e8e9c9a8458c","name":"Bar De Bona Claudio Elvezio","categoria":"Bar","address":"Via Igne, 1","latitude":46.26498,"longitude":12.27776,"facebook":"1984576885110493","phone":"+390437770210","c":3191},
+{"id":"ov-4188d18ba21444b4","name":"Debora La tipa delle torte","categoria":"Panetteria","address":"Via Igne, 129","latitude":46.26496,"longitude":12.27659,"facebook":"136324669564866","phone":"+393401589396","c":3191},
+{"id":"ov-d658c3e61d394136","name":"Il Gelato di Mauro da Cas","categoria":"Gelateria","address":"Via Roma 110","latitude":46.2669,"longitude":12.29978,"phone":"+390437772221","c":3191},
+{"id":"ov-6c84770e21734da1","name":"Malga Palughet nuova gestione","categoria":"Ristorante","address":"loc Palughet,Caiada,Longarone (Bl)","latitude":46.22227,"longitude":12.20807,"facebook":"129630303570334","phone":"+393665372799","c":3140}
+]

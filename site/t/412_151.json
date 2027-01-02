@@ -1,0 +1,16 @@
+[
+{"id":"ov-e154aeb4737849fc","name":"Perla di Greci","categoria":"Ristorante","address":"Contrada Brecciale, 5","latitude":41.23207,"longitude":15.157,"websiteURL":"http://www.perladigreci.it","phone":"+390825867136","c":5184,"hours":["08:00-13:00,15:00-19:00","08:00-13:00,15:00-19:00","08:00-13:00,15:00-19:00","08:00-13:00,15:00-19:00","08:00-13:00,15:00-19:00","08:00-13:00,15:00-19:00","08:00-13:00"],"hoursFrom":"site"},
+{"id":"osm-n6407677977","name":"Panificio","categoria":"Panetteria","latitude":41.23227,"longitude":15.1673,"c":5240},
+{"id":"ov-61e61de91c4b4699","name":"Taverna Vitoli","categoria":"Pizza","address":"Camporeale","latitude":41.20346,"longitude":15.1068,"tags":["pizza"],"facebook":"1764279697221105","phone":"+393347615150","c":5152},
+{"id":"ov-165a1e1a62d849b4","name":"Antica Tuticum","categoria":"Ristorante","address":"Contrada Camporeale 78","latitude":41.23862,"longitude":15.11033,"tags":["italiana"],"phone":"+393389722745","c":5152},
+{"id":"ov-a7d53dff467d4c04","name":"Bar Sole","categoria":"Bar","address":"Corso Vittorio Emanuele, 95","latitude":41.22859,"longitude":15.18066,"facebook":"854107984972752","phone":"+393296185047","c":5240},
+{"id":"ov-5c739864b8d946cf","name":"La Taverna Delle Monache","categoria":"Ristorante","address":"Ss90, 3","latitude":41.21813,"longitude":15.15816,"facebook":"116101005207183","phone":"+393394506251","c":5152},
+{"id":"ov-a099cec8942e4d84","name":"Panificio Trancucci Carmine","categoria":"Panetteria","address":"Via A. Moro 11","latitude":41.22715,"longitude":15.17994,"phone":"+390825867363","c":5240},
+{"id":"ov-12050622d70d4aad","name":"Al Ritrovo","categoria":"Ristorante","address":"Via America, 1","latitude":41.22783,"longitude":15.18077,"tags":["italiana"],"facebook":"597402883757074","phone":"+390825867197","c":5240},
+{"id":"ov-e4bd3e1b34f140c8","name":"Pizzeria Tajuri","categoria":"Pizza","address":"Via Giuseppe Garibaldi, 18","latitude":41.24882,"longitude":15.17078,"tags":["pizza"],"facebook":"1408669509356393","phone":"+393398265909","c":5184},
+{"id":"ov-819b29453b7f4741","name":"Santoro Giuseppe Panificio","categoria":"Panetteria","address":"Via Nazionale","latitude":41.22707,"longitude":15.17963,"phone":"+390825881451","c":5240},
+{"id":"ov-e76b5820ce7542cc","name":"Panificio Maraia","categoria":"Panetteria","address":"Via Nazionale Scalo, Savignano Irpino, AV 83030, Via Nazionale, 16","latitude":41.2304,"longitude":15.16268,"facebook":"210439392464034","phone":"+390825867041","c":5184},
+{"id":"ov-b717cdc2b76c42a9","name":"Panificio Fratelli Cardinale","categoria":"Panetteria","address":"Via Nazionale, 4","latitude":41.22867,"longitude":15.1814,"facebook":"419320468186359","phone":"+390825867019","c":5240},
+{"id":"ov-025ab03ebc4e4fa6","name":"Bar24","categoria":"Pub","address":"Via Nazionale, 59","latitude":41.22836,"longitude":15.1798,"facebook":"600853226657508","phone":"+390825867612","c":5240},
+{"id":"ov-ff7c0a208e8a48dc","name":"Bar del Corso","categoria":"Bar","address":"Via Scanderberg, 13","latitude":41.24954,"longitude":15.16928,"facebook":"1815779778654544","phone":"+390825803711","c":5184}
+]

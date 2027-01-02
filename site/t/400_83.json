@@ -1,0 +1,9 @@
+[
+{"id":"osm-n1889770386","name":"Bar gelateria La tana delle lepri","categoria":"Gelateria","address":"Lungomare Mesu 'e Turris 1","latitude":40.03328,"longitude":8.39972,"tags":["gelato"],"facebook":"1741181852825990","phone":"+393520180911","hours":["00:00-01:00,06:00-24:00","00:00-01:00,06:00-24:00","00:00-01:00,06:00-24:00","00:00-01:00,06:00-24:00","00:00-01:00,06:00-24:00","00:00-01:00,06:00-24:00","00:00-01:00,06:00-24:00"],"c":7718},
+{"id":"osm-n1889770497","name":"Chiosco bar Fenu Davide Daniele","categoria":"Caffè","latitude":40.03328,"longitude":8.39737,"c":7718},
+{"id":"osm-n2903905994","name":"Baia Blu","categoria":"Ristorante","latitude":40.03111,"longitude":8.38978,"c":7718},
+{"id":"osm-n4295111747","name":"Bar Lo Scivolo","categoria":"Caffè","latitude":40.0322,"longitude":8.39527,"c":7718},
+{"id":"osm-n2913818779","name":"Pizzeria Lepori","categoria":"Pizza","address":"Lungomare 1","latitude":40.03336,"longitude":8.39972,"tags":["italiana","pizza"],"phone":"+39078352005","c":7718},
+{"id":"osm-n2913805701","name":"La Pagoda","categoria":"Ristorante","address":"Mandriola, Piazza Chiesa","latitude":40.03491,"longitude":8.39917,"tags":["italiana"],"facebook":"146374125799959","phone":"+393478464272","c":7718},
+{"id":"osm-n2708792365","name":"Il Pescatore Ittiturismo","categoria":"Ristorante","address":"Via Zinnibiri 34","latitude":40.0329,"longitude":8.39526,"tags":["pesce"],"facebook":"228381423880279","phone":"+393791303147","c":7718}
+]

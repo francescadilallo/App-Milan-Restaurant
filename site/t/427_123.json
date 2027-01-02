@@ -1,0 +1,16 @@
+[
+{"id":"osm-n10807037806","name":"Circolo Morre","categoria":"Caffè","latitude":42.70879,"longitude":12.34361,"c":4469},
+{"id":"osm-n13946106611","name":"Circolo Ricreativo Acqualoreto","categoria":"Caffè","latitude":42.72762,"longitude":12.33589,"tags":["dehor"],"c":4469},
+{"id":"osm-n2452673998","name":"Agrincontri","categoria":"Ristorante","latitude":42.79654,"longitude":12.30495,"tags":["regionale"],"c":4432},
+{"id":"ov-36aa906f4611428c","name":"Trattoria Pisello","categoria":"Osteria","latitude":42.74937,"longitude":12.32881,"tags":["italiana"],"facebook":"1824883411058404","phone":"+390744958237","c":4469},
+{"id":"ov-cd176e47c31147b9","name":"Kairos Restaurant e Kafe","categoria":"Ristorante","address":"Frazione Izzalini, 21","latitude":42.73512,"longitude":12.36857,"tags":["italiana"],"instagramHandle":"kairoskafe","facebook":"103360643332250","phone":"+390758853204","c":4455},
+{"id":"osm-n9681129253","name":"Monastero Santa Margherita Wedding","categoria":"Ristorante","address":"Hotel Bramante, Circonvallazione Orvietana, 48 C/O, Circonvallazione Orvietana, 48","latitude":42.77791,"longitude":12.39873,"instagramHandle":"monastero_santa_margherita","websiteURL":"https://monasterosantamargherita.com/","facebook":"1759126724404102","phone":"+393384195703","c":4455},
+{"id":"osm-n2455467765","name":"Trattoria Cibocchi","categoria":"Osteria","address":"Localita' Pontemartino, 67","latitude":42.76827,"longitude":12.3843,"tags":["accessibile"],"websiteURL":"https://www.trattoriacibocchi.it/","facebook":"1784371861814072","phone":"+390758945425","c":4455},
+{"id":"ov-2609a55c56ad423e","name":"Trattoria Cibocchi","categoria":"Osteria","address":"Località Pontemartino 67","latitude":42.76511,"longitude":12.3577,"websiteURL":"https://www.trattoriacibocchi.it","facebook":"1784371861814072","phone":"+390758945425","c":4455},
+{"id":"osm-w1084935956","name":"Ristorante Quadro","categoria":"Ristorante","address":"Località Quadro, 8","latitude":42.78164,"longitude":12.31353,"tags":["dehor","accessibile"],"facebook":"337692089706589","phone":"+390758945702","c":4455},
+{"id":"ov-64e95d2b71684a3e","name":"Osteria La Cruccola","categoria":"Street Food","address":"Piazza Bernardi 8","latitude":42.70988,"longitude":12.34446,"phone":"+390744958324","c":4469},
+{"id":"osm-n10801379342","name":"Osteria la Cruccola","categoria":"Osteria","address":"Piazza Giorgio Bernardi, 8","latitude":42.72789,"longitude":12.3356,"facebook":"100103881378212","phone":"+393467705883","c":4469},
+{"id":"osm-n10807037807","name":"Uva Passera","categoria":"Bar","address":"Via della Maestà, 27","latitude":42.70862,"longitude":12.34349,"facebook":"296518914425193","phone":"+393386908575","c":4469},
+{"id":"ov-e1c5504863b243ce","name":"Ristorante Rosa Dei Venti","categoria":"Ristorante","address":"Vocabolo Crocefisso, 3","latitude":42.74996,"longitude":12.39242,"tags":["italiana"],"facebook":"109498839154653","phone":"+390758942118","c":4455},
+{"id":"ov-4d48348c56df44ea","name":"Ristorante Da Rosary","categoria":"Ristorante","address":"Vocabolo Il Castello 28","latitude":42.7808,"longitude":12.37516,"phone":"+39075887364","c":4455}
+]

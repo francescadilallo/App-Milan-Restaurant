@@ -1,0 +1,7 @@
+[
+{"id":"ov-399dc3ce04cb40af","name":"Il Granaio","categoria":"Pizza","address":"Via Alfonso la Marmora, 1","latitude":37.80467,"longitude":13.63804,"tags":["pizza"],"websiteURL":"http://www.ristorantegranaio.eu","facebook":"564056640344547","phone":"+390918245009","c":6604},
+{"id":"ov-5c5aa20ba0c74940","name":"Bar Bilico del Signorino","categoria":"Panetteria","address":"Via Giuseppe Garibaldi, 2","latitude":37.80484,"longitude":13.63919,"facebook":"130991373756827","phone":"+390918215959","c":6604},
+{"id":"ov-82158a68b5034834","name":"Il Bilico","categoria":"Ristorante","address":"Via Giuseppe Garibaldi, 2","latitude":37.80397,"longitude":13.63707,"facebook":"471274236549039","phone":"+393408245206","c":6604},
+{"id":"ov-38a449809c984094","name":"Briciole di Tradizione","categoria":"Pizza","address":"Via Umberto I, 20","latitude":37.80443,"longitude":13.63924,"tags":["pizza"],"facebook":"bricioleditradizionerocca","phone":"+393246377479","c":6604},
+{"id":"ov-0e5a26693af64d81","name":"Bar Centrale Di Farruggia Angelo","categoria":"Caffè","address":"Via Umberto I, 31","latitude":37.80524,"longitude":13.63884,"facebook":"698627253615114","phone":"+390918215069","c":6604}
+]

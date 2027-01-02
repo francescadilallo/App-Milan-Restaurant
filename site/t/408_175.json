@@ -1,0 +1,15 @@
+[
+{"id":"osm-n11013423077","name":"Baretto Lido Morelli","categoria":"Caffè","latitude":40.81104,"longitude":17.52343,"c":5955},
+{"id":"osm-n1401336986","name":"al Rodos","categoria":"Bar","latitude":40.80007,"longitude":17.5507,"c":5955},
+{"id":"osm-n5564980095","name":"Gesti.va Beach","categoria":"Ristorante","latitude":40.80397,"longitude":17.54471,"c":5955},
+{"id":"osm-n5867115947","name":"Ristorante Garden Pizzeria","categoria":"Pizza","latitude":40.80177,"longitude":17.54593,"tags":["italiana","pizza","dehor"],"c":5955},
+{"id":"ov-b2606cc1f3714ab9","name":"El Cohiba","categoria":"Bar","address":"Contrada Fiume Morelli","latitude":40.80921,"longitude":17.52479,"instagramHandle":"elcohibaostuni","websiteURL":"http://www.elcohibaostuni.it/","facebook":"390540621068059","phone":"+393383224611","c":5955},
+{"id":"ov-38e1d0b7d79545e2","name":"Bosco Verde","categoria":"Bar","address":"Contrada Pilone","latitude":40.80586,"longitude":17.53513,"instagramHandle":"boscoverde_","websiteURL":"http://www.lidoboscoverde.it/","facebook":"216460781702859","phone":"+393317674008","c":5955},
+{"id":"ov-9e555033a5f94454","name":"Lido Stella Beach","categoria":"Ristorante","address":"Contrada Pilone 1, Zona Lido Stella","latitude":40.80319,"longitude":17.54296,"tags":["italiana"],"instagramHandle":"lidostellabeach","websiteURL":"http://www.lidostellabeach.com/","facebook":"184087491645886","phone":"+393898572460","c":5955},
+{"id":"osm-n1861701624","name":"Bosco verde","categoria":"Caffè","address":"Contrada Pilone, Via del Procaccia","latitude":40.80832,"longitude":17.52999,"instagramHandle":"boscoverde_","websiteURL":"https://www.lidoboscoverde.it/","facebook":"499397150151858","phone":"+393317674008","c":5955},
+{"id":"ov-db5cd6c799b1408b","name":"Juniperus Rosamarina","categoria":"Ristorante","address":"Rosamarina Zona Pontile","latitude":40.80193,"longitude":17.54801,"tags":["italiana"],"facebook":"106333984473987","phone":"+393487885435","c":5955},
+{"id":"ov-06b00423958149b1","name":"SantoCielo","categoria":"Bar","address":"Via Appia antica","latitude":40.81694,"longitude":17.50739,"websiteURL":"https://santocielostuni.it/","facebook":"109562635091917","phone":"+393701571781","c":5950},
+{"id":"ov-d229eac2553c45e6","name":"We Up Beach Club","categoria":"Ristorante","address":"Via Max Scharter, snc","latitude":40.80018,"longitude":17.55077,"facebook":"2425873960991834","phone":"+393245626350","c":5955},
+{"id":"ov-6a8fe72dbd3748dc","name":"Nomade Ostuni","categoria":"Ristorante","address":"Via del Procaccia","latitude":40.80806,"longitude":17.52983,"websiteURL":"https://xceed.me/","facebook":"108763981870447","phone":"+393474570894","c":5955},
+{"id":"osm-w1489668221","name":"LullaBay","categoria":"Bar","address":"Via del Procaccia C/Da Pilone","latitude":40.8079,"longitude":17.52876,"tags":["dehor","accessibile"],"instagramHandle":"lido_lullabay","websiteURL":"https://www.lullabay.it/","facebook":"123849106534065","phone":"+393703022754","c":5955}
+]

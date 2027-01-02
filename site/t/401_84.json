@@ -1,0 +1,12 @@
+[
+{"id":"osm-n1369020826","name":"Ristorante Pizzeria Su Riu","categoria":"Pizza","latitude":40.10581,"longitude":8.49023,"tags":["pizza"],"c":7683},
+{"id":"osm-n5196332088","name":"Agriturismo Pittinuri","categoria":"Ristorante","latitude":40.11076,"longitude":8.49467,"tags":["regionale"],"phone":"+393478584089","c":7683},
+{"id":"osm-n5197551531","name":"Agriturismo Pedramanna","categoria":"Ristorante","latitude":40.14984,"longitude":8.47862,"tags":["regionale"],"phone":"+393495511354","c":7683},
+{"id":"osm-w114146044","name":"Hotel Ristorante Pizzeria La Scogliera","categoria":"Pizza","address":"Corso Alagon","latitude":40.10392,"longitude":8.49083,"tags":["italiana","pizza"],"facebook":"611971408913387","phone":"+39078538231","c":7683},
+{"id":"osm-n1293448867","name":"Bar Ristorante Asterix","categoria":"Pizza","address":"Corso Alagon, Snc","latitude":40.10477,"longitude":8.4921,"tags":["italiana","pizza"],"facebook":"144883819045454","phone":"+393425778338","c":7683},
+{"id":"ov-860a348a02ab4ede","name":"PachaMama","categoria":"Pizza","address":"Corso Alagon, Snc","latitude":40.10481,"longitude":8.49208,"tags":["pizza"],"facebook":"144883819045454","phone":"+393383838772","c":7683},
+{"id":"osm-n1863159067","name":"Bar Cornus","categoria":"Pub","address":"Corso Leonardo Alagon 44","latitude":40.10401,"longitude":8.49163,"facebook":"947137308678499","phone":"+393293921483","c":7683},
+{"id":"ov-9f6bb9922bc3482c","name":"Agriturismo Pittinuri","categoria":"Ristorante","address":"Località Corconeddu","latitude":40.10257,"longitude":8.49419,"tags":["italiana"],"instagramHandle":"agripittinuri","websiteURL":"https://agriturismopittinuri.it/","facebook":"454936515285294","phone":"+39078538314","c":7683},
+{"id":"osm-n1293448625","name":"Chiosco Manca","categoria":"Caffè","address":"Via Funtana e Mare, 8","latitude":40.10506,"longitude":8.48987,"facebook":"1731779990442673","phone":"+393475511071","c":7683},
+{"id":"osm-n1367812341","name":"Panificio Murtas","categoria":"Panetteria","address":"Via Salamedu, 15","latitude":40.10214,"longitude":8.49432,"facebook":"580343735478692","phone":"+39078538144","c":7683}
+]

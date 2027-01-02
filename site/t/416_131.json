@@ -1,0 +1,15 @@
+[
+{"id":"osm-w46257949","name":"Angolo di Paradiso","categoria":"Ristorante","latitude":41.6705,"longitude":13.1239,"tags":["regionale"],"hours":["00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00"],"holidayHours":"00:00-24:00","c":4855},
+{"id":"osm-w484864328","name":"Bar Gold Strike","categoria":"Caffè","latitude":41.68672,"longitude":13.1431,"c":4855},
+{"id":"osm-w66454475","name":"Autogrill La Macchia Ovest","categoria":"Street Food","latitude":41.68574,"longitude":13.18729,"c":4788},
+{"id":"ov-9f381ee3f5df402b","name":"Area Servizio La Macchia Ovest","categoria":"Caffè","latitude":41.68588,"longitude":13.18736,"facebook":"1605023279577546","c":4788},
+{"id":"osm-w66454467","name":"Autogrill La Macchia Est","categoria":"Street Food","address":"A1 Km, 610","latitude":41.68677,"longitude":13.18912,"instagramHandle":"autogrill","websiteURL":"http://www.autogrill.it/","facebook":"137066286343018","phone":"+390775768098","c":4788},
+{"id":"ov-ef199a60526c45c3","name":"Il Forno Antichi Sapori","categoria":"Panetteria","address":"Contrada, Via Fonte Caviglia, 3A","latitude":41.67123,"longitude":13.14038,"facebook":"2207293606248584","phone":"+393286762358","c":4855},
+{"id":"osm-n5191352112","name":"Welcome Area \"Alceste\"","categoria":"Ristorante","address":"Via F. Turati","latitude":41.65599,"longitude":13.10499,"tags":["regionale"],"facebook":"112184771934270","phone":"+393339865654","c":4673},
+{"id":"ov-c8834f8f7cae4c70","name":"Il Cavallino Restaurant & Lounge","categoria":"Cocktail Bar","address":"Via Filippo Turati, 69","latitude":41.65548,"longitude":13.1087,"facebook":"666082966869383","phone":"+393483882466","c":4673},
+{"id":"ov-8c05d92656684fc7","name":"Dolceria Valmont","categoria":"Caffè","address":"Via Frattarotonda Vado Largo, 17B","latitude":41.69864,"longitude":13.13075,"facebook":"100867041341214","phone":"+3907751830311","c":4788},
+{"id":"ov-869497bf086c4e4c","name":"Almala Pub","categoria":"Pub","address":"Via Piagge 20","latitude":41.67214,"longitude":13.14727,"phone":"+393401721703","c":4855},
+{"id":"ov-1ae40d5a2e3c485f","name":"La Taverna Borgo Antico","categoria":"Ristorante","address":"Via Pietra Rea, 16","latitude":41.67144,"longitude":13.1473,"tags":["italiana"],"facebook":"1571659976394791","phone":"+393277342256","c":4855},
+{"id":"ov-e22e986c08fa485d","name":"Franchi","categoria":"Bar","address":"Via Roma, 22","latitude":41.63837,"longitude":13.19694,"websiteURL":"http://barfranca.placeweb.site","facebook":"249688148757383","phone":"+390775229000","c":4827},
+{"id":"ov-ba67aabfbafe4ef6","name":"Panificio Pane Dolci e. Fantasia","categoria":"Panetteria","address":"strada provinciale 168 km 0, 700","latitude":41.68791,"longitude":13.13703,"facebook":"602546953270091","phone":"+390775741836","c":4855}
+]

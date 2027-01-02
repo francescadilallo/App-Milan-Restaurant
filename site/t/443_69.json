@@ -1,0 +1,9 @@
+[
+{"id":"ov-bddd095d816040a4","name":"Passaggio Alpino","categoria":"Ristorante","address":"Argentera 21","latitude":44.39635,"longitude":6.93723,"websiteURL":"https://passaggioalpino.it/","facebook":"1030482116964901","phone":"+393333339678","c":486},
+{"id":"ov-fde7589710eb4165","name":"Rifugio Becchi Rossi","categoria":"Ristorante","address":"Fraz Di Ferrere","latitude":44.35863,"longitude":6.95495,"instagramHandle":"becchirossirifugio","websiteURL":"http://www.rifugiobecchirossi.com","facebook":"132898003426642","phone":"+39017196715","c":486},
+{"id":"osm-n5124096541","name":"Pasticceria Cremeria Bruno","categoria":"Pasticceria","address":"Via Dietro I Bari 2 C","latitude":44.38064,"longitude":6.9679,"tags":["dehor"],"phone":"+39017196759","c":486},
+{"id":"ov-339330c0ada849df","name":"Trattoria Da Mo","categoria":"Osteria","address":"Via Maestra 36","latitude":44.37922,"longitude":6.96966,"websiteURL":"https://trattoria-da-mo.it/","phone":"+393510384949","c":486},
+{"id":"ov-fcf0069881fb40f6","name":"Grizzly","categoria":"Ristorante","address":"Via Nazionale","latitude":44.37788,"longitude":6.97034,"facebook":"104451585753535","phone":"+393713237255","c":486},
+{"id":"ov-db6192262b99431b","name":"Pizzeria Drago Verde","categoria":"Pizza","address":"Via del Chiot 14","latitude":44.3815,"longitude":6.96897,"tags":["pizza"],"phone":"+393917196758","c":486},
+{"id":"ov-f04256f618ec4264","name":"Bar Ristorante del Lago - Colle della Maddalena","categoria":"Ristorante","address":"via nazionale Argentera CN","latitude":44.37788,"longitude":6.97034,"facebook":"990214384322955","phone":"+393397483355","c":486}
+]

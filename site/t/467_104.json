@@ -1,0 +1,11 @@
+[
+{"id":"osm-n2318101415","name":"Cafe Uina","categoria":"Caffè","latitude":46.7058,"longitude":10.47268,"c":2688},
+{"id":"osm-n286834621","name":"Schliniger Alm - Malga Slingia","categoria":"Ristorante","latitude":46.72018,"longitude":10.45335,"tags":["regionale"],"facebook":"2279944098998630","phone":"+393480356820","c":2688},
+{"id":"osm-n7101145685","name":"Skihütte Rojen","categoria":"Ristorante","latitude":46.79813,"longitude":10.47635,"tags":["regionale"],"facebook":"376966066003579","phone":"+393793274897","c":2669},
+{"id":"osm-w153013721","name":"Bergrestaurant Plantapatsch Hütte - Ristorante montagna Plantapatsch","categoria":"Ristorante","latitude":46.70754,"longitude":10.49224,"tags":["regionale","italiana","dehor"],"facebook":"118383931592794","phone":"+393793082289","c":2688},
+{"id":"osm-w153013744","name":"Höferalm - Malga Höfer","categoria":"Ristorante","latitude":46.70319,"longitude":10.49658,"phone":"+390473835456","c":2688},
+{"id":"ov-f2b71ebb4d4d4feb","name":"Höferalm - 2066m","categoria":"Bar","address":"Mals Im Vinschgau - Prämajur","latitude":46.70305,"longitude":10.49681,"facebook":"371593556222817","c":2688},
+{"id":"ov-d56fcc091b8d442e","name":"Höferalm - 2066m","categoria":"Bar","address":"Mals im Vinschgau - Prämajur","latitude":46.70746,"longitude":10.4924,"facebook":"371593556222817","c":2688},
+{"id":"osm-n1826016969","name":"Confettura Venosta 1760 - Fam. Bernhart","categoria":"Pasticceria","address":"Schlinig","latitude":46.70606,"longitude":10.47342,"websiteURL":"https://www.gutesaussuedtirol.com/epages/Store.sf/?ObjectID=86969&Locale=de_DE","c":2688},
+{"id":"ov-aed92fcbdd734435","name":"Malga di Slingia Schliniger Alm","categoria":"Ristorante","address":"Schlinig, 27","latitude":46.7062,"longitude":10.47371,"facebook":"2036846139953490","c":2688}
+]

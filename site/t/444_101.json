@@ -1,0 +1,13 @@
+[
+{"id":"osm-n3734166252","name":"Rifugio Noè","categoria":"Ristorante","latitude":44.47595,"longitude":10.17789,"c":3730},
+{"id":"osm-n7243024593","name":"Bar Osteria da Andrea","categoria":"Bar","address":"Località Trincera, 107","latitude":44.40457,"longitude":10.1224,"instagramHandle":"ostaria_dl_andrea","websiteURL":"https://www.visitmonchiodellecorti.it/ostaria-dl-andrea/","facebook":"1749022622037543","phone":"+393401784266","c":3716},
+{"id":"ov-97f06d837ffd4546","name":"Rifugio Schia","categoria":"Ristorante","address":"P.le Noè Bocchi, 6","latitude":44.47601,"longitude":10.17778,"facebook":"106929991677868","phone":"+393466493989","c":3730},
+{"id":"ov-0184c7f12bc44566","name":"Bar Cabonè","categoria":"Bar","address":"Piazza Cà Boneto","latitude":44.41121,"longitude":10.12328,"facebook":"241515215859430","c":3716},
+{"id":"ov-d0e6b3979c5d43c2","name":"Trattoria la tana del lupo","categoria":"Osteria","address":"RIANA di monchio","latitude":44.41866,"longitude":10.13435,"facebook":"1321807601184542","phone":"+393494231657","c":3716},
+{"id":"osm-n3734180041","name":"Bar Ristorante Pian della Giara","categoria":"Ristorante","address":"Schia","latitude":44.47683,"longitude":10.16677,"facebook":"321611401381524","phone":"+390521860138","c":3730},
+{"id":"ov-b918196107774069","name":"Il Faggeto","categoria":"Ristorante","address":"Str. Carbogna, 9","latitude":44.43752,"longitude":10.19346,"tags":["italiana"],"facebook":"1306356186185780","phone":"+390521891597","c":3720},
+{"id":"ov-3e562dd4cfe4422f","name":"Trattoria Da Berto","categoria":"Osteria","address":"Strada Parco dei Cento Laghi, 19","latitude":44.41049,"longitude":10.12331,"facebook":"389698304851033","phone":"+3905211291568","c":3716},
+{"id":"ov-b2810faec8ce4b73","name":"Bar trattoria Ponte Antico","categoria":"Osteria","address":"Strada Vecciatica, 7","latitude":44.41368,"longitude":10.13641,"facebook":"334996546654958","phone":"+390521896568","c":3716},
+{"id":"ov-30b498764d4a4b61","name":"Ristorante San Martino","categoria":"Ristorante","address":"Via Domenico Galaverna, 1","latitude":44.43492,"longitude":10.19229,"tags":["italiana"],"facebook":"453973818112482","phone":"+390521891434","c":3720},
+{"id":"ov-b665b303089d4e59","name":"Pizzeria la Stalla","categoria":"Pizza","address":"Via Valle, 1","latitude":44.41503,"longitude":10.12344,"tags":["pizza"],"facebook":"2175016152713535","phone":"+393423274077","c":3716}
+]

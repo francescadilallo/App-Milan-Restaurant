@@ -1,0 +1,17 @@
+[
+{"id":"osm-n14503390956","name":"Chopin","categoria":"Caffè","latitude":40.54534,"longitude":17.94677,"tags":["dehor"],"c":5944},
+{"id":"osm-n6270033776","name":"Profondo Rosso","categoria":"Bar","latitude":40.5447,"longitude":17.94743,"c":5944},
+{"id":"osm-n6448029010","name":"Pizzeria Max","categoria":"Pizza","latitude":40.54447,"longitude":17.94831,"tags":["pizza"],"c":5944},
+{"id":"osm-n6448029025","name":"Profumo di pane","categoria":"Panetteria","latitude":40.54555,"longitude":17.94912,"c":5944},
+{"id":"osm-n7143022888","name":"MyCafè","categoria":"Caffè","latitude":40.55244,"longitude":17.97566,"tags":["dehor"],"c":5944},
+{"id":"osm-n7143273318","name":"Agriturismo Nonna Mina","categoria":"Ristorante","latitude":40.59857,"longitude":17.9053,"c":5944},
+{"id":"osm-n9142787941","name":"Ristorante pizzeria Sunnari","categoria":"Pizza","latitude":40.513,"longitude":17.98927,"c":5959},
+{"id":"ov-5e2a489899ec4501","name":"Santa Maria Di Leuca","categoria":"Caffè","latitude":40.56825,"longitude":17.9854,"facebook":"1333378113390453","c":5944},
+{"id":"ov-080ce29f991f4082","name":"L'isola Dei Sapor","categoria":"Ristorante","address":"Largo Carità 7","latitude":40.5444,"longitude":17.94529,"phone":"+393408768304","c":5944},
+{"id":"ov-66e088318bba4cad","name":"La Capannina","categoria":"Bar","address":"Via Duca Abruzzi 4","latitude":40.54378,"longitude":17.9463,"phone":"+390831418023","c":5944},
+{"id":"ov-e760954a70434722","name":"Ristorante Puglianova","categoria":"Ristorante","address":"Via N. Piccinni 8","latitude":40.54551,"longitude":17.94991,"tags":["italiana"],"instagramHandle":"puglianova","websiteURL":"https://puglianova.it","phone":"+393331106509","c":5944},
+{"id":"osm-n11311310240","name":"Binario 40","categoria":"Pizza","address":"Via Stazione, 40","latitude":40.54483,"longitude":17.94868,"tags":["pizza","grill"],"websiteURL":"https://semplice.menu/binario40/","facebook":"111494651181406","phone":"+393898539377","c":5944},
+{"id":"osm-n7197692579","name":"Tutorius cafè","categoria":"Caffè","address":"Via Vittorio Emanuele 80","latitude":40.54608,"longitude":17.94716,"facebook":"166462246872687","phone":"+390831501341","c":5944},
+{"id":"osm-n6448029032","name":"Domus","categoria":"Caffè","address":"Via Vittorio Emanuele II 19","latitude":40.5445,"longitude":17.94683,"websiteURL":"http://www.anticadimoratuturano.it/","phone":"+390831503033","c":5944},
+{"id":"ov-a4f11f74bb584efd","name":"Cafè Chopin Di Mauro & Jole","categoria":"Bar","address":"Via Vittorio Emanuele II, 72100 Brindisi BR, Italia","latitude":40.54948,"longitude":17.94739,"facebook":"100341315437235","phone":"+393200210702","c":5944}
+]

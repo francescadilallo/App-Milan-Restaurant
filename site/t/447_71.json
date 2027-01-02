@@ -1,0 +1,12 @@
+[
+{"id":"osm-n2169240799","name":"Bar Rorà","categoria":"Bar","latitude":44.79234,"longitude":7.19692,"tags":["accessibile"],"c":221},
+{"id":"osm-n9369825816","name":"Agriturismo La Palà","categoria":"Ristorante","latitude":44.76528,"longitude":7.18188,"c":221},
+{"id":"osm-w261451328","name":"Koliba","categoria":"Ristorante","latitude":44.78069,"longitude":7.19657,"tags":["accessibile"],"c":221},
+{"id":"ov-d208cfbaed054cd1","name":"Bistrot San Chiaffredo","categoria":"Ristorante","address":"Località Pian della Regina, 38","latitude":44.70064,"longitude":7.11771,"facebook":"269214156265354","phone":"+393792022868","c":555},
+{"id":"osm-w375868216","name":"Rifugio Pian della Regina","categoria":"Ristorante","address":"Pian Regina 34","latitude":44.70078,"longitude":7.11788,"tags":["regionale","dehor","asporto"],"instagramHandle":"rifugio_pian_della_regina","websiteURL":"https://www.rifugiopiandellaregina.it/","phone":"+39017594907","c":555},
+{"id":"osm-n8315074348","name":"Bar Trattoria Frioland","categoria":"Osteria","address":"Piazza Fontana","latitude":44.79232,"longitude":7.19655,"c":221},
+{"id":"ov-ed96d1798e3e4b1e","name":"Agriturismo Baita Stella","categoria":"Ristorante","address":"Sp234","latitude":44.70101,"longitude":7.12499,"tags":["italiana"],"websiteURL":"https://www.aziendaagricoladalmasso.it/agriturismo/","facebook":"801598383308746","phone":"+393400927937","c":555},
+{"id":"osm-w261451327","name":"Sibourgh","categoria":"Ristorante","address":"Via Fornaci 4","latitude":44.79033,"longitude":7.19595,"tags":["accessibile"],"websiteURL":"http://www.ghironda.com/vpellice/pages/93105.htm","phone":"+39012193105","c":221},
+{"id":"ov-4d08490759ad411a","name":"Bar Monviso","categoria":"Pub","address":"Via Pian del Re 1","latitude":44.70292,"longitude":7.14409,"phone":"+39017594918","c":555},
+{"id":"osm-w224229879","name":"La Spiaggia","categoria":"Ristorante","address":"Via Serra, 74","latitude":44.70164,"longitude":7.15013,"facebook":"107552111649775","phone":"+39017594973","c":555}
+]

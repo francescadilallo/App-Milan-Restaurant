@@ -1,0 +1,12 @@
+[
+{"id":"osm-n3627940003","name":"Bar Le rose","categoria":"Bar","latitude":39.97906,"longitude":16.29629,"c":6147},
+{"id":"osm-n426790073","name":"Le Rose","categoria":"Pub","latitude":39.97914,"longitude":16.29637,"c":6147},
+{"id":"ov-b529d45c8f5e4025","name":"Agriturismo Agricampeggio La Garavina","categoria":"Ristorante","address":"C.da Casa Del Conte","latitude":39.97214,"longitude":16.25657,"websiteURL":"http://www.lagaravina.it/","facebook":"1490098244586389","phone":"+39097393395","c":6147},
+{"id":"ov-a518243c1b5b4de7","name":"Osteria Del Baccalà","categoria":"Osteria","address":"Corso Dante 131","latitude":39.97685,"longitude":16.2985,"phone":"+393477117530","c":6147},
+{"id":"osm-n426784653","name":"Luna Rossa","categoria":"Ristorante","address":"Marconi 18","latitude":39.97738,"longitude":16.29725,"tags":["italiana"],"websiteURL":"https://www.federicovalicenti.it/","facebook":"1508451055876044","phone":"+39097393254","c":6147},
+{"id":"osm-n426792894","name":"Bar 007","categoria":"Pub","address":"Piazza Virgallita","latitude":39.97764,"longitude":16.29742,"facebook":"153378248203960","phone":"+39097393550","c":6147},
+{"id":"ov-6d2f83e7a9cd4f87","name":"Ristorante Pizzeria La Grotta","categoria":"Pizza","address":"Via Convento, 7","latitude":39.97899,"longitude":16.29522,"tags":["pizza"],"facebook":"1491968454392338","phone":"+39097393165","c":6147},
+{"id":"osm-n426792882","name":"Da Pietro","categoria":"Pub","address":"Via Dante Alighieri, 165","latitude":39.97809,"longitude":16.29716,"facebook":"106845102735700","phone":"+393474366248","c":6147},
+{"id":"ov-07482de7040346c7","name":"Pizzeria Del Centro","categoria":"Pizza","address":"Vico Mazzolla Saverio 14","latitude":39.97782,"longitude":16.29848,"tags":["pizza"],"phone":"+39097122435","c":6147},
+{"id":"ov-1e23715377114ad2","name":"I giardini degli dei","categoria":"Ristorante","address":"c/da Casa del Conte","latitude":39.96785,"longitude":16.25806,"websiteURL":"http://www.giardinideglidei.it/","facebook":"83037713132","phone":"+39097393037","c":6147}
+]

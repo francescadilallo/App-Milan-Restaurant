@@ -1,0 +1,6 @@
+[
+{"id":"ov-3a44a2364a054ca8","name":"Trattoria da Buarén","categoria":"Osteria","address":"Via 11 Aprile 1945, 85","latitude":44.60022,"longitude":12.00305,"tags":["italiana"],"facebook":"137972177032522","phone":"+390532313015","c":3884},
+{"id":"osm-n7720227887","name":"Ristorante Valli Salse","categoria":"Ristorante","address":"Via Valli Salse 2a","latitude":44.60933,"longitude":12.01035,"facebook":"297013754508772","phone":"+390532806101","c":3884},
+{"id":"ov-bc75086396ea44be","name":"Gianfranco Pollo","categoria":"Ristorante","address":"Via Valli Salse, 2","latitude":44.60943,"longitude":12.0107,"facebook":"1299274150236873","phone":"+390532806101","c":3884},
+{"id":"ov-0c7449d7859a453a","name":"Trattoria Da Venerio","categoria":"Osteria","address":"Via XI Aprile 1945 85","latitude":44.60018,"longitude":12.003,"phone":"+390532313015","c":3884}
+]

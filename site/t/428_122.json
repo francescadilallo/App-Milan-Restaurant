@@ -1,0 +1,14 @@
+[
+{"id":"osm-n2550386475","name":"Snack Bar","categoria":"Caffè","latitude":42.86784,"longitude":12.26475,"c":4492},
+{"id":"osm-n2550411008","name":"Pizza","categoria":"Pizza","latitude":42.86804,"longitude":12.26669,"tags":["pizza"],"c":4492},
+{"id":"ov-a11ec55c0bcc4e18","name":"Relais Villa Valentini","categoria":"Ristorante","address":"21 Via Principe Umberto","latitude":42.86834,"longitude":12.26588,"tags":["italiana"],"facebook":"367915350612367","phone":"+390758790105","c":4492},
+{"id":"ov-f84dfc3900864f1e","name":"Ristorante pizzeria Tulliola","categoria":"Pizza","address":"Località Poggio Spaccato, 35","latitude":42.8443,"longitude":12.22384,"facebook":"178331895548922","phone":"+390758709147","c":4492},
+{"id":"ov-4840ce2da060429b","name":"Tavernetta di Angelino e Peppa","categoria":"Ristorante","address":"Poggio Spaccato","latitude":42.84134,"longitude":12.22377,"phone":"+393975875160","c":4492},
+{"id":"ov-9ad919fdba3b4401","name":"Poggio Spaccato San Venanzo","categoria":"Ristorante","address":"Poggio Spaccato","latitude":42.84689,"longitude":12.22235,"facebook":"203671343352866","c":4492},
+{"id":"ov-dff0894ce12c4b46","name":"Ristorante Bivio Del Moro","categoria":"Ristorante","address":"Ss317, 19","latitude":42.86736,"longitude":12.22918,"tags":["italiana"],"facebook":"537368126372019","phone":"+393204471795","c":4492},
+{"id":"ov-ba4764ace8294e57","name":"Bivio del Moro","categoria":"Ristorante","address":"Via Campo del Soldato, 14","latitude":42.86902,"longitude":12.27259,"tags":["italiana"],"facebook":"537368126372019","phone":"+393204471795","c":4492},
+{"id":"ov-21bd9964825b4b45","name":"BimBumBar","categoria":"Bar","address":"Via XXIV Maggio, 41","latitude":42.86789,"longitude":12.2648,"facebook":"361053887365953","phone":"+390759031015","c":4492},
+{"id":"ov-115000cf021142d3","name":"La Locanda del Borgo","categoria":"Ristorante","address":"Via del Centro, 43","latitude":42.87936,"longitude":12.29311,"tags":["italiana"],"websiteURL":"http://www.locandaborgo.com/","facebook":"778940265475240","phone":"+393391345043","c":4492},
+{"id":"ov-edf28a6cfe204d7b","name":"Peppa e Angelino","categoria":"Ristorante","address":"Viale 5 Novembre, 88","latitude":42.84689,"longitude":12.22235,"facebook":"108777904173770","phone":"+393313853941","c":4492},
+{"id":"ov-db4c1c18676b4370","name":"Caffe Corretto","categoria":"Bar","address":"Viale IV Novembre, 68","latitude":42.86785,"longitude":12.26633,"websiteURL":"https://caffecorrettosanvenanzo.it/","facebook":"333768673651265","phone":"+39075875325","c":4492}
+]

@@ -1,0 +1,6 @@
+[
+{"id":"osm-n10106873074","name":"Agriturismo da Marta","categoria":"Ristorante","latitude":40.1403,"longitude":18.5033,"tags":["regionale"],"c":6019},
+{"id":"osm-w425025921","name":"Baia delle Orte","categoria":"Ristorante","address":"Baia dell'Orte","latitude":40.1309,"longitude":18.50848,"instagramHandle":"baiaorte","websiteURL":"https://baiaorte.it/","facebook":"107783364842088","phone":"+393471577815","c":6019},
+{"id":"ov-52188bc28ad34e87","name":"Il Caffettiere Errante","categoria":"Caffè","address":"Sp87","latitude":40.10814,"longitude":18.51673,"instagramHandle":"ilcaffettiereerrante","websiteURL":"https://taplink.cc/ilcaffettiereerrante","facebook":"179212418618962","phone":"+393519328530","c":6019},
+{"id":"osm-n12032848619","name":"Agriturismo Masseria Le Creste","categoria":"Ristorante","address":"strada provinciale n87","latitude":40.11063,"longitude":18.50615,"tags":["regionale","italiana"],"instagramHandle":"masserialecreste","phone":"+390836804381","c":6019}
+]

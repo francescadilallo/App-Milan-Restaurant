@@ -1,0 +1,11 @@
+[
+{"id":"osm-n1935645815","name":"Restorante Belvedere","categoria":"Ristorante","latitude":44.34955,"longitude":9.73858,"tags":["italiana"],"c":4154},
+{"id":"osm-n4119592363","name":"Ugo","categoria":"Bar","latitude":44.35294,"longitude":9.76347,"c":4154},
+{"id":"osm-n4119592364","name":"Forever","categoria":"Pizza","latitude":44.35292,"longitude":9.76367,"tags":["pizza","regionale"],"c":4154},
+{"id":"osm-n4120996132","name":"Luna","categoria":"Bar","latitude":44.34085,"longitude":9.76204,"c":4154},
+{"id":"osm-w700612877","name":"Alla Vecchia Scuola","categoria":"Ristorante","latitude":44.32705,"longitude":9.79983,"c":4154},
+{"id":"ov-36ec7f0db9644515","name":"Qui...come Una Volta","categoria":"Ristorante","address":"Località Noce Di Zeri","latitude":44.34906,"longitude":9.77044,"facebook":"436238833835102","phone":"+390187447392","c":4154},
+{"id":"ov-9d5f3b91e7c14527","name":"Ristorante Pizzeria Km Zeri","categoria":"Pizza","address":"Patigno di Zeri","latitude":44.35295,"longitude":9.76355,"tags":["pizza"],"facebook":"229827837464233","phone":"+390187449563","c":4154},
+{"id":"ov-81f8fb7ba33d448c","name":"Centro sportivo equestre IL CORSIERO ITALIANO A.s.d","categoria":"Ristorante","address":"Sesta Godano 42","latitude":44.33721,"longitude":9.70132,"tags":["italiana"],"websiteURL":"https://www.ilcorsieroitaliano.com","facebook":"241858772584139","phone":"+393938421904","c":1335},
+{"id":"ov-37891e06d16e49f9","name":"Osteria Della Cappelletta","categoria":"Osteria","address":"Via Brigata Giuseppe Garibaldi 2","latitude":44.30876,"longitude":9.73139,"phone":"+393937273637","c":1339}
+]

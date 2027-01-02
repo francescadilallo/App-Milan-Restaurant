@@ -1,0 +1,22 @@
+[
+{"id":"osm-n1480905764","name":"Barilotto","categoria":"Ristorante","latitude":42.55741,"longitude":13.36957,"tags":["regionale"],"c":5439},
+{"id":"osm-n3607110124","name":"Pizzeria del parco","categoria":"Pizza","latitude":42.55848,"longitude":13.3691,"c":5439},
+{"id":"osm-w1311134714","name":"Pizzeria Alimentari d'Alessio","categoria":"Pizza","latitude":42.53029,"longitude":13.34729,"tags":["pizza"],"phone":"+390862909171","c":5439},
+{"id":"osm-w1311134715","name":"Bar Tabacchi d'Alessio","categoria":"Caffè","latitude":42.53023,"longitude":13.3473,"tags":["dehor"],"c":5439},
+{"id":"ov-78b294a611c7429f","name":"Val Chiarino -Trattoria Bar","categoria":"Bar","latitude":42.55754,"longitude":13.36644,"facebook":"103083984824193","phone":"+390862293084","c":5439},
+{"id":"osm-n13192449201","name":"Trattoria Da Peppina","categoria":"Caffè","address":"Largo Chigi, 21","latitude":42.55742,"longitude":13.36961,"tags":["italiana"],"facebook":"100754442196661","phone":"+393349429267","c":5439},
+{"id":"ov-9b1e6988efc94a48","name":"Osteria Del Pescatore","categoria":"Osteria","address":"Sr577 9","latitude":42.55875,"longitude":13.36916,"phone":"+390862900227","c":5439},
+{"id":"osm-n3175887066","name":"La Chioscheria","categoria":"Bar","address":"Strada Comunale Ponte delle Stecche","latitude":42.52738,"longitude":13.36888,"tags":["dehor","accessibile"],"facebook":"la.chioscheria","phone":"+393286911874","c":5439},
+{"id":"osm-n12949386402","name":"Ristoro Il Porcello","categoria":"Ristorante","address":"Strada Provinciale 2 del Lago di Campotosto","latitude":42.52717,"longitude":13.36808,"tags":["griglia","dehor"],"phone":"+393383336307","c":5439},
+{"id":"osm-n2786174114","name":"Gras Sasso","categoria":"Pizza","address":"Via Angelo Maria Ricci","latitude":42.52008,"longitude":13.30083,"tags":["pizza"],"c":5444},
+{"id":"ov-151ba6982001495a","name":"Bar Osteria del Parco","categoria":"Osteria","address":"Via Angelo Maria Ricci 2","latitude":42.5201,"longitude":13.30068,"phone":"+393471815360","c":5444},
+{"id":"ov-0681530ab90d487b","name":"Locanda Mausonium","categoria":"Ristorante","address":"Via Lecco, 26","latitude":42.53135,"longitude":13.34449,"tags":["italiana"],"instagramHandle":"mausonium_lagodicampotosto","websiteURL":"http://www.mausonium.it/","facebook":"436532239829938","phone":"+390862909132","c":5439},
+{"id":"ov-2e044416e9b143da","name":"Agriturismo A casa mia","categoria":"Ristorante","address":"Via Piedi Mascioni","latitude":42.56521,"longitude":13.32781,"facebook":"106692005854040","phone":"+393792817100","c":5439},
+{"id":"ov-715e07af9f27430f","name":"Bar/Ristorante Serena Campotosto","categoria":"Bar","address":"Via Rio Fucino","latitude":42.55754,"longitude":13.36644,"facebook":"1055649761185212","phone":"+390862900213","c":5439},
+{"id":"ov-eaac7199f5e44a3d","name":"Albergo Ristorante Valle","categoria":"Ristorante","address":"Via Roma 57","latitude":42.55763,"longitude":13.36641,"phone":"+390862900119","c":5439},
+{"id":"ov-266d1276e61b47b3","name":"Bar Pizzeria D'Alessio","categoria":"Pizza","address":"Via Santa Croce, 5","latitude":42.51669,"longitude":13.3333,"facebook":"1627344710816758","phone":"+390862909171","c":5444},
+{"id":"ov-351f342ea0a74db6","name":"Agricampeggio Cardito","categoria":"Ristorante","address":"Via del Lago 8","latitude":42.56043,"longitude":13.36745,"websiteURL":"http://www.agricampingcardito.com/","phone":"+393470046838","c":5439},
+{"id":"osm-n5183465887","name":"Bar Il Muretto","categoria":"Bar","address":"Via del Ponte, 26","latitude":42.52094,"longitude":13.30091,"facebook":"545762258938019","phone":"+390862905563","c":5444},
+{"id":"ov-57990cde49564fce","name":"Ristorante Panthanis","categoria":"Ristorante","address":"Via delle Vigne 5","latitude":42.5205,"longitude":13.30127,"phone":"+390862901160","c":5444},
+{"id":"ov-12f6394aa14c422d","name":"Bar- Pizzeria D'alessio","categoria":"Pizza","address":"piazza Degli Eroi","latitude":42.52708,"longitude":13.34958,"facebook":"143535589556828","c":5439}
+]

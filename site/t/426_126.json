@@ -1,0 +1,8 @@
+[
+{"id":"osm-n568432244","name":"La Caprareccia","categoria":"Ristorante","latitude":42.67532,"longitude":12.6105,"tags":["regionale"],"c":4463},
+{"id":"osm-w1185328530","name":"Parco Valserra Bar","categoria":"Caffè","latitude":42.63753,"longitude":12.64886,"tags":["italiana"],"c":4494},
+{"id":"osm-w88012420","name":"La Fontana","categoria":"Ristorante","latitude":42.67288,"longitude":12.60383,"tags":["regionale"],"facebook":"1302103869956179","c":4463},
+{"id":"ov-4a33f246d5a94230","name":"Ristorante Il Castagneto Laoreti Luciana","categoria":"Ristorante","address":"Frazione Macerino Campagna, 31","latitude":42.67519,"longitude":12.61036,"facebook":"619284031534741","phone":"+390744941763","c":4463},
+{"id":"ov-51b9d5f64dff48e7","name":"Panificio Montebibico","categoria":"Panetteria","address":"Frazione Montebibico, 6 B","latitude":42.65464,"longitude":12.69142,"facebook":"487497548401033","phone":"+39074354461","c":4454},
+{"id":"ov-be80da3f66cc4b0b","name":"Ritorno ALLE Origini - Home Restaurant","categoria":"Ristorante","address":"via del riccio n. 12","latitude":42.63984,"longitude":12.64814,"facebook":"1148792525187255","phone":"+393383952893","c":4494}
+]

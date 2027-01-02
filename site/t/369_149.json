@@ -1,0 +1,13 @@
+[
+{"id":"osm-n14388240191","name":"Jolly Bar","categoria":"Caffè","latitude":36.96255,"longitude":14.97456,"tags":["dehor","asporto","accessibile"],"hours":["09:00-13:30,16:00-21:00","09:00-13:30,16:00-21:00","09:00-13:30,16:00-21:00","09:00-13:30,16:00-21:00","09:00-13:30,16:00-21:00","09:00-13:30,16:00-21:00","09:00-13:30,16:00-21:00"],"holidayHours":"off","c":6900},
+{"id":"osm-n13966458292","name":"Il Borgo","categoria":"Caffè","latitude":36.96254,"longitude":14.97475,"tags":["dehor"],"c":6900},
+{"id":"osm-n14183933684","name":"Moby Dick","categoria":"Ristorante","latitude":36.96328,"longitude":14.97555,"phone":"+393881565838","c":6900},
+{"id":"osm-n7932827636","name":"Antico Forno Carnemolla","categoria":"Panetteria","latitude":36.96283,"longitude":14.97328,"c":6900},
+{"id":"ov-b13076ac25c24f6b","name":"Tenuta SanMarco","categoria":"Ristorante","address":"C.da San Marco","latitude":36.99154,"longitude":14.9931,"instagramHandle":"tenutasanmarco","websiteURL":"http://www.tenutasanmarco.com/","facebook":"114080957014632","phone":"+390931883185","c":6900},
+{"id":"ov-f33e9a5addff48f1","name":"Tenuta SanMarco","categoria":"Ristorante","address":"C.da San Marco","latitude":36.99662,"longitude":14.98984,"instagramHandle":"tenutasanmarco","websiteURL":"http://www.tenutasanmarco.com/","facebook":"114080957014632","phone":"+390931883185","c":6900},
+{"id":"ov-8d00d857ea874af6","name":"Agriturismo Leone","categoria":"Ristorante","address":"C.da Sarculla","latitude":36.93969,"longitude":14.9809,"tags":["italiana"],"websiteURL":"https://agriturismo-leone.it/","facebook":"271081541910","phone":"+390931810146","c":6900},
+{"id":"ov-98b13a930065411f","name":"Ristorante le due Poiane","categoria":"Ristorante","address":"Contrada Renna, 1","latitude":36.91357,"longitude":14.93948,"websiteURL":"https://www.kallikoros.it/service/ristorante/","facebook":"221787118320369","phone":"+390931830135","c":6900},
+{"id":"ov-8cf3ba1a65674400","name":"A putia ro Castidduzzu","categoria":"Bar","address":"Sp90","latitude":36.93605,"longitude":14.93028,"facebook":"102700415292148","phone":"+390931810079","c":6900},
+{"id":"ov-321f3e1753ad4507","name":"Antico Forno panificio,sala degustazione\".","categoria":"Panetteria","address":"Via Soldato Gallo, 45","latitude":36.96199,"longitude":14.97666,"facebook":"521432901330300","phone":"+390931810155","c":6900},
+{"id":"ov-128d4abaff604ee7","name":"Il borgo","categoria":"Bar","address":"Via Soldato Gallo, 96017 Noto SR, Italia","latitude":36.95905,"longitude":14.98484,"facebook":"110669937361811","phone":"+393770840596","c":6900}
+]

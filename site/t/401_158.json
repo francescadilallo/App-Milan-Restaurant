@@ -1,0 +1,6 @@
+[
+{"id":"osm-w276139501","name":"Rifugio Conserva","categoria":"Ristorante","latitude":40.14518,"longitude":15.84915,"c":6101},
+{"id":"ov-bbf5d7b6c3b64872","name":"Panificio Rimintiello","categoria":"Panetteria","latitude":40.17297,"longitude":15.88539,"facebook":"403796650040793","phone":"+390975668615","c":6109},
+{"id":"ov-620d190a6adf4e5c","name":"Agriturismo la Cappellina","categoria":"Ristorante","address":"Contrada Serino,194 Lauria superiore","latitude":40.13669,"longitude":15.87927,"tags":["italiana"],"instagramHandle":"la_cappellina_agriturismo_","websiteURL":"https://agriturismolacappellina.it/","facebook":"510719665615914","phone":"+393481020927","c":6101},
+{"id":"ov-e66477f2d3af425b","name":"Agriturismo Antica Tenuta Del Cavaliere","categoria":"Ristorante","address":"fontana d'ebole","latitude":40.18317,"longitude":15.87574,"instagramHandle":"antica_tenuta_del_cavaliere","facebook":"1045820492201992","phone":"+39097564856","c":6109}
+]

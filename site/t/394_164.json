@@ -1,0 +1,7 @@
+[
+{"id":"osm-w597009253","name":"Panificio San Luigi","categoria":"Panetteria","address":"C/da Finocchio 20","latitude":39.49954,"longitude":16.4155,"instagramHandle":"sanluigipanificio","websiteURL":"https://panificiosanluigi.it/","facebook":"797823636929881","phone":"+390984946402","c":6193,"hours":["07:00-20:30","07:00-20:30","07:00-20:30","07:00-20:30","07:00-20:30","07:00-20:30","07:00-13:30"],"hoursFrom":"site"},
+{"id":"ov-9dc223f70f8a46f4","name":"Agriturismo L'antica Pietra","categoria":"Ristorante","address":"Contrada Lagarò Cosentino, 5","latitude":39.41413,"longitude":16.42792,"tags":["italiana"],"websiteURL":"http://www.agriturismoanticapietra.it/","facebook":"560364604075845","phone":"+393339528730","c":6223,"hours":["08:00-23:00","08:00-23:00","08:00-23:00","08:00-23:00","08:00-23:00","08:00-23:00","08:00-23:00"],"hoursFrom":"site"},
+{"id":"osm-w949422301","name":"Stella Alpina","categoria":"Pizza","address":"C/da San Martino","latitude":39.46369,"longitude":16.40547,"tags":["italiana","pizza"],"c":6193},
+{"id":"osm-w591751633","name":"Ristorante La Vecchia Noce","categoria":"Ristorante","address":"Contrada Montagnola","latitude":39.48852,"longitude":16.42718,"tags":["italiana","regionale"],"websiteURL":"http://www.lavecchianoce.it/","facebook":"117729625232504","phone":"+390984946349","c":6193},
+{"id":"ov-fccaf876537b4d43","name":"Ristorante il Carpaccio","categoria":"Ristorante","address":"Ss660","latitude":39.48729,"longitude":16.42557,"facebook":"569804110095057","phone":"+390984949205","c":6193}
+]

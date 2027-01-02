@@ -1,0 +1,10 @@
+[
+{"id":"ov-02106e0829744579","name":"Agriturismo Catena","categoria":"Ristorante","address":"Contrada Madonna della Catena","latitude":39.39349,"longitude":17.06911,"tags":["italiana"],"websiteURL":"http://www.agriturismocatena.it/","facebook":"272637768914","phone":"+393385356025","c":7269},
+{"id":"ov-4eae01e9df414cac","name":"Bar Pizzeria Tre Colli","categoria":"Pizza","address":"Corso Lilio, 2","latitude":39.38043,"longitude":17.06405,"facebook":"110565941975050","phone":"+393385797979","c":7269},
+{"id":"ov-9be15ad85d7844d7","name":"Agriturismo Santa Maria - Torre Melissa","categoria":"Pizza","address":"Traversa Via Provinciale Centro, 13","latitude":39.30632,"longitude":17.02369,"tags":["pizza"],"websiteURL":"http://www.agriturismosantamaria-exp.it/","facebook":"232074410727020","phone":"+393336847031","c":7276},
+{"id":"ov-b00b36e3e8ac42c2","name":"Casale degli Ulivi","categoria":"Ristorante","address":"Via Leonardo da Vinci, 7","latitude":39.37546,"longitude":17.09297,"websiteURL":"http://www.casaledegliuliviagriturismo.it/","facebook":"1092987857562479","phone":"+393270155972","c":7270},
+{"id":"ov-f4cbf849ffd04034","name":"Ben Mè","categoria":"Ristorante","address":"Via Paradiso, 6","latitude":39.38331,"longitude":17.06621,"tags":["griglia"],"facebook":"868659876340862","phone":"+393533095075","c":7269},
+{"id":"ov-89be6ddc51674ec1","name":"Pizzeria La Colonna","categoria":"Pizza","address":"Viale Pasquale Galluppi, 2","latitude":39.38215,"longitude":17.06188,"tags":["pizza"],"websiteURL":"https://www.tiktok.com/@lacolonna7","facebook":"231449370338681","phone":"+393201611039","c":7269},
+{"id":"ov-8e37032a81834c8d","name":"Borgo Antico Wine Restaurant","categoria":"Vineria","address":"Viale Vittorio Pugliese, 11","latitude":39.3806,"longitude":17.06531,"tags":["italiana"],"facebook":"373905179133188","phone":"+393773319412","c":7269},
+{"id":"ov-aee5b3e6970d40c4","name":"Ciro',trattoria L'Aquila D'oro","categoria":"Osteria","address":"strada provinciale","latitude":39.37957,"longitude":17.07302,"facebook":"308636349146430","phone":"+393335893021","c":7269}
+]

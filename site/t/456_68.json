@@ -1,0 +1,5 @@
+[
+{"id":"osm-w196699721","name":"Bar Restaurant du Lancebranlette","categoria":"Ristorante","latitude":45.67883,"longitude":6.88287,"tags":["regionale","italiana"],"hoursText":"Ferme à 18h","c":1072},
+{"id":"osm-n910361201","name":"Bar S. Bernardo","categoria":"Ristorante","address":"Colle Del Piccolo San Bernardo","latitude":45.68276,"longitude":6.8861,"facebook":"2314178748902270","phone":"+390165841444","c":1072},
+{"id":"osm-n910361191","name":"Bar du Lac","categoria":"Pizza","address":"Colle del Piccolo San Bernardo","latitude":45.68315,"longitude":6.88588,"tags":["pizza","dehor"],"facebook":"1032724506936219","phone":"+393488518368","c":1072}
+]

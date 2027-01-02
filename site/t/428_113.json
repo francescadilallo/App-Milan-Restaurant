@@ -1,0 +1,11 @@
+[
+{"id":"ov-9057b1ac03cf4d59","name":"Fattoria Baccinello","categoria":"Ristorante","address":"Località Baccinello","latitude":42.80136,"longitude":11.36992,"c":4395},
+{"id":"ov-cb91578089ea4253","name":"Bar Granaione","categoria":"Bar","address":"Località Granaione, 12/A","latitude":42.82523,"longitude":11.32594,"facebook":"1305638139501788","phone":"+393206336072","c":4377},
+{"id":"ov-1ea11ed8851946d4","name":"Ristorante Il Lucherino","categoria":"Street Food","address":"Località Lucherino","latitude":42.84142,"longitude":11.32458,"phone":"+390564992014","c":4382},
+{"id":"ov-1e01c70efcab4791","name":"Ristorante Rintocco","categoria":"Ristorante","address":"Piazza Guglielmo Marconi 1","latitude":42.89095,"longitude":11.39304,"instagramHandle":"ilrintocco.it","websiteURL":"http://www.ilrintocco.it/","phone":"+390564994120","c":4382},
+{"id":"ov-77ff7eb438624edd","name":"La Rocca delle Pigne","categoria":"Ristorante","address":"Podere Le Pigne snc","latitude":42.82257,"longitude":11.37501,"tags":["italiana"],"websiteURL":"http://www.laroccadellepigne.it/","facebook":"388424517905340","phone":"+393387031892","c":4395},
+{"id":"ov-b9572aee37a641ca","name":"Bar Sport di Gorelli Daniela","categoria":"Caffè","address":"V. Circonvallazione, 4/6","latitude":42.89102,"longitude":11.39427,"websiteURL":"https://barsportdigorellidaniela.it/","facebook":"114494310458721","phone":"+393471271660","c":4382},
+{"id":"ov-34574066f1794e1c","name":"Ristorante Il Cinghiale","categoria":"Ristorante","address":"Via Vicarello, 1","latitude":42.88501,"longitude":11.30879,"phone":"+393294111583","c":4382},
+{"id":"osm-n5834515302","name":"Pub i Cherubini","categoria":"Pub","address":"Via del Botron Cupo","latitude":42.89052,"longitude":11.39303,"facebook":"234710256649520","phone":"+3905641724632","c":4382},
+{"id":"ov-68b05cdbfeba4f0e","name":"Gelateria Artigianale Il Cigno","categoria":"Gelateria","address":"Via del Pretorio, 2","latitude":42.89101,"longitude":11.39326,"facebook":"286455424863691","phone":"+393270640223","c":4382}
+]

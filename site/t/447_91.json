@@ -1,0 +1,19 @@
+[
+{"id":"osm-n13252176558","name":"Ristorante Monte Boglelio","categoria":"Ristorante","latitude":44.74773,"longitude":9.18549,"c":908},
+{"id":"osm-n13252176559","name":"Albergo ristorante La Gardenina","categoria":"Ristorante","latitude":44.74726,"longitude":9.18576,"c":908},
+{"id":"osm-n2364851394","name":"Bar","categoria":"Bar","latitude":44.78254,"longitude":9.14959,"c":908},
+{"id":"osm-n3647817676","name":"La Gioia","categoria":"Ristorante","latitude":44.7235,"longitude":9.15024,"c":908},
+{"id":"osm-n3647951222","name":"Da Rico","categoria":"Ristorante","latitude":44.72591,"longitude":9.16222,"tags":["italiana"],"c":908},
+{"id":"osm-w426111233","name":"Belvedere","categoria":"Ristorante","address":"3","latitude":44.79692,"longitude":9.1048,"tags":["regionale"],"facebook":"696445370785787","phone":"+390131787159","c":923},
+{"id":"osm-n14254858566","name":"La Genzaniella","categoria":"Ristorante","address":"7","latitude":44.76578,"longitude":9.1731,"websiteURL":"http://www.lagenzianella-selvapiana.it/","phone":"+390131780135","c":908},
+{"id":"ov-2c8690fe378c412b","name":"La Capannina","categoria":"Bar","address":"Frazione Caldirola la Gioia, 22D","latitude":44.72365,"longitude":9.15022,"facebook":"754045994676569","phone":"+393471672615","c":908},
+{"id":"ov-c2b32049e2b24bb8","name":"Ristorante la Ginestrella","categoria":"Ristorante","address":"Frazione Cella, 32","latitude":44.77599,"longitude":9.18419,"tags":["italiana"],"websiteURL":"https://laginestrella.plateform.app/","facebook":"706705183035641","phone":"+39038352150","c":2443},
+{"id":"ov-270a0f7bbde44cf8","name":"Ristorante Bracco - Montecapraro","categoria":"Ristorante","address":"Frazione Montecapraro","latitude":44.73469,"longitude":9.15856,"facebook":"152103858198722","phone":"+390131781127","c":908},
+{"id":"ov-abd557aee115453b","name":"Albergo Ristorante Da Rico","categoria":"Ristorante","address":"Frazione Montecapraro 1","latitude":44.73629,"longitude":9.15872,"tags":["italiana"],"phone":"+390131781118","c":908},
+{"id":"osm-w426111221","name":"La Baita","categoria":"Ristorante","address":"Frazione Regione Salogni, 12","latitude":44.71746,"longitude":9.17271,"instagramHandle":"labaitasalogni","websiteURL":"http://www.labaitasalogni.it/","phone":"+390131781125","c":908},
+{"id":"ov-1596c6bf3ba44ffb","name":"Agriturismo La Fuga","categoria":"Ristorante","address":"Località Cascina Braia, 2","latitude":44.79358,"longitude":9.19132,"tags":["italiana"],"instagramHandle":"agriturismo_la_fuga","websiteURL":"http://www.lafuga.it/","facebook":"926956100745344","phone":"+390383545382","c":2443},
+{"id":"ov-273c944e6c8a4d2a","name":"Monte Boglelio","categoria":"Ristorante","address":"Sp100","latitude":44.75726,"longitude":9.15209,"facebook":"475139813292828","phone":"+390131782212","c":908},
+{"id":"osm-n4362619389","name":"la Nuova Ginestra","categoria":"Ristorante","address":"Via Roma 35","latitude":44.78332,"longitude":9.14867,"facebook":"165643970190435","phone":"+390131780125","hoursText":"We-Mo","c":908},
+{"id":"ov-5942640164214192","name":"Pizzeria La Pieve","categoria":"Pizza","address":"Via Roma, 39","latitude":44.78255,"longitude":9.14957,"tags":["pizza"],"websiteURL":"https://img.italiaonline.it/0WO0N000002IHq4WAG_PIEVE_OK.png","facebook":"1803901349881400","phone":"+390131780115","c":908},
+{"id":"ov-16bbe53a30af47f3","name":"Il Forno di Conca Patrizia e C.","categoria":"Panetteria","address":"Via della Chiesa 2","latitude":44.78217,"longitude":9.14918,"phone":"+390131780137","c":908}
+]

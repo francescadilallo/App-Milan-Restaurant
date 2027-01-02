@@ -1,0 +1,8 @@
+[
+{"id":"osm-n4304981938","name":"Casa del Vento","categoria":"Ristorante","address":"Strada Provinciale, 49","latitude":40.32904,"longitude":8.43529,"tags":["italiana","dehor"],"facebook":"1056222564471301","phone":"+393471822074","hours":[null,"00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00"],"c":7680},
+{"id":"ov-413a92c2ff4a44ae","name":"S'Abba Druche","categoria":"Ristorante","address":"S.da Provinciale 49 Bosa-Alghero","latitude":40.31293,"longitude":8.46462,"instagramHandle":"sabbadruchespiagge","websiteURL":"http://www.sabbadruche.com/","facebook":"484341161660200","phone":"+3907831925431","c":7680},
+{"id":"ov-52002a8a157f423a","name":"Pasticceria Castello Malaspina di Salaris Antonio & C.","categoria":"Pasticceria","address":"Via Ludovico Ariosto 20","latitude":40.30051,"longitude":8.48563,"phone":"+390785374646","c":7680},
+{"id":"ov-79406f0e77f342b5","name":"IL FORNO di Montresta - Panificio Artigianale","categoria":"Panetteria","address":"Via Roma 43A A","latitude":40.37249,"longitude":8.49634,"phone":"+39078530146","c":7699},
+{"id":"ov-d6745bac609d43d8","name":"Bistoccu di Montresta di Fancellu Eugenio","categoria":"Panetteria","address":"Via Roma, 43A","latitude":40.37252,"longitude":8.49622,"websiteURL":"http://www.bistoccudimontresta.com/","facebook":"105712891738478","phone":"+390785910258","c":7699},
+{"id":"ov-a72ca7587e0f4a07","name":"Puerto Escondido beach club","categoria":"Pizza","address":"lungo mare mediterraneo,94 bosa marina","latitude":40.31303,"longitude":8.46442,"tags":["pizza"],"facebook":"273489963002363","phone":"+390785892609","c":7680}
+]

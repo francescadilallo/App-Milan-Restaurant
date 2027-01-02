@@ -1,0 +1,9 @@
+[
+{"id":"osm-n13310398396","name":"San Calogero","categoria":"Pizza","address":"Via Monte Kronio 35","latitude":37.52901,"longitude":13.10052,"tags":["pizza","regionale","italiana","vegano"],"facebook":"1528613914047567","phone":"+39092521800","hours":[null,"19:00-23:00","19:00-23:00","19:00-23:00","19:00-23:00","19:00-23:00","19:00-23:00"],"c":6773},
+{"id":"ov-1daf3fc37fc44f0d","name":"Pizzeria La Grande Valle di Accursio e Davide Catanese","categoria":"Pizza","address":"Contrada Montagna Portolana","latitude":37.53914,"longitude":13.1143,"tags":["pizza"],"phone":"+39092582941","c":6773},
+{"id":"ov-c68e7fe14bcb487b","name":"Paliko San Giorgio","categoria":"Cocktail Bar","address":"Contrada San Giorgio","latitude":37.50103,"longitude":13.15959,"instagramHandle":"paliko_lounge_beach_","websiteURL":"http://www.consultingbasile.com/palikohome","facebook":"486130035074230","phone":"+393393174688","c":6773},
+{"id":"osm-n11660233993","name":"Pizzeria da Massimo","categoria":"Pizza","address":"Via Croazia, 4","latitude":37.50611,"longitude":13.10885,"tags":["pizza"],"facebook":"256054897933516","phone":"+393479549269","c":6773},
+{"id":"osm-w608696862","name":"IL Marchese","categoria":"Ristorante","address":"Via Fratelli Lo Boj 10","latitude":37.5065,"longitude":13.11918,"tags":["italiana"],"c":6773},
+{"id":"ov-b74cd9be9d89416b","name":"Oleificio Perrone","categoria":"Street Food","address":"Via Marco Polo 7","latitude":37.50592,"longitude":13.11359,"websiteURL":"https://www.oliobiceno.com","phone":"+390925992483","c":6773},
+{"id":"ov-0f4a991fcc4445b6","name":"Beach Bar El Chiringuito","categoria":"Bar","address":"c/d san giorgio","latitude":37.50103,"longitude":13.15959,"facebook":"173474626697768","phone":"+393208615106","c":6773}
+]

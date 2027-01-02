@@ -1,0 +1,8 @@
+[
+{"id":"ov-251975015f634eee","name":"Ristorante Al Giardino","categoria":"Ristorante","address":"C.da Favara - Strada Statale 190 al Km 43","latitude":37.26039,"longitude":14.18129,"tags":["italiana"],"facebook":"444824758925186","phone":"+393662108392","c":6784},
+{"id":"ov-d1082e3a14614553","name":"Poggio del Monaco","categoria":"Ristorante","address":"C/Da Monaco","latitude":37.21256,"longitude":14.15204,"websiteURL":"http://www.poggiodelmonaco.it/","facebook":"238701643240238","phone":"+393894455190","c":6778},
+{"id":"ov-4522c9454f3d4157","name":"Antichi sapori Mazzarino","categoria":"Ristorante","address":"C/da Lago Pileri, SP27","latitude":37.27631,"longitude":14.15849,"facebook":"308588606315517","phone":"+393289478917","c":6784},
+{"id":"osm-n4434053990","name":"Villa del Poggio Mulara","categoria":"Ristorante","address":"Contrada Mulara","latitude":37.26374,"longitude":14.1716,"tags":["dehor","accessibile"],"instagramHandle":"villadelpoggiomulara","websiteURL":"https://www.delpoggiomulara.it/","phone":"+393336060209","c":6778},
+{"id":"ov-a598530d54244066","name":"Ristorante Villa Rosangelo","categoria":"Ristorante","address":"Contrada Pileri, SP27","latitude":37.28442,"longitude":14.18207,"tags":["italiana"],"facebook":"218140011549398","phone":"+390934381437","c":6784},
+{"id":"ov-871901ee8be44b66","name":"Pietracava Wines","categoria":"Pub","address":"Via Caltanissetta, 6","latitude":37.22366,"longitude":14.17876,"instagramHandle":"cantina_pietracava","websiteURL":"https://773d6e-4.myshopify.com/","facebook":"725906660813573","phone":"+393287522584","c":6778}
+]

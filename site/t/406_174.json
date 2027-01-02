@@ -1,0 +1,14 @@
+[
+{"id":"osm-n13850387367","name":"Ponte Caffe","categoria":"Caffè","latitude":40.69509,"longitude":17.42327,"c":5955},
+{"id":"osm-w421893646","name":"Agriturismo Masseria Montedoro","categoria":"Ristorante","latitude":40.67716,"longitude":17.4275,"websiteURL":"http://masseriamontedoro.weebly.com/","c":5946},
+{"id":"ov-0167d1177b71449a","name":"Ratatrullo - Cucina Sincera","categoria":"Ristorante","address":"40.651009, 17.437280","latitude":40.64209,"longitude":17.47307,"tags":["italiana"],"facebook":"708471392631439","phone":"+393282612096","c":5946},
+{"id":"ov-df759f6c38ff40cf","name":"Villa Kailia","categoria":"Ristorante","address":"Contrada Abbondanza","latitude":40.63909,"longitude":17.45435,"facebook":"113049440547140","phone":"+393389773097","c":5946},
+{"id":"ov-54583b322ca04a34","name":"Agritria","categoria":"Ristorante","address":"Contrada Chiobbica 189","latitude":40.69906,"longitude":17.47949,"instagramHandle":"agriturismo_agritria","websiteURL":"https://www.agritria.it","phone":"+393393383310","c":5955},
+{"id":"ov-ab6f007b2b2b41f2","name":"Sale e Pepe","categoria":"Ristorante","address":"Contrada Galante","latitude":40.69802,"longitude":17.41824,"tags":["italiana"],"facebook":"339699752772361","phone":"+393920662489","c":5955},
+{"id":"ov-6af3a44e207e4f82","name":"Pizzeria Da Micchio","categoria":"Pizza","address":"Contrada Pascarosa","latitude":40.69612,"longitude":17.46994,"tags":["italiana"],"facebook":"1882236395390778","phone":"+393391112659","c":5955},
+{"id":"ov-0ca7439704b24216","name":"Giugra' solo eventi di qualità","categoria":"Ristorante","address":"Contrada Pascarosa, 1","latitude":40.69501,"longitude":17.46984,"websiteURL":"https://giugra.it/contatti.html","facebook":"378004612407588","phone":"+393270147286","c":5955},
+{"id":"osm-n6470305448","name":"New Selva Club Privè Puglia","categoria":"Pub","address":"Contrada Pisciacalze","latitude":40.63557,"longitude":17.47879,"websiteURL":"https://in-giro.net/locali-puglia/2842/selva-club-prive.html","phone":"+393200738002","c":5946},
+{"id":"ov-0493713e8b79493f","name":"Il Giardino della Signora","categoria":"Ristorante","address":"Contrada Pisciacalze","latitude":40.64291,"longitude":17.49349,"websiteURL":"https://www.ilgiardinodellasignora.it","phone":"+390831381361","c":5946},
+{"id":"ov-33d6dfecab354e13","name":"Entroterra","categoria":"Ristorante","address":"Via Fedele Grande","latitude":40.6355,"longitude":17.48746,"tags":["griglia"],"c":5946},
+{"id":"osm-w421893748","name":"Masseria Tarturiello","categoria":"Ristorante","address":"Via Martina Franca, km 39","latitude":40.66636,"longitude":17.44815,"facebook":"576798792372210","phone":"+393280817805","c":5946}
+]

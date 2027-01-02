@@ -1,0 +1,18 @@
+[
+{"id":"osm-n4375909889","name":"Il Naviglio","categoria":"Ristorante","address":"Via Ipsitani, 11","latitude":39.99389,"longitude":8.806,"tags":["italiana"],"facebook":"ilNaviglio","phone":"+39078360257","hours":["12:30-15:30,19:30-23:30","12:30-15:30,19:30-23:30",null,"12:30-15:30,19:30-23:30","12:30-15:30,19:30-23:30","12:30-15:30,19:30-23:30","12:30-15:30,19:30-23:30"],"c":7686},
+{"id":"osm-n4475788150","name":"Bar Mariú","categoria":"Caffè","address":"Via Parrocchia, 23","latitude":39.95636,"longitude":8.86462,"tags":["snackbar"],"facebook":"284658105016054","phone":"+390783025684","hours":["07:00-14:00,16:00-24:00","07:00-14:00,16:00-24:00","07:00-14:00,16:00-24:00","07:00-14:00,16:00-24:00","07:00-14:00,16:00-01:00","07:00-14:00,16:00-01:00","07:00-14:00,16:00-24:00"],"c":7668},
+{"id":"osm-n11834649782","name":"Upside Down Kiosk-Bar","categoria":"Caffè","address":"località","latitude":39.9973,"longitude":8.80909,"facebook":"461752877620788","phone":"+393495712422","hours":["00:00-03:00,09:00-24:00","00:00-03:00,09:00-24:00","00:00-03:00,09:00-24:00","00:00-03:00,09:00-24:00","00:00-03:00,09:00-24:00","00:00-03:00,09:00-24:00","00:00-03:00,09:00-24:00"],"c":7686},
+{"id":"osm-n12585391372","name":"Bar Centrale","categoria":"Caffè","latitude":39.99502,"longitude":8.81019,"c":7686},
+{"id":"osm-n3294238819","name":"Agriturismo Is Meriagus","categoria":"Ristorante","latitude":39.96141,"longitude":8.8567,"tags":["regionale"],"c":7668},
+{"id":"osm-n4475788151","name":"Ristorante Mariú","categoria":"Pizza","latitude":39.95648,"longitude":8.86459,"tags":["pizza"],"c":7668},
+{"id":"ov-8e297f95fffa42c9","name":"Agriturismo I Meriagusu Official","categoria":"Ristorante","latitude":39.95969,"longitude":8.84605,"tags":["italiana"],"facebook":"102847972020644","phone":"+393202179111","c":7668},
+{"id":"ov-053e307de4fa42b5","name":"Ristorante Su Montigu Mario","categoria":"Ristorante","address":"Via Carlo Alberto Dalla Chiesa, 22","latitude":39.99262,"longitude":8.81058,"facebook":"197403290307105","phone":"+39078360018","c":7686},
+{"id":"ov-b37d7b4fee004a90","name":"Bar Angeli cafè","categoria":"Caffè","address":"Via Ipsitani, 46","latitude":39.99449,"longitude":8.80908,"facebook":"1401203163471443","c":7686},
+{"id":"osm-n13912912957","name":"Bar Sporting Club","categoria":"Caffè","address":"Via Ponte Nuovo, 4","latitude":39.95789,"longitude":8.86068,"websiteURL":"https://instaura.com/","facebook":"1356904991023143","phone":"+3907836830","c":7668},
+{"id":"ov-db3c290f885b4792","name":"Is Bangius","categoria":"Ristorante","address":"Via Rosa Sanna, 15","latitude":39.99551,"longitude":8.80676,"facebook":"109431918105337","phone":"+393893145554","c":7686},
+{"id":"ov-e99de6ac4afc4b83","name":"Bar Pizzeria Da Fabrizio","categoria":"Pizza","address":"Via S. Giorgio, 65","latitude":39.90523,"longitude":8.8957,"tags":["pizza"],"facebook":"113639271236229","phone":"+393471335259","c":7714},
+{"id":"ov-ff64834add024101","name":"Panificio Fratelli Ledda Giacomo e Lorenzo & C.sas","categoria":"Panetteria","address":"Via San Giorgio 18","latitude":39.9036,"longitude":8.89374,"phone":"+390783459046","c":7714},
+{"id":"ov-4e6ce194069c4c6e","name":"Trattoria Ghentiana","categoria":"Osteria","address":"Via San Giorgio 79","latitude":39.90572,"longitude":8.89624,"phone":"+393490760443","c":7714},
+{"id":"ov-f3c53ec37faf4dbc","name":"Agriturismo I Meriagus di Ardu","categoria":"Ristorante","address":"Via Vittorio Emanuele, 14","latitude":39.95768,"longitude":8.86287,"facebook":"2168412053212826","phone":"+3907836819","c":7668},
+{"id":"osm-n5928827528","name":"Restaurante Su Montigu","categoria":"Ristorante","address":"Via della Chiesa 22","latitude":39.99245,"longitude":8.81091,"tags":["italiana","sardinian"],"c":7686}
+]

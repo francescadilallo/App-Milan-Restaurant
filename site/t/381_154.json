@@ -1,0 +1,18 @@
+[
+{"id":"osm-n13103424564","name":"Paprika","categoria":"Bar","latitude":38.12649,"longitude":15.4888,"c":6672},
+{"id":"ov-de0ddd979bfe4868","name":"Ristorante - Trattoria Sottocastello","categoria":"Osteria","address":"Contrada Sottocastello 5","latitude":38.16349,"longitude":15.41846,"tags":["griglia"],"phone":"+390909924081","c":6700},
+{"id":"osm-n8905103161","name":"U Catoju","categoria":"Ristorante","address":"Località S. Cono, 53","latitude":38.1671,"longitude":15.41606,"facebook":"2171617633100861","phone":"+390909924079","c":6700},
+{"id":"ov-d7603e09dd9b401c","name":"Panificio Antiche Tradizioni di Rizzo Concetta","categoria":"Panetteria","address":"Piazza Pier Della Francesca, 2","latitude":38.165,"longitude":15.40123,"instagramHandle":"panificio_antiche_tradizioni_","facebook":"1532616303656362","phone":"+390909924594","c":6700},
+{"id":"ov-adf5ceb6d0914b89","name":"Bar Pioppo di G.Aloisio","categoria":"Bar","address":"Piazza Pioppo","latitude":38.10204,"longitude":15.48596,"facebook":"222483421557655","phone":"+39090631030","c":6672},
+{"id":"ov-b440486ce75543b2","name":"Tony rosticceria","categoria":"Ristorante","address":"Sp36, 163","latitude":38.10224,"longitude":15.4849,"facebook":"2499007760144260","phone":"+39090631016","c":6672},
+{"id":"ov-bcc7e862b03c46fe","name":"Panificio Brancato","categoria":"Panetteria","address":"Via Comunale, 145","latitude":38.10213,"longitude":15.48527,"facebook":"691047534331533","phone":"+39090630219","c":6672},
+{"id":"ov-74972b11e0094701","name":"Birrificio Messina Cap.4","categoria":"Pub","address":"Via Croce In Larderia 4","latitude":38.14178,"longitude":15.49993,"instagramHandle":"birrificiomessina","websiteURL":"http://www.birrificiomessina.it/","phone":"+39090730072","c":6672},
+{"id":"ov-e88e7bef613941a2","name":"Bar Milione","categoria":"Bar","address":"Via Guglielmo Marconi, 23","latitude":38.19338,"longitude":15.43441,"facebook":"116433979037791","phone":"+39090333860","c":6716},
+{"id":"ov-e72ca2b4615f42f9","name":"La Trattoria Del Marinaio","categoria":"Osteria","address":"Via Nazionale In Santa Margherita 73","latitude":38.10017,"longitude":15.49465,"instagramHandle":"latrattoriadelmarinaio","websiteURL":"https://latrattoriadelmarinaio.com/","phone":"+390902134319","c":6672},
+{"id":"ov-d9039826527046e2","name":"Pypez Al Posto Giusto messina","categoria":"Pizza","address":"Via Nazionale Santa Margherita, 114","latitude":38.1009,"longitude":15.49391,"tags":["pizza"],"facebook":"501280086660115","phone":"+39090637573","c":6672},
+{"id":"ov-fc04e2dcaed049e1","name":"I Sapori Del Mare","categoria":"Ristorante","address":"Via Nazionale Santa Margherita, 114","latitude":38.1009,"longitude":15.49391,"tags":["pesce"],"websiteURL":"https://www.tiktok.com/@isaporidelmare__?_t=ZN-8xgXV3YyXMU&_r=1","facebook":"772347905952970","phone":"+393451576182","c":6672},
+{"id":"ov-e9bc86fec94a45e6","name":"La luna blu","categoria":"Caffè","address":"Via Nazionale Santa Margherita, 199","latitude":38.1014,"longitude":15.49279,"facebook":"816848565045814","phone":"+39090630440","c":6672},
+{"id":"ov-968f382ee6ac4ab8","name":"Trattoria Sottocastello","categoria":"Osteria","address":"Via Sotto Castello, 5","latitude":38.17579,"longitude":15.4169,"tags":["italiana"],"facebook":"207820499416707","phone":"+390909924081","c":6700},
+{"id":"ov-c252021665214e3f","name":"Ristorante - Trattoria Sottocastello","categoria":"Osteria","address":"Via Sottocastello, 5","latitude":38.17115,"longitude":15.4153,"tags":["griglia"],"phone":"+390909924081","c":6700},
+{"id":"ov-913119acfab84731","name":"BarINcentro","categoria":"Bar","address":"Via Umberto I, 14","latitude":38.17139,"longitude":15.41421,"facebook":"112152975139049","phone":"+390909924663","c":6700}
+]

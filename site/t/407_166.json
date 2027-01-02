@@ -1,0 +1,10 @@
+[
+{"id":"osm-w410904665","name":"Tenuta Galantucci","categoria":"Ristorante","address":"Contrada Sgarrone","latitude":40.78833,"longitude":16.61698,"c":5877},
+{"id":"ov-789c4584294f4ff7","name":"Palatofino","categoria":"Street Food","address":"Piazzetta Vivaldi 26","latitude":40.71668,"longitude":16.64668,"websiteURL":"http://www.palatofinomatera.com","phone":"+390835262046","c":6173},
+{"id":"osm-n3621792814","name":"Masseria Nuzzi","categoria":"Ristorante","address":"Strada Comunale esterna Monte Fumavo","latitude":40.79518,"longitude":16.68399,"phone":"+393341092117","c":5909},
+{"id":"ov-1c37ff9fc0924210","name":"Artigianato Italiano","categoria":"Ristorante","address":"Zona Industriale Iesce, Matera, MT","latitude":40.73894,"longitude":16.6673,"websiteURL":"http://www.artigianatoitalianosrl.it/","facebook":"1609692299321107","phone":"+390835346704","c":6173},
+{"id":"ov-6f62da1147574334","name":"Artigianato Italiano","categoria":"Ristorante","address":"Zona Industriale Iesce, Matera, MT","latitude":40.73427,"longitude":16.66783,"websiteURL":"http://www.artigianatoitalianosrl.it/","facebook":"1609692299321107","phone":"+390835346704","c":6173},
+{"id":"ov-0574067525cb4e55","name":"Intensho","categoria":"Bar","address":"Zona industriale JESCE (MT)","latitude":40.74014,"longitude":16.66875,"instagramHandle":"intensho_com","websiteURL":"http://www.intensho.com/","facebook":"1025444894218715","phone":"+390835336878","c":6173},
+{"id":"ov-00d4366157c440d5","name":"Savale Q8 BAR","categoria":"Bar","address":"s.p 236 per Matera (presso distributore Q8)","latitude":40.74842,"longitude":16.6908,"facebook":"109419270552772","phone":"+393773654965","c":5909},
+{"id":"ov-81179c8be2b54214","name":"Agriturismo Casal Sabini","categoria":"Ristorante","address":"sp235","latitude":40.79958,"longitude":16.64764,"facebook":"321414938035017","phone":"+390803140097","c":5877}
+]

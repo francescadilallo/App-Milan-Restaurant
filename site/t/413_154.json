@@ -1,0 +1,18 @@
+[
+{"id":"osm-n4929217524","name":"Moonlight Pub","categoria":"Pizza","latitude":41.30506,"longitude":15.47945,"tags":["italian pizza"],"c":5827},
+{"id":"osm-n4929218122","name":"Bar La Ruota. Caffè Nuova Santos","categoria":"Bar","latitude":41.30502,"longitude":15.47931,"c":5827},
+{"id":"ov-1227f6436e504459","name":"Antichi Merletti","categoria":"Pizza","address":"Contrada Lamia","latitude":41.30548,"longitude":15.46568,"tags":["pizza"],"phone":"+390881962197","c":5827},
+{"id":"ov-fc095f81927e4a03","name":"Dades","categoria":"Ristorante","address":"Contrada Lamia, 1","latitude":41.30213,"longitude":15.47264,"facebook":"100806139621975","phone":"+390881962197","c":5827},
+{"id":"ov-01592c94b51646ff","name":"Pizzeria Number One | Foggia","categoria":"Pizza","address":"Piazza Camillo Benso di Cavour 1","latitude":41.30586,"longitude":15.48176,"tags":["pizza"],"phone":"+393703016157","c":5827},
+{"id":"ov-45e2c04bb0fb40ae","name":"Valastro","categoria":"Ristorante","address":"Piazza Camillo Benso di Cavour 23","latitude":41.30595,"longitude":15.48202,"phone":"+390806980785","c":5827},
+{"id":"ov-771c1ab537024b15","name":"Debut Cafe","categoria":"Cocktail Bar","address":"Piazza Cesare Battisti 2","latitude":41.30448,"longitude":15.47643,"phone":"+393314676450","c":5827},
+{"id":"ov-862d257fae8344ad","name":"Al Vecchio Casale","categoria":"Ristorante","address":"Piazza Municipio, 7","latitude":41.30387,"longitude":15.47405,"tags":["italiana"],"instagramHandle":"alvecchiocasale1649","websiteURL":"http://www.ristorantealvecchiocasale.it/","facebook":"168157629988222","phone":"+390881962545","c":5827},
+{"id":"ov-4fdc0190c31d4d0e","name":"Post Guevara","categoria":"Ristorante","address":"Strada Statale 90 1","latitude":41.31677,"longitude":15.40811,"instagramHandle":"postaguevara","websiteURL":"http://www.postaguevara.com/","phone":"+390881976880","c":5846},
+{"id":"ov-52e419869ad1495d","name":"Caffe Dante","categoria":"Bar","address":"Via Dante Alighieri","latitude":41.30562,"longitude":15.47979,"facebook":"324439264388944","phone":"+393701158270","c":5827},
+{"id":"ov-eea4d226c6bb4d57","name":"Sugar Cafè","categoria":"Caffè","address":"Via Guglielmo Marconi, 52","latitude":41.30513,"longitude":15.47703,"facebook":"651932844847266","phone":"+390881962048","c":5827},
+{"id":"osm-n4235943118","name":"Agritur Posta Guevara","categoria":"Ristorante","address":"Via Napoli","latitude":41.31718,"longitude":15.40683,"tags":["regionale"],"instagramHandle":"postaguevara","websiteURL":"https://postaguevara.com/","facebook":"813350458734524","phone":"+39342780655","c":5846},
+{"id":"ov-2ebb8f5055114aff","name":"Associazione Incontro","categoria":"Pub","address":"Via Roma, 14","latitude":41.30489,"longitude":15.47741,"facebook":"1737702323109027","phone":"+393273425119","c":5827},
+{"id":"osm-n667531103","name":"Bar Toto","categoria":"Bar","address":"Via Roma, 60","latitude":41.30519,"longitude":15.47879,"facebook":"132017230004850","phone":"+393493295205","c":5827},
+{"id":"ov-78d6c70111c7407d","name":"Snack Bar","categoria":"Bar","address":"Via Roma, 76","latitude":41.30528,"longitude":15.47939,"facebook":"1501072386660814","phone":"+393493295205","c":5827},
+{"id":"ov-8a5ca6ff85904168","name":"Casa Romano Maestro Pizzaiolo","categoria":"Pizza","address":"Vico I Fontana 88","latitude":41.35482,"longitude":15.47241,"tags":["pizza"],"facebook":"210889610974882","phone":"+393894499010","c":5836}
+]

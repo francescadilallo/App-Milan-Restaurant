@@ -1,0 +1,10 @@
+[
+{"id":"osm-w70144237","name":"Rifugio Crucolo","categoria":"Ristorante","address":"Strada val Campelle - Passo Cinque Croci","latitude":46.11896,"longitude":11.49857,"tags":["regionale","dehor","asporto"],"instagramHandle":"rifugiocrucolo","websiteURL":"https://www.rifugiocrucolo.it/","facebook":"162280760525811","phone":"+390461766093","c":2868,"hours":["09:00-22:00","09:00-22:00","09:00-22:00","09:00-22:00","09:00-22:00","09:00-02:00","09:00-22:00"],"hoursFrom":"site"},
+{"id":"osm-w98290165","name":"Agritur \"Malga Cadinel\"","categoria":"Ristorante","latitude":46.18127,"longitude":11.43857,"c":2788},
+{"id":"osm-w98290167","name":"Baita Manghen Hütte","categoria":"Ristorante","latitude":46.17441,"longitude":11.4403,"tags":["regionale"],"c":2879},
+{"id":"osm-w71152400","name":"Malga Cere","categoria":"Ristorante","address":"1","latitude":46.14259,"longitude":11.4831,"tags":["regionale"],"instagramHandle":"malgacere","websiteURL":"https://www.malgacere.it/","facebook":"436365749738388","phone":"+393334953398","c":2879},
+{"id":"osm-w362363665","name":"Hotel Aurai","categoria":"Ristorante","address":"Località Calamento","latitude":46.13442,"longitude":11.47658,"tags":["regionale","dehor"],"instagramHandle":"hotelaurai","websiteURL":"https://www.hotelaurai.it/","facebook":"159377324680036","phone":"+390461766239","c":2879},
+{"id":"osm-w128328218","name":"La Ruscoletta","categoria":"Ristorante","address":"Località Musiera di Sotto 3","latitude":46.10035,"longitude":11.4876,"tags":["regionale"],"instagramHandle":"locandalaruscoletta_","websiteURL":"https://laruscoletta.it/","facebook":"411457455705528","phone":"+393442797299","c":2879},
+{"id":"osm-n1137267025","name":"Bar passo Manghen","categoria":"Caffè","address":"Sp31","latitude":46.17434,"longitude":11.44025,"websiteURL":"http://www.visitfiemme.it/","facebook":"1294850890654712","phone":"+393478564172","c":2879},
+{"id":"osm-w70693571","name":"Malga Baessa","categoria":"Ristorante","address":"Val Calamento, 7","latitude":46.14765,"longitude":11.45936,"tags":["regionale"],"facebook":"924347987684826","phone":"+390461766041","c":2879}
+]

@@ -1,0 +1,11 @@
+[
+{"id":"osm-n11786966589","name":"Bar Rita","categoria":"Pub","latitude":42.89321,"longitude":13.15357,"c":4058},
+{"id":"osm-n4295783018","name":"Valle del sole","categoria":"Pizza","latitude":42.83913,"longitude":13.10252,"tags":["italiana","pizza"],"c":4438},
+{"id":"osm-w439039696","name":"Campanaccio","categoria":"Bar","latitude":42.89492,"longitude":13.15209,"c":4058},
+{"id":"ov-21167784b1534c3b","name":"Trattoria Pizzeria Castello di Ancarano","categoria":"Pizza","address":"Bellini 5","latitude":42.83917,"longitude":13.10247,"phone":"+393939189233","c":4438},
+{"id":"ov-64f24489ffbb4578","name":"Hotel Ristorante La Fiorita","categoria":"Ristorante","address":"Località Spina di Gualdo","latitude":42.88497,"longitude":13.16513,"phone":"+390737970064","c":4058},
+{"id":"osm-w618610262","name":"Il Chioschetto del Pian Grande","categoria":"Street Food","address":"Strada provinciale di Castelluccio","latitude":42.80524,"longitude":13.19543,"c":4438},
+{"id":"osm-n1945027742","name":"Dell' Erborista","categoria":"Ristorante","address":"Via S. Martino, Frazione Gualdo, 47","latitude":42.8847,"longitude":13.16607,"websiteURL":"http://dell-erborista.jany.io","facebook":"590226034405403","phone":"+393332218374","c":4058},
+{"id":"ov-dede94da2e0744c6","name":"Ristorante dell'Erborista","categoria":"Ristorante","address":"Via San Martino 55","latitude":42.89605,"longitude":13.15369,"tags":["italiana"],"facebook":"124835834195563","phone":"+39073798134","c":4058},
+{"id":"osm-n11786966596","name":"Dal Navigante","categoria":"Ristorante","address":"Via Vittazzi, snc","latitude":42.89121,"longitude":13.15314,"websiteURL":"https://dal-navigante.viaggiareconstile.top","facebook":"1123215714403915","phone":"+390737432419","c":4058}
+]

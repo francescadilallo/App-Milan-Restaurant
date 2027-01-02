@@ -1,0 +1,14 @@
+[
+{"id":"osm-n2394568921","name":"Bar D&D","categoria":"Caffè","address":"Via Camillo Golgi 79","latitude":46.16473,"longitude":10.23854,"hours":["07:00-01:00","07:00-24:00",null,"07:00-01:00","07:00-01:00","07:00-01:00","07:00-01:00"],"c":2138},
+{"id":"osm-n13984063437","name":"Torre Ristorante Pizzeria Bar","categoria":"Pizza","address":"Via Giuseppe Garibaldi 77","latitude":46.16761,"longitude":10.27298,"tags":["pizza","regionale","italiana"],"facebook":"150057158475899","phone":"+390364740055","hours":[null,"07:30-23:30","07:30-23:30","07:30-23:30","07:30-01:30","07:30-01:30","08:30-23:30"],"c":2138},
+{"id":"osm-w347355284","name":"Hotel Parco","categoria":"Ristorante","latitude":46.16618,"longitude":10.21997,"c":2138},
+{"id":"ov-d70a0d8e15c24d62","name":"Piz Tre","categoria":"Pizza","latitude":46.13953,"longitude":10.27762,"tags":["pizza"],"facebook":"1621783011252839","c":2176},
+{"id":"ov-531c87cb2c2c4cb3","name":"La Cafetery","categoria":"Caffè","address":"Corso Camillo Benso di Cavour, 42","latitude":46.17648,"longitude":10.29493,"phone":"+393274973387","c":2143},
+{"id":"ov-0ea96657f0bb4fed","name":"Rifugio Mola","categoria":"Ristorante","address":"Località Mola","latitude":46.19566,"longitude":10.29835,"facebook":"1826176034078097","phone":"+393484161910","c":2143},
+{"id":"osm-w904789705","name":"Trattoria della Pina","categoria":"Osteria","address":"Via Camillo Benso Conte di Cavour 72a","latitude":46.17684,"longitude":10.29535,"tags":["regionale"],"websiteURL":"http://gmail.com/","facebook":"447696076069713","phone":"+393387538430","c":2143},
+{"id":"ov-c8256973cf4e4080","name":"Trattoria Mazzucchelli","categoria":"Osteria","address":"Via Camillo Cavour 72 A","latitude":46.17684,"longitude":10.29565,"tags":["italiana"],"phone":"+39036471073","c":2143},
+{"id":"osm-n6696441001","name":"Miramonti","categoria":"Ristorante","address":"Via Libertà 11","latitude":46.16433,"longitude":10.23705,"instagramHandle":"miramonticorteno","websiteURL":"https://miramonticorteno.com","phone":"+3903641873043","c":2138},
+{"id":"osm-w1344430376","name":"Ristoro del Pescatore","categoria":"Ristorante","address":"Via Mulino 60","latitude":46.16875,"longitude":10.24596,"facebook":"1427109510902672","phone":"+393470903905","c":2138},
+{"id":"osm-n13978105221","name":"Bar Bivio","categoria":"Caffè","address":"Via Nazionale 107","latitude":46.17176,"longitude":10.26034,"c":2138},
+{"id":"ov-cc7412c6efcf4291","name":"Panificio Nomelli","categoria":"Panetteria","address":"Via Panoramica 53","latitude":46.1758,"longitude":10.26631,"phone":"+39036474498","c":2138}
+]

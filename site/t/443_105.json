@@ -1,0 +1,18 @@
+[
+{"id":"osm-n8809191694","name":"Gh'era nà volta","categoria":"Ristorante","latitude":44.30485,"longitude":10.50685,"facebook":"Ghera-Na-Volta-106745594440588","phone":"+3905221500934","c":3780},
+{"id":"osm-n8810824852","name":"Antico Bar Manini","categoria":"Caffè","latitude":44.33563,"longitude":10.51398,"c":3780},
+{"id":"osm-n12055109610","name":"Antico Bar Posta","categoria":"Caffè","address":"Corso Trieste","latitude":44.37665,"longitude":10.561,"instagramHandle":"anticobarposta","facebook":"768442356508548","phone":"+390522805494","c":3776},
+{"id":"osm-n12054836565","name":"Bar della Piazza","categoria":"Caffè","address":"Piazza della Libertà","latitude":44.37613,"longitude":10.55919,"c":3776},
+{"id":"ov-39730346822e4e3b","name":"Forno Pasticceria Monticelli","categoria":"Pasticceria","address":"Piazza della Libertà, 1","latitude":44.37614,"longitude":10.55955,"facebook":"679732418728676","phone":"+390522805367","c":3776},
+{"id":"ov-4d5fa66511234b20","name":"Osteria Il Tracciolino","categoria":"Bar","address":"Via Cantiere 35","latitude":44.31115,"longitude":10.52746,"phone":"+390536971410","c":3797},
+{"id":"ov-18e05cb00c1649f5","name":"Forno Costi","categoria":"Panetteria","address":"Via Centro 3","latitude":44.35053,"longitude":10.57053,"phone":"+390536974025","c":3806},
+{"id":"ov-d5edacff09de4139","name":"Honky Tonk Cafe","categoria":"Bar","address":"Via Centro, 11","latitude":44.35114,"longitude":10.57095,"facebook":"421847117844487","phone":"+390536974135","c":3806},
+{"id":"osm-n12215456435","name":"Kappadue Bar Gelateria","categoria":"Gelateria","address":"Via Conte Sasso 34","latitude":44.3552,"longitude":10.50676,"tags":["dehor"],"facebook":"barkappaduequara","phone":"+390522808117","c":3776},
+{"id":"ov-e1a8e51fe9d64b41","name":"Vittoria Bar Ristorante","categoria":"Ristorante","address":"Via Conte Sasso 68","latitude":44.35353,"longitude":10.50637,"phone":"+390522808527","c":3776},
+{"id":"ov-205a8eeef4af41d0","name":"La Cantoria","categoria":"Ristorante","address":"Via Martiri della Resistenza, 7","latitude":44.38328,"longitude":10.50088,"tags":["italiana"],"websiteURL":"http://lacantoria.com/","facebook":"1483135695271790","phone":"+390522801562","c":3776},
+{"id":"ov-038e525fffed467e","name":"Ristorante La Collina","categoria":"Pizza","address":"Via Mutilati di Guerra 1","latitude":44.39164,"longitude":10.59392,"tags":["pizza"],"websiteURL":"https://www.ristorantelacollinatoano.it/","phone":"+393402969681","c":3776},
+{"id":"osm-w168526534","name":"Ristorante La Collina","categoria":"Ristorante","address":"Via Mutilati di Guerra, 1","latitude":44.3776,"longitude":10.58304,"websiteURL":"https://www.ristorantelacollinatoano.it/","facebook":"206370209481871","phone":"+393402969681","c":3776},
+{"id":"osm-n8974270413","name":"Ristorante Al Ciocco","categoria":"Ristorante","address":"Via Palloncino Tia 2","latitude":44.34661,"longitude":10.56961,"websiteURL":"https://www.alciocco.com/","facebook":"95104597331","phone":"+390536974018","c":3806},
+{"id":"ov-7432ba63544b41a6","name":"Bar ristorante malpasso","categoria":"Ristorante","address":"Via Prevedelli, 5","latitude":44.35774,"longitude":10.52623,"instagramHandle":"tanimodiristorante","websiteURL":"http://www.tanimodi.it/","facebook":"403492843474818","phone":"+393349218408","c":3776},
+{"id":"osm-n4769320554","name":"Ristorante Martelli","categoria":"Ristorante","address":"Via della Centrale Gusciola 3","latitude":44.36041,"longitude":10.58732,"phone":"+390536974183","c":3806}
+]

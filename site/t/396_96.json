@@ -1,0 +1,21 @@
+[
+{"id":"osm-w288018847","name":"Joker's Café","categoria":"Caffè","latitude":39.6937,"longitude":9.65062,"hours":["00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00"],"holidayHours":"00:00-24:00","c":7766},
+{"id":"osm-n470284865","name":"La Grotta","categoria":"Pizza","address":"Località Foxi Manna","latitude":39.69409,"longitude":9.65504,"tags":["pizza","vegetariano","dehor"],"facebook":"1656641297894978","phone":"+390782909011","hours":[null,"07:00-22:30","07:00-22:30","07:00-22:30","07:00-22:30","07:00-22:30","07:00-22:30"],"holidayHours":"07:00-22:30","c":7766},
+{"id":"osm-n12796059633","name":"Coco Café","categoria":"Caffè","latitude":39.66822,"longitude":9.64546,"tags":["dehor"],"c":7766},
+{"id":"osm-n12800774461","name":"Marcelleria Rosticceria Gisella Marongiu","categoria":"Street Food","latitude":39.66247,"longitude":9.64528,"facebook":"100057434710561","c":7766},
+{"id":"osm-n12802965163","name":"Da Giorgio","categoria":"Pizza","latitude":39.66834,"longitude":9.64547,"tags":["pizza","vegetariano","dehor"],"c":7766},
+{"id":"osm-n3607849975","name":"Ristorante Janas","categoria":"Ristorante","latitude":39.68068,"longitude":9.64387,"tags":["italiana"],"c":7766},
+{"id":"osm-n6799451111","name":"Da Mariolino","categoria":"Bar","latitude":39.69482,"longitude":9.65866,"tags":["dehor"],"c":7766},
+{"id":"osm-n6800122378","name":"Kiosko Bar Agripesca","categoria":"Bar","latitude":39.69561,"longitude":9.65885,"c":7766},
+{"id":"osm-n2299960364","name":"Chiosco La Duna","categoria":"Bar","address":"Loc","latitude":39.69298,"longitude":9.65866,"tags":["dehor"],"instagramHandle":"chioscoladuna","websiteURL":"http://www.chioscoladuna.it/","facebook":"1729751194013154","phone":"+393497272085","c":7766},
+{"id":"ov-495ea067bbef48a8","name":"Il Cocoda - Ristobar","categoria":"Bar","address":"Loc","latitude":39.6956,"longitude":9.65878,"facebook":"2115919938697520","phone":"+393490854122","c":7766},
+{"id":"ov-e0fd627448464191","name":"Shardan Lounge Bar and Restaurant","categoria":"Ristorante","address":"Loc. Abba Urci","latitude":39.68525,"longitude":9.66067,"tags":["italiana"],"facebook":"620874748088434","phone":"+39335400944","c":7766},
+{"id":"ov-f2865abfa7654eff","name":"SHARDAN Lounge-bar & Restaurant","categoria":"Ristorante","address":"Località Abba Urci","latitude":39.68911,"longitude":9.66161,"phone":"+393383517732","c":7766},
+{"id":"ov-04fb5ae72339409e","name":"PARADISE Bar Ristorante Pizzeria","categoria":"Pizza","address":"Località Ante Sarrala","latitude":39.682,"longitude":9.6438,"phone":"+393401055403","c":7766},
+{"id":"ov-2e1582225f41457f","name":"Nastasj a Mari","categoria":"Bar","address":"Località Foxi Murdegu","latitude":39.66103,"longitude":9.64964,"facebook":"104898675144330","phone":"+393336852070","c":7766},
+{"id":"ov-6d0806f41e1d49f2","name":"Bar da Lillino","categoria":"Caffè","address":"Località Foxi Murdegu","latitude":39.66823,"longitude":9.64546,"facebook":"706026892857369","c":7766},
+{"id":"ov-912f4ef67cbd447d","name":"Sa Mola","categoria":"Ristorante","address":"Località Is Astulas, snc","latitude":39.68786,"longitude":9.64554,"tags":["italiana"],"facebook":"1722609388004102","phone":"+39078293612","c":7766},
+{"id":"ov-e1853485e8054dae","name":"Al Molo Da Costantino","categoria":"Bar","address":"Sarrala dispensa","latitude":39.69999,"longitude":9.66023,"facebook":"537203690152153","phone":"+393894707743","c":7766},
+{"id":"ov-d0d88ce05fca4ade","name":"Da Mariolino - Agripesca Km 0","categoria":"Ristorante","address":"Sulla spiaggia di Foxi Manna","latitude":39.69659,"longitude":9.65317,"tags":["italiana"],"facebook":"564897703524027","phone":"+393482937277","c":7766},
+{"id":"osm-w544086381","name":"Ristorante Punta Moros","categoria":"Ristorante","address":"Via Tesonis, 1","latitude":39.66884,"longitude":9.65347,"facebook":"232040350145974","phone":"+390782909004","c":7766}
+]

@@ -1,0 +1,20 @@
+[
+{"id":"osm-r9813083","name":"Malga Valli","categoria":"Ristorante","latitude":45.85177,"longitude":11.129,"websiteURL":"http://www.malgavalli.com","facebook":"441792096010235","phone":"+393299821832","hours":["08:00-21:00","08:00-21:00","08:00-21:00","08:00-21:00","08:00-21:00","08:00-21:00","08:00-21:00"],"c":2889},
+{"id":"osm-n4577071282","name":"Serrada Beach","categoria":"Bar","latitude":45.89305,"longitude":11.15157,"c":2810},
+{"id":"osm-w109918465","name":"Malga Zocchi","categoria":"Ristorante","latitude":45.82128,"longitude":11.12523,"tags":["dehor"],"facebook":"MalgaZocchi","phone":"+390464378110","c":2889},
+{"id":"osm-w36743997","name":"Rifugio Alpe Pozza - Vincenzo Lancia","categoria":"Ristorante","latitude":45.82729,"longitude":11.14472,"websiteURL":"https://rifugiolancia.it/","phone":"+390464868068","c":2889},
+{"id":"osm-w71335701","name":"Albergo Cristallo - sotto0","categoria":"Bar","latitude":45.89188,"longitude":11.19055,"c":2810},
+{"id":"osm-w71335703","name":"Dal Baffo","categoria":"Caffè","latitude":45.8927,"longitude":11.19184,"c":2810},
+{"id":"ov-05c87eef4bd04036","name":"Osteria 33","categoria":"Osteria","address":"Frazione Piazza, 66","latitude":45.87947,"longitude":11.15178,"tags":["italiana"],"websiteURL":"https://www.tastetrentino.it/dove-mangiare/osteria-33","facebook":"174646255741512","phone":"+393337631979","c":2883},
+{"id":"ov-93b35cc0cf2346a7","name":"Bar Ristorante Tabacchi Valduga Laura","categoria":"Ristorante","address":"Frazione Piazza, 66, Terragnolo","latitude":45.87951,"longitude":11.15157,"facebook":"391863207837308","phone":"+390464396130","c":2883},
+{"id":"osm-w262121200","name":"Stella d'Italia","categoria":"Ristorante","address":"Loc. Sommo Alto, 1","latitude":45.89649,"longitude":11.19504,"instagramHandle":"rifugio_stelladitalia","websiteURL":"https://www.rifugiostelladitalia.com","facebook":"1530662647175911","phone":"+390464721347","c":2810},
+{"id":"ov-d003ce29bbc140e3","name":"Conca D'Oro","categoria":"Bar","address":"Località Fondo Grande, 160","latitude":45.8926,"longitude":11.19181,"instagramHandle":"CalkeraAlpeCimbra","websiteURL":"https://calkera.it/","facebook":"354992305161427","phone":"+390464721323","c":2810},
+{"id":"ov-24c1d7abe02e4df0","name":"Sei Sottozero BEER & GRILL","categoria":"Ristorante","address":"Località Fondo Grande, 194","latitude":45.89164,"longitude":11.19084,"instagramHandle":"seisottozerofolgaria","websiteURL":"https://www.seisottozero.com/","facebook":"877860458749170","phone":"+393884748449","c":2810},
+{"id":"ov-36b907e596f34a90","name":"Calkera Ristorante Pizzeria Bar","categoria":"Pizza","address":"Località Fondo Grande, 50","latitude":45.89303,"longitude":11.19083,"tags":["pizza"],"instagramHandle":"CalkeraAlpeCimbra","websiteURL":"https://calkera.it/","facebook":"106485381200995","phone":"+393481442703","c":2810},
+{"id":"ov-dcf4697b71514593","name":"Malga Zocchi","categoria":"Ristorante","address":"Malga Zocchi","latitude":45.84565,"longitude":11.18798,"websiteURL":"http://www.malgazocchi.it/","facebook":"117572281628117","phone":"+393336753947","c":2883},
+{"id":"ov-e507d000365e4fb7","name":"Malga Zocchi","categoria":"Ristorante","address":"Malga Zocchi","latitude":45.86348,"longitude":11.10859,"websiteURL":"http://www.malgazocchi.it/","facebook":"117572281628117","phone":"+393336753947","c":2889},
+{"id":"ov-2a496dfcff514176","name":"La Pendana Ski Bar","categoria":"Bar","address":"Via C. Pavese, 54","latitude":45.89102,"longitude":11.15746,"facebook":"400517843446943","phone":"+393488167282","c":2810},
+{"id":"osm-w50240170","name":"Cogola","categoria":"Ristorante","address":"Via Pasubio, 135","latitude":45.88789,"longitude":11.15419,"tags":["italiana"],"websiteURL":"http://www.ristorantecogola.it","facebook":"170854773054780","phone":"+390464727156","c":2810},
+{"id":"osm-n1381695112","name":"Bar Centrale","categoria":"Bar","address":"Via Pasubio, 26","latitude":45.89085,"longitude":11.15389,"facebook":"351843348915304","phone":"+390464727128","c":2810},
+{"id":"osm-n9936866228","name":"Canalia","categoria":"Panetteria","address":"Via Schirni 9","latitude":45.89076,"longitude":11.15466,"c":2810}
+]

@@ -1,0 +1,11 @@
+[
+{"id":"osm-n5941470951","name":"Ely Bar","categoria":"Caffè","latitude":46.01132,"longitude":9.66513,"tags":["dehor"],"c":1961},
+{"id":"osm-w123959384","name":"Baita del Camoscio","categoria":"Ristorante","latitude":46.04485,"longitude":9.69815,"c":2050},
+{"id":"ov-c98b531f385642b1","name":"Rifugio del Camoscio","categoria":"Ristorante","latitude":46.04453,"longitude":9.69838,"facebook":"100391444679965","phone":"+393462151501","c":2050},
+{"id":"ov-05e45131a27c481f","name":"Rifugio Alpe Cantedoldo","categoria":"Ristorante","address":"Località Alpe Cantedoldo","latitude":46.01054,"longitude":9.64438,"facebook":"111366777796711","phone":"+393334569527","c":1846},
+{"id":"osm-w1564444633","name":"Chiosco Alpen Bruc","categoria":"Gelateria","address":"Località Alpe Monte Nuovo","latitude":46.04136,"longitude":9.6407,"tags":["caffetteria","gelato","dehor"],"facebook":"104967745606619","phone":"+393456639935","c":1961},
+{"id":"ov-6cb88c4f33d5404b","name":"Rifugio Passo San Marco 2000","categoria":"Ristorante","address":"Località La Cola","latitude":46.04555,"longitude":9.62963,"websiteURL":"https://www.rifugi.lombardia.it/bergamo/mezzoldo/rifugio-passo-s-marco-2000.html","phone":"+39034586020","c":1846},
+{"id":"osm-w685378261","name":"Bar Pensione \"La Fraccia\"","categoria":"Bar","address":"Strada provinciale 9 Mezzoldo - confine valtellinese","latitude":46.04315,"longitude":9.64745,"c":1961},
+{"id":"osm-w146641957","name":"Albergo Sole","categoria":"Ristorante","address":"Via Giuseppe Bonandrini 4","latitude":46.0129,"longitude":9.66484,"tags":["italiana","dehor"],"websiteURL":"https://www.albergosolemezzoldo.com/","phone":"+39034586006","c":1961},
+{"id":"ov-0a652d6100a549dc","name":"La Bottega delle Valli","categoria":"Ristorante","address":"Via Maisetti, 26","latitude":46.01143,"longitude":9.66503,"websiteURL":"http://www.ilovevalliitaliane.it/","facebook":"335339693004339","phone":"+393474001855","c":1961}
+]

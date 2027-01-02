@@ -1,0 +1,20 @@
+[
+{"id":"osm-n12456915615","name":"Panificio Mari","categoria":"Panetteria","latitude":44.80942,"longitude":12.01565,"phone":"+39053353497","c":3901},
+{"id":"ov-0c94a51c99d740fa","name":"Woodstock 89","categoria":"Pizza","address":"Corso Giacomo Matteotti, 24","latitude":44.81022,"longitude":12.01284,"tags":["pizza"],"websiteURL":"https://woodstock89.it/","facebook":"219884701367454","phone":"+393501802373","c":3901},
+{"id":"ov-f5803b239ee14601","name":"La Capanna Di Eraclio","categoria":"Ristorante","address":"Località Per Le Venezie, 21","latitude":44.86749,"longitude":12.04499,"tags":["italiana"],"facebook":"254933744638565","phone":"+390533712154","c":3887},
+{"id":"ov-bb752cd2513f479a","name":"Cafè Passion","categoria":"Caffè","address":"Piazza Garibaldi","latitude":44.80922,"longitude":12.01475,"facebook":"426521164159335","phone":"+39053200000","c":3901},
+{"id":"ov-b985b4ae2541447a","name":"Bar Black Widow","categoria":"Bar","address":"Piazza della Repubblica, 38","latitude":44.80515,"longitude":12.01099,"facebook":"104279131584417","phone":"+393762967911","c":3901},
+{"id":"ov-282e632f5d0f4229","name":"La Mandriazza del Gallo","categoria":"Ristorante","address":"Strada Reale, 22","latitude":44.88187,"longitude":12.00349,"tags":["italiana"],"websiteURL":"http://www.lamandriazzadelgallo.it/","facebook":"575230259238836","phone":"+390532835783","c":3891},
+{"id":"ov-061bd59952f84e4b","name":"Circolo Ragno Azzurro","categoria":"Bar","address":"Via A. Gramsci, 37","latitude":44.80887,"longitude":12.01298,"facebook":"877611522345842","phone":"+390533357030","c":3901},
+{"id":"ov-df2aeb3513e04afc","name":"Panificio Borsetti","categoria":"Panetteria","address":"Via Bago, 14","latitude":44.80841,"longitude":12.01455,"websiteURL":"http://www.panificioborsetti.com/","facebook":"286208761510304","phone":"+390533539255","c":3901},
+{"id":"ov-b6b1ab196c264d23","name":"Panificio Modena","categoria":"Panetteria","address":"Via Bengasi, 153","latitude":44.8983,"longitude":12.09937,"facebook":"961997363672135","phone":"+39053395748","c":3887},
+{"id":"ov-ae2124e100c443de","name":"Bar Elude","categoria":"Bar","address":"Via Castello, 24","latitude":44.8093,"longitude":12.01276,"facebook":"283418845143405","phone":"+393807013328","c":3901},
+{"id":"ov-28b9fdb2dc394aea","name":"Pizzeria Girasole","categoria":"Pizza","address":"Via Chizzolini, 15","latitude":44.80853,"longitude":12.01434,"tags":["pizza"],"facebook":"101838764838748","phone":"+39053353693","c":3901},
+{"id":"ov-acf5e5ba67db41ca","name":"Panificio Bergamini di Beccari Stefano e C.","categoria":"Panetteria","address":"Via Circonvallazione 27","latitude":44.80955,"longitude":12.00536,"phone":"+390533539109","c":3901},
+{"id":"ov-af5a6a3f470347ed","name":"La Pesa MMXII","categoria":"Caffè","address":"Via Europa, 29","latitude":44.81003,"longitude":12.01721,"facebook":"471822349607076","phone":"+393336563139","c":3901},
+{"id":"ov-282160e4167a497a","name":"Mari Carlo Panificio","categoria":"Panetteria","address":"Via Massimino Bianchi 12","latitude":44.81025,"longitude":12.01177,"phone":"+39053353497","c":3901},
+{"id":"ov-e4dd9c5649c240bd","name":"LoggiaClub 3.0","categoria":"Caffè","address":"Via Riviera Canani, 1","latitude":44.81027,"longitude":12.0137,"facebook":"456400157847824","phone":"+390533539945","c":3901},
+{"id":"ov-23c444a5195f49b6","name":"G.a.","categoria":"Ristorante","address":"Via Travaglio 30 A","latitude":44.80817,"longitude":12.00881,"tags":["griglia"],"phone":"+390533654168","c":3901},
+{"id":"ov-a3c82eb2670c465b","name":"Bar Trattoria Anita","categoria":"Osteria","address":"Via del Mare 11","latitude":44.81238,"longitude":12.01323,"phone":"+393392856507","c":3901},
+{"id":"ov-56049c612fb14d66","name":"Bar Sorriso","categoria":"Caffè","address":"Via del Mare 34","latitude":44.81191,"longitude":12.01357,"phone":"+39053353119","c":3901}
+]

@@ -1,0 +1,13 @@
+[
+{"id":"osm-n1865600396","name":"Malga Valfontane - Agriturismo","categoria":"Ristorante","latitude":46.10469,"longitude":11.66571,"tags":["regionale"],"c":2789},
+{"id":"ov-1fd7296104f34942","name":"Rist. Passo Brocon","categoria":"Ristorante","latitude":46.11563,"longitude":11.66091,"tags":["italiana"],"facebook":"1246825285470164","c":2789},
+{"id":"osm-w423844092","name":"Hotel Pizzo degli Uccelli","categoria":"Ristorante","address":"1","latitude":46.11891,"longitude":11.68834,"tags":["regionale"],"websiteURL":"https://www.hotelpizzodegliuccelli.it/","phone":"+390461594365","c":2797},
+{"id":"osm-w423844091","name":"Albergo Passo Brocon","categoria":"Ristorante","address":"2","latitude":46.11847,"longitude":11.68821,"tags":["regionale"],"websiteURL":"https://www.albergopassobrocon.it/","phone":"+390461594364","c":2789},
+{"id":"ov-91d02c56877a42f3","name":"Highlander","categoria":"Ristorante","address":"Località Ghiaie, 7/A","latitude":46.19485,"longitude":11.6801,"instagramHandle":"highlandervanoi","websiteURL":"http://www.highlandervanoi.it/","facebook":"1512887775630959","phone":"+390439710016","c":2782},
+{"id":"ov-bbd56a3897d14fbc","name":"Ristorante B&b Lozen","categoria":"Ristorante","address":"Località Losi 24","latitude":46.19608,"longitude":11.67945,"instagramHandle":"lozen_ristorante","websiteURL":"http://www.bblozen.it/","phone":"+390439719066","c":2782},
+{"id":"osm-w229110820","name":"Bar Malene","categoria":"Caffè","address":"Località Malene","latitude":46.10627,"longitude":11.6184,"websiteURL":"http://www.parrocchiadimussolente.it/villaggio-de-gasperi-val-malene/","facebook":"1678512692452452","c":2848},
+{"id":"osm-w92289735","name":"Chalet Heidi","categoria":"Ristorante","address":"Località Marande, 6","latitude":46.11568,"longitude":11.66085,"websiteURL":"https://www.skilagorai.it/","facebook":"203429433084430","phone":"+3904611866060","c":2789},
+{"id":"ov-db0dc57af35845b9","name":"Ristorante Tastavin Castello Tesino","categoria":"Ristorante","address":"Località Passo Brocon, 2","latitude":46.11845,"longitude":11.68826,"facebook":"260464574595106","phone":"+390461593244","c":2797},
+{"id":"osm-w176180177","name":"Agritur Malga Arpaco","categoria":"Ristorante","address":"Strada del Tesino","latitude":46.11496,"longitude":11.6984,"tags":["regionale"],"facebook":"171273849724968","phone":"+393463480722","c":2797},
+{"id":"ov-5a01b049a2264a89","name":"Ristorante Valmalene","categoria":"Ristorante","address":"loc. Val","latitude":46.11371,"longitude":11.61921,"tags":["italiana"],"facebook":"2014431368637494","phone":"+390461594214","c":2848}
+]

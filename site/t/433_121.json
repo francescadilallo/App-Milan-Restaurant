@@ -1,0 +1,12 @@
+[
+{"id":"osm-n13625476437","name":"Bar alimentari Coppini","categoria":"Caffè","latitude":43.31213,"longitude":12.10026,"c":4320},
+{"id":"ov-9b3e0380911547a7","name":"Lago La vigna","categoria":"Ristorante","latitude":43.37534,"longitude":12.16401,"tags":["italiana"],"facebook":"101933358605241","phone":"+393395704943","c":4416},
+{"id":"osm-n2804995227","name":"La Miniera di Galparino","categoria":"Ristorante","address":"34","latitude":43.39334,"longitude":12.1984,"phone":"+390758540784","c":4435},
+{"id":"ov-08571b5a3a3043e9","name":"Agriturismo La Miniera di Galparino","categoria":"Ristorante","address":"Agriturismo la Miniera di Galparino, Vocabolo Campanano, 24","latitude":43.39097,"longitude":12.19575,"tags":["italiana"],"instagramHandle":"laminieradigalparino_","facebook":"208283005960078","phone":"+393476140798","c":4416},
+{"id":"ov-d886e95a23b54ce7","name":"La Miniera Di Galparino","categoria":"Ristorante","address":"Bis Vocabolo Nuvole 58","latitude":43.3922,"longitude":12.13245,"websiteURL":"http://www.galparino.com/","phone":"+393476140798","c":4416},
+{"id":"ov-33893d7e448b4956","name":"Agriturismo Case Sant'Anna","categoria":"Ristorante","address":"Case Sparse Pietraia, 137","latitude":43.35027,"longitude":12.12401,"tags":["italiana"],"instagramHandle":"case_santanna","websiteURL":"http://www.casesantanna.com/","facebook":"214350168106","phone":"+393343889432","c":4320},
+{"id":"ov-5f6bcd343d764092","name":"Agriturismo Acquaviva","categoria":"Ristorante","address":"San Pietro a Dame","latitude":43.35027,"longitude":12.124,"tags":["italiana"],"websiteURL":"http://www.agriturismoacquaviva.it/","facebook":"398729124276050","phone":"+393486665898","c":4320},
+{"id":"osm-n1712473855","name":"Bar Lanzi P. e M.F.","categoria":"Caffè","address":"Via Nove Martiri, 2","latitude":43.37905,"longitude":12.18034,"websiteURL":"http://www.sisal.com","facebook":"101504662979","phone":"+390758574142","c":4416},
+{"id":"ov-ca2311aefd444678","name":"Bar Bucci","categoria":"Bar","address":"Via Trasimeno, 26","latitude":43.32404,"longitude":12.14979,"facebook":"143167846018924","phone":"+390758504129","c":4416},
+{"id":"osm-n5028143044","name":"Ristorante Pizzeria L'Archibugio","categoria":"Pizza","address":"voc.la villa, 39","latitude":43.36,"longitude":12.1834,"facebook":"614953405197093","phone":"+393522208632","c":4416}
+]

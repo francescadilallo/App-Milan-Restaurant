@@ -1,0 +1,20 @@
+[
+{"id":"osm-w334353449","name":"Bar Oasi","categoria":"Bar","latitude":41.65332,"longitude":14.41959,"c":6974},
+{"id":"ov-84352d7755dd4a80","name":"Gelida Voglia","categoria":"Gelateria","latitude":41.63356,"longitude":14.4826,"instagramHandle":"gelida_voglia","websiteURL":"http://www.gelidavoglia.it/","facebook":"1475539552661929","c":5767},
+{"id":"ov-d2aa8e9c8f6b411f","name":"Soda","categoria":"Bar","address":"Contrada Soda, 44","latitude":41.69111,"longitude":14.4691,"facebook":"244717585559629","phone":"+390874870325","c":6961},
+{"id":"osm-n11152381574","name":"Ristorante Pizzeria Soda","categoria":"Pizza","address":"Contrada Valle Soda 4","latitude":41.69593,"longitude":14.4618,"tags":["pizza"],"websiteURL":"https://www.ristorantepizzeriasoda.it","facebook":"244717585559629","phone":"+390874870325","c":6961},
+{"id":"ov-8af6913985664ee3","name":"Bar Pizzeria L'Amico Di Sardella Cosmo","categoria":"Pizza","address":"Corso Italia, 87","latitude":41.60403,"longitude":14.48643,"tags":["pizza"],"facebook":"1955538177904902","phone":"+3908741865973","c":6980},
+{"id":"osm-n10729476890","name":"Caffè del Passeggero","categoria":"Caffè","address":"IS, P.za A. Volta, 19","latitude":41.60012,"longitude":14.44775,"facebook":"130859073758975","c":6980},
+{"id":"ov-e5962dd57cb54f67","name":"Al Vecchio Bar Frosolone","categoria":"Caffè","address":"Piazza Alessandro Volta, 15","latitude":41.60026,"longitude":14.44741,"facebook":"640636486020508","c":6980},
+{"id":"ov-eaa437fe540e47c5","name":"Panificio da Carmela","categoria":"Panetteria","address":"Piazza Cottini, 7","latitude":41.60023,"longitude":14.44647,"facebook":"101964495253272","phone":"+390874899915","c":6980},
+{"id":"ov-da5810357a5b4f4b","name":"Caffe da Rosi","categoria":"Caffè","address":"Piazza G. Pianese","latitude":41.66777,"longitude":14.40318,"facebook":"1662301583811529","phone":"+390865830515","c":6974},
+{"id":"ov-c5a0e617d09c4517","name":"Ristorante Antichi Sapori","categoria":"Pizza","address":"Via Dante Alighieri 10","latitude":41.60048,"longitude":14.45266,"tags":["pizza"],"phone":"+390874977527","c":6980},
+{"id":"ov-37d6ae8b11004c8e","name":"Molise","categoria":"Bar","address":"Via Ortaglia","latitude":41.63108,"longitude":14.49223,"facebook":"1642651312653911","phone":"+393894913287","c":5767},
+{"id":"osm-n3056261216","name":"Caseificio da Enrico","categoria":"Panetteria","address":"Via Ovedino 32","latitude":41.61263,"longitude":14.45295,"c":6980},
+{"id":"ov-c6c00fdf1b7f4be8","name":"Trattoria La Taverna - Frosolone","categoria":"Bar","address":"Via Risorgimento, 10","latitude":41.60025,"longitude":14.44813,"facebook":"105012204459089","phone":"+390874890326","c":6980},
+{"id":"ov-c22935f702c246a1","name":"Bar da Zio Chicco","categoria":"Bar","address":"Via Salvador Allende, 3","latitude":41.60341,"longitude":14.48278,"facebook":"1627842057522261","c":6980},
+{"id":"ov-616a63c127e84171","name":"Delle Querce","categoria":"Ristorante","address":"Viale Arc. Emilio Battista, 24","latitude":41.67003,"longitude":14.40167,"facebook":"285936525474103","phone":"+390865830157","c":6974},
+{"id":"ov-95ad2996aff64548","name":"Villa Augusta Ristorante","categoria":"Ristorante","address":"Viale Arciprete Emilio Battista, 61","latitude":41.66804,"longitude":14.40234,"facebook":"733147923500440","phone":"+393333098436","c":6974},
+{"id":"ov-ece730f4b37e49b4","name":"Pub Queen valley","categoria":"Pub","address":"Z.I. Fresilia","latitude":41.61514,"longitude":14.48111,"facebook":"1444579205798949","phone":"+393459695587","c":6980},
+{"id":"ov-57de76c7e5994302","name":"La Tana Dell'Orso","categoria":"Ristorante","address":"colle dell'orso-FROSOLONE","latitude":41.63338,"longitude":14.44451,"websiteURL":"http://www.tanadellorso.it/","facebook":"334997821873","phone":"+393202396591","c":6980}
+]

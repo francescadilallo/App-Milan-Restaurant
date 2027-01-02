@@ -1,0 +1,23 @@
+[
+{"id":"osm-w212799401","name":"panificio","categoria":"Panetteria","latitude":40.47888,"longitude":15.62889,"c":6072},
+{"id":"ov-772abeaa84ef44eb","name":"New Circolo Stella Brienza","categoria":"Bar","address":"Calata Prato, 6","latitude":40.47958,"longitude":15.62871,"facebook":"1602760603351124","phone":"+393271760510","c":6072},
+{"id":"ov-843002884f284d07","name":"Al Ritrovo","categoria":"Ristorante","address":"Contrada Chiuse 51/A","latitude":40.47955,"longitude":15.64689,"facebook":"735827403442454","phone":"+390975384111","c":6072},
+{"id":"ov-9bc508d900ed43b1","name":"Ristorante Pizzeria Antica Villa","categoria":"Pizza","address":"Contrada Santa Domenica, 17","latitude":40.46545,"longitude":15.63665,"tags":["italiana"],"facebook":"153911564816272","phone":"+393335966708","c":6072},
+{"id":"ov-ace8ccb0756345ad","name":"598 - Ristorante & Pizzeria","categoria":"Pizza","address":"Contrada Santa Domenica, 24A","latitude":40.46557,"longitude":15.63909,"tags":["pizza"],"facebook":"107542567788229","phone":"+3909751903915","c":6072},
+{"id":"osm-w1510004673","name":"Agriturismo Stella","categoria":"Ristorante","address":"Contrada Turri","latitude":40.49004,"longitude":15.6598,"tags":["local"],"websiteURL":"https://www.agriturismo-stella.it/","phone":"+393209788537","c":6141},
+{"id":"ov-34cae736da794acb","name":"Stella","categoria":"Ristorante","address":"Contrada Turri Snc","latitude":40.49329,"longitude":15.65956,"facebook":"262857427855926","phone":"+393209788537","c":6141},
+{"id":"ov-30321fb1162845db","name":"HeraHora","categoria":"Cocktail Bar","address":"Piazza Guglielmo Marconi 9","latitude":40.47797,"longitude":15.62972,"phone":"+393809064197","c":6072},
+{"id":"ov-48a33310ed9e4479","name":"Quartieri Lucani","categoria":"Ristorante","address":"TRAVERSA II DESTRA DI, Via Pagano Mario, 1","latitude":40.47934,"longitude":15.62814,"tags":["italiana"],"facebook":"344808768719987","phone":"+393342064937","c":6072},
+{"id":"ov-a83d1e1fbc6e424b","name":"Ristorante Pizzeria '85","categoria":"Pizza","address":"Via Carrara, 26","latitude":40.48577,"longitude":15.67811,"tags":["italiana"],"facebook":"160663681330633","phone":"+390975385106","c":6141},
+{"id":"ov-900423d22973404a","name":"La dolce vita pasticceria","categoria":"Pasticceria","address":"Via Mario Pagano, 56A","latitude":40.47906,"longitude":15.62841,"facebook":"485510744969126","phone":"+393892356863","c":6072},
+{"id":"ov-85eaad7831554f82","name":"Golden Eagle","categoria":"Pub","address":"Via Nazionale, 1","latitude":40.4735,"longitude":15.6285,"websiteURL":"http://www.hotelimperial.net/","facebook":"150379301663836","phone":"+390975381070","c":6072},
+{"id":"ov-9d2296b7427b47a8","name":"Bar Lopen Rose","categoria":"Bar","address":"Via Pagano Mario, 53","latitude":40.47875,"longitude":15.62884,"instagramHandle":"barlopenrose","facebook":"188311218287043","phone":"+390975384243","c":6072},
+{"id":"ov-fa4a7efce5dc4f39","name":"Ristorante Pizzeria Peccati Di Gola","categoria":"Pizza","address":"Via Piano la Pietra 21","latitude":40.48359,"longitude":15.67624,"tags":["pizza"],"phone":"+393392594485","c":6141},
+{"id":"ov-6d9f3ea8e59f40c2","name":"Time Bridge","categoria":"Pub","address":"Via Provinciale, 5","latitude":40.48754,"longitude":15.677,"facebook":"664409773667329","phone":"+393319764484","c":6141},
+{"id":"ov-1188911797484bf0","name":"Panificio Palladino","categoria":"Panetteria","address":"Via Ripetta","latitude":40.47744,"longitude":15.62654,"facebook":"442912012561643","phone":"+393404214077","c":6072},
+{"id":"ov-ff46b91a051a4045","name":"Antico Caffè","categoria":"Caffè","address":"Via Roma, 6","latitude":40.48833,"longitude":15.67755,"facebook":"728095460684505","phone":"+390975385137","c":6141},
+{"id":"ov-b7561ca1ebb14c53","name":"Pizzeria d'asporto (Bruno Giuseppe)","categoria":"Pizza","address":"Via Roma, 70","latitude":40.47895,"longitude":15.62822,"tags":["pizza"],"phone":"+393401533121","c":6072},
+{"id":"ov-d1b2a8bb317b4b16","name":"Al Forno Da Collazzo","categoria":"Panetteria","address":"Viale Stazione, 13","latitude":40.47614,"longitude":15.62803,"facebook":"138647109515072","phone":"+390975381304","c":6072},
+{"id":"ov-3392a037dcfe41dd","name":"Piccadilly Cafe","categoria":"Caffè","address":"Viale Stazione, 34","latitude":40.47572,"longitude":15.62815,"facebook":"263724207064113","phone":"+390975384246","c":6072},
+{"id":"ov-2c818a4eacfa47be","name":"La grotta dello Stivale","categoria":"Ristorante","address":"c.da Vallone Melaggine, 33","latitude":40.41805,"longitude":15.68542,"tags":["italiana"],"websiteURL":"http://www.locandalostivale.it/","facebook":"1413978178896786","phone":"+390975343104","c":6104}
+]

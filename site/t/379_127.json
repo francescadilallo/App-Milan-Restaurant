@@ -1,0 +1,7 @@
+[
+{"id":"ov-06d781e4ba6f41fb","name":"La Casetta","categoria":"Ristorante","address":"Vicolo della Ginestra, 8","latitude":37.99564,"longitude":12.70288,"websiteURL":"http://www.lacasettahomerestaurant.it/","facebook":"511934219137755","phone":"+393491986089","c":6519,"hours":["12:00-14:00,19:00-22:00","12:00-14:00,19:00-22:00","12:00-14:00,19:00-22:00","12:00-14:00,19:00-22:00","12:00-14:00,19:00-22:00","12:00-14:00,19:00-22:00","12:00-14:00,19:00-22:00"],"hoursFrom":"site"},
+{"id":"ov-11b4e811e0f94607","name":"Tenute Margana","categoria":"Ristorante","address":"Contrada Margana","latitude":37.94,"longitude":12.7968,"tags":["italiana"],"websiteURL":"http://www.tenutemargana.it","phone":"+393383293872","c":6520},
+{"id":"ov-67c360edd95246ea","name":"Agriturismo Arcudaci","categoria":"Ristorante","address":"Corso Martiri di Via Fani, 44","latitude":37.97481,"longitude":12.79637,"tags":["italiana"],"websiteURL":"http://www.arcudaci.it/","facebook":"139416072738551","phone":"+390923854009","c":6519},
+{"id":"ov-82936e58619c471d","name":"AL Feudo da Ciccia, Braceria Ristorante Pizzeria","categoria":"Pizza","address":"Finocchio Carnevale, Via Filippo, Fulgatore, Via Filippo Tilotta","latitude":37.96195,"longitude":12.7042,"phone":"+3909231870119","c":6525},
+{"id":"ov-6a94aada980042ce","name":"Forno A Legna Minaudo","categoria":"Panetteria","address":"Via Segesta, 86","latitude":37.99703,"longitude":12.72246,"facebook":"1857507824503026","phone":"+393466154059","c":6519}
+]

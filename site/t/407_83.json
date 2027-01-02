@@ -1,0 +1,11 @@
+[
+{"id":"ov-f2874004da654ff5","name":"Pizzeria Ristorante Da Carlo","categoria":"Pizza","address":"Strada Provinciale Sassari- Argentiera 193","latitude":40.73589,"longitude":8.3631,"tags":["pizza"],"phone":"+393495292608","c":7568},
+{"id":"ov-9cae891ab8634ae6","name":"Antichi Sapori di Uras","categoria":"Ristorante","address":"Via Campanedda, 8","latitude":40.77867,"longitude":8.34691,"facebook":"368117523385651","phone":"+39079306213","c":7568},
+{"id":"ov-a4fd41e872f1481c","name":"Antichi Sapori Uras","categoria":"Ristorante","address":"Via Campanedda, 8","latitude":40.76585,"longitude":8.34735,"facebook":"107909347307562","phone":"+39079306213","c":7568},
+{"id":"ov-99779581171d4c24","name":"Agriturismo Su Siddaddu","categoria":"Ristorante","address":"Via Cuggiareddu 23","latitude":40.74933,"longitude":8.32939,"websiteURL":"http://www.susiddaddu.it","phone":"+393381819817","c":7568},
+{"id":"ov-13f3e1a2514c43f4","name":"Sala Ricevimenti / Ristorante Masia","categoria":"Ristorante","address":"Via Macomer, 27","latitude":40.76783,"longitude":8.36884,"facebook":"1152899721411058","phone":"+393289178594","c":7568},
+{"id":"ov-963e65e5c0b544a1","name":"Ristorante Masia","categoria":"Ristorante","address":"Via Olmedo","latitude":40.7685,"longitude":8.35575,"phone":"+39079306062","c":7568},
+{"id":"ov-f74a47b1e3664c27","name":"Agriturismo Sechi e Tilocca","categoria":"Ristorante","address":"Via Strada dei 2 Mari 47","latitude":40.77216,"longitude":8.35068,"websiteURL":"https://stayo.eu/agriturismo-sechi-e-tilocca-sassari","phone":"+39079306119","c":7568},
+{"id":"ov-c15c8ed06ef1426d","name":"Ristorante Pizzeria Desideria","categoria":"Pizza","address":"Via Velio Spano, 1","latitude":40.76881,"longitude":8.3636,"tags":["pizza"],"phone":"+39079902234","c":7568},
+{"id":"ov-6b5c582aacd04856","name":"Duesse","categoria":"Bar","address":"Via dei Pini","latitude":40.76093,"longitude":8.34605,"facebook":"115093686557754","phone":"+39349000000000","c":7568}
+]

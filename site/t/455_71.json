@@ -1,0 +1,11 @@
+[
+{"id":"osm-n3308127369","name":"Ristorante La Chemine","categoria":"Ristorante","address":"Frazione Carrè, 14","latitude":45.58672,"longitude":7.12894,"facebook":"424167255043511","phone":"+390165936102","hours":[null,"08:00-23:00","08:00-23:00","08:00-23:00","08:00-23:00","08:00-23:00","08:00-23:00"],"holidayHours":"08:00-23:00","c":1086},
+{"id":"osm-n3306589269","name":"Chez Lidia","categoria":"Caffè","latitude":45.56893,"longitude":7.1179,"tags":["dehor"],"c":1086},
+{"id":"osm-n3306589279","name":"Galisia","categoria":"Ristorante","latitude":45.56903,"longitude":7.11746,"tags":["italiana","dehor"],"c":1086},
+{"id":"ov-a123f0deb8c548ea","name":"Hotel Ristorante Chez Lydia","categoria":"Ristorante","address":"Frazione Bruil, 59","latitude":45.56905,"longitude":7.11731,"websiteURL":"http://www.comune.rhemes-notre-dame.ao.it","facebook":"2303387443252887","phone":"+390165936103","c":1086},
+{"id":"ov-8aefebb1c0bc47cf","name":"Hotel Boule De Neiges","categoria":"Ristorante","address":"Frazione Chanavey 28","latitude":45.57837,"longitude":7.1224,"instagramHandle":"hotelbouledeneige","websiteURL":"http://www.bouledeneige.net/","phone":"+390165936166","c":1086},
+{"id":"osm-w131415138","name":"Chalet de Pelaud","categoria":"Ristorante","address":"Frazione Pellaud 1","latitude":45.55809,"longitude":7.11245,"tags":["dehor"],"websiteURL":"https://chaletdepellaud.it/","phone":"+393492272527","c":1086},
+{"id":"osm-n8946679194","name":"Café du Coin","categoria":"Caffè","address":"Localita' Pellaud, 2","latitude":45.55784,"longitude":7.11014,"tags":["dehor"],"facebook":"320020998800239","phone":"+390165936203","c":1086},
+{"id":"ov-5f0d50b01e884591","name":"LesRefuges","categoria":"Ristorante","address":"Rhemes Notre Dame","latitude":45.55806,"longitude":7.11246,"websiteURL":"http://www.lesrefuges.it/","facebook":"109760022396460","c":1086},
+{"id":"osm-n8946679183","name":"Le Village de Thumel","categoria":"Ristorante","address":"frazione","latitude":45.53841,"longitude":7.10277,"tags":["dehor"],"instagramHandle":"la_reverie_de_thumel","websiteURL":"http://lesrefuges.it/","facebook":"1400622533495628","phone":"+393483176217","c":1086}
+]

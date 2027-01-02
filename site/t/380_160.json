@@ -1,0 +1,18 @@
+[
+{"id":"ov-8fd60e3e96b5444f","name":"Bar Winner","categoria":"Pub","address":"Piazza del Popolo","latitude":38.09085,"longitude":16.08371,"instagramHandle":"winnerbar890","websiteURL":"https://www.winnerbarcarneli.com/","phone":"+390964956008","c":6499,"hours":["06:00-23:59","06:00-23:59","06:00-23:59","06:00-23:59","06:00-23:59","06:00-23:59","06:00-23:59"],"hoursFrom":"site"},
+{"id":"osm-n6341466858","name":"Vinci","categoria":"Bar","latitude":38.09044,"longitude":16.08334,"tags":["dehor"],"hoursText":"Mo-Su 06:00-24:00; PH open","c":6499},
+{"id":"ov-85ae8362bfa24fd2","name":"Morcida Bianca","categoria":"Ristorante","address":"Contrada","latitude":38.08591,"longitude":16.08118,"tags":["italiana"],"facebook":"1264934170217800","phone":"+393248889529","c":6499},
+{"id":"ov-32476f1cee62420f","name":"Villaggio Borgia","categoria":"Ristorante","address":"Contrada Campolaco","latitude":38.09837,"longitude":16.05401,"facebook":"1089422477801647","phone":"+393453801954","c":6499},
+{"id":"ov-c9e811c40552483e","name":"Iuliano Renato Papaya Music Pub","categoria":"Pizza","address":"Contrada Tufolo Pasqualazzo","latitude":38.0,"longitude":16.0,"tags":["pizza"],"phone":"+390961994708","c":6476},
+{"id":"ov-8112d90a0a75469a","name":"Fruci Vincenzo Bar Rosticceria Pizzeria","categoria":"Pizza","address":"Corso Castel Monaldo 31","latitude":38.0,"longitude":16.0,"tags":["pizza"],"phone":"+390968724367","c":6476},
+{"id":"ov-feedae51027041e9","name":"Pizzeria Pedro","categoria":"Pizza","address":"Via Bianchi Michele 55","latitude":38.0,"longitude":16.0,"tags":["pizza"],"phone":"+390963571377","c":6476},
+{"id":"ov-6c6cc4abed334a2b","name":"Happy Hour","categoria":"Pizza","address":"Via Camillo Benso Conte di Cavour, 5","latitude":38.01163,"longitude":16.08278,"tags":["pizza"],"facebook":"1586967041363932","phone":"+393286727944","c":6435},
+{"id":"ov-3ef317213a074b82","name":"Bar Bonfa","categoria":"Panetteria","address":"Via Michele Bianchi, 26","latitude":38.07388,"longitude":16.05716,"facebook":"104608057930","phone":"+390964977040","c":6490},
+{"id":"ov-590aabd55ac44bf3","name":"Pizzeria Divina di Condello Antonio","categoria":"Pizza","address":"Via Nenni Pietro 29","latitude":38.0,"longitude":16.0,"tags":["pizza"],"phone":"+390966943530","c":6476},
+{"id":"ov-9b43609cb74c4a12","name":"Salsarossa di Tolomeo Luciano Pizzeria – Rosticceria","categoria":"Pizza","address":"Via Santa Maria 99","latitude":38.0,"longitude":16.0,"tags":["pizza"],"phone":"+39096162526","c":6476},
+{"id":"ov-0e87fd0b5d2e40ec","name":"Ristorante La Torre","categoria":"Ristorante","address":"Via Sigillò, 11","latitude":38.09462,"longitude":16.09018,"tags":["italiana"],"facebook":"495160697180406","phone":"+390964956464","c":6441},
+{"id":"ov-07a677f675e4458a","name":"La Pineta di Rotella Antonio Pizzeria","categoria":"Pizza","address":"Via Tre Fontane 9","latitude":38.0,"longitude":16.0,"tags":["pizza"],"phone":"+390961469411","c":6476},
+{"id":"ov-a9be45c842c245d8","name":"La Taverna Dei Santi","categoria":"Ristorante","address":"Via Trento 4","latitude":38.07381,"longitude":16.05654,"instagramHandle":"tavernadeisanti","phone":"+393889729914","c":6490},
+{"id":"ov-f3aac6a251524558","name":"Donn'Angela: panificio-pizzeria e ristorante","categoria":"Pizza","address":"Via regina Elena","latitude":38.01237,"longitude":16.08354,"facebook":"299125636873289","phone":"+393393820612","c":6435},
+{"id":"ov-cac785eae32240b9","name":"Pizzeria Woda Woda Pizzeria","categoria":"Pizza","address":"Viale A. Moro","latitude":38.0,"longitude":16.0,"tags":["pizza"],"phone":"+39096794469","c":6476}
+]

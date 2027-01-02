@@ -1,0 +1,13 @@
+[
+{"id":"osm-n10866806567","name":"Agriturismo olio del casale","categoria":"Bar","latitude":44.10836,"longitude":8.00373,"instagramHandle":"olio_del_casale","websiteURL":"https://oliodelcasale.it/","c":485},
+{"id":"osm-n12550899501","name":"Crag InSide","categoria":"Caffè","latitude":44.11031,"longitude":8.07765,"instagramHandle":"crag.in.side","websiteURL":"https://craginside.it/","phone":"+393451835093","hoursText":"Th-Fr 08:00-11:00,16:00-23:00; Th-Fr 16:00-23:00; PH open; Su 08:00-23:00","c":1191},
+{"id":"osm-n5171168137","name":"Colletta Bar","categoria":"Bar","latitude":44.11241,"longitude":8.06675,"c":1191},
+{"id":"ov-9ec236b852784698","name":"SOLO pizze & company","categoria":"Pizza","address":"Frazione Baracca","latitude":44.15514,"longitude":8.06853,"tags":["pizza"],"facebook":"31959523653","c":573},
+{"id":"ov-0dc36c6de50d44ad","name":"Pizzeria La Fabbrica del Cotone","categoria":"Pizza","address":"Ss28, 14","latitude":44.18872,"longitude":8.00007,"tags":["pizza"],"facebook":"376012819411579","phone":"+393467159772","c":573},
+{"id":"ov-8ba27de71c534fa5","name":"Gionó Bistrot","categoria":"Ristorante","address":"Via Camillo Benso di Cavour, 142","latitude":44.197,"longitude":8.0298,"facebook":"108423294282061","phone":"+393534113800","c":573},
+{"id":"ov-9a2614e506004823","name":"LUME - Osteria","categoria":"Osteria","address":"Via Camillo Benso di Cavour, 142","latitude":44.19708,"longitude":8.02949,"websiteURL":"http://www.lumegaressio.it/","facebook":"948613368340607","phone":"+393388989864","c":573},
+{"id":"osm-n1537190867","name":"Osteria Bar del Castello","categoria":"Osteria","address":"Via Castello, 1","latitude":44.10819,"longitude":8.00356,"facebook":"810542012396090","phone":"+393501614227","c":485},
+{"id":"osm-r5596573","name":"Locanda Ponte Rosa","categoria":"Ristorante","address":"Via Fasiani 1","latitude":44.19763,"longitude":8.02971,"phone":"+390174087971","c":573},
+{"id":"osm-n14453635549","name":"Osteria Scola","categoria":"Osteria","address":"Via Pennavaire, 166","latitude":44.11236,"longitude":8.05879,"instagramHandle":"scolarist","websiteURL":"https://www.scola1926.it/","facebook":"426786860736972","phone":"+39018277015","c":1191},
+{"id":"ov-f9be1868e6b84d5c","name":"Albergo Ristorante Da Gin","categoria":"Ristorante","address":"Via Pennavaire, 99","latitude":44.11098,"longitude":8.0671,"tags":["italiana"],"websiteURL":"http://www.dagin.it/","facebook":"338755446280512","phone":"+39018277001","c":1191}
+]

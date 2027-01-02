@@ -1,0 +1,22 @@
+[
+{"id":"osm-n10940000271","name":"La Cialma","categoria":"Ristorante","latitude":45.40854,"longitude":7.43235,"tags":["regionale","dehor"],"phone":"+393396717758","c":132},
+{"id":"osm-n12638153471","name":"Mingèn Home Restaurant","categoria":"Ristorante","address":"11","latitude":45.44456,"longitude":7.49312,"tags":["italiana"],"phone":"+393480870145","c":207},
+{"id":"osm-w202968398","name":"\"The Wolf\" Trattoria Grisolano","categoria":"Pizza","address":"46","latitude":45.44452,"longitude":7.49379,"tags":["casalinga","regionale","pizza"],"facebook":"Thewolftalosio","phone":"+390124818015","c":207},
+{"id":"osm-n4935336756","name":"L'impero","categoria":"Caffè","address":"95","latitude":45.40971,"longitude":7.48201,"phone":"+393385024748","c":132},
+{"id":"ov-2ec7d098de0345d8","name":"Impero Green Ristorante Pizzeria","categoria":"Pizza","address":"Borgata Bioletto, 7","latitude":45.4098,"longitude":7.47702,"tags":["italiana"],"websiteURL":"https://imperogreenmenu.my.canva.site/men-impero","facebook":"485469784914500","phone":"+393385024748","c":132},
+{"id":"ov-10c6c9f4b662417f","name":"Ristorante Primavera","categoria":"Ristorante","address":"Frazione Roncaglie 2","latitude":45.43079,"longitude":7.43362,"websiteURL":"http://ristorantepizzeriadatiziano1.placeweb.site","phone":"+39012483165","c":132},
+{"id":"ov-328b94a4057e45cb","name":"Trattoria Di San Lorenzo","categoria":"Osteria","address":"Frazione San Lorenzo 21","latitude":45.43401,"longitude":7.42011,"phone":"+390124800213","c":132},
+{"id":"ov-f4c34163ed5d4d9b","name":"La Cialma","categoria":"Bar","address":"Località Barelli","latitude":45.4179,"longitude":7.45593,"facebook":"1178850815619151","c":132},
+{"id":"osm-w201962117","name":"Trattoria di San Lorenzo","categoria":"Osteria","address":"Piantonetto","latitude":45.44673,"longitude":7.41004,"facebook":"1781238098601022","phone":"+390124800213","c":132},
+{"id":"ov-04e99cb620c04584","name":"Ristopub Il Ponte","categoria":"Pub","address":"Piazza del Ponte 2","latitude":45.4169,"longitude":7.4601,"phone":"+390124808005","c":132},
+{"id":"ov-feee263f0f2e42c9","name":"Yogurteria Gran Paradiso","categoria":"Gelateria","address":"Via Ceresole","latitude":45.43402,"longitude":7.42238,"facebook":"938973615956348","phone":"+393343402856","c":132},
+{"id":"ov-23d93b9d84354277","name":"Bar Trattoria Pizzeria La Primula","categoria":"Pizza","address":"Via Ceresole 12 14","latitude":45.43457,"longitude":7.41764,"tags":["pizza"],"phone":"+390124800916","c":132},
+{"id":"osm-n12625119360","name":"Pizzeria Fast Food - Fame da Lupo","categoria":"Pizza","address":"Via Nusiglie","latitude":45.41366,"longitude":7.46276,"instagramHandle":"parco_avventura_granparadiso","websiteURL":"https://www.avventuragranparadiso.it/fast-food/","c":132},
+{"id":"ov-e8a0522910c341c5","name":"Ristorante Bar Trattoria Caccia Reale Noasca","categoria":"Osteria","address":"Via Roma 14","latitude":45.41676,"longitude":7.46025,"tags":["italiana"],"phone":"+393492318586","c":132},
+{"id":"osm-n12625167470","name":"Bar Nazionale","categoria":"Bar","address":"Via Roma 64","latitude":45.41712,"longitude":7.45895,"facebook":"213911136021755","phone":"+390124839040","c":132},
+{"id":"osm-n12623049911","name":"Trattoria delle Alpi","categoria":"Osteria","address":"Via Roma 74","latitude":45.41707,"longitude":7.45841,"facebook":"1869861026465956","phone":"+393318985186","c":132},
+{"id":"ov-ad2e4248b47b4f49","name":"Santa Pulenta Cafe","categoria":"Ristorante","address":"Via Roma 85","latitude":45.41799,"longitude":7.45568,"facebook":"santapulentacafe","phone":"+393331192406","c":132},
+{"id":"ov-a68d60b956c24a8f","name":"Lo Stregatto Caffetteria Bar","categoria":"Bar","address":"Via Roma, 85","latitude":45.4175,"longitude":7.45802,"facebook":"104186738605943","c":132},
+{"id":"osm-n12623043456","name":"Pizzeria e Ristorante da Tiziano","categoria":"Pizza","address":"Via Roncaglie 7","latitude":45.41856,"longitude":7.44825,"websiteURL":"https://www.pizzeriadatiziano.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=3276329729479116748","facebook":"ristorantepizzeriadatiziano","phone":"+39012483165","c":132},
+{"id":"osm-n12623062951","name":"Osteria Edelweiss","categoria":"Osteria","address":"Via Torino 82","latitude":45.41899,"longitude":7.45069,"c":132}
+]

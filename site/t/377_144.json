@@ -1,0 +1,15 @@
+[
+{"id":"osm-n5026622121","name":"La Casetta Verde","categoria":"Ristorante","latitude":37.72996,"longitude":14.45982,"c":6810},
+{"id":"osm-n5026737124","name":"Caseificio Spina Santa Formaggio","categoria":"Street Food","latitude":37.74694,"longitude":14.43712,"c":6809},
+{"id":"ov-1493968f4003486f","name":"Il Bello Del Bar...panineria...tavola calda...tutto alla brace","categoria":"Ristorante","latitude":37.75617,"longitude":14.40372,"facebook":"1929538520706794","phone":"+390935638307","c":6809},
+{"id":"ov-8ad6064625054516","name":"BORGO MUSA","categoria":"Street Food","address":"C.Da Musa","latitude":37.74274,"longitude":14.47693,"websiteURL":"http://tiscali.it/","facebook":"194063293985666","phone":"+390935646622","c":6810},
+{"id":"ov-0319079c327c4c98","name":"Agriturismo Borgo Favara","categoria":"Ristorante","address":"C.da Favara - Str.p.le Agira - Nicosia","latitude":37.72972,"longitude":14.45409,"tags":["italiana"],"facebook":"915410428589664","phone":"+393483745450","c":6810},
+{"id":"ov-73d7d0b7bed54e6e","name":"La Vigneta","categoria":"Ristorante","address":"Contrada San Basile 94014","latitude":37.78969,"longitude":14.41449,"facebook":"369239427022369","phone":"+390935646074","c":6809},
+{"id":"ov-b0e9f5f2baf74c79","name":"Il Nicosiano Bar & Food","categoria":"Caffè","address":"Contrada San Giacomo/Castagna","latitude":37.76131,"longitude":14.43216,"facebook":"192836427241158","phone":"+393931435176","c":6809},
+{"id":"osm-n3093855962","name":"La Torretta","categoria":"Ristorante","address":"Contrada Torretta","latitude":37.75332,"longitude":14.41265,"facebook":"520717674762395","phone":"+393931993734","c":6809},
+{"id":"ov-70e4d3448ffe4ce9","name":"Bar dell'Orologio","categoria":"Bar","address":"Piazza Re Federico, 12","latitude":37.74842,"longitude":14.40213,"facebook":"1751119728475714","phone":"+393207544381","c":6809},
+{"id":"ov-92181072962c4f85","name":"Ristoro Le Lanterne","categoria":"Ristorante","address":"Strada Provinciale 18","latitude":37.74725,"longitude":14.40119,"phone":"+393889718228","c":6809},
+{"id":"ov-c73a835c09c24096","name":"Il Panettiere","categoria":"Panetteria","address":"Via Pio la Torre, 11","latitude":37.75355,"longitude":14.40469,"facebook":"1302680359850945","c":6809},
+{"id":"ov-12d6d41ec31147cc","name":"Ristorante Pizzeria Sympathy","categoria":"Pizza","address":"Via Pio la Torre, 3","latitude":37.75476,"longitude":14.40314,"tags":["italiana"],"websiteURL":"http://leggimenu.it/menu/ristorantesympathy","facebook":"158827517478496","phone":"+390935640645","c":6809},
+{"id":"ov-9dbdb2d3412e4619","name":"Agriturismo Pancallo","categoria":"Ristorante","address":"ctr. Pancallo, 10","latitude":37.79139,"longitude":14.44994,"facebook":"157400347663928","phone":"+393397098713","c":6805}
+]

@@ -1,0 +1,14 @@
+[
+{"id":"osm-n3350015202","name":"Café do mar","categoria":"Caffè","address":"Via Aldebaran","latitude":39.15539,"longitude":9.39523,"facebook":"314326435324688","phone":"+393713174135","hours":["11:00-19:00","11:00-19:00","11:00-19:00","11:00-19:00","11:00-19:00","11:00-19:00","11:00-19:00"],"holidayHours":"11:00-19:00","c":7827},
+{"id":"osm-n1343302850","name":"B-Stone Mari Pintau","categoria":"Caffè","latitude":39.17399,"longitude":9.37242,"c":7839},
+{"id":"osm-n3350015203","name":"Stella Beach","categoria":"Caffè","latitude":39.15649,"longitude":9.39404,"c":7827},
+{"id":"osm-n3609597385","name":"Kal'e Moru Caffè Bar Tabacchi Ristorante","categoria":"Caffè","latitude":39.17223,"longitude":9.37921,"c":7839},
+{"id":"ov-b22df05e74804e72","name":"Sunny Beach Bar","categoria":"Bar","latitude":39.16241,"longitude":9.3862,"facebook":"108683821455351","c":7827},
+{"id":"ov-64c2cfbda63443d7","name":"Agriturismo Sa Mindula","categoria":"Ristorante","address":"Geremeas, SS125var, via delle sequoie .....dalla rotonda di Kalemoru due","latitude":39.18381,"longitude":9.39686,"facebook":"1466313750329691","phone":"+393333263552","c":7827},
+{"id":"ov-d4c018c6c02b47b8","name":"Sa sindria","categoria":"Ristorante","address":"Località Baccu Mandara","latitude":39.16098,"longitude":9.38585,"instagramHandle":"sa_sindria","websiteURL":"http://Sasindria.it/","facebook":"548659565166248","phone":"+393282943695","c":7827},
+{"id":"ov-5e4ec15b48f842c2","name":"Il feudo is Mortorius","categoria":"Ristorante","address":"Quartu Sant'Elena 88","latitude":39.19942,"longitude":9.33143,"facebook":"2067847033494563","c":7839},
+{"id":"ov-2fb6f7dbb0f94f54","name":"Is Canaleddus","categoria":"Bar","address":"Via Leonardo Da Vinci","latitude":39.17771,"longitude":9.3635,"phone":"+393925220574","c":7839},
+{"id":"ov-8c08fd4c65754273","name":"Ristorante il Monastero","categoria":"Ristorante","address":"Via delle Sequoie, 14","latitude":39.1754,"longitude":9.38124,"instagramHandle":"ilmonasterohotel","websiteURL":"http://www.monasterohotel.it/","facebook":"527764913941990","phone":"+393921449582","c":7839},
+{"id":"ov-9bc6e9f3108d4064","name":"Istellas Beach Club","categoria":"Bar","address":"cann'è Sisa","latitude":39.15617,"longitude":9.39409,"facebook":"107787374295535","c":7827},
+{"id":"ov-c5c093fa39b04fb8","name":"Mari Pintau Beach Club","categoria":"Bar","address":"spiaggia di mari pintau","latitude":39.17313,"longitude":9.37193,"facebook":"492472484283922","phone":"+393318837020","c":7839}
+]

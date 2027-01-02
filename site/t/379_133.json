@@ -1,0 +1,11 @@
+[
+{"id":"osm-n3416649723","name":"Ristorante Sant'Agata","categoria":"Ristorante","latitude":37.95127,"longitude":13.33156,"tags":["regionale"],"c":6599},
+{"id":"osm-n4774028617","name":"Belvedere","categoria":"Ristorante","latitude":37.98612,"longitude":13.32691,"c":6608},
+{"id":"ov-1f714c682dae4048","name":"Bar del Centro di Ennio Di Noto,Pasticceria,Rosticceria,Gelateria","categoria":"Gelateria","latitude":37.98484,"longitude":13.32817,"facebook":"293305161308813","c":6608},
+{"id":"ov-ac9885458fa74c87","name":"Il Rifugio BushPub","categoria":"Ristorante","address":"C.da Val dei Conti (bosco","latitude":37.91682,"longitude":13.3802,"websiteURL":"https://g.page/ilrifugiobushpub?share","facebook":"103919364935354","phone":"+393466785259","c":6591},
+{"id":"ov-13807aa971374f6d","name":"Frise & Taralli Home Restaurant","categoria":"Ristorante","address":"Contrada Buceci snc S.S. 118 (Sopra il lago dello Scanzano)","latitude":37.93896,"longitude":13.38061,"facebook":"100773628002383","phone":"+393200289488","c":6608},
+{"id":"ov-b935be6d42014484","name":"Agriturismo Parco Vecchio","categoria":"Ristorante","address":"Contrada Parco Vecchio","latitude":37.96628,"longitude":13.38034,"tags":["italiana"],"instagramHandle":"agriturismoparcovecchio","websiteURL":"https://www.agriturismoparcovecchio.com/","facebook":"195589817157878","phone":"+393384108945","c":6588},
+{"id":"ov-941e94d5748041a9","name":"Soul Caffe","categoria":"Bar","address":"Piazza M. Polizzi, 20-22","latitude":37.98485,"longitude":13.32805,"facebook":"102010686242163","phone":"+390915751583","c":6608},
+{"id":"ov-16b20520952b4512","name":"Caffè del Corso F.lli Biscari","categoria":"Caffè","address":"Via Gela, 7","latitude":37.98518,"longitude":13.32774,"facebook":"165518730147108","phone":"+390918570407","c":6608},
+{"id":"ov-38fc2c7c560a48f3","name":"Picasso Risto-Pub","categoria":"Pub","address":"Viale Scanderbeg, 35","latitude":37.98634,"longitude":13.3257,"facebook":"110132864110388","phone":"+393663132313","c":6608}
+]

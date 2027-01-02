@@ -1,0 +1,9 @@
+[
+{"id":"osm-n2384801639","name":"Albergo Morandi","categoria":"Ristorante","latitude":46.02103,"longitude":9.95759,"c":2047},
+{"id":"osm-w659475682","name":"Ristorante agriturismo Stala di Mustacc","categoria":"Ristorante","latitude":46.02527,"longitude":9.96311,"tags":["regionale"],"c":2047},
+{"id":"ov-031849932f3a462f","name":"Manu Bistrot","categoria":"Ristorante","address":"Via Bocchetta, 9","latitude":46.00164,"longitude":9.94526,"instagramHandle":"manu.bistrot_","facebook":"248840844982191","phone":"+393792144501","c":1935},
+{"id":"osm-n10015942598","name":"Bar Ristorante Aurora","categoria":"Ristorante","address":"Via Dante 22","latitude":46.0209,"longitude":9.95731,"tags":["regionale"],"c":2047},
+{"id":"osm-w717771179","name":"Centro Sportivo Rodigari","categoria":"Ristorante","address":"Via Dossi, 2","latitude":46.03196,"longitude":9.98789,"tags":["dehor"],"instagramHandle":"centrosportivorodigari","facebook":"1607729722807251","phone":"+39034644222","c":2047},
+{"id":"ov-bfa6f816d4914a7a","name":"Cascate ristorante pizzeria","categoria":"Pizza","address":"Via Mola, 54","latitude":46.02776,"longitude":9.96809,"facebook":"625971610829700","phone":"+39034644091","c":2047},
+{"id":"ov-a44f7ca2d14f4e93","name":"Agriturismo La Stala di Mostacc","categoria":"Ristorante","address":"Via Mostacc","latitude":46.02358,"longitude":9.96053,"facebook":"114836073653002","phone":"+39034644113","c":2047}
+]

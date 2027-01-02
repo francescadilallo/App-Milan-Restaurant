@@ -1,0 +1,20 @@
+[
+{"id":"osm-n14049343983","name":"La Posta","categoria":"Ristorante","latitude":44.22695,"longitude":10.51731,"c":3797},
+{"id":"osm-n1943391971","name":"Dolcevita","categoria":"Bar","latitude":44.22685,"longitude":10.51743,"c":3797},
+{"id":"osm-n1943391988","name":"Rifugio Boscoreale","categoria":"Ristorante","latitude":44.2273,"longitude":10.50049,"facebook":"share","phone":"+393391411959","c":3797},
+{"id":"osm-n290276936","name":"Del Lago","categoria":"Ristorante","latitude":44.27382,"longitude":10.50401,"c":3780},
+{"id":"osm-n290278247","name":"Eagle Pub","categoria":"Pub","latitude":44.26641,"longitude":10.50927,"c":3797},
+{"id":"osm-n8809191696","name":"Forno Tonelli","categoria":"Panetteria","latitude":44.22743,"longitude":10.51702,"c":3797},
+{"id":"ov-b8e42acb5e114517","name":"Lalli's","categoria":"Ristorante","address":"4 Via Tagliata, Frassinoro, MO 41044","latitude":44.25735,"longitude":10.55047,"tags":["italiana"],"facebook":"698240406892871","phone":"+3905361730151","c":3797},
+{"id":"ov-e135d95ab5c24aff","name":"Buena Vista Cafe","categoria":"Caffè","address":"Via","latitude":44.26499,"longitude":10.51594,"facebook":"2115574242033734","phone":"+393493983617","c":3797},
+{"id":"osm-n12956507136","name":"La Brace","categoria":"Ristorante","address":"Via Casa Donino 8","latitude":44.21402,"longitude":10.51506,"facebook":"1434036073551832","phone":"+393896670855","c":3797},
+{"id":"osm-n12956515561","name":"Lo Scoiattolo","categoria":"Ristorante","address":"Via Casa Pasquesi 2","latitude":44.21551,"longitude":10.5144,"facebook":"188444544906248","phone":"+390536967159","c":3797},
+{"id":"osm-n3077432526","name":"Alpino","categoria":"Ristorante","address":"Via Centrale 124","latitude":44.2267,"longitude":10.51771,"tags":["italiana","accessibile"],"phone":"+390536967051","c":3797},
+{"id":"ov-0ba7d7521b4a46e2","name":"GUSTARIA pizzeria bar","categoria":"Pizza","address":"Via Don Mario Prandi, 22","latitude":44.26615,"longitude":10.50944,"tags":["italiana"],"facebook":"104435765255743","phone":"+3905361600715","c":3797},
+{"id":"ov-d82f5befa2f642bc","name":"Ostaria Alla Peschiera","categoria":"Ristorante","address":"Via Provinciale Fontanaluccia, 2","latitude":44.26611,"longitude":10.50769,"tags":["italiana"],"facebook":"416238682243097","phone":"+390536968275","c":3797},
+{"id":"ov-da4a7117a5204f3c","name":"Ristorante Bar Tennis","categoria":"Ristorante","address":"Via Roma, 11","latitude":44.29896,"longitude":10.57448,"tags":["italiana"],"facebook":"1002191753129577","phone":"+390536969144","c":3797},
+{"id":"ov-def22bbf39254cbe","name":"Free West Saloon","categoria":"Ristorante","address":"Via Spervara 22","latitude":44.28183,"longitude":10.58052,"tags":["americana"],"websiteURL":"http://www.freewestsaloon.com/","phone":"+393398552709","c":3797},
+{"id":"ov-abdb3c2b24a240b1","name":"Forno Piacentini di Piacentini Sonia","categoria":"Panetteria","address":"Via Statale Radici 16","latitude":44.29535,"longitude":10.59534,"phone":"+390536969758","c":3797},
+{"id":"ov-31a6d22870494ef9","name":"Lalli's","categoria":"Ristorante","address":"Via Tagliata 4","latitude":44.29661,"longitude":10.57269,"websiteURL":"http://lallis.it/","facebook":"837719886575988","phone":"+390536968006","c":3797},
+{"id":"ov-4ec2f644d0e243ed","name":"Home Restaurant dai Cervetti","categoria":"Ristorante","address":"Via prato nuovo, 12","latitude":44.28475,"longitude":10.58796,"facebook":"483073571704737","phone":"+393397391235","c":3797}
+]

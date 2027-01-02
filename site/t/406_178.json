@@ -1,0 +1,17 @@
+[
+{"id":"osm-n6242549759","name":"La Locanda ti li Spilusi","categoria":"Ristorante","address":"Strada per Restinco, 4","latitude":40.63871,"longitude":17.86672,"websiteURL":"https://www.lalocandatilispilusi.it/","facebook":"102359399833493","phone":"+3903280898063","hours":[null,"08:00-12:00","08:00-12:00","08:00-12:00","08:00-12:00","08:00-12:00","08:00-12:00"],"c":5944},
+{"id":"osm-n7143223347","name":"Antica Masseria Cillarese","categoria":"Ristorante","latitude":40.62438,"longitude":17.89648,"c":5944},
+{"id":"osm-w422289459","name":"Lido del Sole","categoria":"Bar","latitude":40.69527,"longitude":17.82692,"c":5944},
+{"id":"osm-w439883422","name":"Guna Beach","categoria":"Bar","latitude":40.69621,"longitude":17.82542,"c":5944},
+{"id":"osm-w439883423","name":"Arca di Noe","categoria":"Bar","latitude":40.6931,"longitude":17.83302,"c":5944},
+{"id":"ov-9571b6f03a1c48b8","name":"Brindisi Citta' D'acqua","categoria":"Ristorante","address":"Brindisi Citta' D'Acqua","latitude":40.65504,"longitude":17.89891,"tags":["cinese"],"facebook":"171751516255838","c":5944},
+{"id":"ov-206fdd7433df473f","name":"Long Beach Bar","categoria":"Bar","address":"Contrada Apani","latitude":40.6956,"longitude":17.825,"facebook":"1617353318524056","phone":"+393491336464","c":5944},
+{"id":"ov-9c14cc9cd44c4a31","name":"Gustapulia","categoria":"Ristorante","address":"Enel X, Contrada Baroncino, 3","latitude":40.67944,"longitude":17.87471,"facebook":"1379352952153082","phone":"+3908314117406","c":5944},
+{"id":"ov-34ab925fe0a347bc","name":"Braceria Pizzeria Torre Mozza Sporting Club","categoria":"Pizza","address":"Strada Statale 7 per Taranto 46","latitude":40.60661,"longitude":17.88589,"facebook":"790834357742699","phone":"+393249533305","c":5944},
+{"id":"osm-n12348769113","name":"Boa Gialla","categoria":"Ristorante","address":"Torre Guaceto, Str. per Baccatani","latitude":40.69745,"longitude":17.8221,"tags":["italiana","regionale"],"websiteURL":"https://www.boagialla.it/","facebook":"872854709422552","phone":"+393471774718","c":5944},
+{"id":"ov-d0801dccea7946f2","name":"Braceria La Palma","categoria":"Ristorante","address":"Via Apani, 27","latitude":40.67773,"longitude":17.82151,"tags":["carne"],"facebook":"699850706803823","phone":"+393472220237","c":5944},
+{"id":"ov-c8a11c9275f94da3","name":"Matteotti_caffé_fish_burger","categoria":"Hamburgheria","address":"Via Lenio Flacco, 72100 Brindisi BR, Italia","latitude":40.67941,"longitude":17.87493,"tags":["panini"],"facebook":"106499278748554","phone":"+393427820295","c":5944},
+{"id":"ov-2d09bd7cf1c8413c","name":"Alice Pizza","categoria":"Pizza","address":"Via S.S Appia K.K. 712","latitude":40.60552,"longitude":17.88412,"tags":["pizza"],"instagramHandle":"alicepizzaitalia","facebook":"108652021621388","c":5944},
+{"id":"ov-1392add491204898","name":"Bar Kimbarà","categoria":"Bar","address":"Via di Torre Testa, 102","latitude":40.69098,"longitude":17.83779,"facebook":"402938093244771","phone":"+393491530832","c":5944},
+{"id":"ov-7d36314dc1134ff6","name":"Orsetto Polare","categoria":"Gelateria","address":"Viale commenda 33","latitude":40.60978,"longitude":17.88574,"facebook":"108064721718201","phone":"+390831217154","c":5944}
+]

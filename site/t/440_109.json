@@ -1,0 +1,17 @@
+[
+{"id":"osm-n730951673","name":"Ristorante Pizzeria Lago lo Specchio","categoria":"Pizza","address":"Via di Spedaletto, 1","latitude":44.03887,"longitude":10.94787,"tags":["italiana"],"facebook":"326544310727825","phone":"+390573470054","hours":[null,"08:00-24:00","08:00-24:00","08:00-24:00","08:00-24:00","08:00-24:00",null],"c":4199},
+{"id":"osm-n10296053333","name":"Caffe del Grillo","categoria":"Caffè","latitude":44.07802,"longitude":10.94731,"c":4202},
+{"id":"osm-n11370501213","name":"Bar Alimentari il Buongustaio","categoria":"Caffè","latitude":44.06287,"longitude":10.96844,"c":4202},
+{"id":"osm-n1802198659","name":"Pro Loco","categoria":"Pizza","latitude":44.09061,"longitude":10.97275,"tags":["pizza"],"c":4202},
+{"id":"ov-dd38bad621e44cf5","name":"Circolo Arci di Frassignoni","categoria":"Bar","address":"Piazza Alfred Girard, Frassignoni, Sambuca Pistoiese (PT)","latitude":44.06954,"longitude":10.92826,"facebook":"115846888261299","phone":"+393385993427","c":4202},
+{"id":"osm-n2164338116","name":"Il Signorino","categoria":"Ristorante","address":"Via Bolognese, 207","latitude":44.00469,"longitude":10.92046,"tags":["italiana"],"websiteURL":"http://www.ilsignorino.it/","facebook":"177777772603609","phone":"+390573475028","c":4199},
+{"id":"osm-n571824643","name":"L'Antica Locanda","categoria":"Ristorante","address":"Via Bolognese, 241","latitude":44.02956,"longitude":10.93154,"tags":["regionale"],"websiteURL":"http://www.lanticalocanda.net/","facebook":"150348231830173","phone":"+390573470075","c":4199},
+{"id":"ov-22755b10a9684e1e","name":"La Reginella","categoria":"Pizza","address":"Via Nazionale, 55","latitude":44.05552,"longitude":10.90653,"tags":["pizza"],"facebook":"387081518298442","phone":"+393383553655","c":4199},
+{"id":"ov-1c685d8c7a7048b0","name":"Circolo ARCI \"I Lagoni\"","categoria":"Bar","address":"Via Sammommè alla Collina SNC","latitude":44.03102,"longitude":10.92213,"facebook":"456464594721203","phone":"+393475294028","c":4199},
+{"id":"ov-bcdcab3f7a394ff3","name":"Ristorante Il 44Parallelo","categoria":"Ristorante","address":"Via Vecchia Bolognese, 14","latitude":44.02807,"longitude":10.93126,"tags":["italiana"],"facebook":"1528005937529355","phone":"+390573474006","c":4199},
+{"id":"ov-e24cd5ddc6e84cff","name":"Associazione turistica Pro Loco Castagno di Piteccio","categoria":"Ristorante","address":"Via del Castagno, 28A","latitude":44.01061,"longitude":10.91253,"websiteURL":"https://www.castagnodipiteccio.org/borgomuseo","facebook":"300533979804769","phone":"+393342580342","c":4199},
+{"id":"ov-bd795c57ca984c52","name":"Bar Morelli","categoria":"Bar","address":"Via di Sammommè","latitude":44.02582,"longitude":10.90842,"facebook":"1084791888224689","phone":"+393405909586","c":4199},
+{"id":"ov-8247075ce85d4103","name":"Bar Il Gufo Di Querci","categoria":"Bar","address":"Via di Sammommè, 2","latitude":44.0262,"longitude":10.90832,"facebook":"105983036131102","phone":"+390573569920","c":4199},
+{"id":"ov-6aa5b8d07e0345a3","name":"Il Circolino gli amici di Spedaletto","categoria":"Pizza","address":"Via di Spedaletto, 13","latitude":44.03723,"longitude":10.94639,"tags":["pizza"],"facebook":"105786412165235","phone":"+390573919416","c":4199},
+{"id":"ov-ad7bfdf4fca54c6b","name":"Coffee & Break Bar Tamoil","categoria":"Caffè","address":"Via nazionale localita taviano","latitude":44.09683,"longitude":10.99418,"facebook":"100889004671267","c":4202}
+]

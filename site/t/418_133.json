@@ -1,0 +1,22 @@
+[
+{"id":"osm-n10162635417","name":"Locanda del Carbonaro","categoria":"Ristorante","latitude":41.83418,"longitude":13.33528,"c":4824},
+{"id":"osm-n11024856685","name":"La casina da neve Bar","categoria":"Caffè","latitude":41.88955,"longitude":13.32429,"tags":["dehor"],"c":4816},
+{"id":"osm-n4425577829","name":"Bar Aniene","categoria":"Bar","latitude":41.89057,"longitude":13.32465,"c":4816},
+{"id":"osm-n5609411413","name":"Bar dello Sport","categoria":"Bar","latitude":41.88967,"longitude":13.32424,"c":4816},
+{"id":"osm-w413726454","name":"La casina da neve Trattoria","categoria":"Osteria","latitude":41.8895,"longitude":13.3243,"tags":["regionale"],"c":4816},
+{"id":"ov-17ab992c105f4b38","name":"Bar Ristorante Luciana","categoria":"Ristorante","latitude":41.835,"longitude":13.33687,"facebook":"149020715595450","phone":"+390775435944","c":4824},
+{"id":"osm-n6401011614","name":"Le Scalette","categoria":"Ristorante","address":"Piazza Arcangelo Caraffa 1","latitude":41.89077,"longitude":13.32429,"tags":["regionale"],"phone":"+393397340557","c":4816},
+{"id":"ov-d9623f8278ed422e","name":"Bar Centrale Trattoria","categoria":"Osteria","address":"Piazza Arcangelo Caraffa, 2","latitude":41.89025,"longitude":13.3243,"facebook":"185585915710860","phone":"+393397340557","c":4816},
+{"id":"ov-d404f8e28777409b","name":"Bar Risorgimento (Da Franco)","categoria":"Bar","address":"Piazza Giuditta Tavani, Via Arquati Francesco","latitude":41.88971,"longitude":13.32428,"facebook":"179172538798278","phone":"+393393996866","c":4816},
+{"id":"ov-6efc52adfe134767","name":"Eden Hotel Ristorante - Campocatino","categoria":"Ristorante","address":"Piazzale Monte Ernici","latitude":41.81655,"longitude":13.32484,"facebook":"913115798542481","phone":"+3907751831600","c":4824},
+{"id":"ov-b463106190574e63","name":"Bar Ristoro Virgilio","categoria":"Ristorante","address":"Piazzale Monti Ernici, SNC/Loc","latitude":41.83475,"longitude":13.33688,"tags":["italiana"],"facebook":"730898440307410","phone":"+393772016433","c":4824},
+{"id":"ov-ea26d3765f2243ed","name":"Ristorante La Rocca di Rivituro","categoria":"Ristorante","address":"S.S. per Campocatino Km 2, 7","latitude":41.80566,"longitude":13.30921,"tags":["italiana"],"instagramHandle":"laroccadirivituro_","websiteURL":"http://www.roccadirivituro.it/","facebook":"167314246750931","phone":"+39077546565","c":4824},
+{"id":"osm-n11024864531","name":"Ristorante pizzeria Alla Rampa","categoria":"Pizza","address":"Via Arquati Antonio, 161","latitude":41.89034,"longitude":13.32835,"tags":["pizza","regionale","italiana","pasta"],"facebook":"436034782933316","phone":"+393314577632","c":4816},
+{"id":"osm-w1187197023","name":"Bar Susy","categoria":"Bar","address":"Via Arquati Antonio, 20","latitude":41.88947,"longitude":13.3257,"facebook":"1384682264891259","phone":"+393333333333","c":4816},
+{"id":"ov-e469e7a309c14c38","name":"Al chioschetto da Pippetto","categoria":"Bar","address":"Via Filette, 3","latitude":41.80312,"longitude":13.32207,"facebook":"516647398520724","phone":"+393404280753","c":4824},
+{"id":"osm-n6401011615","name":"La Galleria","categoria":"Ristorante","address":"Via del Mercato 3","latitude":41.88945,"longitude":13.32403,"tags":["regionale"],"facebook":"268531799848859","phone":"+390775581766","c":4816},
+{"id":"osm-n11032290525","name":"Pizzeria-Rosticceria","categoria":"Hamburgheria","address":"Viale Primo Maggio 11","latitude":41.89026,"longitude":13.32428,"tags":["pizza","panini","regionale","italiana","burger","fries"],"c":4816},
+{"id":"osm-n11024856687","name":"Pizzeria Del Corso","categoria":"Pizza","address":"Viale Primo Maggio 19","latitude":41.89018,"longitude":13.32426,"tags":["pizza"],"phone":"+393471570973","c":4816},
+{"id":"osm-n11024856692","name":"La locanda del Gusto","categoria":"Ristorante","address":"Viale Primo Maggio 6","latitude":41.8903,"longitude":13.32419,"tags":["regionale","italiana"],"phone":"+393383746630","c":4816},
+{"id":"osm-n4910381361","name":"Pasticceria Ottaviani","categoria":"Pasticceria","address":"Viale Primo Maggio 9","latitude":41.8903,"longitude":13.32431,"c":4816}
+]

@@ -1,0 +1,9 @@
+[
+{"id":"ov-2a07a7af37934512","name":"Agriturismo Il Lago del Passante","categoria":"Ristorante","address":"Contrada Imparaturello","latitude":39.1071,"longitude":16.5143,"tags":["italiana"],"facebook":"224485885330","phone":"+390961922034","c":6415},
+{"id":"ov-05b0d04109af4c2a","name":"Il Rifugio","categoria":"Ristorante","address":"Loc. Pantane","latitude":39.10279,"longitude":16.53982,"instagramHandle":"ilrifugio.silapiccola","websiteURL":"http://www.ilrifugiosilapiccola.it/","facebook":"1968419123480795","phone":"+390961922004","c":6415},
+{"id":"ov-3cd2478319a546b6","name":"Ristorante Il Geranio","categoria":"Ristorante","address":"Migliari","latitude":39.17204,"longitude":16.54385,"facebook":"299898797034567","phone":"+390984530369","c":6202},
+{"id":"osm-n3496466205","name":"Spineto Sapori","categoria":"Ristorante","address":"SS179","latitude":39.1685,"longitude":16.53712,"facebook":"245260929500649","phone":"+393662820167","c":6202},
+{"id":"ov-5c20f7d6defa4583","name":"Agriturismo Il Cariglio","categoria":"Ristorante","address":"Spineto","latitude":39.16445,"longitude":16.52567,"tags":["italiana"],"instagramHandle":"agriturismoilcariglio","websiteURL":"http://ilcariglio.it/","facebook":"177035452644286","phone":"+390984537074","c":6281},
+{"id":"ov-50f446fb25284194","name":"Ristorante La Rotonda","categoria":"Ristorante","address":"Strada Statale 179 10","latitude":39.18189,"longitude":16.59271,"phone":"+393381997240","c":6415},
+{"id":"osm-n13078060201","name":"Il Semaforo - Ristorante, Pizzeria, Hotel","categoria":"Pizza","address":"Strada statale 179 dir del Lago Ampollino","latitude":39.10129,"longitude":16.53704,"facebook":"243478432379677","phone":"+390961922198","c":6415}
+]

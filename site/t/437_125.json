@@ -1,0 +1,11 @@
+[
+{"id":"osm-n13536010001","name":"La Valle del Vento - cucina, slowpizza & buon ritiro","categoria":"Pizza","address":"Monte Olivo 12","latitude":43.71759,"longitude":12.57656,"tags":["italian pizza","vegano"],"instagramHandle":"la_valle_del_vento_urbino","websiteURL":"https://www.lavalledelvento.it/","facebook":"lavalledelvento","phone":"+393293538859","c":3998},
+{"id":"osm-n9853465920","name":"Zì Marì","categoria":"Pizza","address":"Via Bocca Trabaria ovest 145","latitude":43.70463,"longitude":12.57871,"tags":["pizza","regionale"],"websiteURL":"http://www.zimari.it","phone":"+393311686020","c":3998},
+{"id":"osm-w946067522","name":"Agriturismo Ca' Andreana","categoria":"Ristorante","address":"Via Ca' Andreana, 2","latitude":43.74092,"longitude":12.59507,"tags":["local"],"websiteURL":"https://www.caandreana.it/","facebook":"372833229449452","phone":"+390722327845","c":3998},
+{"id":"ov-03f258d478174947","name":"Taverna Le Contrade","categoria":"Ristorante","address":"Via Crescentini di Fronte Alla Rocca","latitude":43.79636,"longitude":12.53447,"phone":"+393514958220","c":4002},
+{"id":"ov-0406617e7db44b07","name":"Ponente","categoria":"Ristorante","address":"Via Fontespino 11","latitude":43.70082,"longitude":12.58521,"tags":["italiana"],"instagramHandle":"ponenteristoranteurbino","websiteURL":"https://www.ponenteristorante.it/","phone":"+390722369068","c":3998},
+{"id":"ov-cb7db4e56bd74c01","name":"Circolo ARCI Montesoffio","categoria":"Bar","address":"Via Fontespino, 22","latitude":43.70322,"longitude":12.57887,"facebook":"445840862256012","phone":"+393275370189","c":3998},
+{"id":"ov-7b57042b9e144ae8","name":"Ristorante 2000","categoria":"Ristorante","address":"Via Giacomo Puccini 9","latitude":43.78319,"longitude":12.50019,"tags":["italiana"],"phone":"+39072276274","c":4002},
+{"id":"ov-41dd298498fa4ad3","name":"La Valle Del Vento","categoria":"Ristorante","address":"Via Monteolivo 10","latitude":43.7139,"longitude":12.57258,"tags":["italiana"],"websiteURL":"http://www.lavalledelvento.it","phone":"+393293538859","c":3998},
+{"id":"ov-907b3612dceb43b0","name":"La Corte della Miniera","categoria":"Ristorante","address":"Via della Miniera, 10","latitude":43.78372,"longitude":12.59154,"tags":["italiana"],"websiteURL":"http://www.cortedellaminiera.it","facebook":"296091743859263","phone":"+390722345322","c":3998}
+]

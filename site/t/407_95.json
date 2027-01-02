@@ -1,0 +1,13 @@
+[
+{"id":"osm-n13436057582","name":"Le Mimose","categoria":"Pizza","address":"Corso della Repubblica, 70","latitude":40.77067,"longitude":9.52109,"tags":["pizza"],"facebook":"688738491218125","phone":"+393334755074","c":7603},
+{"id":"ov-33c8cf3ed9204ed0","name":"Casa Roberta","categoria":"Ristorante","address":"Località Casteddu Snc","latitude":40.76719,"longitude":9.52058,"facebook":"2093417344086740","phone":"+393336419469","c":7603},
+{"id":"osm-n9835385553","name":"Agriturismo l'Olivastro","categoria":"Ristorante","address":"PADRU...FRAZ...BUDò","latitude":40.78424,"longitude":9.56447,"tags":["regionale"],"websiteURL":"http://www.agriturismololivastro.it/","facebook":"378296255621791","phone":"+39078945936","c":7603},
+{"id":"osm-n4446736791","name":"Turismo Rurale Casa Roberta","categoria":"Ristorante","address":"SP 110 Str. San Teodoro","latitude":40.76696,"longitude":9.55523,"tags":["italiana"],"facebook":"turismoruralecasaroberta","phone":"+393336419469","c":7603},
+{"id":"osm-w279365533","name":"Agriturismo Casteddu","categoria":"Ristorante","address":"Sp110","latitude":40.77129,"longitude":9.55575,"instagramHandle":"agriturismo_casteddu","websiteURL":"https://agriturismocasteddu.com/","facebook":"155558001937963","phone":"+393346441822","c":7603},
+{"id":"ov-f3f36ffc11214fef","name":"Faala","categoria":"Bar","address":"Sp110","latitude":40.76603,"longitude":9.5212,"facebook":"102267504720366","c":7603},
+{"id":"ov-d3600fe2374b4fc2","name":"Agriturismo Ludurru","categoria":"Ristorante","address":"Strada Padru","latitude":40.76687,"longitude":9.52096,"tags":["italiana"],"facebook":"100956622372870","phone":"+39078949070","c":7603},
+{"id":"ov-b7d4a9e1c57c4c28","name":"Pasticceria Mura e Zaghetto","categoria":"Pasticceria","address":"Via Roma, 26","latitude":40.7622,"longitude":9.5229,"facebook":"214712421905334","phone":"+393341324477","c":7603},
+{"id":"osm-w279365569","name":"La Tavernetta","categoria":"Pizza","address":"Via Roma, 35","latitude":40.76204,"longitude":9.5234,"tags":["pizza"],"facebook":"349418702323401","phone":"+393457544395","c":7603},
+{"id":"osm-w279366305","name":"Blues Café","categoria":"Caffè","address":"Viale Italia 10","latitude":40.76642,"longitude":9.52218,"phone":"+393978945629","c":7603},
+{"id":"ov-ffd8249e3c604f58","name":"Agriturismo Muros","categoria":"Ristorante","address":"località","latitude":40.70842,"longitude":9.50303,"tags":["italiana"],"facebook":"147419288710046","phone":"+393667212548","c":7603}
+]

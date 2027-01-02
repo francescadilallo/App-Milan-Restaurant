@@ -1,0 +1,11 @@
+[
+{"id":"ov-8b2544256ea14f37","name":"Angolo Di Mezzo","categoria":"Vineria","address":"Piazza della Vittoria, 1","latitude":42.99416,"longitude":11.7541,"instagramHandle":"angolodimezzo","websiteURL":"http://angolodimezzo.com","phone":"+390578755081","c":4360,"hours":["08:30-19:30",null,"08:30-19:30","08:30-19:30","08:30-19:30","08:30-19:30","08:30-19:30"],"hoursFrom":"site"},
+{"id":"osm-n12153824982","name":"Da Mimmo e Barbara","categoria":"Ristorante","latitude":42.92903,"longitude":11.70195,"c":4347},
+{"id":"osm-n12153827315","name":"Lo Spugnone","categoria":"Gelateria","latitude":42.92922,"longitude":11.70213,"c":4347},
+{"id":"osm-n1406863890","name":"Bar La Cascata","categoria":"Caffè","address":"Via Fosso Bianco 4","latitude":42.92863,"longitude":11.7025,"facebook":"824673980940639","phone":"+393315320975","c":4347},
+{"id":"ov-4aef7bb5ad244069","name":"Ilsolco 2.0","categoria":"Ristorante","address":"Via San Filippo, 18","latitude":42.92909,"longitude":11.70194,"tags":["italiana"],"facebook":"813492529034705","phone":"+390577872060","c":4347},
+{"id":"ov-112d0acabcc841f0","name":"Paradise","categoria":"Ristorante","address":"Via dei Giardini","latitude":42.97889,"longitude":11.74182,"facebook":"447115049034356","phone":"+393402658538","c":4363},
+{"id":"osm-n10034527302","name":"La Taverna di Emma","categoria":"Street Food","address":"Via delle Terme","latitude":42.92887,"longitude":11.70164,"facebook":"102870002537328","phone":"+393357492973","c":4347},
+{"id":"osm-n7208491454","name":"Lo Spugnone","categoria":"Ristorante","address":"Via delle Terme 4","latitude":42.92907,"longitude":11.70158,"instagramHandle":"lospugnone.osteria.camere","websiteURL":"http://www.lospugnone.it","phone":"+390577872030","c":4347},
+{"id":"osm-n7640138685","name":"Tir.na.nog","categoria":"Pizza","address":"Via delle Terme 60","latitude":42.92869,"longitude":11.70191,"tags":["italiana","italian pizza","local","pasta","pizza","panini"],"facebook":"229876287136271","phone":"+390577872849","c":4347}
+]

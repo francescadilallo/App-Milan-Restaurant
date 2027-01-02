@@ -1,0 +1,9 @@
+[
+{"id":"ov-166a52ed69bd4ff9","name":"L'Incrocio Lounge Cafè","categoria":"Bar","address":"C/da Ombrece","latitude":39.70244,"longitude":16.06625,"facebook":"1553182561432141","phone":"+393421207318","c":6301},
+{"id":"ov-2adb0e48829f4364","name":"Sapori Divini Ristorante Parrocchiale","categoria":"Ristorante","address":"Cuor di Crai Acquaformosa, Via Roma, 64","latitude":39.72388,"longitude":16.09229,"facebook":"107751235257042","phone":"+393279529977","c":6191},
+{"id":"ov-297a844cd10949f3","name":"Baita Malieni","categoria":"Ristorante","address":"Via Cutura","latitude":39.7059,"longitude":16.04508,"tags":["greca"],"instagramHandle":"baita_malieni","websiteURL":"https://baitamalieni.it/","facebook":"1671424386475479","phone":"+393922218397","c":6301},
+{"id":"ov-e7e092f847a141b0","name":"Baita Malieni","categoria":"Ristorante","address":"Via Cutura","latitude":39.70935,"longitude":16.04966,"instagramHandle":"baita_malieni","websiteURL":"https://baitamalieni.it/","facebook":"243763149406469","phone":"+393922218397","c":6301},
+{"id":"ov-35f8ffbc6ba14dec","name":"Caffe Ù Giruni","categoria":"Caffè","address":"Vico Secondo Borgonuovo, 14","latitude":39.70957,"longitude":16.05051,"phone":"+39098163399","c":6301},
+{"id":"ov-a8c3d404b7c54136","name":"Meeting","categoria":"Bar","address":"via roma","latitude":39.7239,"longitude":16.09277,"facebook":"107271008717509","c":6191},
+{"id":"ov-c355511e6f204ac2","name":"Bar Pit Stop ka ndoni","categoria":"Bar","address":"via roma","latitude":39.72378,"longitude":16.09203,"facebook":"1484589818520292","phone":"+393400028878","c":6191}
+]

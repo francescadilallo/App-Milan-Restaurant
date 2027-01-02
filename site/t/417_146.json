@@ -1,0 +1,15 @@
+[
+{"id":"ov-93374c2afcc64052","name":"na Massari","categoria":"Ristorante","address":"Contrada vignale","latitude":41.75128,"longitude":14.69696,"tags":["italiana"],"instagramHandle":"agriturismo_na_massari","websiteURL":"http://www.namassari.it/","facebook":"329214550266027","phone":"+393397413328","c":5741,"hours":["12:00-14:30,18:30-21:45","12:00-14:30,18:30-21:45","12:00-14:30,18:30-21:45","12:00-14:30,18:30-21:45","12:00-14:30,18:30-22:00","12:00-14:30,18:30-22:00","12:00-15:00,18:30-22:00"],"hoursFrom":"site"},
+{"id":"osm-n12254015509","name":"Bar Boys","categoria":"Caffè","latitude":41.73121,"longitude":14.68651,"tags":["dehor"],"c":5761},
+{"id":"osm-n9847585601","name":"Bar Mr. Mozart 2.0","categoria":"Caffè","latitude":41.77872,"longitude":14.68743,"c":5747},
+{"id":"osm-n9847585602","name":"Laboratorio artigianate \"I ciell\"","categoria":"Pasticceria","latitude":41.77945,"longitude":14.68768,"c":5747},
+{"id":"osm-n9847585610","name":"Circolo Il Ritrovo","categoria":"Pub","latitude":41.78066,"longitude":14.68875,"c":5747},
+{"id":"osm-w681392711","name":"Bar Monte","categoria":"Bar","address":"Contrada Codacchi","latitude":41.75274,"longitude":14.6087,"c":5809},
+{"id":"osm-w1073569225","name":"Ristorante La Passeggiata","categoria":"Ristorante","address":"Contrada Crocella","latitude":41.79543,"longitude":14.6903,"websiteURL":"http://www.ristorante-lapasseggiata.it","facebook":"129901313771242","phone":"+390874748306","c":5747},
+{"id":"osm-w662494713","name":"Agriturismo Salzari","categoria":"Ristorante","address":"Contrada Montagna 133","latitude":41.79164,"longitude":14.60595,"tags":["italiana","regionale"],"phone":"+390874872022","c":5809},
+{"id":"ov-1a07969fc0354a4f","name":"Panificio di Lisio","categoria":"Panetteria","address":"Corso Umberto I 12","latitude":41.73213,"longitude":14.68826,"phone":"+390874746000","c":5761},
+{"id":"ov-99375afc53cb4124","name":"Stazione Eni D'abramo","categoria":"Bar","address":"S.s 647 km 34+600","latitude":41.73105,"longitude":14.68608,"facebook":"1613057672345971","phone":"+390874746100","c":5761},
+{"id":"osm-w271933750","name":"La Baia","categoria":"Ristorante","address":"S.s Bifernina Km 37","latitude":41.71629,"longitude":14.68251,"tags":["italiana"],"facebook":"102192426539386","phone":"+390874747393","c":5780},
+{"id":"osm-n11155937819","name":"Stazione Eni D'Abramo S.A.S Bar Tabacchi","categoria":"Pub","address":"SS647 km 34+600","latitude":41.70134,"longitude":14.66816,"facebook":"1613057672345971","phone":"+390874746100","c":5780},
+{"id":"ov-acb23a36c28a4882","name":"Agricola Li.Si.","categoria":"Ristorante","address":"Via Vittorio Emanuele II, 2","latitude":41.78063,"longitude":14.68982,"facebook":"101664756372869","phone":"+393393357625","c":5747}
+]

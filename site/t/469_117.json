@@ -1,0 +1,8 @@
+[
+{"id":"osm-n299499529","name":"Untermaureralm","categoria":"Ristorante","latitude":46.95237,"longitude":11.78285,"c":2729},
+{"id":"osm-w253114030","name":"Bergmeisteralm","categoria":"Ristorante","latitude":46.92018,"longitude":11.78191,"c":2729},
+{"id":"osm-w86055792","name":"Gampiel-Alm - Malga Gampiel","categoria":"Ristorante","latitude":46.91426,"longitude":11.70174,"websiteURL":"https://gampielalm.com/","hoursText":"Jun: Sa-Su,PH; Jul-Sep: Mo-Su","c":2750},
+{"id":"osm-n2755910091","name":"Hochfeilerhütte","categoria":"Ristorante","address":"102","latitude":46.96218,"longitude":11.70847,"websiteURL":"http://www.hochfeilerhuette.it/","phone":"+390472646071","hoursText":"Jun 15-Sep 15: open","c":2747},
+{"id":"osm-w253114057","name":"Mair zu Hofalm","categoria":"Ristorante","address":"245","latitude":46.91642,"longitude":11.76947,"tags":["regionale"],"c":2729},
+{"id":"osm-w238113668","name":"Neves-Alm","categoria":"Ristorante","address":"Nevesalm Lappach, 17","latitude":46.94958,"longitude":11.7769,"facebook":"1593347860907567","phone":"+393773381801","c":2729}
+]

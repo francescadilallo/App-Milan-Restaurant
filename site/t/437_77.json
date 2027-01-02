@@ -1,0 +1,11 @@
+[
+{"id":"osm-n1945672271","name":"Byblos","categoria":"Ristorante","address":"Lungomare Cristoforo Colombo, 6","latitude":43.79817,"longitude":7.72722,"websiteURL":"https://www.ristorantebyblos.com/","facebook":"476488672383584","phone":"+390184689002","c":1142,"hours":[null,"12:30-14:30,19:30-22:30","12:30-14:30,19:30-22:30","12:30-14:30,19:30-22:30","12:30-14:30,19:30-22:30","12:30-14:30,19:30-22:30","12:30-14:30,19:30-22:30"],"hoursFrom":"site"},
+{"id":"ov-8fc22b3147634c8d","name":"Gandola","categoria":"Bar","address":"Corso Guglielmo Marconi, 418","latitude":43.79612,"longitude":7.73692,"facebook":"163348810362523","phone":"+3901841896529","c":1158},
+{"id":"ov-37654f7ca1e247cc","name":"Marina Di Capo Nero e Capo Pino","categoria":"Ristorante","address":"Levante 60, SS 1","latitude":43.7963,"longitude":7.73863,"facebook":"466258000208270","phone":"+393339052550","c":1142},
+{"id":"osm-n14157582201","name":"Cala Sabina","categoria":"Ristorante","address":"Passeggiata Soulac Sur Mer","latitude":43.7999,"longitude":7.71962,"tags":["italiana"],"phone":"+393939190940","c":1142},
+{"id":"ov-dceedc7def454627","name":"Caletta del Bagnino","categoria":"Ristorante","address":"Str. Tiro a Volo, 13","latitude":43.79979,"longitude":7.74243,"facebook":"107217590862488","phone":"+393516250909","c":1158},
+{"id":"ov-0c98d4aa642a4f51","name":"Capo Nero","categoria":"Ristorante","address":"Via Aurelia Levante 60","latitude":43.79605,"longitude":7.73508,"phone":"+393339052550","c":1142},
+{"id":"ov-11620ef0d81c4259","name":"Ristorante Marina Di Capo Nero Lounge Restaurant Bar","categoria":"Pizza","address":"Via Aurelia Levante 60","latitude":43.79628,"longitude":7.73723,"tags":["pizza"],"phone":"+390184684510","c":1158},
+{"id":"ov-cbe205f1acb3479d","name":"Bocciofila C. Lanteri","categoria":"Bar","address":"Via Cavalieri di Malta, 1","latitude":43.79988,"longitude":7.72246,"facebook":"199250540697354","phone":"+390184682475","c":1142},
+{"id":"ov-7a75186dfe5f43b1","name":"La Balena Bianca","categoria":"Ristorante","address":"Via Guglielmo Marconi 51","latitude":43.79605,"longitude":7.73508,"tags":["italiana"],"websiteURL":"http://www.labalenabianca.it/","phone":"+393386281618","c":1142}
+]

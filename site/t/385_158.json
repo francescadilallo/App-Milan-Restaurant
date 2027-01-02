@@ -1,0 +1,9 @@
+[
+{"id":"osm-n4426395577","name":"Bar Pizzeria Edicola La Zagara","categoria":"Pizza","address":"Via Bonello","latitude":38.57836,"longitude":15.89061,"tags":["pizza"],"phone":"+393890311606","hours":["08:30-23:30","08:30-23:30","08:30-23:30","08:30-23:30","08:30-23:30","08:30-23:30","08:30-23:30"],"c":7307},
+{"id":"osm-n4433229410","name":"Bar Kafe","categoria":"Caffè","latitude":38.58638,"longitude":15.89416,"c":7307},
+{"id":"osm-w1313683655","name":"La Conchiglia","categoria":"Pizza","address":"C.da Rocola,lungomare, nella Pineta","latitude":38.58002,"longitude":15.88717,"tags":["pizza","pesce"],"facebook":"1462928027052373","phone":"+393394413116","c":7307},
+{"id":"osm-n11711300528","name":"\"On The Road\" Bar Gelateria Tabacchi Pizzeria","categoria":"Gelateria","address":"Contrada Rocola","latitude":38.58492,"longitude":15.89248,"tags":["gelato","pizza","italian pizza"],"facebook":"509800409208421","phone":"+393473476100","c":7307},
+{"id":"ov-0d1e7c7d2e934c81","name":"On The Road Bar Gelateria Tabacchi Pizzeria","categoria":"Gelateria","address":"Contrada Rocola 10","latitude":38.58222,"longitude":15.89757,"tags":["pizza"],"phone":"+393473476100","c":7307},
+{"id":"ov-446c810a8b9e42ec","name":"Kraken Ristorante-Pizzeria","categoria":"Pizza","address":"V. Bonello","latitude":38.58175,"longitude":15.89645,"facebook":"605342679326265","phone":"+393896395985","c":7307},
+{"id":"osm-w1313683639","name":"Vista Mare","categoria":"Pizza","address":"via Bonello lungomare","latitude":38.57832,"longitude":15.89213,"tags":["pizza"],"facebook":"1584312108452667","phone":"+393337796305","c":7307}
+]

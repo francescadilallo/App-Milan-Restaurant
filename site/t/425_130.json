@@ -1,0 +1,16 @@
+[
+{"id":"osm-n8749882775","name":"La Tana del Lupo","categoria":"Ristorante","latitude":42.54042,"longitude":13.04174,"c":4588},
+{"id":"ov-bfda6de8efc248ba","name":"Ristorante La Genziana","categoria":"Ristorante","address":"Colleverde 11","latitude":42.57127,"longitude":13.0212,"phone":"+390746922822","c":4588},
+{"id":"ov-afa3196b00c74d89","name":"Ristorante Da Tonino - Hotel & Residence","categoria":"Ristorante","address":"Località Albaneto","latitude":42.5438,"longitude":13.0442,"tags":["italiana"],"websiteURL":"http://www.datonino.com","facebook":"266105353548024","phone":"+390746925006","c":4588},
+{"id":"ov-fdc5b97f01194322","name":"Ristorante La Genziana","categoria":"Ristorante","address":"Località Colleverde SP 11 per Vindoli km 4,700","latitude":42.57738,"longitude":13.01771,"tags":["italiana"],"facebook":"515533585296890","phone":"+390746922822","c":4588},
+{"id":"osm-n8749890925","name":"Cento 11","categoria":"Ristorante","address":"SS 4 Via Salaria, km 111","latitude":42.5161,"longitude":13.09468,"facebook":"431208366991394","phone":"+390746951180","c":4612},
+{"id":"ov-d7eca4434cd64f3d","name":"Ristorante Pizzeria La Valle","categoria":"Pizza","address":"Ss4 4-128","latitude":42.52622,"longitude":13.09907,"tags":["italiana"],"phone":"+390746818149","c":4612},
+{"id":"ov-3a56cbb7c17b4a2e","name":"Agriturismo Dal Poeta","categoria":"Ristorante","address":"Via Favischio 10","latitude":42.52691,"longitude":13.0973,"websiteURL":"http://www.agriturismodalpoeta.it/","phone":"+390746959747","c":4612},
+{"id":"ov-aed597d244ad4c55","name":"Bar I Soliti","categoria":"Bar","address":"Via Roma","latitude":42.52695,"longitude":13.0987,"facebook":"343489756301984","phone":"+393278763826","c":4612},
+{"id":"ov-b3ca6ed358cd4ea5","name":"Bar Cipriani Angelo","categoria":"Caffè","address":"Via Roma","latitude":42.52408,"longitude":13.09702,"websiteURL":"http://www.sisal.com","phone":"+390746959155","c":4612},
+{"id":"ov-4d8f69993cfc4545","name":"Ristorante Il Bagatto","categoria":"Pizza","address":"Via Roma, 50","latitude":42.5238,"longitude":13.09706,"tags":["pizza"],"facebook":"356987187716598","phone":"+390746951111","c":4612},
+{"id":"ov-7df8dcaa602840e2","name":"Ristorante bar il Pilota","categoria":"Ristorante","address":"Via Salaria Nuova 2","latitude":42.51194,"longitude":13.07026,"phone":"+390746951108","c":4612},
+{"id":"osm-n9476873817","name":"Il Pilota","categoria":"Ristorante","address":"Via Salaria, 1","latitude":42.52534,"longitude":13.09785,"facebook":"102353204722519","phone":"+3907461873002","c":4612},
+{"id":"ov-0fafd99bcc08496a","name":"Agriturismo Il Casale di Mariapia Pica","categoria":"Ristorante","address":"Via Villa Camponeschi, 1","latitude":42.5018,"longitude":13.09694,"instagramHandle":"il_casale_pica_agriturismo","websiteURL":"https://www.ilcasalepica.it/","facebook":"1686445468292318","phone":"+393497896258","c":4612},
+{"id":"ov-956fcb6f0a764fb8","name":"Il Falascone","categoria":"Ristorante","address":"Via Villa Camponeschi, 45","latitude":42.50082,"longitude":13.09626,"tags":["italiana"],"facebook":"241026166059964","phone":"+393387486591","c":4612}
+]

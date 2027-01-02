@@ -1,0 +1,15 @@
+[
+{"id":"osm-w304098409","name":"Pananglona","categoria":"Panetteria","latitude":40.78912,"longitude":8.74183,"c":7554},
+{"id":"ov-f406403d54314e38","name":"Antico Corso pizzeria","categoria":"Pizza","latitude":40.78303,"longitude":8.74425,"tags":["pizza"],"facebook":"398775130860500","c":7554},
+{"id":"ov-b3db076f99f643df","name":"Agriturismo Nuraghe Alvu","categoria":"Ristorante","address":"Agriturismo NURAGHE ALVU- Nulvi","latitude":40.78303,"longitude":8.74425,"facebook":"1474459479479288","phone":"+393472819889","c":7554},
+{"id":"ov-fca6260c2d3d436c","name":"Bar Mapame'","categoria":"Bar","address":"Corso Vittorio Emanuele","latitude":40.78388,"longitude":8.74373,"facebook":"114741653556212","phone":"+393381625212","c":7554},
+{"id":"ov-4032497901af4a4c","name":"Agriturismo Ruspina - Nulvi","categoria":"Ristorante","address":"Corso Vittorio Emanuele 123","latitude":40.78563,"longitude":8.74315,"tags":["italiana"],"instagramHandle":"agriturismo_ruspina","websiteURL":"http://www.agriturismoruspina.com/","phone":"+393405839385","c":7554},
+{"id":"ov-5ba495a77b8f4226","name":"Pizzeria Duesse","categoria":"Pizza","address":"Corso Vittorio Emanuele 123","latitude":40.78563,"longitude":8.74315,"tags":["pizza"],"phone":"+393770824699","c":7554},
+{"id":"ov-fdf31c929b854132","name":"BAR Buscarinu","categoria":"Cocktail Bar","address":"Corso Vittorio Emanuele, 24","latitude":40.77879,"longitude":8.74403,"facebook":"413209435455250","phone":"+39079576460","c":7554},
+{"id":"ov-2ffd051b0cb440bf","name":"Casablanca Cafe","categoria":"Caffè","address":"Corso Vittorio Emanuele, 52","latitude":40.77994,"longitude":8.74437,"instagramHandle":"casablanca_cafe1989","facebook":"118243398341070","phone":"+39079578008","c":7554},
+{"id":"ov-9e7be3294c0248b6","name":"Gastronomia Carletta's","categoria":"Pizza","address":"Corso Vittorio Emanuele, 72","latitude":40.78204,"longitude":8.74433,"tags":["pizza"],"facebook":"980073292197801","phone":"+393347893598","c":7554},
+{"id":"ov-55a86640a6eb4fd4","name":"Gastronomia 2L","categoria":"Ristorante","address":"Corso Vittorio Emanuele, 97","latitude":40.78416,"longitude":8.74372,"facebook":"1417661558535987","phone":"+39079576668","c":7554},
+{"id":"ov-3aa548a04dd54be3","name":"Roxy Bar","categoria":"Bar","address":"Corso Vittorio Emanuele, 99","latitude":40.7847,"longitude":8.74359,"facebook":"104060808384089","phone":"+393381625212","c":7554},
+{"id":"osm-n8341707934","name":"Domo Mia da Gabriele Campus","categoria":"Ristorante","address":"Strada di Santa Giusta","latitude":40.74609,"longitude":8.76672,"tags":["regionale"],"facebook":"346643102412662","phone":"+393669284505","c":7554},
+{"id":"ov-d3e304e5bb084400","name":"Time Caffe","categoria":"Ristorante","address":"Via Sassari 3","latitude":40.78215,"longitude":8.74422,"phone":"+393473131145","c":7554}
+]

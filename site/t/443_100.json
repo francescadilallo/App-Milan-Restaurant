@@ -1,0 +1,12 @@
+[
+{"id":"ov-2989f6bef76a43f2","name":"Locanda Centolaghi","categoria":"Ristorante","address":"Borgo di Mezzo, 42","latitude":44.38707,"longitude":10.096,"instagramHandle":"locandacentolaghi","websiteURL":"http://locandacentolaghi.it/","facebook":"1716060411791098","phone":"+393346338813","c":3716},
+{"id":"ov-41f2116893c64646","name":"Agriturismo Al Vecchio Podere","categoria":"Ristorante","address":"Località Mochignano di Sopra 6","latitude":44.32643,"longitude":10.00466,"websiteURL":"https://agriturismo-al-vecchio-podere.metadaesplorare.top","phone":"+393392953635","c":4139},
+{"id":"osm-n9910013030","name":"Al Vecchio podere","categoria":"Ristorante","address":"Montignano Chiesa 6","latitude":44.32231,"longitude":10.00371,"tags":["regionale"],"phone":"+393392953635","c":4139},
+{"id":"ov-4809fa9a0f504f14","name":"Bar Trattoria Dal Vecchio Jack","categoria":"Osteria","address":"Piazza Dell'Emigrante 7","latitude":44.38926,"longitude":10.09826,"phone":"+390521899106","c":3716},
+{"id":"ov-fe913d89c8db48d1","name":"Soste Senz'oste","categoria":"Bar","address":"Strada della Colla, Fraz","latitude":44.38726,"longitude":10.09533,"instagramHandle":"locandacentolaghi","websiteURL":"http://www.locandacentolaghi.it/","facebook":"185292332123010","phone":"+393346338813","c":3716},
+{"id":"osm-n5045888832","name":"Trattoria Borgo Freddo","categoria":"Osteria","address":"Via Borgo Freddo","latitude":44.31666,"longitude":10.00792,"tags":["regionale","italiana"],"facebook":"2485354681688743","phone":"+390187429576","c":4139},
+{"id":"ov-468f3c37d4d9408f","name":"Ristorante Casa Vacanze Il Capriolo","categoria":"Ristorante","address":"Via Val D'Enza 47","latitude":44.30338,"longitude":10.07617,"phone":"+393333583218","c":4146},
+{"id":"ov-d413836bc576428f","name":"Il Capriolo","categoria":"Ristorante","address":"Via Val d'Enza","latitude":44.30145,"longitude":10.07437,"facebook":"449693828511912","phone":"+390187425038","c":4146},
+{"id":"osm-n7567578735","name":"Bar Trattoria da Anna","categoria":"Osteria","address":"Via Vico 58","latitude":44.33899,"longitude":10.00488,"tags":["italiana","dehor"],"phone":"+390187429828","c":4139},
+{"id":"osm-n1922556209","name":"Montagna Verde","categoria":"Ristorante","address":"via Apella","latitude":44.31294,"longitude":10.07315,"instagramHandle":"agriturismomontagnaverde","websiteURL":"http://www.montagnaverde.it/","facebook":"348689208514509","phone":"+393929963407","c":4146}
+]

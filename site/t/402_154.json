@@ -1,0 +1,9 @@
+[
+{"id":"osm-n2506748220","name":"Bar Centrale","categoria":"Bar","latitude":40.21144,"longitude":15.42732,"c":5374},
+{"id":"ov-71c3c4c2b7924a71","name":"La Spiga D'Oro","categoria":"Panetteria","address":"SP18a, 3","latitude":40.21082,"longitude":15.4152,"facebook":"851199408271871","phone":"+393470534931","c":5374},
+{"id":"ov-046bc1af1ed743b9","name":"Luongo Antonio Panificio","categoria":"Panetteria","address":"Via Allegro 22","latitude":40.21089,"longitude":15.42469,"phone":"+390974952197","c":5374},
+{"id":"ov-a0076c886a024a50","name":"Ristorante Da Mario","categoria":"Ristorante","address":"Via Guglielmo Marconi 41","latitude":40.21471,"longitude":15.43223,"phone":"+393391037544","c":5374},
+{"id":"ov-ad8d5ee4c43446ee","name":"Vini..le","categoria":"Vineria","address":"Via Guglielmo Marconi 41","latitude":40.21471,"longitude":15.43223,"phone":"+393407950873","c":5374},
+{"id":"ov-24cb6688ae464cbc","name":"Ristorante Marilyn Marylin Di Mary Caputo","categoria":"Ristorante","address":"Via Roma 5","latitude":40.21182,"longitude":15.4269,"phone":"+393248208560","c":5374},
+{"id":"ov-8df85d8b20d54822","name":"Ristorante da Cono","categoria":"Ristorante","address":"via San Menale","latitude":40.20711,"longitude":15.41547,"tags":["italiana"],"instagramHandle":"ristorante.dacono.rofrano","websiteURL":"http://dacono.it/","facebook":"123092714531940","phone":"+393474767946","c":5374}
+]

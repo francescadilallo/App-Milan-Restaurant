@@ -1,0 +1,13 @@
+[
+{"id":"osm-w36020823","name":"Agriturismo Prati Oitzinger","categoria":"Ristorante","address":"Località Prati Oitzinger","latitude":46.47023,"longitude":13.49641,"tags":["regionale"],"facebook":"285416371638279","phone":"+393942860224","hours":["11:00-16:00","11:00-16:00","11:00-16:00","11:00-16:00","11:00-16:00","11:00-16:00","11:00-16:00"],"c":3596},
+{"id":"osm-n1960281898","name":"Ristorante Renzo","categoria":"Ristorante","latitude":46.49495,"longitude":13.48834,"tags":["italiana","regionale"],"websiteURL":"http://www.hotelrenzo.com","phone":"+39042860123","c":3535},
+{"id":"osm-w36020819","name":"Bar Trattoria Jôf di Montasio","categoria":"Osteria","latitude":46.45972,"longitude":13.4798,"facebook":"140840519919865","c":3535},
+{"id":"osm-w36020844","name":"Locanda Ai due Pizzi","categoria":"Ristorante","latitude":46.46079,"longitude":13.42222,"c":3516},
+{"id":"ov-5b6ac575a2e54c11","name":"Casera Plan dei Spadovai","categoria":"Ristorante","address":"Dogna","latitude":46.46174,"longitude":13.42317,"facebook":"109487594201919","c":3516},
+{"id":"ov-42887834022c4085","name":"Prati Oit","categoria":"Ristorante","address":"Località Prati Oitzinger Valsaisera","latitude":46.47053,"longitude":13.49845,"tags":["italiana"],"facebook":"665676023602963","phone":"+39042860224","c":3596},
+{"id":"ov-d82089298945444f","name":"Trattoria Jof di Montasio","categoria":"Osteria","address":"Val Saisera","latitude":46.4922,"longitude":13.49262,"tags":["italiana"],"phone":"+393942860150","c":3535},
+{"id":"osm-n3093975370","name":"I Dolci di Irma","categoria":"Panetteria","address":"Via Alpi Giulie, 7","latitude":46.49025,"longitude":13.49199,"websiteURL":"https://www.idolcidiirma.it","facebook":"1009287622521182","phone":"+39042860262","c":3535},
+{"id":"osm-w36020656","name":"Casa Alpina \"Julius Kugy\"","categoria":"Ristorante","address":"Via Emilio Comici 11","latitude":46.49278,"longitude":13.49227,"tags":["accessibile"],"websiteURL":"https://www.rifugiokugy.com/","facebook":"106405481080057","phone":"+390428871860","c":3535},
+{"id":"osm-w36678016","name":"Bar Caffe Saisera Hütte","categoria":"Caffè","address":"Via Saisera","latitude":46.48073,"longitude":13.49177,"facebook":"573541773053129","phone":"+393357915811","c":3535},
+{"id":"ov-8385111ee41b432e","name":"Rifugio Alpino G. di Brazzà","categoria":"Ristorante","address":"altopiano del montasio - Sella Nevea","latitude":46.41445,"longitude":13.44652,"facebook":"1028173880527576","phone":"+393462280072","c":3508}
+]

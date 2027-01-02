@@ -1,0 +1,18 @@
+[
+{"id":"osm-n5124842177","name":"Agriturismo Donnolù","categoria":"Ristorante","latitude":39.66661,"longitude":9.58448,"tags":["regionale","sardinian"],"phone":"+393478857926","c":7766},
+{"id":"ov-04b32c89586b4c37","name":"Agriturismo Donnolu","categoria":"Ristorante","address":"Località Su Engiu S.S. 125 km 96","latitude":39.69,"longitude":9.58,"phone":"+393478857926","c":7766},
+{"id":"ov-ebf4f6ce9de74e45","name":"Bar la piazzetta Tertenia","categoria":"Bar","address":"Piazza Dell'Aquila","latitude":39.696,"longitude":9.57795,"facebook":"206074182878320","phone":"+393403934210","c":7766},
+{"id":"osm-w298056139","name":"Agriturismo Cirra","categoria":"Ristorante","address":"Strada Statale 125 98","latitude":39.66194,"longitude":9.57616,"tags":["sardinian"],"phone":"+393388196123","c":7766},
+{"id":"ov-5340c83920194b2d","name":"Bar Trattoria Santorgiu","categoria":"Osteria","address":"Sud Strada 125 KM 88","latitude":39.69846,"longitude":9.57698,"facebook":"184062278927353","c":7766},
+{"id":"ov-a4dddb202ee44838","name":"Pizzeria Da Sound","categoria":"Pizza","address":"Via Don. E. Manca, 4","latitude":39.6985,"longitude":9.57723,"tags":["pizza"],"facebook":"1508200276159024","phone":"+393284766810","c":7766},
+{"id":"ov-073bacff6d804de2","name":"Pizzeria D'ogliastra","categoria":"Pizza","address":"Via Ernesto Che Guevara 3","latitude":39.69288,"longitude":9.58055,"tags":["pizza"],"phone":"+393249278017","c":7766},
+{"id":"ov-551135de9edf49a1","name":"Birra Lara","categoria":"Pub","address":"Via Gennargentu, 14","latitude":39.69586,"longitude":9.58036,"instagramHandle":"birra_lara","websiteURL":"http://birralara.com/","facebook":"376537362446075","phone":"+390782693753","c":7766},
+{"id":"osm-n11619371092","name":"Sa Omu","categoria":"Pizza","address":"Via Giuseppe Mazzini 68","latitude":39.69707,"longitude":9.57373,"tags":["italian pizza","pizza","regionale"],"phone":"+393297156079","c":7766},
+{"id":"ov-c3be4b2c03d54c1f","name":"Ristorante La Sciumara","categoria":"Pizza","address":"Via Lungomare Andrea Doria 32","latitude":39.69922,"longitude":9.57484,"tags":["pizza"],"websiteURL":"http://www.ristorantelasciumara.com/","phone":"+39078988212","c":7766},
+{"id":"ov-5ca3a5212e1b4603","name":"Sapori e Tradizioni","categoria":"Panetteria","address":"Via Roma 152","latitude":39.69852,"longitude":9.57664,"phone":"+393299351743","c":7766},
+{"id":"osm-n13243190341","name":"Bar Dardani","categoria":"Caffè","address":"Via Roma, 183","latitude":39.69669,"longitude":9.57753,"facebook":"578127405692343","phone":"+393272394109","c":7766},
+{"id":"osm-n12800311210","name":"Portico Bar","categoria":"Caffè","address":"Via Roma, 264","latitude":39.69727,"longitude":9.57696,"tags":["dehor"],"facebook":"211776828864487","c":7766},
+{"id":"ov-2b2194b0c1364c94","name":"Bar dei giovani","categoria":"Ristorante","address":"Via Roma, 340","latitude":39.69515,"longitude":9.57996,"facebook":"218099928787953","phone":"+393495246225","c":7766},
+{"id":"ov-4df1b914efda4cfe","name":"Foodtruck Gianni and Nico","categoria":"Street Food","address":"Via Sardegna","latitude":39.699,"longitude":9.58035,"facebook":"112851941406844","phone":"+393331076084","c":7766},
+{"id":"ov-b6ed1e2827c340e4","name":"Pasticceria Da Paolo","categoria":"Pasticceria","address":"Via Sebastiano Melis, 23","latitude":39.69907,"longitude":9.57754,"websiteURL":"https://trova-aperto.it/tertenia/pasticceria-da-paolo-54827","facebook":"156811124466076","phone":"+39078293112","c":7766}
+]

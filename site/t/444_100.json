@@ -1,0 +1,15 @@
+[
+{"id":"osm-n1240780783","name":"Guidi","categoria":"Panetteria","latitude":44.47558,"longitude":10.08816,"c":3707},
+{"id":"osm-n577385529","name":"Trattoria Tramalloni \"Da Berto\"","categoria":"Osteria","latitude":44.44557,"longitude":10.0457,"c":3707},
+{"id":"osm-n898951123","name":"da Ivan","categoria":"Caffè","latitude":44.4759,"longitude":10.08824,"c":3707},
+{"id":"ov-a06e2d74c8314618","name":"Il Gabbiano Azienda Agricola Prevo","categoria":"Bar","address":"Corniglia","latitude":44.47601,"longitude":10.08947,"instagramHandle":"ilgabbiano15","websiteURL":"https://barilgabbiano15.wixsite.com/bar-il-gabbiano","facebook":"105163042159408","phone":"+393203810219","c":3707},
+{"id":"osm-n884733862","name":"Ghirardini","categoria":"Caffè","address":"Località Bosco, 106","latitude":44.44633,"longitude":10.03545,"instagramHandle":"ristorante_ghirardini","facebook":"285104834684217","phone":"+390521889123","c":3707},
+{"id":"ov-b579bb3491a24314","name":"Ristorante Pizzeria Claudia di Patrizia Pensieri & C.","categoria":"Pizza","address":"Località Colonia Montana 2","latitude":44.4754,"longitude":10.08921,"tags":["pizza"],"phone":"+390521881399","c":3707},
+{"id":"ov-056bd5caa842406d","name":"Trattoria Da Berto","categoria":"Osteria","address":"Mossale Inferiore 4","latitude":44.44358,"longitude":10.04662,"phone":"+390521889150","c":3707},
+{"id":"ov-7a87bc7668194b70","name":"Ristorante dell' Albergo Le Mura","categoria":"Ristorante","address":"Piazzale Rustici 10","latitude":44.47603,"longitude":10.08947,"phone":"+393478885378","c":3707},
+{"id":"ov-3b5859b91feb4602","name":"Ufficio del Dazio","categoria":"Bar","address":"Strada Val Parma 5","latitude":44.47499,"longitude":10.08901,"websiteURL":"http://www.spongatadicorniglio.it/","facebook":"107157885363103","phone":"+393334130464","c":3707},
+{"id":"ov-eb83f665a1ee4e51","name":"Ristorante Claudia","categoria":"Ristorante","address":"Via Andrea Borri, 6","latitude":44.47142,"longitude":10.08718,"tags":["italiana"],"facebook":"589737387779889","phone":"+390521881399","c":3707},
+{"id":"ov-97635a1034db4c5b","name":"Gelateria La Sosta","categoria":"Gelateria","address":"Via Brigate Julia 40","latitude":44.44589,"longitude":10.03643,"phone":"+393389664507","c":3707},
+{"id":"ov-e408c3f898324b34","name":"Bar Pizzeria Da Gino - Bosco","categoria":"Pizza","address":"Via Brigate Julia 68","latitude":44.44626,"longitude":10.03608,"tags":["pizza"],"phone":"+393924235896","c":3707},
+{"id":"ov-e830cd7c8eae4dcc","name":"La Moretta Trattoria","categoria":"Osteria","address":"Via Provinciale 6","latitude":44.4748,"longitude":10.08768,"facebook":"606457573200250","phone":"+390521888109","c":3707}
+]

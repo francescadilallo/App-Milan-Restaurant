@@ -1,0 +1,15 @@
+[
+{"id":"osm-n11987424246","name":"Ristoro \"Alle Quattro Fontane\"","categoria":"Ristorante","latitude":46.42181,"longitude":13.15072,"tags":["regionale","dehor"],"facebook":"449971642436017","phone":"+393296474301","c":3540},
+{"id":"osm-w36015375","name":"Bar alimentari da Fabio","categoria":"Bar","latitude":46.46745,"longitude":13.19228,"c":3540},
+{"id":"osm-w36015518","name":"Osteria da Fiorenzo","categoria":"Osteria","latitude":46.48677,"longitude":13.19262,"c":3540},
+{"id":"osm-w36017960","name":"Bar da Caty","categoria":"Bar","latitude":46.41378,"longitude":13.19972,"c":3540},
+{"id":"ov-04f1311be35f4daf","name":"Panificio Adami","categoria":"Panetteria","address":"Piazza Uffici, 12","latitude":46.41017,"longitude":13.19483,"websiteURL":"http://www.panificioadami.it/","facebook":"1496762597204368","phone":"+39043351574","c":3540},
+{"id":"osm-n2088822212","name":"Locanda degli Artisti","categoria":"Ristorante","address":"Piazza uffici 9a","latitude":46.40993,"longitude":13.19474,"tags":["regionale"],"facebook":"123886939011478","phone":"+393357050534","c":3540},
+{"id":"osm-n747155251","name":"Locanda San Gallo","categoria":"Ristorante","address":"Piazzetta Sandro Pertini, 2","latitude":46.41077,"longitude":13.1951,"websiteURL":"https://locandasangallo.wixsite.com/locandasangallo","facebook":"186124644874256","phone":"+393480784078","c":3540},
+{"id":"ov-3664e6d68c4f46b7","name":"Berlina Coffee & Bar","categoria":"Bar","address":"Via Abbazia, 53","latitude":46.40519,"longitude":13.18822,"facebook":"613300049024533","phone":"+393487782781","c":3540},
+{"id":"osm-w36017793","name":"La Corte dei Miracoli","categoria":"Ristorante","address":"Via Giorgio Ermolli 6","latitude":46.40655,"longitude":13.19672,"tags":["dehor"],"facebook":"Pizzerialacortedeimiracoli","phone":"+39043351539","c":3540},
+{"id":"ov-b122f38f2da8436b","name":"Cheer’s Pub","categoria":"Pub","address":"Via Giorgio Ermolli 6","latitude":46.40649,"longitude":13.19681,"phone":"+39043351539","c":3540},
+{"id":"ov-2a5c9c70be5f46a6","name":"ciao ciao pizzeria ristorante","categoria":"Pizza","address":"Via Giorgio Ermolli, 6","latitude":46.40649,"longitude":13.19696,"tags":["pizza"],"facebook":"102791794883832","phone":"+39043351539","c":3540},
+{"id":"osm-n11581057781","name":"Bar Luna","categoria":"Caffè","address":"Via Trentino 2/B","latitude":46.40397,"longitude":13.19251,"websiteURL":"http://www.panificiopetrismoggio.eu","facebook":"1021787188031989","phone":"+39043351136","c":3540},
+{"id":"osm-w36018027","name":"Bar da Merlino","categoria":"Bar","address":"Via della Chiesa, 22","latitude":46.41017,"longitude":13.1963,"facebook":"244690426246777","phone":"+39043351834","c":3540}
+]

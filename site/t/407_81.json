@@ -1,0 +1,9 @@
+[
+{"id":"osm-n13049684460","name":"Elis sunset","categoria":"Caffè","latitude":40.7498,"longitude":8.15716,"instagramHandle":"elissunset","websiteURL":"https://www.elissunset.com/","c":7568},
+{"id":"osm-n13957008079","name":"Bar Mario","categoria":"Caffè","latitude":40.74663,"longitude":8.1912,"c":7568},
+{"id":"osm-n9676888769","name":"Belli e ribelli","categoria":"Caffè","latitude":40.74786,"longitude":8.19006,"c":7568},
+{"id":"ov-7721828fb1a2450b","name":"Elis Sunset","categoria":"Ristorante","address":"Sunset di Manca Luciana, Via Roma, 62","latitude":40.74786,"longitude":8.18962,"instagramHandle":"elissunset","websiteURL":"https://elissunset.com/","facebook":"310374732161045","phone":"+393487724228","c":7568},
+{"id":"osm-n1891309904","name":"El Sombrero","categoria":"Caffè","address":"Via Bugerru","latitude":40.74059,"longitude":8.1483,"facebook":"2360150260896764","phone":"+393470543870","c":7568},
+{"id":"osm-n6694009985","name":"Punta e.. a capo!!!","categoria":"Pizza","address":"Via dei Leylandi","latitude":40.74799,"longitude":8.19008,"tags":["italian pizza"],"facebook":"275154292635846","phone":"+393296016001","c":7568},
+{"id":"ov-af1d0263129e456d","name":"Agriturismo La Giara","categoria":"Ristorante","address":"Via dei Pitosfori, Via Argentiera, 9","latitude":40.74871,"longitude":8.18771,"facebook":"1393052884248570","phone":"+393471871429","c":7568}
+]

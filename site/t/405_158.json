@@ -1,0 +1,11 @@
+[
+{"id":"ov-808fdca7b5ce4e40","name":"Bio Agriturismo Sant'Elia","categoria":"Ristorante","address":"C.da Sant'Elia, snc","latitude":40.50227,"longitude":15.868,"websiteURL":"http://www.bioagriturismosantelia.it/","facebook":"1537844949811348","phone":"+393346254846","c":6074},
+{"id":"ov-797e9855371d4291","name":"La Vecchia Fattoria","categoria":"Ristorante","address":"Contrada Rifreddo","latitude":40.58068,"longitude":15.81757,"tags":["italiana"],"facebook":"104829728481145","phone":"+393460118752","c":6121},
+{"id":"osm-n13711487152","name":"Bar Ristorante Pizzeria \"San Donato\"","categoria":"Pizza","address":"Contrada San Donato","latitude":40.52178,"longitude":15.89899,"facebook":"455452947958745","phone":"+390971962313","c":6063},
+{"id":"ov-8e52c242aeeb4f92","name":"La Casa Nel Bosco","categoria":"Ristorante","address":"Località Casone, Caprara Bosco, di","latitude":40.54601,"longitude":15.86205,"websiteURL":"https://la-casa-nel-bosco.metadaesplorare.top","facebook":"1755281074569526","phone":"+393402163351","c":6063},
+{"id":"ov-f7e642919c764b3a","name":"Ristorante Sellata","categoria":"Ristorante","address":"Strada Provinciale della Sellata, 17","latitude":40.50992,"longitude":15.80874,"facebook":"1758343084397884","phone":"+393294180338","c":6060},
+{"id":"ov-91abae247db5473d","name":"Bar Pizzeria L'Antico Borgo","categoria":"Pizza","address":"Via Lacava ,snc","latitude":40.50877,"longitude":15.8113,"tags":["pizza"],"facebook":"1037009749774995","phone":"+393397875626","c":6060},
+{"id":"ov-83a8341666bd42db","name":"Le Delizie Di San Valentino","categoria":"Pasticceria","address":"Via Pietro Lacava 173","latitude":40.50893,"longitude":15.81007,"websiteURL":"http://www.ledeliziedisanvalentino.it/","phone":"+393381183653","c":6060},
+{"id":"ov-b0c4d4077cce49d5","name":"Central Bar Pub","categoria":"Pub","address":"Via Roma, 21","latitude":40.50769,"longitude":15.81369,"facebook":"276381679659635","phone":"+390971923619","c":6060},
+{"id":"ov-958d541fdb94431b","name":"Ristorante Agrisarli","categoria":"Ristorante","address":"c/da Macinile","latitude":40.51843,"longitude":15.89322,"facebook":"381834039206977","phone":"+393477501459","c":6063}
+]

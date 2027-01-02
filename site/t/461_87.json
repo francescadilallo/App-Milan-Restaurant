@@ -1,0 +1,7 @@
+[
+{"id":"osm-w459736220","name":"Ristorante Dirinella","categoria":"Ristorante","address":"Via Cantonale 13","latitude":46.10408,"longitude":8.75763,"c":1473},
+{"id":"osm-n4792012224","name":"Bella Vita","categoria":"Pizza","address":"Via Europa 17","latitude":46.1032,"longitude":8.75292,"tags":["italian pizza"],"websiteURL":"https://pizzeriabellavita.it/","facebook":"331781050557509","phone":"+390332566190","c":1473},
+{"id":"osm-n13174339901","name":"Sushi La Divina","categoria":"Sushi","address":"Via Europa 37","latitude":46.10388,"longitude":8.75569,"tags":["sushi"],"phone":"+3903321803493","c":1473},
+{"id":"ov-be2fcf7b38da43fe","name":"La Gabella","categoria":"Ristorante","address":"Via Guglielmo Marconi, 8","latitude":46.10138,"longitude":8.73949,"tags":["italiana"],"websiteURL":"http://www.lagabella.it","facebook":"149567485064523","phone":"+3903321785115","c":1473},
+{"id":"ov-2a8fbd38907b43d5","name":"La PRIMA Di ZENNA","categoria":"Bar","address":"via al lago","latitude":46.1035,"longitude":8.7537,"facebook":"1247439792022278","phone":"+393885865308","c":1473}
+]

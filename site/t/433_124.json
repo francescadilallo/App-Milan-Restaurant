@@ -1,0 +1,14 @@
+[
+{"id":"osm-n1314608041","name":"La Botticella","categoria":"Ristorante","latitude":43.39374,"longitude":12.41851,"tags":["regionale"],"c":4444},
+{"id":"osm-n2486135872","name":"Bar Mocaiana","categoria":"Caffè","latitude":43.37962,"longitude":12.49876,"c":4427},
+{"id":"osm-n2486139438","name":"Pasticceria - Panificio","categoria":"Pasticceria","latitude":43.3796,"longitude":12.49772,"c":4427},
+{"id":"osm-n2487733008","name":"Bar","categoria":"Caffè","latitude":43.3345,"longitude":12.41265,"c":4427},
+{"id":"osm-n2487745383","name":"Bar Sonic","categoria":"Caffè","latitude":43.33417,"longitude":12.41144,"c":4427},
+{"id":"osm-n4521758592","name":"pizzeria al taglio da Mauro","categoria":"Pizza","latitude":43.38031,"longitude":12.49684,"tags":["pizza","dehor","asporto"],"c":4427},
+{"id":"ov-5966c0dc14ca422e","name":"Trattoria Camporeggiano","categoria":"Osteria","latitude":43.32418,"longitude":12.40082,"tags":["italiana"],"facebook":"1881432028818101","phone":"+393397376170","c":4427},
+{"id":"ov-0d3859733b614068","name":"Tenuta Borgo Santa Cecilia","categoria":"Ristorante","address":"Frazione Montelovesco Strada Provinciale 206 al km 15,500","latitude":43.30012,"longitude":12.46557,"instagramHandle":"tenutaborgosantacecilia","websiteURL":"https://borgosantacecilia.com/","facebook":"451326724997717","phone":"+393351289326","c":4427},
+{"id":"ov-9319e578cc2342cd","name":"Bar La Sosta","categoria":"Bar","address":"Località Camporeggiano, 12","latitude":43.33413,"longitude":12.4115,"facebook":"1586968814880847","phone":"+393331732042","c":4427},
+{"id":"ov-4ae4ce65c8f24083","name":"Urbani Faro Rosso · Gubbio","categoria":"Ristorante","address":"Località Montanaldo, 29","latitude":43.30571,"longitude":12.49811,"instagramHandle":"_agriturismofarorosso_","websiteURL":"http://www.agriturismofarorosso.it/","facebook":"342645759163910","phone":"+390759258010","c":4427},
+{"id":"ov-bf4eb44aa3eb484f","name":"Bar Mocaiana - Ramacci","categoria":"Bar","address":"Strada Provinciale De Mocaiana","latitude":43.38337,"longitude":12.49236,"facebook":"387757231814804","c":4427},
+{"id":"ov-0240bc93e1fe478a","name":"Pizzeria Malva Mauro","categoria":"Pizza","address":"Via dell'Ospedaletto, Località Mocaiana","latitude":43.38036,"longitude":12.49689,"tags":["pizza"],"websiteURL":"http://www.lapizzadamauro.it/","facebook":"2100439683587284","phone":"+390759255331","c":4427}
+]

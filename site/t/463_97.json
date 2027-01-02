@@ -1,0 +1,8 @@
+[
+{"id":"osm-n9225483113","name":"Bar S. Anna","categoria":"Caffè","latitude":46.3162,"longitude":9.78826,"phone":"+390342451460","hours":["07:00-24:00","07:00-24:00","07:00-24:00","07:00-24:00","07:00-24:00","07:00-24:00","07:00-24:00"],"c":1641},
+{"id":"osm-n9225483114","name":"Ai Portoni","categoria":"Ristorante","address":"Localita Chiareggio","latitude":46.31618,"longitude":9.78777,"tags":["regionale"],"facebook":"108560924831070","phone":"+390342556957","hours":["09:00-24:00","09:00-24:00","09:00-24:00","09:00-24:00","09:00-24:00","09:00-24:00","09:00-24:00"],"c":1641},
+{"id":"ov-bbec4892055342e9","name":"Rifugio Tartaglione","categoria":"Ristorante","address":"Località Forbicina","latitude":46.30822,"longitude":9.76361,"websiteURL":"http://www.rifugiotartaglione.com/","facebook":"139762163029525","phone":"+393478508896","c":1641},
+{"id":"osm-n14242045046","name":"Locanda Pian del Lupo","categoria":"Ristorante","address":"Località Pian Del Lupo","latitude":46.31453,"longitude":9.78218,"websiteURL":"https://www.locandapiandellupo.com/","facebook":"131172026942678","phone":"+390342451601","c":1641},
+{"id":"ov-eb74e61595f84c71","name":"Locanda Pian del lupo","categoria":"Ristorante","address":"Località Pian del Lupo","latitude":46.31621,"longitude":9.78765,"websiteURL":"http://www.locandapiandellupo.com","phone":"+39342451601","c":1641},
+{"id":"osm-n14242024488","name":"Chalet Tana del Grillo","categoria":"Ristorante","address":"chiareggio","latitude":46.31459,"longitude":9.78191,"websiteURL":"https://www.tanadelgrillo.it/ristorante/","facebook":"1072576792822879","phone":"+393349002723","c":1641}
+]

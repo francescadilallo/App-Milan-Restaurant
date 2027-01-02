@@ -1,0 +1,16 @@
+[
+{"id":"osm-n1039455443","name":"Da Beppe","categoria":"Ristorante","latitude":44.10014,"longitude":10.54371,"c":4165},
+{"id":"osm-n14125454434","name":"Rifugio Vittoria","categoria":"Caffè","latitude":44.13551,"longitude":10.58748,"c":3812},
+{"id":"osm-n9024620217","name":"Il Cacciatore","categoria":"Ristorante","latitude":44.13685,"longitude":10.58834,"tags":["diner","local","panini"],"c":3812},
+{"id":"ov-81e23ea819484822","name":"Rifugio poggio scorzatello","categoria":"Bar","address":"41027 Sant'Annapelago MO","latitude":44.18068,"longitude":10.53722,"websiteURL":"https://www.nordappennino.it","facebook":"191439097587062","phone":"+39335230478","c":3812},
+{"id":"ov-e789035ef0894773","name":"Albergo Ristorante Pizzeria Acque Chiare","categoria":"Pizza","address":"Il Poggiolo","latitude":44.19196,"longitude":10.53471,"tags":["pizza"],"facebook":"883804125086037","phone":"+393663295734","c":3812},
+{"id":"osm-n14125475572","name":"Rifugio Giovo","categoria":"Ristorante","address":"Localita' Lago Santo, 1","latitude":44.13784,"longitude":10.58543,"websiteURL":"http://www.rifugiogiovo.it/","facebook":"846377888758838","phone":"+39053671556","c":3812},
+{"id":"ov-c56f5bdac3ed4daa","name":"Pensione Guerri","categoria":"Ristorante","address":"Piazza Adriano Gimorri, 31","latitude":44.19232,"longitude":10.5527,"facebook":"271443226290989","phone":"+39053678656","c":3812},
+{"id":"ov-62eeb139a1b245b3","name":"Il Piccolo Bistrot","categoria":"Ristorante","address":"Piazza Patarazzi, 28","latitude":44.19048,"longitude":10.5512,"tags":["italiana"],"facebook":"1047309351968189","phone":"+393667441335","c":3812},
+{"id":"ov-23fef5ca372a4c9c","name":"La Botte","categoria":"Ristorante","address":"Via Casa Cattoia, 43","latitude":44.19043,"longitude":10.55131,"facebook":"759613430742234","c":3812},
+{"id":"ov-14af734d2bcc4922","name":"Baita 7 Nani","categoria":"Ristorante","address":"Via Lago Santo Loc. Fatalcina","latitude":44.16028,"longitude":10.59953,"websiteURL":"http://www.baita7nani.it","facebook":"1197438066963168","phone":"+393347979098","c":3812},
+{"id":"ov-e7afc523d4f94a41","name":"La Campagnola Ristorante-Pizzeria","categoria":"Pizza","address":"Via Le Capanne, 5","latitude":44.18957,"longitude":10.55018,"tags":["pizza"],"websiteURL":"http://www.appenninomodenese.net/ar75/index.cfm?event=foglie10&qpGeo3=8069&qpTas2=30200","facebook":"1486596668253449","phone":"+393391673109","c":3812},
+{"id":"ov-861573f250044d6e","name":"Pizzeria La Torre","categoria":"Pizza","address":"Via Radici, 40","latitude":44.19089,"longitude":10.55575,"tags":["pizza"],"facebook":"102474239328709","phone":"+393516862118","c":3812},
+{"id":"osm-n4769152711","name":"La Buca delle Fate - Ristorante con camere","categoria":"Ristorante","address":"Via Tagliole 42","latitude":44.16426,"longitude":10.59951,"instagramHandle":"labucadellefatetagliole","websiteURL":"https://www.labucadellefatetagliole.it/","facebook":"112725094538033","phone":"+393401420442","c":3812},
+{"id":"osm-n4769152704","name":"L'Orma del Brigante","categoria":"Bar","address":"Via Tagliole 81","latitude":44.16518,"longitude":10.59969,"instagramHandle":"_lormadelbrigante_","websiteURL":"http://lormadelbrigante.com/","facebook":"114467694484186","phone":"+393383290184","c":3812}
+]

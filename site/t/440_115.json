@@ -1,0 +1,7 @@
+[
+{"id":"osm-n2391896412","name":"Chalet la Baita","categoria":"Pizza","latitude":44.02187,"longitude":11.58909,"tags":["pizza"],"c":4228},
+{"id":"osm-n5715449821","name":"Ristoro Pineta Vicidomini","categoria":"Ristorante","latitude":44.0397,"longitude":11.54795,"tags":["pasta","panini","italiana","donut","crepe","caffetteria"],"c":4228},
+{"id":"osm-n9587888597","name":"Ristorante Pizzeria Campigno","categoria":"Pizza","latitude":44.01953,"longitude":11.59136,"tags":["regionale","pizza"],"facebook":"Ristorante-Pizzeria-Campigno-113290384144684","phone":"+390558042295","c":4228},
+{"id":"ov-9e358f958ab64ea3","name":"Chiosco La Pineta Crespino Sul Lamone Marradi","categoria":"Street Food","latitude":44.0397,"longitude":11.548,"facebook":"2273345539646179","c":4228},
+{"id":"ov-6981b81bab4c49ab","name":"Ristorante A Casa Mia","categoria":"Ristorante","address":"Località Salecchio","latitude":44.0844,"longitude":11.58298,"facebook":"244641745549661","phone":"+390558405013","c":4232}
+]

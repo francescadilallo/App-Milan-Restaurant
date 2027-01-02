@@ -1,0 +1,6 @@
+[
+{"id":"osm-n13173443915","name":"Panificio Fratelli Pinna","categoria":"Panetteria","latitude":40.22565,"longitude":8.91918,"instagramHandle":"panificio_fratelli_pinna","websiteURL":"https://www.panificiofratellipinna.com/","hours":["08:00-13:00","08:00-13:00","08:00-13:00","08:00-13:00","08:00-13:00","08:00-13:00",null],"c":7636},
+{"id":"osm-n13173443906","name":"Pizzeria Antico Frantoio","categoria":"Pizza","address":"Via Caprera 9","latitude":40.22988,"longitude":8.90199,"tags":["italiana","pizza"],"facebook":"1548879075192750","phone":"+393498248586","hours":[null,"17:00-23:00","17:00-23:00","17:00-23:00","17:00-23:00","17:00-23:00","17:00-23:00"],"c":7622},
+{"id":"ov-fc215251ec624178","name":"Panificio F.lli Pinna","categoria":"Panetteria","address":"Via Grazia Deledda, 11","latitude":40.22562,"longitude":8.9194,"instagramHandle":"panificio_fratelli_pinna","websiteURL":"http://www.panificiofratellipinna.com/","facebook":"105791564632927","phone":"+39078544662","c":7636,"hours":["08:00-13:00","08:00-13:00","08:00-13:00","08:00-13:00","08:00-13:00","08:00-13:00",null],"hoursFrom":"site"},
+{"id":"osm-n13144993974","name":"Bar Dea","categoria":"Caffè","latitude":40.22425,"longitude":8.91994,"c":7636}
+]

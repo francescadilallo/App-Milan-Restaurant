@@ -1,0 +1,8 @@
+[
+{"id":"osm-n12014999947","name":"Pura Vida","categoria":"Bar","latitude":37.92467,"longitude":12.28406,"phone":"+393478711836","hours":["09:30-21:30","09:30-21:30","09:30-21:30","09:30-21:30","09:30-21:30","09:30-21:30","09:30-21:30"],"c":6526},
+{"id":"osm-n13193623509","name":"Cibo Chiacchiere Vino","categoria":"Vineria","address":"C.da Pozzo vecchio","latitude":37.94306,"longitude":12.293,"instagramHandle":"terre_del_favonio","websiteURL":"https://www.terredelfavonio.it/cibo-chiacchiere-e-vino/","facebook":"1348333575262901","phone":"+390923925050","c":6526},
+{"id":"ov-4a0bc440b9734947","name":"A Leva","categoria":"Bar","address":"Contrada Leva","latitude":37.94505,"longitude":12.29561,"facebook":"1049345588575773","phone":"+393714252053","c":6526},
+{"id":"ov-d7d6c04ab83b4a03","name":"Favorio Artigianale Isolana","categoria":"Pub","address":"Strada Comunale, Strada Cala Grande, I, 30","latitude":37.92425,"longitude":12.29292,"facebook":"110435890490769","phone":"+393883709065","c":6526},
+{"id":"ov-38914c212e9a4441","name":"A Cazzimma Bistrot","categoria":"Pizza","address":"Strada Provinciale Punta Sottile","latitude":37.92841,"longitude":12.29827,"tags":["pizza"],"instagramHandle":"acazzimma_bistrot","websiteURL":"https://acazzimmabistrot.it/","facebook":"625229660677436","phone":"+393337858996","c":6526},
+{"id":"osm-n12909075419","name":"REST","categoria":"Ristorante","address":"Strada Provinciale Punta Sottile, 30","latitude":37.92453,"longitude":12.29972,"tags":["pesce","grill"],"facebook":"102191135421312","phone":"+393792166198","c":6526}
+]

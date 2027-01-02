@@ -1,0 +1,14 @@
+[
+{"id":"ov-6ec9aff55fec40e8","name":"Hosteria Marichecco","categoria":"Osteria","address":"Localita' Pieve a Ranco, 29/A","latitude":43.46527,"longitude":12.03725,"tags":["italiana"],"facebook":"102100039526920","phone":"+390575916914","c":4306},
+{"id":"ov-e2cf69ba3a354345","name":"La botteghina del Molin Nuovo","categoria":"Ristorante","address":"Località Molin Nuovo, 7","latitude":43.46309,"longitude":12.01918,"tags":["italiana"],"facebook":"106870837672243","phone":"+390575916901","c":4306},
+{"id":"ov-a9bee4796a0d4067","name":"Agriturismo Draghi","categoria":"Ristorante","address":"Località Pocaia 64","latitude":43.49014,"longitude":12.09396,"websiteURL":"http://www.agriturismodraghi.it/","phone":"+393393959147","c":4326},
+{"id":"ov-cd2c23da01fc435f","name":"Bottega di Pieve a Ranco","categoria":"Bar","address":"Località Ranco, 49","latitude":43.47031,"longitude":12.04596,"facebook":"136320913139064","c":4306},
+{"id":"ov-14e58a47350b4566","name":"Food pac","categoria":"Ristorante","address":"Ss 73 e 78 km 162 direzione","latitude":43.47346,"longitude":12.05434,"facebook":"411843116104264","phone":"+393317642052","c":4305},
+{"id":"ov-3596c5f12bd04349","name":"Dal Ciano Home Restaurant","categoria":"Ristorante","address":"Via Francesco Petrarca 14 B","latitude":43.48346,"longitude":12.07354,"websiteURL":"http://dalcianorestaurant.wixsite.com/mysite","phone":"+393398832225","c":4326},
+{"id":"osm-n2164613554","name":"La Greppia ristorante pizzeria","categoria":"Pizza","address":"Via dell'Artigianato 12","latitude":43.48792,"longitude":12.09408,"tags":["italiana","pizza"],"facebook":"100233741654700","phone":"+39057570785","c":4326},
+{"id":"ov-4240d6aca93849c7","name":"Mek Bar","categoria":"Ristorante","address":"Viale Giotto 83","latitude":43.48266,"longitude":12.07268,"websiteURL":"http://mekbar.placeweb.site","phone":"+39057570626","c":4326},
+{"id":"osm-n2165264858","name":"Bar Le Ville","categoria":"Bar","address":"Viale Giotto 85","latitude":43.48349,"longitude":12.07531,"c":4326},
+{"id":"osm-n2165260552","name":"Duri's Café","categoria":"Caffè","address":"Viale Giotto, 59/61","latitude":43.48424,"longitude":12.07659,"tags":["panini","cake","dehor"],"facebook":"1913434825557121","phone":"+39057570686","c":4326},
+{"id":"ov-b42fd134f14b4993","name":"Le Ville","categoria":"Ristorante","address":"Viale Giotto, 83","latitude":43.48267,"longitude":12.07269,"facebook":"202591456263822","phone":"+39057570626","c":4326},
+{"id":"ov-dbc18d41da64481a","name":"Bar Alimentari da Aldo e Teresa","categoria":"Bar","address":"via Pieve a Ranco, 29","latitude":43.46511,"longitude":12.03702,"facebook":"240267839983536","phone":"+390575916914","c":4306}
+]

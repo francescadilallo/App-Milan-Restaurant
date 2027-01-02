@@ -1,0 +1,22 @@
+[
+{"id":"osm-n10796030475","name":"Don Ciccio","categoria":"Ristorante","latitude":37.83512,"longitude":14.79704,"facebook":"467042663469842","phone":"+390957722916","c":6826},
+{"id":"osm-n10796030486","name":"Il Fiorentino","categoria":"Ristorante","latitude":37.83541,"longitude":14.7969,"facebook":"155331594636975","phone":"+393400767312","c":6826},
+{"id":"osm-n10796030487","name":"Panificio Don Pippo","categoria":"Panetteria","latitude":37.83519,"longitude":14.79677,"c":6826},
+{"id":"osm-n10796030488","name":"Panificio Barbagiovanni","categoria":"Panetteria","latitude":37.83475,"longitude":14.79651,"c":6826},
+{"id":"osm-n1089470026","name":"Panificio Costanzo e Bontempo","categoria":"Panetteria","latitude":37.83506,"longitude":14.79673,"c":6826},
+{"id":"ov-8df1ef2c35b34ebc","name":"Contrada Serra Bronte","categoria":"Ristorante","address":"Bronte","latitude":37.83468,"longitude":14.79641,"facebook":"650842648269688","c":6826},
+{"id":"ov-f2555fbb917346fd","name":"Paladino","categoria":"Ristorante","address":"Contrada Bolo Malamogliera","latitude":37.83016,"longitude":14.77758,"tags":["italiana"],"facebook":"385546318671576","phone":"+393289547053","c":6641},
+{"id":"ov-4bc7d93994e84dac","name":"Panificio Leanza","categoria":"Panetteria","address":"Contrada Malaponte","latitude":37.84443,"longitude":14.71598,"facebook":"1293529270698525","phone":"+39095697115","c":6641},
+{"id":"ov-4241392c504b4a18","name":"Destro Giuseppe","categoria":"Ristorante","address":"Contrada Serra, Bronte, CT 95034","latitude":37.83503,"longitude":14.79699,"facebook":"681670898636800","phone":"+390957722916","c":6826},
+{"id":"ov-ca0bf9a502ad4ccd","name":"Il Capriccio","categoria":"Pizza","address":"Contrada malaponte","latitude":37.84443,"longitude":14.71598,"tags":["pizza"],"facebook":"861146700688832","phone":"+393271913266","c":6641},
+{"id":"ov-43673ec48167498a","name":"Panificio Casereccio","categoria":"Panetteria","address":"Contrada serra snc","latitude":37.83484,"longitude":14.79645,"facebook":"337325069735552","phone":"+393492248914","c":6826},
+{"id":"ov-240a06db42ef4ead","name":"Pasticceria Siciliana Ragonese","categoria":"Pasticceria","address":"Corso Margherita, 59","latitude":37.84367,"longitude":14.71299,"facebook":"1611298885824200","phone":"+390957732122","c":6641},
+{"id":"ov-db9b178844294093","name":"Fud_siamofritti_bistrot","categoria":"Street Food","address":"Corso Petrosino, 124","latitude":37.88199,"longitude":14.79891,"facebook":"101166925347957","phone":"+393207816893","c":6874},
+{"id":"ov-707a36d1114b4be3","name":"Bar Tabacchi Truscello","categoria":"Bar","address":"Sp87","latitude":37.83517,"longitude":14.79699,"facebook":"133588020476421","phone":"+390957723883","c":6826},
+{"id":"osm-n12451407701","name":"Hotel ristorante Fratelli Mazzurco","categoria":"Ristorante","address":"Strada statale dell'Etna e delle Madonie 120","latitude":37.84187,"longitude":14.71139,"websiteURL":"https://www.ristorantefratellimazzurco.it/","facebook":"636794693121491","phone":"+390957732100","c":6641},
+{"id":"ov-c4cfe1b8818149f5","name":"Osteria Del Borgo","categoria":"Osteria","address":"Via Sant'Antonio 2","latitude":37.84452,"longitude":14.71184,"phone":"+393331843877","c":6641},
+{"id":"osm-n4258224894","name":"Central Bar","categoria":"Caffè","address":"Via Str. Nazionale, 13","latitude":37.84489,"longitude":14.71016,"facebook":"466443667234071","phone":"+39095696146","c":6641},
+{"id":"ov-9ee50712fb174df7","name":"Birrificio Artigianale Accussi","categoria":"Pub","address":"Via Stradale Sant'Antonio, 110","latitude":37.84546,"longitude":14.71015,"facebook":"105370327756820","phone":"+393203521735","c":6641},
+{"id":"ov-29fe4f7080464fbb","name":"Eraldo Bar","categoria":"Bar","address":"Via Stradale, Str. S. Antonio","latitude":37.84498,"longitude":14.71144,"facebook":"107055435148245","phone":"+39095696919","c":6641},
+{"id":"ov-1fce53c8f5874637","name":"Gusmano Gaetano","categoria":"Panetteria","address":"Vico Umberto, 69","latitude":37.84815,"longitude":14.70019,"facebook":"1568300040079596","phone":"+390957732164","c":6714}
+]

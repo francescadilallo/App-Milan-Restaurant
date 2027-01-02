@@ -1,0 +1,21 @@
+[
+{"id":"osm-n940298038","name":"Smile Bar","categoria":"Pizza","latitude":43.05859,"longitude":12.75464,"tags":["pizza"],"facebook":"127189303820890","phone":"+390742455058","hours":["06:00-23:00","06:00-23:00","06:00-23:00","06:00-23:00","06:00-23:00","06:00-23:00","06:00-23:00"],"c":4462},
+{"id":"ov-4d27e6f71d1642ec","name":"La Locanda","categoria":"Bar","latitude":43.02107,"longitude":12.70417,"facebook":"354010228044268","phone":"+393473707196","c":4453},
+{"id":"ov-f2b26d24c9cd4a5b","name":"Taverna San Silvestro","categoria":"Ristorante","latitude":43.02117,"longitude":12.70402,"tags":["italiana"],"facebook":"320231678025252","phone":"+393396719196","c":4453},
+{"id":"ov-f61478878e45467e","name":"Il Tartufaro","categoria":"Ristorante","address":"Località Balciano, 18","latitude":43.07869,"longitude":12.7469,"tags":["italiana"],"websiteURL":"http://www.tartufaro.it/","facebook":"88342987199","phone":"+390742750032","c":4462},
+{"id":"ov-be28e93747f04cba","name":"Gallano Restaurant","categoria":"Ristorante","address":"Località Gallano, 1","latitude":43.03239,"longitude":12.77999,"facebook":"1052323961521330","phone":"+390742750058","c":4462},
+{"id":"ov-46d949ba34ce48b3","name":"Locanda Lisetta","categoria":"Ristorante","address":"Via Collebudino, 32","latitude":43.03869,"longitude":12.76368,"tags":["italiana"],"websiteURL":"http://www.casalisetta.it/","facebook":"1433294913356752","c":4462},
+{"id":"ov-2687b160488243b7","name":"Baylonne Bar","categoria":"Bar","address":"Via Collepino, 20","latitude":43.02113,"longitude":12.70412,"facebook":"958103647392967","phone":"+393519235167","c":4453},
+{"id":"ov-6319c46439b74100","name":"RistoranteUNE","categoria":"Ristorante","address":"Via Fiorenzuola, 37","latitude":43.01775,"longitude":12.7839,"websiteURL":"https://ristoranteune.plateform.app/","facebook":"102132345409522","phone":"+393348851903","c":4421},
+{"id":"ov-f1c904f551894078","name":"Il Molino di Capodacqua","categoria":"Ristorante","address":"Via Fiorenzuola, 37","latitude":43.01771,"longitude":12.78398,"facebook":"707704936003496","phone":"+390742314277","c":4421},
+{"id":"ov-5ebc7d8d5eeb4c3b","name":"Ristorante Albergo Pennino","categoria":"Ristorante","address":"Via Flaminia 4","latitude":43.09876,"longitude":12.76843,"websiteURL":"https://ristorantealbergopennino.com/","phone":"+390742812327","c":4437},
+{"id":"ov-44143c53d2c9478d","name":"Sherwood Park Tavern","categoria":"Pizza","address":"Via Flaminia Sud, 10/a","latitude":43.05418,"longitude":12.75382,"tags":["pizza"],"facebook":"576926639112846","phone":"+390742750073","c":4462},
+{"id":"ov-cae8accb65cb4e1f","name":"La Pizzeria Luna Rossa","categoria":"Pizza","address":"Via Gallano, 9","latitude":43.02937,"longitude":12.76764,"tags":["pizza"],"facebook":"1747489608806296","phone":"+393888010104","c":4462},
+{"id":"osm-n9651281696","name":"Heliconia ristorante","categoria":"Ristorante","address":"Via Gorizia 9","latitude":43.05815,"longitude":12.75485,"tags":["italiana"],"websiteURL":"https://antoniofalconechef.it/","phone":"+390742860622","c":4462},
+{"id":"ov-66b696c31041460c","name":"Pasticceria Caffetteria Andrea, Via M.L King Ponte Rio - An","categoria":"Pasticceria","address":"Via M. L. King","latitude":43.0717,"longitude":12.75994,"facebook":"875260529282372","c":4462},
+{"id":"ov-51abc492edba4bfe","name":"Caffe Leonardi","categoria":"Caffè","address":"Via Roma 13","latitude":43.09838,"longitude":12.76844,"phone":"+393333846288","c":4437},
+{"id":"osm-n8042528218","name":"Bar l'Incontro","categoria":"Bar","address":"Via Val di Fiemme","latitude":43.06058,"longitude":12.75505,"facebook":"110195071301576","phone":"+390742750035","c":4462},
+{"id":"ov-74a0609d258a440d","name":"Alimentari & Bar da Gianni","categoria":"Ristorante","address":"Via del Botteghino 5","latitude":43.01656,"longitude":12.78215,"phone":"+390742262149","c":4421},
+{"id":"ov-23322a3381044597","name":"Albergo Ristorante Il Tartufaro","categoria":"Ristorante","address":"Vocabolo Colfulignato 10","latitude":43.09135,"longitude":12.7371,"websiteURL":"http://www.tartufaro.it","phone":"+390742750081","c":4462},
+{"id":"ov-2d0875ac38c848fd","name":"Bar Lollo","categoria":"Bar","address":"località Ponterio","latitude":43.07088,"longitude":12.76121,"facebook":"105585128848220","phone":"+393896312135","c":4462}
+]

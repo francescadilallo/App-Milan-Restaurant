@@ -1,0 +1,6 @@
+[
+{"id":"ov-6b1a9f78bdb84a4d","name":"Il Boschetto Restaurant and Pool","categoria":"Pizza","address":"Contrada San Sabino","latitude":41.80282,"longitude":15.42662,"tags":["pizza"],"websiteURL":"https://ilboschettoapricena.it/menu-completo-il-boschetto-apricena/","facebook":"363675827714070","phone":"+390882645840","c":5816,"hours":["12:00-16:00,20:00-24:00",null,"12:00-16:00,20:00-24:00","12:00-16:00,20:00-24:00","12:00-16:00,20:00-24:00","12:00-16:00,20:00-24:00","12:00-16:00,20:00-24:00"],"hoursFrom":"site"},
+{"id":"ov-bbe8f485d9ba4cc7","name":"Asp \"Dr. Vincenzo Zaccagnino\"","categoria":"Street Food","address":"Contrada San Nazario","latitude":41.8539,"longitude":15.45989,"websiteURL":"https://www.aspzaccagnino.it/","facebook":"989733981104500","phone":"+393298325400","c":5859},
+{"id":"ov-c991700b60754a44","name":"Ristorante dell'Incoronata","categoria":"Ristorante","address":"S.P. 37 verso Poggio Imperiale","latitude":41.80025,"longitude":15.42842,"tags":["italiana"],"facebook":"205930109970201","phone":"+390882644216","c":5816},
+{"id":"ov-8b2eb0babf4a4df3","name":"Pummarella Apricena","categoria":"Pizza","address":"SP38, km2","latitude":41.8025,"longitude":15.4444,"tags":["pizza"],"facebook":"103968844276559","phone":"+393495264126","c":5816}
+]

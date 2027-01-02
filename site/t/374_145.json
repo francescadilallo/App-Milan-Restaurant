@@ -1,0 +1,11 @@
+[
+{"id":"osm-n10677213915","name":"Crystal Cafè","categoria":"Caffè","latitude":37.47244,"longitude":14.53236,"c":6853},
+{"id":"osm-n10677214049","name":"Caffetteria Federica","categoria":"Caffè","address":"Piazza Guglielmo Marconi","latitude":37.47262,"longitude":14.53176,"facebook":"2083736675278030","phone":"+390952478211","c":6853},
+{"id":"ov-48d619328c004caa","name":"Divina Bar Food&Drink","categoria":"Bar","address":"Piazza Umberto I, n. 6","latitude":37.47257,"longitude":14.5326,"facebook":"1675979475988203","phone":"+393515506383","c":6853},
+{"id":"osm-n10689634333","name":"Panificio Vitale","categoria":"Panetteria","address":"Via Catania, 20","latitude":37.47434,"longitude":14.53859,"facebook":"102764621095592","phone":"+390954241084","c":6853},
+{"id":"ov-f3c2fcc59e544ac6","name":"Non Solo Pizza","categoria":"Pizza","address":"Via Regina Margherita, 35","latitude":37.47298,"longitude":14.53384,"tags":["pizza"],"facebook":"379712798755305","phone":"+393394665253","c":6853},
+{"id":"osm-n10689634160","name":"El Sombrero","categoria":"Ristorante","address":"Via Regina Margherita, 86","latitude":37.47358,"longitude":14.53549,"facebook":"110471326961356","phone":"+39095667048","c":6853},
+{"id":"osm-n10679476994","name":"La Fonte di Venere","categoria":"Ristorante","address":"Via Vito Giustolisi, 37","latitude":37.47074,"longitude":14.53168,"facebook":"225498960802140","phone":"+393206223342","c":6853},
+{"id":"osm-n10679475885","name":"Bar Paninoteca da Carlo","categoria":"Caffè","address":"Via regina margherita 28","latitude":37.47276,"longitude":14.53353,"phone":"+393336753138","c":6853},
+{"id":"ov-505b8d72e4f24af5","name":"Panificio Giannone","categoria":"Panetteria","address":"Vicolo Lo Re, 7","latitude":37.4722,"longitude":14.53259,"facebook":"109749180942502","phone":"+393510144681","c":6853}
+]

@@ -1,0 +1,7 @@
+[
+{"id":"osm-w45242664","name":"Bar Gulisano","categoria":"Caffè","latitude":37.50112,"longitude":14.79751,"c":6850},
+{"id":"osm-w45242665","name":"Bar Granata","categoria":"Caffè","latitude":37.50079,"longitude":14.79796,"c":6850},
+{"id":"osm-n2228567467","name":"Mondello","categoria":"Ristorante","address":"Piazza Grippa Massimiliano, 3","latitude":37.50137,"longitude":14.79724,"facebook":"711362888928743","phone":"+393392982872","c":6850},
+{"id":"ov-9fa355b915624dd1","name":"Fattoria Jannarella","categoria":"Ristorante","address":"Ss192 45","latitude":37.50251,"longitude":14.79195,"websiteURL":"http://www.fattoriajannarella.it/","phone":"+393925197200","c":6850},
+{"id":"ov-62994ab00e884570","name":"Panificio Santamaria Giuseppe","categoria":"Panetteria","address":"Via General Giuseppe Arimondi","latitude":37.5015,"longitude":14.79809,"facebook":"100496718776849","phone":"+393247822018","c":6850}
+]

@@ -1,0 +1,9 @@
+[
+{"id":"ov-b5bfa6dea3aa43a7","name":"Cucina Lido Faraci Mollarella","categoria":"Ristorante","latitude":37.1033,"longitude":13.87857,"tags":["italiana"],"instagramHandle":"cucina_lido_faraci_mollarella","facebook":"313479275656296","c":6753},
+{"id":"ov-f773be2192dd464e","name":"New Molly Club","categoria":"Ristorante","address":"Contrada Mollarella","latitude":37.10366,"longitude":13.88323,"facebook":"102706368946082","phone":"+393791582025","c":6753},
+{"id":"ov-c3f57685bb634598","name":"Cala del Re","categoria":"Ristorante","address":"Contrada San Michele S.C. Calcare","latitude":37.11028,"longitude":13.8675,"instagramHandle":"caladelrelicata","websiteURL":"http://www.caladelre.it/","facebook":"1607479626154918","phone":"+390922761056","c":6753},
+{"id":"ov-59bf7daefc2345cc","name":"Horus Café","categoria":"Caffè","address":"Piazzetta Madre Enrichetta Fanara 1","latitude":37.14074,"longitude":13.83425,"phone":"+393385971499","c":6753},
+{"id":"ov-6cebd29706e346da","name":"La Rotonda di Cantavenera","categoria":"Ristorante","address":"Sp67, Snc","latitude":37.11569,"longitude":13.882,"tags":["italiana"],"facebook":"883973294974037","phone":"+390922895045","c":6753},
+{"id":"ov-2d20349871a04946","name":"Ristorante Pizzeria Las Vegas","categoria":"Pizza","address":"Strada Provinciale 67","latitude":37.12682,"longitude":13.85175,"tags":["pizza"],"phone":"+393396594051","c":6753},
+{"id":"ov-e106acc9e0944fa7","name":"Ocean Beach","categoria":"Bar","address":"Via dello Sbarco Anglo Americano","latitude":37.14291,"longitude":13.82774,"facebook":"2011361105822217","c":6759}
+]

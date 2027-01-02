@@ -1,0 +1,9 @@
+[
+{"id":"osm-n5116750967","name":"La Piazza","categoria":"Hamburgheria","latitude":42.71547,"longitude":11.30029,"tags":["burger"],"c":4398},
+{"id":"osm-n5118450496","name":"La Taverna del Ghiotto","categoria":"Ristorante","latitude":42.79106,"longitude":11.36328,"tags":["regionale"],"c":4398},
+{"id":"osm-n5118450924","name":"Merenderia Barcinello","categoria":"Caffè","latitude":42.79089,"longitude":11.36334,"c":4398},
+{"id":"ov-5541fa83a12b4993","name":"Agriturismo Poderuccio","categoria":"Ristorante","latitude":42.7656,"longitude":11.38096,"facebook":"158996657498914","phone":"+3905641911344","c":4398},
+{"id":"ov-040065753b24421a","name":"La Meria Polveraia","categoria":"Pub","address":"Loc. Polveraia","latitude":42.77121,"longitude":11.31867,"facebook":"CircoloLaMeria","c":4398},
+{"id":"ov-eaf5c246fc294e0b","name":"Trattoria Bar Sbrulli","categoria":"Bar","address":"Via Provinciale Amiatina, 8","latitude":42.70143,"longitude":11.37191,"facebook":"102429925370407","phone":"+390564511032","c":4398},
+{"id":"ov-2892272b8d56453c","name":"Bar Tabacchi Pancole","categoria":"Caffè","address":"Via delle Collacchie","latitude":42.71546,"longitude":11.30033,"facebook":"253997885279723","c":4398}
+]

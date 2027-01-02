@@ -1,0 +1,11 @@
+[
+{"id":"osm-n2669281728","name":"Happy Bar","categoria":"Gelateria","address":"Piazza XXIX Agosto","latitude":46.00356,"longitude":8.32818,"tags":["gelato","dehor"],"facebook":"259798500823492","phone":"+393474463015","c":7393},
+{"id":"osm-n7271925539","name":"Casa del Popolo Circolo ARCI","categoria":"Caffè","address":"Via Caduti per la Libertà","latitude":46.0048,"longitude":8.32886,"tags":["dehor"],"phone":"+39032488195","c":7393},
+{"id":"osm-n1273765400","name":"La Meta dei Sapori","categoria":"Ristorante","address":"Via Gabbione, 5","latitude":46.08185,"longitude":8.30071,"tags":["italiana"],"websiteURL":"http://www.park.it/ris/la.meta.dei.sapori/index.php","facebook":"464967900499","phone":"+393357744433","c":7350},
+{"id":"osm-n2669281732","name":"Country Pub","categoria":"Ristorante","address":"Via Milano 9","latitude":46.00241,"longitude":8.33257,"tags":["italiana"],"phone":"+393401586084","hoursText":"Tu off","c":7393},
+{"id":"ov-4d490b99141e40c6","name":"Disco Club Nabila","categoria":"Bar","address":"Via Milano, 63","latitude":46.00226,"longitude":8.33204,"facebook":"745045182034323","phone":"+393447192960","c":7393},
+{"id":"osm-n7263899379","name":"Circolo operaio ACLI Colloro","categoria":"Caffè","address":"Via Premosello 16","latitude":46.01,"longitude":8.32873,"tags":["dehor"],"phone":"+39032488194","c":7393},
+{"id":"osm-n9449446134","name":"Bar San Giorgio","categoria":"Caffè","address":"Via Provinciale 36a","latitude":46.09598,"longitude":8.31157,"phone":"+390324243653","c":7403},
+{"id":"ov-ca37c1690cb4419f","name":"Bar Del Leone","categoria":"Bar","address":"Via Sempione 1","latitude":46.08403,"longitude":8.30299,"facebook":"2093816400918228","phone":"+39032436364","c":7350},
+{"id":"osm-n5576537328","name":"Albergo Ristorante Proman","categoria":"Ristorante","address":"Via Sempione 3","latitude":46.00312,"longitude":8.32863,"tags":["regionale","italiana"],"facebook":"1553230271614062","phone":"+39032488193","c":7393}
+]

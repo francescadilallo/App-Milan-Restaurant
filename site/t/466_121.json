@@ -1,0 +1,13 @@
+[
+{"id":"osm-n14067022302","name":"Dürrensteinhütte - Rifugio Vallandro","categoria":"Ristorante","latitude":46.64189,"longitude":12.19584,"tags":["austrian","german","italiana"],"websiteURL":"https://www.vallandro.it/","phone":"+390474972505","hours":["09:00-17:00","09:00-17:00","09:00-17:00","09:00-17:00","09:00-17:00","09:00-17:00","09:00-17:00"],"c":2651},
+{"id":"osm-n847052252","name":"Postmeister Alm - Malga Posta","categoria":"Ristorante","latitude":46.67535,"longitude":12.13744,"tags":["alpine hut"],"c":2651},
+{"id":"osm-w103700849","name":"Almhütte Plätzwiese - Malga Prato Piazza","categoria":"Ristorante","latitude":46.65053,"longitude":12.18852,"c":2651},
+{"id":"osm-w186516084","name":"Rifugio Albergo Ospitale","categoria":"Ristorante","latitude":46.60316,"longitude":12.14215,"websiteURL":"https://www.ristoranteospitale.com/","phone":"+3904364585","c":3149},
+{"id":"osm-w420833949","name":"Stolla Alm - Malga Stolla","categoria":"Ristorante","latitude":46.64762,"longitude":12.17159,"tags":["https://www.drei-zinnen.info/media/175385bb-96fc-4c66-bd96-3186c087b360/monografie-wandern-2017-internet.pdf"],"c":2651},
+{"id":"osm-w843654868","name":"Malga Rossalm","categoria":"Ristorante","latitude":46.65979,"longitude":12.11891,"tags":["alpine hut"],"c":2651},
+{"id":"ov-4dc2a3db81e8490e","name":"Passo Cimebianche Mt. 1530","categoria":"Bar","latitude":46.61991,"longitude":12.18291,"facebook":"204518006342214","c":3149},
+{"id":"ov-ca206ac39f564e80","name":"Ristorante Ospitale","categoria":"Ristorante","address":"Località Ospitale 1","latitude":46.61122,"longitude":12.1564,"tags":["italiana"],"phone":"+393904364585","c":3149},
+{"id":"ov-feefac03a8034995","name":"Malga Popena - Auronzo di Cadore","categoria":"Ristorante","address":"Strada Provinciale 49 - Misurina","latitude":46.60098,"longitude":12.12384,"facebook":"116432293592836","phone":"+393280672579","c":3149},
+{"id":"osm-n1390235040","name":"Cimabanche","categoria":"Caffè","address":"Strada Statale 51 di Alemagna, Passo","latitude":46.61973,"longitude":12.18288,"websiteURL":"https://www.chaletcimabanche.com/","facebook":"236466193041696","phone":"+390474972442","c":3149},
+{"id":"osm-w103700852","name":"Berggasthof Plätzwiese - Rifugio Prato Piazza","categoria":"Ristorante","address":"di Fuori, 58","latitude":46.65388,"longitude":12.17924,"tags":["italiana","german","regionale"],"websiteURL":"https://www.plaetzwiese.com/de/index.htm","facebook":"437970760367589","phone":"+390474748650","c":2651}
+]

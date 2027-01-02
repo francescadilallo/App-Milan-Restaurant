@@ -1,0 +1,18 @@
+[
+{"id":"osm-n600054191","name":"Taverna San Vigilio","categoria":"Ristorante","latitude":45.57289,"longitude":10.67209,"facebook":"154630558000536","phone":"+3901717739996","hours":["12:00-18:00","12:00-18:00","12:00-18:00","12:00-18:00","12:00-18:00","12:00-18:00","12:00-18:00"],"c":2960},
+{"id":"osm-n2467886828","name":"Bikini Bar","categoria":"Bar","address":"Via Marconi 23","latitude":45.57844,"longitude":10.69371,"phone":"+393462637101","hours":["11:00-20:00","11:00-20:00","11:00-20:00","11:00-20:00","11:00-20:00","11:00-20:00","11:00-20:00"],"c":2960},
+{"id":"osm-n13100889083","name":"Riviera","categoria":"Ristorante","latitude":45.57338,"longitude":10.6722,"hoursText":"12:00-14:00 \"Lunch\",19:00-22:00 \"Dinner\"","c":2960},
+{"id":"osm-n13100889084","name":"San Vigilio Albergo Locanda","categoria":"Ristorante","latitude":45.57284,"longitude":10.67195,"c":2960},
+{"id":"osm-n1452388427","name":"La Loda","categoria":"Ristorante","latitude":45.57977,"longitude":10.69911,"tags":["italiana"],"c":2960},
+{"id":"osm-n1830480610","name":"Lido Brancolino","categoria":"Caffè","latitude":45.58466,"longitude":10.6739,"c":3010},
+{"id":"osm-n6652486161","name":"Lido delle Grotte","categoria":"Bar","address":"Piazza Orti Manara 7","latitude":45.50208,"longitude":10.60574,"facebook":"208201819546656","phone":"+393477867692","c":2253},
+{"id":"ov-d8dcee7b43dd43af","name":"Jamaica Beach Bar","categoria":"Pub","address":"Piazzale Orti Manara 7","latitude":45.50005,"longitude":10.60526,"websiteURL":"http://jamaicabar.placeweb.site","phone":"+393477867692","c":2253},
+{"id":"ov-ddb0815769134763","name":"Riviera Terrace","categoria":"Ristorante","address":"Riviera Terrace Via San Vigilio 17","latitude":45.57811,"longitude":10.69779,"instagramHandle":"rivieralake_sanvigilio_garda","websiteURL":"https://www.rivieralake.com/wp-content/uploads/2024/06/01-menudigitale-terrace-da-aprile.pdf","phone":"+390454501028","c":2960},
+{"id":"ov-4fa87fae2c514312","name":"Da Mirella","categoria":"Ristorante","address":"Via Gardesana 2","latitude":45.59967,"longitude":10.68544,"instagramHandle":"damirellatorri","websiteURL":"http://www.damirella.com/","phone":"+393514869443","c":3010},
+{"id":"ov-e77095be353c4bc7","name":"Le Lanterne","categoria":"Pizza","address":"Via Gardesana 2","latitude":45.59967,"longitude":10.68555,"tags":["pizza"],"facebook":"203458653029668","phone":"+390457260394","c":3010},
+{"id":"ov-7eb32434d8954525","name":"La Trattoria da Carla e Davide","categoria":"Osteria","address":"Via Gardesana, 2","latitude":45.59967,"longitude":10.68544,"websiteURL":"http://www.casadarte.net/","facebook":"525170360851775","phone":"+390459583125","c":3010},
+{"id":"osm-n13970010761","name":"Bistrò du Lac","categoria":"Caffè","address":"Via Guglielmo Marconi","latitude":45.57693,"longitude":10.69759,"instagramHandle":"bistrodulac","facebook":"105061328887263","phone":"+393802663776","c":2960},
+{"id":"osm-n1217706049","name":"Le Grotte","categoria":"Caffè","address":"Via Orti Manara 7","latitude":45.50001,"longitude":10.60524,"tags":["italiana"],"c":2253},
+{"id":"osm-n11116120505","name":"Bar San Vigilio","categoria":"Bar","address":"Via S. Vigilio, 17","latitude":45.57315,"longitude":10.6767,"websiteURL":"https://forms.gle/MLpU4QoRpdqS6QEQ9","facebook":"581869982185708","phone":"+393499395748","c":2960},
+{"id":"ov-b54a7ed06a0d46c9","name":"Parco San Vigilio","categoria":"Ristorante","address":"Via San Vigilio 15","latitude":45.57576,"longitude":10.67961,"instagramHandle":"parcosanvigilio","websiteURL":"http://www.parcosanvigilio.com/","phone":"+393499395748","c":2960}
+]

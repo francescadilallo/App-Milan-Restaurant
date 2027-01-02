@@ -1,0 +1,14 @@
+[
+{"id":"osm-w309091765","name":"Gasthof Avinga","categoria":"Ristorante","address":"St. Johann-Straße - Via S. Giovanni 78","latitude":46.63624,"longitude":10.45925,"phone":"+390473832177","hours":[null,"11:00-14:00,17:00-22:00","11:00-14:00,17:00-22:00","11:00-14:00,17:00-22:00","11:00-14:00,17:00-22:00","11:00-14:00,17:00-22:00","11:00-14:00,17:00-22:00"],"c":2743},
+{"id":"osm-n3048496103","name":"Caterina Bolt","categoria":"Caffè","address":"Via Maistra 22","latitude":46.62588,"longitude":10.44608,"tags":["vegetariano","dehor","accessibile"],"hours":["07:00-12:00,14:00-18:00","07:00-12:00,14:00-18:00","07:00-12:00,14:00-18:00","07:00-12:00,14:00-18:00","07:00-12:00,14:00-18:00","07:00-12:00,14:00-17:00",null],"c":2743},
+{"id":"osm-n10006870973","name":"Hofschank Egghof","categoria":"Ristorante","latitude":46.65978,"longitude":10.4651,"c":2743},
+{"id":"osm-n296371541","name":"Schleiser Alm - Malga di Clusio","categoria":"Ristorante","latitude":46.6915,"longitude":10.45465,"c":2688},
+{"id":"osm-w123767825","name":"Starlexhütte - Rifugio Starlex","categoria":"Ristorante","latitude":46.66189,"longitude":10.41247,"c":2743},
+{"id":"osm-w123767826","name":"Stierberghütte","categoria":"Ristorante","latitude":46.64807,"longitude":10.41416,"c":2743},
+{"id":"osm-w188020647","name":"Laatscher Alm - Malga di Laudes","categoria":"Ristorante","latitude":46.68419,"longitude":10.45788,"c":2688},
+{"id":"osm-w312843439","name":"Alte Dreschmaschine","categoria":"Caffè","address":"Avignaweg - Via Avigna 1","latitude":46.64418,"longitude":10.45661,"websiteURL":"https://www.baraltedreschmaschine.com/","facebook":"882919764906226","phone":"+393452711951","c":2743},
+{"id":"osm-n687062014","name":"Balcun At","categoria":"Ristorante","address":"Via Maistra","latitude":46.62707,"longitude":10.44592,"c":2743},
+{"id":"osm-n9175087061","name":"La Cuort","categoria":"Ristorante","address":"Via Maistra","latitude":46.62804,"longitude":10.44636,"c":2743},
+{"id":"osm-n1392958398","name":"Münsterhof Café-Bistro","categoria":"Caffè","address":"Via Maistra 51","latitude":46.62832,"longitude":10.44663,"tags":["regionale","accessibile"],"c":2743},
+{"id":"osm-w300188416","name":"Hotel Restaurant Chavalatsch","categoria":"Ristorante","address":"Via Val Müstair 280","latitude":46.62991,"longitude":10.4509,"tags":["swiss","vegetariano","dehor"],"websiteURL":"https://chavalatsch.ch/","c":2743}
+]

@@ -1,0 +1,7 @@
+[
+{"id":"ov-221314d364fc4b60","name":"Ristorante Pizzeria Turre","categoria":"Pizza","address":"Corso Vittorio Emanuele, 113A","latitude":40.30113,"longitude":9.1125,"facebook":"1537799686475712","phone":"+393405211467","c":7647},
+{"id":"ov-6e2c9b4190d24c7c","name":"Bottega Aeddos","categoria":"Pizza","address":"Corso Vittorio Emanuele, 61","latitude":40.30316,"longitude":9.11256,"tags":["pizza"],"facebook":"107158502286411","phone":"+393203244497","c":7647},
+{"id":"ov-d4ab2c64910b445c","name":"Pizzeria Trattoria S'Arzola","categoria":"Pizza","address":"Corso Vittorio Emanuele, 82","latitude":40.30229,"longitude":9.11227,"tags":["italiana"],"instagramHandle":"pizzeriasarzola","websiteURL":"https://pizzeriasarzola.github.io/menu/","facebook":"503812869735926","phone":"+39078479303","c":7647},
+{"id":"osm-w296790779","name":"Bar Ristorante L'Oasi","categoria":"Caffè","address":"S.S. 131 DCN, km 42, 5","latitude":40.30757,"longitude":9.1948,"tags":["italiana"],"facebook":"721280717978326","phone":"+39078474103","c":7644},
+{"id":"osm-w296792058","name":"S'Iffurcau","categoria":"Caffè","address":"Strada Statale 129 Trasversale Sarda Km 57+800","latitude":40.31514,"longitude":9.17508,"c":7643}
+]

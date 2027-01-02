@@ -1,0 +1,13 @@
+[
+{"id":"osm-n4269636749","name":"Bar \"Dai Figùi\"","categoria":"Bar","latitude":44.11823,"longitude":7.86827,"phone":"+393334726627","hours":["07:00-19:00","07:00-19:00","07:00-19:00",null,"07:00-19:00","07:00-19:00","07:00-19:00"],"c":633},
+{"id":"osm-n9139942798","name":"Pizzeria Le Trou","categoria":"Pizza","latitude":44.11954,"longitude":7.88298,"tags":["pizza"],"c":633},
+{"id":"osm-w375481475","name":"Hotel San Carlo","categoria":"Ristorante","latitude":44.11955,"longitude":7.88177,"c":633},
+{"id":"ov-b56f1da0e97a43c5","name":"Le Trou Pizzeria Pub","categoria":"Pizza","address":"Frazione Ponte di Nava, 23","latitude":44.11829,"longitude":7.86962,"facebook":"1809122619319915","phone":"+390174399942","c":633},
+{"id":"osm-n5825275417","name":"Vecchia Locanda","categoria":"Ristorante","address":"Frazione Ponte di Nava, 43","latitude":44.11812,"longitude":7.86893,"facebook":"368935003212035","phone":"+390174399909","c":633},
+{"id":"osm-n5825269796","name":"Trattoria La Curva","categoria":"Osteria","address":"Frazione Ponte di Nava, 53","latitude":44.11826,"longitude":7.86787,"facebook":"467519060268719","phone":"+390174320193","c":633},
+{"id":"ov-7a915a6321a54ba2","name":"Rifugio Chionea","categoria":"Ristorante","address":"Località Chionea 24","latitude":44.15239,"longitude":7.89274,"phone":"+393336546884","c":633},
+{"id":"osm-w375481823","name":"Albergo Ristorante Payarin","categoria":"Ristorante","address":"Ormea","latitude":44.13883,"longitude":7.8904,"instagramHandle":"payarinaimoni","websiteURL":"https://www.payarin.it/","facebook":"108801892207639","phone":"+393331341915","c":633},
+{"id":"ov-7afa721197764302","name":"Pizzeria Pineta","categoria":"Pizza","address":"Via Nazionale 45","latitude":44.10212,"longitude":7.87012,"tags":["pizza"],"phone":"+390183325012","c":1149},
+{"id":"ov-37b5187780d943fa","name":"Pizzeria MIA","categoria":"Pizza","address":"Via Nazionale, 161","latitude":44.10202,"longitude":7.87012,"facebook":"221300025170937","phone":"+393297234491","c":1149},
+{"id":"ov-d3a0f6bc4aa04518","name":"Trattoria la curva","categoria":"Osteria","address":"via Nazionale, 53","latitude":44.10239,"longitude":7.86315,"tags":["italiana"],"phone":"+390174320193","c":1149}
+]

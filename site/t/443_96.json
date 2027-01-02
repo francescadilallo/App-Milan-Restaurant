@@ -1,0 +1,8 @@
+[
+{"id":"ov-30192341e6b74ff8","name":"Agriturismo L'origano","categoria":"Ristorante","address":"Località Prate di Là 9","latitude":44.38792,"longitude":9.61514,"websiteURL":"http://www.lorigano.it","phone":"+393287060723","c":1336,"hours":["09:00-20:00","09:00-20:00","09:00-20:00","09:00-20:00","09:00-20:00","09:00-20:00","10:00-20:00"],"hoursFrom":"site"},
+{"id":"osm-n9936980153","name":"Trattoria Sabini","categoria":"Osteria","latitude":44.39932,"longitude":9.68725,"phone":"+390525999124","c":3696},
+{"id":"ov-06aea71b406a478d","name":"Centro sportivo equestre \"IL CORSIERO ITALIANO\" A.s.d","categoria":"Ristorante","latitude":44.30703,"longitude":9.68439,"tags":["italiana"],"websiteURL":"https://www.ilcorsieroitaliano.com","facebook":"241858772584139","phone":"+393938421904","c":1335},
+{"id":"ov-34015cd3539e479a","name":"Panetteria da Sara","categoria":"Ristorante","address":"Banco 204 Mercato Centrale","latitude":44.33062,"longitude":9.64974,"phone":"+393270464810","c":1335},
+{"id":"ov-e9980422c18f4227","name":"I Bordighi","categoria":"Ristorante","address":"Località Case Bruciate, 74","latitude":44.35302,"longitude":9.60771,"tags":["italiana"],"websiteURL":"https://ristoranteibordighi.it/","facebook":"2138426629521497","phone":"+39052588321","c":1336},
+{"id":"ov-bd74c70c212743b1","name":"Albergo Ristorante Amici","categoria":"Ristorante","address":"Via Maurizio Caranza 33","latitude":44.39052,"longitude":9.62608,"tags":["italiana"],"instagramHandle":"albergoamici1760","websiteURL":"http://www.albergoamici.it/","phone":"+390187842139","c":1336}
+]

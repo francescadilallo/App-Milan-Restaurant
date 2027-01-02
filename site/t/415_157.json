@@ -1,0 +1,5 @@
+[
+{"id":"ov-8f5f9a85f25d4e76","name":"Tenuta Santa Lucia","categoria":"Ristorante","address":"ss 89 per Manfredonia km 180","latitude":41.58641,"longitude":15.76683,"instagramHandle":"tenutasantalucia","websiteURL":"http://www.tenutasantalucia.puglia.it/","facebook":"143970995663862","phone":"+390884543965","c":5856,"hours":["08:00-23:00","08:00-23:00","08:00-23:00","08:00-23:00","08:00-23:00","08:00-23:00","08:00-23:00"],"hoursFrom":"site"},
+{"id":"ov-2e0de796491740d2","name":"Le Querce di Mamre","categoria":"Ristorante","address":"Strada Statale 89","latitude":41.57656,"longitude":15.70694,"tags":["italiana"],"instagramHandle":"le_querce_di_mamre","websiteURL":"http://www.lequercedimamre.com","phone":"+390884588556","c":5857},
+{"id":"ov-8b333228270845eb","name":"Camer Caffe","categoria":"Bar","address":"Strada Statale 89 Garganica, km 181/730","latitude":41.56981,"longitude":15.75282,"facebook":"105948628584727","phone":"+393396668001","c":5841}
+]

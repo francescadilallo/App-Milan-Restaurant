@@ -1,0 +1,12 @@
+[
+{"id":"osm-n3187662561","name":"Bar Agip","categoria":"Caffè","latitude":40.99858,"longitude":16.79213,"c":5908},
+{"id":"ov-ed90abe4b5474084","name":"Beerstrot","categoria":"Pub","latitude":40.95834,"longitude":16.77789,"facebook":"103850551041088","c":5908},
+{"id":"ov-1f7103fa97774dda","name":"Aromi Bistrot","categoria":"Ristorante","address":"Piazza Vittorio Veneto 9","latitude":40.99972,"longitude":16.7997,"websiteURL":"http://www.aromibistrot.it/","phone":"+393338512480","c":5908},
+{"id":"ov-db9341f542554c4c","name":"Bar Volpe","categoria":"Bar","address":"Sannicandro Di Bari 75","latitude":40.99865,"longitude":16.79219,"facebook":"201714196673377","phone":"+39080632774","c":5908},
+{"id":"ov-4c32bb95d07443ba","name":"Mamma Mia","categoria":"Pizza","address":"Sp90 90-70028","latitude":40.99852,"longitude":16.79746,"tags":["pizza"],"instagramHandle":"mammamia_sannicandro","websiteURL":"http://mammamiasannicandro.eatbu.com/","phone":"+393509748974","c":5908},
+{"id":"ov-c68f9ad80662473f","name":"Masseria Murgecchia Fano","categoria":"Ristorante","address":"Strada Comunale della Selva, Snc","latitude":40.98946,"longitude":16.72737,"facebook":"608942378969126","phone":"+393407617973","c":5893},
+{"id":"ov-7327ad8a8c31498f","name":"Mani Arse - Masseria","categoria":"Ristorante","address":"Strada Provinciale 184 KM 6","latitude":40.93982,"longitude":16.74588,"websiteURL":"http://www.maniarse.it/","facebook":"812866128831316","phone":"+393922155886","c":5908},
+{"id":"osm-n3175227122","name":"Pizzeria The King","categoria":"Pizza","address":"Via Alessandro Volta, 22","latitude":40.99927,"longitude":16.79278,"tags":["pizza"],"facebook":"104817861288872","phone":"+393489217421","c":5908},
+{"id":"ov-e21744d1d9764fd7","name":"Come Una Volta","categoria":"Ristorante","address":"Via Mellitto","latitude":40.90142,"longitude":16.73912,"tags":["italiana"],"facebook":"590806657729129","phone":"+393296571959","c":5885},
+{"id":"osm-n3175227121","name":"Pizzeria La Gigante","categoria":"Pizza","address":"Via Thaon de Revel, 23","latitude":40.99865,"longitude":16.79955,"tags":["pizza"],"facebook":"583392161820649","phone":"+390803881170","c":5908}
+]

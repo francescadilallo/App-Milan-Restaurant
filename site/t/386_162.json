@@ -1,0 +1,23 @@
+[
+{"id":"ov-14b79b0f072e44bf","name":"Bar Donato","categoria":"Bar","latitude":38.62283,"longitude":16.24998,"facebook":"105178437529500","phone":"+393395255492","c":7317},
+{"id":"ov-bed1cebfab0547ad","name":"Old Bridge Bar","categoria":"Bar","address":"Corso Dante Alighieri","latitude":38.69142,"longitude":16.28999,"facebook":"113856940308061","phone":"+393408925168","c":7294},
+{"id":"ov-fcb577e748e54157","name":"New Bar Del Corso","categoria":"Bar","address":"Corso Dante Alighieri, 99","latitude":38.69265,"longitude":16.29092,"facebook":"1510030972597454","phone":"+393332531657","c":7294},
+{"id":"ov-ac9a7b99afa84cb9","name":"Bar Pizzeria \"il corso\" Filogaso","categoria":"Pizza","address":"Corso Garibaldi","latitude":38.68121,"longitude":16.22813,"tags":["pizza"],"facebook":"1451791688442823","phone":"+393381601649","c":7302},
+{"id":"ov-b85f15b740354696","name":"BAR gelateria Pileggi, dal 1964","categoria":"Gelateria","address":"Corso Garibaldi","latitude":38.68239,"longitude":16.2261,"facebook":"968586569938827","c":7302},
+{"id":"ov-c69c043d10eb446a","name":"Seven Pub","categoria":"Pub","address":"Corso Garibaldi","latitude":38.68239,"longitude":16.22612,"facebook":"959520724196145","phone":"+393206418481","c":7302},
+{"id":"ov-4bd5bfeb6ba74e6a","name":"Bar La Fontanella","categoria":"Bar","address":"Corso Giuseppe Garibaldi, 79","latitude":38.68269,"longitude":16.22561,"websiteURL":"http://www.portalecalabria.eu/demo/azienda.php?idCli=935","facebook":"125080597538724","phone":"+390963254326","c":7302},
+{"id":"ov-a31122141e1c495f","name":"Alla Scala","categoria":"Ristorante","address":"Corso Roma, 14","latitude":38.6923,"longitude":16.28929,"facebook":"600279553735455","c":7294},
+{"id":"ov-716ec7c82db6472d","name":"A Tana du Vizzarru","categoria":"Pizza","address":"Piazza Umberto","latitude":38.63273,"longitude":16.24607,"tags":["pizza"],"facebook":"298247140846729","phone":"+393335870514","c":7335},
+{"id":"ov-427f20a1337b4f05","name":"TYCHE Local Food","categoria":"Ristorante","address":"Trasversale delle Serre, USCITA VAZZANO, Km 2.300","latitude":38.64935,"longitude":16.20392,"facebook":"109018184746256","phone":"+393807879740","c":7335},
+{"id":"ov-b22f25a0994b44bc","name":"San salvador ristorante/pizzeria","categoria":"Pizza","address":"Via 1 Maggio, 13","latitude":38.60273,"longitude":16.2191,"facebook":"329689150573209","phone":"+393661358653","c":7329},
+{"id":"ov-c0a5c716115541c8","name":"Pizzeria Le Macine di Donato Salvatore","categoria":"Pizza","address":"Via Calvario","latitude":38.63306,"longitude":16.24915,"tags":["pizza"],"phone":"+390963358569","c":7335},
+{"id":"ov-f99c3068ba9f4d09","name":"Bar Déjà-Vu Vazzano","categoria":"Bar","address":"Via Fazzalari, via F. Fazzalari, 21c","latitude":38.63403,"longitude":16.24754,"facebook":"260969863766696","phone":"+393314737166","c":7335},
+{"id":"ov-63023ec1fdb342c4","name":"Win Bar","categoria":"Bar","address":"Via Fiorentino, 2-12","latitude":38.66395,"longitude":16.28518,"facebook":"108697802267440","phone":"+393493654379","c":7324},
+{"id":"ov-6aa27fb2475a4024","name":"Enoteca La Vecchia Crissa","categoria":"Vineria","address":"Via Martini, 8","latitude":38.66338,"longitude":16.28489,"facebook":"287603541318267","phone":"+393462264512","c":7324},
+{"id":"ov-de117d026eee4cd4","name":"La Rosa dei Venti di Silipo Antonio","categoria":"Pizza","address":"Via Primo Maggio 40","latitude":38.60602,"longitude":16.21683,"tags":["pizza"],"phone":"+393331008730","c":7329},
+{"id":"ov-d81c1043002b46af","name":"Dolciaria Alessandria","categoria":"Pasticceria","address":"Via Primo Maggio 52","latitude":38.60211,"longitude":16.22033,"websiteURL":"http://www.dolcialessandria.it/","phone":"+390963351899","c":7329},
+{"id":"ov-d2b9a100f11c4509","name":"L'atelier Del Dolce","categoria":"Gelateria","address":"Via Primo Maggio 7","latitude":38.60213,"longitude":16.21991,"phone":"+393898274380","c":7329},
+{"id":"osm-n14079923033","name":"Belvedere “da Guerino” Bar Ristorante Pizzeria Panini","categoria":"Pizza","address":"Via Roma","latitude":38.66553,"longitude":16.29001,"tags":["local","dehor","asporto"],"facebook":"1731270520419630","phone":"+393883787722","c":7324},
+{"id":"ov-8c1ed37f90744cbd","name":"Pasticceria dolce oasi","categoria":"Pasticceria","address":"Via Roma, 30/32","latitude":38.66425,"longitude":16.28454,"facebook":"323726074375484","phone":"+393292021655","c":7324},
+{"id":"ov-744396245e7a4a61","name":"Panificio San Nicola","categoria":"Panetteria","address":"Via Roma, 94","latitude":38.66427,"longitude":16.28638,"facebook":"760765507305804","phone":"+393331808619","c":7324}
+]

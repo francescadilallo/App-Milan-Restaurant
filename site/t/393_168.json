@@ -1,0 +1,7 @@
+[
+{"id":"osm-w1093424094","name":"Il Daino","categoria":"Ristorante","address":"Contrada Petrone","latitude":39.32012,"longitude":16.84171,"tags":["italiana"],"phone":"+390962763656","c":7289},
+{"id":"ov-c9f690b1693b4050","name":"Pane Pizza Fantasia","categoria":"Pizza","address":"Piazza Campo 4","latitude":39.31155,"longitude":16.86172,"tags":["pizza"],"phone":"+393274064420","c":7289},
+{"id":"ov-9215d7794745476c","name":"Bar Tabacchi Lapietra","categoria":"Bar","address":"Piazza Campo, 7/8","latitude":39.31207,"longitude":16.86171,"facebook":"107352801543750","c":7289},
+{"id":"ov-51c49b3f3abc49cc","name":"Pizzeria Del Muretto","categoria":"Pizza","address":"Via Nazionale, 137","latitude":39.31119,"longitude":16.85948,"tags":["pizza"],"facebook":"163929593946782","phone":"+393470844702","c":7289},
+{"id":"ov-c21a2cd7a9bc4289","name":"Sole Nero","categoria":"Bar","address":"villetta comunale","latitude":39.31185,"longitude":16.86166,"facebook":"229246370434900","phone":"+393497246414","c":7289}
+]

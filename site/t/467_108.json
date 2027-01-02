@@ -1,0 +1,15 @@
+[
+{"id":"osm-n6178148255","name":"Oberraindlhof","categoria":"Ristorante","latitude":46.71377,"longitude":10.88273,"instagramHandle":"deroberraindlhof","websiteURL":"https://www.oberraindlhof.com/","phone":"+390473679131","hours":["12:00-14:00,18:00-21:00","12:00-14:00,18:00-21:00",null,"12:00-14:00,18:00-21:00","12:00-14:00,18:00-21:00","12:00-14:00,18:00-21:00","12:00-14:00,18:00-21:00"],"c":2731},
+{"id":"osm-n1569781505","name":"Schutzhütte","categoria":"Caffè","latitude":46.77685,"longitude":10.80116,"c":2731},
+{"id":"osm-n1739076433","name":"Schnalser Unterwirt","categoria":"Ristorante","latitude":46.72129,"longitude":10.86079,"c":2731},
+{"id":"osm-n1860787816","name":"Mastaunhof - Maso Mastaun","categoria":"Ristorante","latitude":46.71636,"longitude":10.85578,"c":2731},
+{"id":"osm-n301746888","name":"Tisenhof","categoria":"Ristorante","latitude":46.7402,"longitude":10.84614,"c":2731},
+{"id":"osm-n3685024305","name":"TONZHAUS","categoria":"Pizza","latitude":46.72263,"longitude":10.85735,"tags":["pizza"],"c":2731},
+{"id":"osm-n419843321","name":"Gasthaus Gerstgras","categoria":"Ristorante","latitude":46.73349,"longitude":10.80387,"c":2731},
+{"id":"osm-w231454746","name":"Bergl-Alm","categoria":"Ristorante","latitude":46.72416,"longitude":10.80147,"websiteURL":"http://bergl-alm.com","phone":"+393393816482","c":2731},
+{"id":"osm-w235364617","name":"Mastaunalm - Malga Mastaun","categoria":"Ristorante","latitude":46.71088,"longitude":10.84628,"tags":["regionale"],"c":2731},
+{"id":"osm-w235369653","name":"Lafetzalm - Malga Lavèz","categoria":"Ristorante","latitude":46.70528,"longitude":10.86416,"facebook":"101433885811407","phone":"+393385307546","c":2731},
+{"id":"osm-n427707383","name":"Finailhof","categoria":"Ristorante","address":"Frazione Madonna, 9","latitude":46.74144,"longitude":10.82508,"instagramHandle":"finailhof_schnalstal","websiteURL":"http://finailhof.com/","facebook":"1036136373094249","phone":"+393466174980","c":2731},
+{"id":"ov-c317507fdf0d438b","name":"Ötzi's Gletscherbar","categoria":"Bar","address":"Kurzras 11","latitude":46.77679,"longitude":10.80121,"facebook":"167961439883257","c":2731},
+{"id":"osm-w177565870","name":"Schwarzer Adler - Adlernest","categoria":"Ristorante","address":"Unser Frau 26","latitude":46.72598,"longitude":10.85765,"instagramHandle":"adlernest_schnals","websiteURL":"https://www.adlernest.com/","phone":"+390473669652","c":2731}
+]

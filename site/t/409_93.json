@@ -1,0 +1,18 @@
+[
+{"id":"osm-n1577953734","name":"Bar Le Vele","categoria":"Caffè","latitude":40.99124,"longitude":9.30171,"c":7607},
+{"id":"osm-n1701631777","name":"Bar Tabacchi Cassitta","categoria":"Caffè","latitude":40.93561,"longitude":9.31533,"c":7607},
+{"id":"osm-n5002140336","name":"Agriturismo Vaccosu","categoria":"Ristorante","latitude":40.93856,"longitude":9.30987,"c":7607},
+{"id":"ov-b05a6ea3c7204e60","name":"Agriturismo Vaccosu Priatu","categoria":"Ristorante","latitude":40.93763,"longitude":9.30591,"tags":["italiana"],"facebook":"1371393589548855","c":7607},
+{"id":"ov-7dd5cbfeef4141bd","name":"Aldiola Country Resort","categoria":"Ristorante","address":"Strada Provinciale 137 Lago del Liscia Km 4.7","latitude":40.98962,"longitude":9.30175,"websiteURL":"http://www.aldiolacountry.com","phone":"+39079668026","c":7607},
+{"id":"osm-w1504348801","name":"Agriturismo B&B Lu Rotu","categoria":"Ristorante","address":"Strada Statale 427 della Gallura Centrale","latitude":40.98955,"longitude":9.31138,"tags":["regionale"],"instagramHandle":"lu_rotu_agriturismo","websiteURL":"https://www.agriturismolurotu.com/","phone":"+393356014359","c":7607},
+{"id":"ov-a552d351dbac482b","name":"Ristorante della Tenuta Pilastru","categoria":"Ristorante","address":"Strada per Bassacutena","latitude":40.99364,"longitude":9.30375,"phone":"+39078982936","c":7607},
+{"id":"osm-n4225524810","name":"Da Agnese","categoria":"Ristorante","address":"Via Brunelleschi 12","latitude":40.99047,"longitude":9.30321,"phone":"+39079669185","c":7607},
+{"id":"ov-124b38e886eb47c5","name":"FUEGO","categoria":"Pizza","address":"Via Brunelleschi n°1","latitude":40.9907,"longitude":9.30231,"tags":["pizza"],"facebook":"112628327738178","phone":"+390792079990","c":7607},
+{"id":"osm-n4442088389","name":"La Pitraia","categoria":"Ristorante","address":"Via Calangianus 22","latitude":40.99038,"longitude":9.30177,"tags":["italiana"],"facebook":"250448871673077","phone":"+393472793765","c":7607},
+{"id":"osm-n13471335352","name":"North West","categoria":"Caffè","address":"Via Calangianus, 13","latitude":40.99099,"longitude":9.30191,"websiteURL":"http://bit.ly/GoToNorthWest","facebook":"343117612955062","phone":"+393333956118","c":7607},
+{"id":"ov-7f0e567254024187","name":"Dolce e Salato","categoria":"Panetteria","address":"Via Calangianus, 20","latitude":40.99058,"longitude":9.30182,"websiteURL":"http://www.fornodolcesalato.com/","facebook":"1324044891006253","phone":"+393495073294","c":7607},
+{"id":"osm-w417059988","name":"Caffe della piazza","categoria":"Caffè","address":"Via R. Elena, 3","latitude":40.99229,"longitude":9.30188,"facebook":"2119357424966700","phone":"+393716651579","c":7607},
+{"id":"osm-n5002141322","name":"Li Sciappeddi","categoria":"Ristorante","address":"Via Tempio Pausania 106","latitude":40.93673,"longitude":9.35588,"facebook":"486623028353595","phone":"+393463137194","c":7608},
+{"id":"ov-afd257bc6e9947b5","name":"Agriturismo li Sciappeddi","categoria":"Ristorante","address":"Via Tempio Pausania 106","latitude":40.93263,"longitude":9.34737,"facebook":"486623028353595","phone":"+393463137194","c":7608},
+{"id":"osm-w283641944","name":"Agriturismo La Kustera","categoria":"Ristorante","address":"località Scupetu","latitude":40.99304,"longitude":9.34336,"websiteURL":"https://www.agriturismolakustera.com/","facebook":"176446253080428","phone":"+393395792103","c":7607}
+]

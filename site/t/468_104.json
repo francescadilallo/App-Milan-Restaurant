@@ -1,0 +1,11 @@
+[
+{"id":"osm-n11586448856","name":"Skihütte Einkehrschwung","categoria":"Ristorante","latitude":46.8066,"longitude":10.49173,"tags":["regionale"],"facebook":"240831392760164","c":2669},
+{"id":"osm-n2749757910","name":"Alpenhof Bergkristall","categoria":"Ristorante","address":"Altdorfstraße - Via Paese Vecchio 35","latitude":46.80488,"longitude":10.47746,"c":2669},
+{"id":"osm-n2749757953","name":"Schöneben Hütte","categoria":"Ristorante","address":"Altdorfstraße - Via Paese Vecchio 38","latitude":46.80504,"longitude":10.49118,"tags":["regionale","pizza"],"c":2669},
+{"id":"osm-w189403671","name":"Rescher Alm","categoria":"Ristorante","address":"Altdorfstraße - Via Paese Vecchio 53","latitude":46.836,"longitude":10.49045,"tags":["regionale"],"websiteURL":"http://www.rescheralm.it/","facebook":"268658339901797","phone":"+393315285818","c":2669},
+{"id":"ov-5f652bdda2f3444b","name":"Lapis Monti Apartments & Suites","categoria":"Pub","address":"Burgeis 126","latitude":46.83595,"longitude":10.49051,"websiteURL":"https://www.lapismonti.com/de/das-apart-hotel/","facebook":"106494704598074","phone":"+390473831410","c":2669},
+{"id":"ov-770fe437ad224dbc","name":"Malga Di Resia","categoria":"Ristorante","address":"Curon Venosta","latitude":46.83598,"longitude":10.49052,"facebook":"1466530420252218","phone":"+393315285818","c":2669},
+{"id":"ov-0c50a7f7ff0a46e3","name":"Bergrestaurant Schöneben","categoria":"Pub","address":"Hauptstr 21","latitude":46.80492,"longitude":10.49095,"facebook":"253431848673817","c":2669},
+{"id":"osm-n404344018","name":"Skihaus Schöneben","categoria":"Ristorante","address":"Hauptstraße 21","latitude":46.80443,"longitude":10.48935,"tags":["dehor"],"instagramHandle":"skihaus_schoeneben","websiteURL":"https://www.skihaus-schoeneben.it","facebook":"1937636136448199","phone":"+393402655124","c":2669},
+{"id":"ov-d121e1df18c14862","name":"Sciuri","categoria":"Ristorante","address":"Via Paese Vecchio 39","latitude":46.80446,"longitude":10.48939,"c":2669}
+]

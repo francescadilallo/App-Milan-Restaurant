@@ -1,0 +1,12 @@
+[
+{"id":"osm-n11155692924","name":"La Quercia","categoria":"Caffè","address":"C. da Varana 2 - Fondovalle del Tappino","latitude":41.53376,"longitude":14.88514,"facebook":"144162082288817","phone":"+390874719750","c":5753},
+{"id":"osm-w281717908","name":"Ciocca","categoria":"Ristorante","address":"C/da Colle, Contrada Piana Padulo","latitude":41.51131,"longitude":14.82405,"tags":["italiana"],"instagramHandle":"pizzeriaciocca","websiteURL":"http://www.ristorantepizzeriaciocca.it/","facebook":"841075426001688","phone":"+390874716153","c":5758},
+{"id":"ov-b1d7d8227b68469b","name":"Ristorante la Rondine","categoria":"Ristorante","address":"Contrada Sorienza, 11","latitude":41.54298,"longitude":14.88219,"tags":["italiana"],"websiteURL":"http://www.ristorantelarondine.it/?page_id=2","facebook":"1460483220850770","phone":"+393332156527","c":5781},
+{"id":"ov-5a7bea9d0e7240e8","name":"Panificio Biscottificio La Morgia","categoria":"Panetteria","address":"Ss212, 28","latitude":41.57962,"longitude":14.87416,"facebook":"101286938538944","phone":"+390874817607","c":5781},
+{"id":"ov-75493480a8fd4a52","name":"Sport Si Bar","categoria":"Cocktail Bar","address":"Via Fontanelle 11","latitude":41.58076,"longitude":14.87307,"phone":"+393473985000","c":5781},
+{"id":"osm-n11155705937","name":"Bar Déjà Vu","categoria":"Pub","address":"Via Fontanelle 19","latitude":41.58064,"longitude":14.87328,"facebook":"162892361193729","phone":"+393286139523","c":5781},
+{"id":"osm-n11155707941","name":"Bar Panorama","categoria":"Bar","address":"Via Fontanelle 37","latitude":41.58055,"longitude":14.87388,"facebook":"309078909219795","c":5781},
+{"id":"ov-d26f76c48ab84381","name":"Panetteria Cianciullo","categoria":"Panetteria","address":"Via IV Novembre, 21/A","latitude":41.51815,"longitude":14.80088,"facebook":"1368310383262089","phone":"+393773015025","c":5758},
+{"id":"ov-e4beecf74c144026","name":"Exagono","categoria":"Pizza","address":"Via Kennedy, 4","latitude":41.5823,"longitude":14.87394,"tags":["pizza"],"facebook":"104406024542717","phone":"+390874817476","c":5781},
+{"id":"ov-8ae9444413af400c","name":"Osteria Pizzeria Bar - \"Garage 74\"","categoria":"Pizza","address":"Via Padre Pasquale Giovanni","latitude":41.57904,"longitude":14.87122,"tags":["pizza"],"facebook":"106093952772094","phone":"+393713027077","c":5781}
+]

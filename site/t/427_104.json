@@ -1,0 +1,19 @@
+[
+{"id":"osm-n5650146660","name":"DezLaif","categoria":"Caffè","address":"Lungomare Alcide De Gasperi 20;21","latitude":42.76344,"longitude":10.40012,"facebook":"216697265040545","phone":"+390565920278","hours":["13:00-01:00","13:00-01:00","13:00-01:00","13:00-01:00","13:00-01:00","13:00-01:00","13:00-01:00"],"c":4261},
+{"id":"osm-n1347343217","name":"Da Tetta","categoria":"Ristorante","latitude":42.77134,"longitude":10.41542,"tags":["italiana","dehor"],"phone":"+390565921163","c":4261},
+{"id":"osm-n14056884204","name":"Bar Remaiolo","categoria":"Ristorante","latitude":42.7161,"longitude":10.41281,"tags":["pesce","italiana"],"c":4252},
+{"id":"osm-n4174517991","name":"Ristorante Irreale","categoria":"Street Food","latitude":42.77105,"longitude":10.41555,"tags":["pesce"],"c":4261},
+{"id":"osm-n4193598538","name":"Frank's","categoria":"Pizza","latitude":42.75622,"longitude":10.4021,"tags":["pizza","asporto"],"c":4252},
+{"id":"osm-n4193598698","name":"Villa Rodriguez","categoria":"Ristorante","latitude":42.75668,"longitude":10.40186,"tags":["italiana","dehor"],"instagramHandle":"hotelvillarodriguez","websiteURL":"https://www.villarodriguez.it","c":4252},
+{"id":"osm-w182250504","name":"Da Barbarossa","categoria":"Ristorante","latitude":42.76981,"longitude":10.40713,"tags":["regionale"],"c":4261},
+{"id":"ov-eab6435fd36a489d","name":"Ristorante Villa delle Ripalte","categoria":"Ristorante","address":"Loc. Ripalte","latitude":42.72347,"longitude":10.42269,"facebook":"281804171833715","phone":"+390565942403","c":4252},
+{"id":"osm-n1232454155","name":"Bel Mare","categoria":"Pizza","address":"Localita Straccoligno","latitude":42.74731,"longitude":10.4062,"tags":["pizza"],"facebook":"2254345854828019","phone":"+390565935404","c":4252},
+{"id":"ov-2736d3acb29448ef","name":"Osteria Moresca","categoria":"Osteria","address":"Località Barbarossa 16","latitude":42.77097,"longitude":10.40392,"tags":["italiana"],"phone":"+393477910537","c":4261},
+{"id":"ov-b1a69d8f0b9d4887","name":"Ristorante L’Apentola","categoria":"Pizza","address":"Località Barbarossa, 25","latitude":42.77057,"longitude":10.40792,"tags":["pizza"],"facebook":"615040421686922","c":4261},
+{"id":"osm-n4179003943","name":"Calanova","categoria":"Ristorante","address":"Località Calanova","latitude":42.74309,"longitude":10.4128,"tags":["italiana","dehor"],"facebook":"174234789265055","phone":"+390565968958","c":4252},
+{"id":"osm-n4155245792","name":"Il Giardino","categoria":"Pizza","address":"Località Sassi Turchini 4","latitude":42.77403,"longitude":10.40589,"tags":["pesce","regionale","pizza","dehor"],"instagramHandle":"ristoranteil_giardino","websiteURL":"https://www.ristoranteilgiardino.com","facebook":"ristorante.il.giardino.porto.azzurro","phone":"+39056595596","c":4261},
+{"id":"ov-d853fc38646640ae","name":"Villa Edwige Real B&b Home Restaurant","categoria":"Ristorante","address":"Lungomare Alcide De Gasperi 29","latitude":42.76324,"longitude":10.40082,"websiteURL":"https://www.villaedwige.it/","phone":"+393483606906","c":4261},
+{"id":"osm-n5635344497","name":"Tonisa","categoria":"Pizza","address":"Spiaggia di Straccoligno, Isola d'Elba LI IT","latitude":42.7476,"longitude":10.40593,"tags":["pizza"],"facebook":"709977032481739","phone":"+390565964521","c":4252},
+{"id":"ov-a05e2e54a34945a2","name":"Panificio Pizzeria Da Mario","categoria":"Pizza","address":"Via Guglielmo Marconi, 16","latitude":42.76836,"longitude":10.40112,"tags":["pizza"],"facebook":"101810268743673","phone":"+393883566049","c":4261},
+{"id":"osm-w149409114","name":"Da Mario","categoria":"Pizza","address":"Via Travaglio, 14","latitude":42.7696,"longitude":10.40645,"tags":["pizza","regionale","dehor","asporto"],"websiteURL":"http://www.campingdamario.com/","facebook":"458592951206548","phone":"+390565920035","c":4261}
+]

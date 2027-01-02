@@ -1,0 +1,6 @@
+[
+{"id":"ov-c8f11e46ff664919","name":"Ristorante da Baffone","categoria":"Ristorante","address":"31 Località Santa Maria di","latitude":43.46709,"longitude":12.54265,"tags":["italiana"],"websiteURL":"http://www.dabaffone.net/","facebook":"142557752515793","phone":"+390759242232","c":4427},
+{"id":"ov-726b28651a6f48b5","name":"Ristorante Da Baffone","categoria":"Ristorante","address":"Località Santa Maria di Burano 38","latitude":43.44825,"longitude":12.56944,"websiteURL":"http://www.dabaffone.net/","phone":"+390759242232","c":4427},
+{"id":"osm-n4536067510","name":"San Bartolomeo","categoria":"Ristorante","address":"Strada Statale della Contessa, Km 8, 400","latitude":43.42412,"longitude":12.59931,"instagramHandle":"ristorante_sanbartolomeo","websiteURL":"http://www.ristorantesanbartolomeo.com/","facebook":"135230903319409","phone":"+390759257025","c":4427},
+{"id":"ov-2f741ac08f2d4f6c","name":"Ristorante Pizzeria San Bartolomeo","categoria":"Pizza","address":"Strada della Contessa, 8","latitude":43.41846,"longitude":12.59722,"facebook":"100738132613845","phone":"+393343530216","c":4427}
+]

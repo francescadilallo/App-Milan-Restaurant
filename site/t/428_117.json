@@ -1,0 +1,20 @@
+[
+{"id":"osm-n10884733927","name":"Il Viandante","categoria":"Ristorante","latitude":42.87716,"longitude":11.73075,"c":4341},
+{"id":"osm-n746847473","name":"Il Pama","categoria":"Ristorante","latitude":42.89874,"longitude":11.76494,"tags":["italiana"],"c":4363},
+{"id":"osm-n8039112525","name":"La Bottega del Chiù","categoria":"Pizza","latitude":42.89626,"longitude":11.76861,"tags":["pizza"],"c":4363},
+{"id":"osm-n8039112526","name":"Rosticceria Macelleria Sandi","categoria":"Street Food","latitude":42.89629,"longitude":11.76846,"c":4363},
+{"id":"osm-n8039112527","name":"Forno a Legna Clementi","categoria":"Panetteria","latitude":42.89677,"longitude":11.7687,"c":4363},
+{"id":"osm-n8039112530","name":"Bar Acli","categoria":"Caffè","latitude":42.89666,"longitude":11.76763,"c":4363},
+{"id":"osm-n8039132762","name":"Pane Dolci","categoria":"Panetteria","latitude":42.8962,"longitude":11.76882,"c":4363},
+{"id":"osm-w729216388","name":"Sant'Apollinare","categoria":"Ristorante","latitude":42.80376,"longitude":11.75229,"websiteURL":"https://agriturismosantapollinare.it/","facebook":"agriturismosantapollinare","c":4359},
+{"id":"ov-bc3b343478ee49c4","name":"Agriturismo Podere Pantano","categoria":"Ristorante","address":"Podere Pantano","latitude":42.85711,"longitude":11.78781,"tags":["italiana"],"facebook":"342560966345055","phone":"+393332104892","c":4363},
+{"id":"ov-8f8f3c8231834fa6","name":"Agriturismo S. Apollinare","categoria":"Ristorante","address":"Sp20","latitude":42.80384,"longitude":11.75248,"tags":["italiana"],"websiteURL":"http://www.agriturismosantapollinare.it/","facebook":"653189071491855","phone":"+393386646897","c":4359},
+{"id":"osm-n11472999879","name":"BP Bar Bachiorrini Petroli","categoria":"Caffè","address":"Via Cassia","latitude":42.84203,"longitude":11.75368,"tags":["dehor"],"phone":"+39057850400","c":4363},
+{"id":"osm-w448791035","name":"Ristorante La Fortezza","categoria":"Ristorante","address":"Via Guglielmo Marconi","latitude":42.89875,"longitude":11.76779,"c":4363},
+{"id":"osm-n11842134599","name":"Le Ginestre da Mimmo","categoria":"Ristorante","address":"Via Odoardo Luchini, 18","latitude":42.89762,"longitude":11.76403,"facebook":"trattorialeginestre.chef","phone":"+393391965482","c":4363},
+{"id":"osm-n6405983356","name":"Bar Enoteca La Stella","categoria":"Vineria","address":"Via Roma 65","latitude":42.89615,"longitude":11.77102,"facebook":"1610319452626389","phone":"+39057855682","c":4363},
+{"id":"ov-c80513bb45e24575","name":"Il mondo del Rossi","categoria":"Ristorante","address":"Via Roma, 37","latitude":42.89628,"longitude":11.77,"tags":["italiana"],"websiteURL":"https://ilmondodelrossi.it/","facebook":"111783048613324","phone":"+393396403499","c":4363},
+{"id":"osm-n8039112531","name":"Ristorante La Grotta","categoria":"Ristorante","address":"Via della Piazzetta","latitude":42.8969,"longitude":11.76803,"facebook":"315822391941998","phone":"+39057855866","c":4363},
+{"id":"osm-n5892708885","name":"Al Tocco Wine Bar","categoria":"Vineria","address":"Viale del Maccione","latitude":42.89637,"longitude":11.76766,"tags":["local"],"facebook":"100054413682724","phone":"+393332196627","c":4363},
+{"id":"ov-cf71047e41704f9a","name":"Biwon Trattoria Pizzeria","categoria":"Pizza","address":"s.p.2 via Cassia km 153,5, Via Cassia, KM 153,5","latitude":42.87672,"longitude":11.7314,"tags":["pizza"],"facebook":"1168423389957309","phone":"+393391085227","c":4341}
+]

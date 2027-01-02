@@ -1,0 +1,11 @@
+[
+{"id":"osm-w1064912140","name":"Hotel Ristorante Pietrapanna","categoria":"Ristorante","address":"Contrada Potentissima","latitude":40.44453,"longitude":15.83632,"phone":"+390971921495","c":6074},
+{"id":"ov-99d8def1a6114b58","name":"Caffetteria Del Corso","categoria":"Pub","address":"Corso Vittorio Emanuele 43","latitude":40.47528,"longitude":15.8491,"phone":"+393351730293","c":6074},
+{"id":"ov-9d152e63c7bf43ab","name":"Bar pizzeria Arcobaleno Calvello","categoria":"Pizza","address":"Corso Vittorio Emanuele, 6","latitude":40.47529,"longitude":15.84775,"tags":["pizza"],"websiteURL":"http://yahoo.it/","facebook":"105977065799884","phone":"+393284675984","c":6074},
+{"id":"ov-d8617b89229a46eb","name":"American Bar","categoria":"Bar","address":"Piazza Giovanni Falcone, 6","latitude":40.47511,"longitude":15.84712,"facebook":"166578173398446","phone":"+390971920030","c":6074},
+{"id":"ov-d9f4a1d4e14348cb","name":"Il Vecchio Mulino","categoria":"Ristorante","address":"Via Calvello Marsicovetere, 53","latitude":40.47412,"longitude":15.84705,"facebook":"544930852705217","c":6074},
+{"id":"ov-85582745f95e420f","name":"Trattoria Pizzeria Al Vecchio Mulino","categoria":"Pizza","address":"Via Contrada Foresta","latitude":40.47488,"longitude":15.85051,"phone":"+393493983408","c":6074},
+{"id":"ov-553e771ca8f74b4a","name":"Factory Garden","categoria":"Bar","address":"Via Salvatore Milito","latitude":40.47319,"longitude":15.84448,"facebook":"141639239715916","c":6074},
+{"id":"ov-9aa8cdf2e37c4d77","name":"Hotel Ristorante Il Volturino","categoria":"Ristorante","address":"Via Salvatore Milito, 3","latitude":40.47312,"longitude":15.84464,"websiteURL":"http://www.hotelristoranteilvolturino.com/","facebook":"111520365377697","phone":"+393292747085","c":6074},
+{"id":"ov-49bebe5f80544e1d","name":"Panetteria Pasticceria Market Postiglione","categoria":"Pasticceria","address":"Via Vittorio Emanuele, 36bis","latitude":40.47522,"longitude":15.84889,"facebook":"1639243863001588","phone":"+390971921034","c":6074}
+]

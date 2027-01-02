@@ -1,0 +1,14 @@
+[
+{"id":"osm-w1209157078","name":"Beach Bar Cala Francese","categoria":"Bar","latitude":41.22893,"longitude":9.37599,"c":7596},
+{"id":"osm-w277778244","name":"Trinità Smack & Beach Bar","categoria":"Bar","latitude":41.24097,"longitude":9.39983,"tags":["dehor"],"c":7596},
+{"id":"osm-w277779758","name":"La Casitta","categoria":"Ristorante","latitude":41.29365,"longitude":9.36454,"websiteURL":"http://lacasitta.it/","facebook":"359506057280","phone":"+393293705621","c":7596},
+{"id":"ov-2acfe591d1af4dc3","name":"Snack Bar Trinità","categoria":"Ristorante","address":"Bassa Trinita","latitude":41.24088,"longitude":9.39979,"facebook":"2142376642747031","phone":"+393455267194","c":7596},
+{"id":"ov-2d20825133d847e2","name":"MaMa Pizza","categoria":"Pizza","address":"Localita' Nido d'Aquila, Località Nido d'Aquila, 07024","latitude":41.2131,"longitude":9.3879,"tags":["pizza"],"websiteURL":"https://www.grandhotelmaema.com/it/hotel-ristorante-sul-mare-sardegna/pizzeria","facebook":"207592089829404","phone":"+393477122067","c":7596},
+{"id":"ov-f2a9043d1400482c","name":"L'Antica Isola","categoria":"Ristorante","address":"Località Nido d'Aquila, 07024","latitude":41.2126,"longitude":9.38795,"tags":["italiana"],"websiteURL":"http://www.grandhotelmaema.com/","facebook":"2145572088866022","phone":"+390789722408","c":7596},
+{"id":"osm-n4261531093","name":"Zi anto","categoria":"Pizza","address":"Località Punta Tegge","latitude":41.21159,"longitude":9.38462,"tags":["italian pizza"],"facebook":"1680112115578980","phone":"+393333657625","hoursText":"Mo; We-Su","c":7596},
+{"id":"ov-1e081a96f22d459c","name":"Ristorante Perla Blu","categoria":"Ristorante","address":"Piazza Baron Des Geneys 7","latitude":41.2113,"longitude":9.38968,"tags":["italiana"],"instagramHandle":"ristoranteperlablu","websiteURL":"https://www.ristoranteperlablu.it/","phone":"+390789735373","c":7596},
+{"id":"osm-n4261555696","name":"Nido d' aquila","categoria":"Pizza","address":"Regione Nido D'Aquila 12","latitude":41.21622,"longitude":9.38477,"tags":["pesce","italian pizza","mediterranean"],"phone":"+393791149905","c":7596},
+{"id":"ov-f25ed255c8fb4a40","name":"Il Baleno La Maddalena","categoria":"Bar","address":"Via Padule","latitude":41.21168,"longitude":9.39207,"facebook":"102944025806101","phone":"+39335441607","c":7596},
+{"id":"ov-ddb9909a9e4d4922","name":"Belvedere La Maddalena","categoria":"Ristorante","address":"Vico C Indipendenza, 7","latitude":41.23,"longitude":9.38527,"facebook":"104031655322053","phone":"+393792801421","c":7596},
+{"id":"ov-7368f216b951466c","name":"Carlotto Chiosco Bar","categoria":"Bar","address":"località Cala Carlotto","latitude":41.22892,"longitude":9.37598,"facebook":"134235793264132","phone":"+393490572014","c":7596}
+]

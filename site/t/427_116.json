@@ -1,0 +1,13 @@
+[
+{"id":"ov-7f35a1f7da1c4053","name":"Le Paicciole","categoria":"Ristorante","address":"Agriturismo le Paicciole, Località Paicciole, 15","latitude":42.78038,"longitude":11.65652,"facebook":"1582599905365931","phone":"+393338757281","c":4380},
+{"id":"ov-f89a77f929074fa0","name":"Forno Antiche Fragranze di Ejov Alexandr","categoria":"Panetteria","address":"Dante Alighieri 8","latitude":42.77203,"longitude":11.69853,"phone":"+3905641720151","c":4380},
+{"id":"ov-4ae76d98b8024006","name":"Agriturismo Le Paicciole","categoria":"Ristorante","address":"Località Paicciole 15","latitude":42.73566,"longitude":11.64556,"tags":["italiana"],"websiteURL":"http://www.agriturismolepaicciole.com","phone":"+393338757281","c":4380},
+{"id":"ov-ae33ea8f69e94a7f","name":"La Locanda della Picciolana","categoria":"Ristorante","address":"Località Poderetto, 20","latitude":42.70644,"longitude":11.67718,"tags":["italiana"],"facebook":"1121924707875834","phone":"+393284425020","c":4401},
+{"id":"ov-cc27e2c1732048c9","name":"La Rosa dei Venti","categoria":"Ristorante","address":"Piazza Martini di Niccioleta","latitude":42.77346,"longitude":11.69828,"tags":["italiana"],"facebook":"1651777455111182","phone":"+393386816787","c":4380},
+{"id":"ov-12eaa296673045c7","name":"Bar Galeotti Anna","categoria":"Bar","address":"Via Aldobrandeschi 24","latitude":42.77167,"longitude":11.64268,"phone":"+390564960880","c":4380},
+{"id":"ov-a507a59e0e634d02","name":"Bar Belvedere","categoria":"Caffè","address":"Via Aldobrandeschi, 24","latitude":42.77164,"longitude":11.64263,"facebook":"109274851519086","phone":"+390564386626","c":4380},
+{"id":"ov-720e6abf2f534ee4","name":"Bar sport castell'azzara","categoria":"Caffè","address":"Via Dante Alighieri, 82","latitude":42.77325,"longitude":11.69802,"facebook":"1277692145629120","phone":"+390564951021","c":4380},
+{"id":"ov-e4cc6a45a81644f2","name":"Le Nottole Ristorante Trattoria","categoria":"Osteria","address":"Via Giuseppe Garibaldi, 29","latitude":42.77135,"longitude":11.69963,"tags":["italiana"],"facebook":"553023521233330","phone":"+393388808429","c":4380},
+{"id":"ov-6962587421b64097","name":"La Tana Dell'Orso","categoria":"Ristorante","address":"Via Veneto, 4","latitude":42.77166,"longitude":11.69909,"facebook":"1041671509186070","phone":"+393331010223","c":4380},
+{"id":"ov-c94a65457d52490d","name":"Hosteria Della Rocca","categoria":"Pizza","address":"Via del Molino 1","latitude":42.76603,"longitude":11.64062,"tags":["pizza"],"websiteURL":"https://hosteria-della-rocca.italiacongusto.top","phone":"+3905641932264","c":4380}
+]

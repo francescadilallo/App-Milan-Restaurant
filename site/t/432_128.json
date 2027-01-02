@@ -1,0 +1,10 @@
+[
+{"id":"osm-n13086518269","name":"Bar del Fabbro","categoria":"Caffè","latitude":43.22611,"longitude":12.86339,"tags":["dehor"],"hours":["07:00-13:00,14:00-22:00","07:00-13:00,14:00-22:00","07:00-13:00,14:00-22:00","07:00-13:00,14:00-22:00","07:00-13:00,14:00-22:00","07:00-13:00,14:00-22:00","07:00-13:00,14:00-22:00"],"c":4018},
+{"id":"osm-n3184991356","name":"Hotel Pineta Ristorante Country House","categoria":"Ristorante","address":"Località Campodonico di Fabriano 102","latitude":43.22865,"longitude":12.8684,"tags":["italiana","accessibile"],"websiteURL":"https://www.pinetahotel.com/","facebook":"161167250619002","phone":"+390732259489","hours":["00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00"],"holidayHours":"00:00-24:00","c":4018},
+{"id":"osm-w301773195","name":"Fior di Bosco","categoria":"Ristorante","latitude":43.29731,"longitude":12.87323,"c":4018},
+{"id":"osm-w303917849","name":"Le Fonti del Giano","categoria":"Ristorante","latitude":43.29194,"longitude":12.83912,"c":4018},
+{"id":"ov-a59283a937c1424b","name":"Le Fonti del Giano - Lago di Villò","categoria":"Ristorante","address":"Frazione Cancelli, 129","latitude":43.28911,"longitude":12.84053,"tags":["italiana"],"websiteURL":"http://www.fontidelgiano.it/","facebook":"1623148541287109","phone":"+39073272115","c":4018},
+{"id":"ov-3d068c0fb4eb4e13","name":"Pane Casareccio","categoria":"Panetteria","address":"Frazione Serradica 59","latitude":43.26512,"longitude":12.84976,"phone":"+390732259444","c":4018},
+{"id":"ov-6b09dbaff894483b","name":"La Pinetina GualdoTadino","categoria":"Ristorante","address":"Loc. Valsorda","latitude":43.25293,"longitude":12.80444,"facebook":"624242904103953","phone":"+393759641738","c":4426},
+{"id":"osm-w89170312","name":"Ristorante da Clelia","categoria":"Ristorante","address":"Strada Provinciale di Valsorda","latitude":43.25939,"longitude":12.81471,"facebook":"Ristorante-Da-Clelia-123115347771708","phone":"+39075913261","c":4426}
+]

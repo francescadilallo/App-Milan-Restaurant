@@ -1,0 +1,8 @@
+[
+{"id":"ov-fc78b3ad60b34c48","name":"Bosco Coste Bar Ristorante Pizzeria","categoria":"Pizza","address":"Bosco Coste","latitude":40.60123,"longitude":16.38372,"tags":["pizza"],"facebook":"304108140319836","phone":"+3933991448669","c":6171},
+{"id":"ov-4418cb1175d8465a","name":"PODUS - Mangio dunque sono","categoria":"Ristorante","address":"Contrada Bosco Coste","latitude":40.60458,"longitude":16.37683,"tags":["italiana"],"websiteURL":"http://www.podus.it/","facebook":"414816639330152","phone":"+393495455873","c":6171},
+{"id":"ov-6254bf8c1b0746ca","name":"Bar Trattoria Quaranta","categoria":"Bar","address":"Via Nazionale, 52","latitude":40.60254,"longitude":16.38145,"facebook":"134904912778","phone":"+390835758031","c":6171},
+{"id":"ov-c23bea51ab2e4c99","name":"The Garrison Speakeasy","categoria":"Cocktail Bar","address":"Via Valentino Blasone, 6","latitude":40.60032,"longitude":16.38537,"facebook":"105590771753163","phone":"+393293377525","c":6171},
+{"id":"ov-8b830a5ba3f2414f","name":"Forneria De Simmeo","categoria":"Panetteria","address":"Viale J.F. Kennedy, 72","latitude":40.60116,"longitude":16.37894,"facebook":"2252054761513375","phone":"+390835758142","c":6171},
+{"id":"ov-af578245ab404ce0","name":"Barzolletta","categoria":"Bar","address":"Vicolo III Garibaldi, 15","latitude":40.60067,"longitude":16.38442,"facebook":"1388762798035516","phone":"+390835758273","c":6171}
+]

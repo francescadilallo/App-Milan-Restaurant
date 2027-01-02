@@ -1,0 +1,9 @@
+[
+{"id":"osm-w67493498","name":"Rifugio Malga Sorgazza","categoria":"Ristorante","latitude":46.13365,"longitude":11.59893,"c":2848},
+{"id":"osm-w67493500","name":"Malga Sorgazza","categoria":"Caffè","latitude":46.13363,"longitude":11.59817,"tags":["dehor"],"c":2848},
+{"id":"ov-873509082bd842dd","name":"Bivacco Argentino","categoria":"Bar","latitude":46.1076,"longitude":11.54327,"facebook":"255110571265391","c":2910},
+{"id":"osm-w125155395","name":"Rifugio Malga Caldenave \"Claudio e Renzo\"","categoria":"Ristorante","address":"Loc. Caldenave - Val Campelle - Scurelle","latitude":46.13466,"longitude":11.5445,"tags":["regionale"],"websiteURL":"https://www.rifugilagorai.it/rifugio/rifugio-caldenave/","facebook":"867972296647438","phone":"+393406351259","c":2868},
+{"id":"ov-8c76713bcafe41d7","name":"Rifugio Carlettini","categoria":"Ristorante","address":"Loc. Carlettini","latitude":46.1516,"longitude":11.51625,"tags":["italiana"],"websiteURL":"http://www.rifugiocarlettini.it","facebook":"2025301494409739","phone":"+393459724899","c":2868},
+{"id":"ov-e0a2eaf4c1bc40b4","name":"Rifugio Malga Conseria","categoria":"Ristorante","address":"Val Campelle","latitude":46.16097,"longitude":11.52813,"facebook":"2191007891158270","c":2868},
+{"id":"ov-ec791d1325624e1e","name":"Tabià San Martino","categoria":"Bar","address":"Via Laghetto, 40","latitude":46.19593,"longitude":11.52929,"facebook":"142523085622012","c":2848}
+]

@@ -1,0 +1,11 @@
+[
+{"id":"osm-w201728034","name":"Albergo Ristorante La Vecchia partenza","categoria":"Ristorante","address":"Via Provinciale 25","latitude":44.07554,"longitude":7.74711,"tags":["regionale"],"instagramHandle":"albergolavecchiapartenza","websiteURL":"https://www.lavecchiapartenza.it/","facebook":"albergolavecchia.partenza","phone":"+393395254002","hours":["00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00"],"holidayHours":"00:00-24:00","c":1164},
+{"id":"osm-n2683217532","name":"Ristorante da Settimia","categoria":"Ristorante","latitude":44.08495,"longitude":7.78412,"c":1138},
+{"id":"osm-w201755750","name":"Bar Vittoria","categoria":"Ristorante","address":"Località Monesi di Triora","latitude":44.07571,"longitude":7.74654,"tags":["regionale"],"facebook":"424813414222447","phone":"+393775009352","c":1164},
+{"id":"ov-3189b199602148ea","name":"Rifugio la Terza","categoria":"Ristorante","address":"Località Valletta","latitude":44.05943,"longitude":7.73032,"tags":["italiana"],"instagramHandle":"rifugiolaterza_","websiteURL":"http://www.rifugiolaterza.it/","facebook":"203367863681805","phone":"+390183754329","c":1164},
+{"id":"osm-w201755630","name":"Ritrovo degli Amici","categoria":"Ristorante","address":"Via Campo della Cà, 5","latitude":44.04378,"longitude":7.72032,"facebook":"548566885546090","phone":"+39018494591","c":1164},
+{"id":"osm-w201755138","name":"Tuttuben","categoria":"Ristorante","address":"Via Monte Grappa 4","latitude":44.00766,"longitude":7.71535,"tags":["regionale"],"instagramHandle":"ristorantetuttuben","facebook":"103682122777879","phone":"+3901841952441","c":1164},
+{"id":"osm-w1336757252","name":"Ën gin ën géc","categoria":"Bar","address":"Via Saccarello 26","latitude":44.03146,"longitude":7.71686,"instagramHandle":"allasorgente_enginengek","c":1164},
+{"id":"osm-w61763673","name":"Osteria Desgenà","categoria":"Osteria","address":"Via Saccarello, 26","latitude":44.03147,"longitude":7.7168,"tags":["regionale"],"facebook":"148124195593248","phone":"+393383881217","c":1164},
+{"id":"ov-b0641a8cbd0d4879","name":"Bar Bistrò di Realdo","categoria":"Bar","address":"frazione Realdo","latitude":44.03157,"longitude":7.71566,"facebook":"106064784250978","phone":"+393319229831","c":1164}
+]

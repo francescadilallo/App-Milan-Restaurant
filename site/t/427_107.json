@@ -1,0 +1,10 @@
+[
+{"id":"osm-n488562706","name":"Bagno Rocchette","categoria":"Ristorante","address":"Località Le Rocchette","latitude":42.77646,"longitude":10.7932,"websiteURL":"http://www.bagnorocchette.it/","facebook":"171564116241108","phone":"+390564941040","c":4381},
+{"id":"osm-n7722065279","name":"Encanto White","categoria":"Ristorante","address":"Località Le Rocchette","latitude":42.77678,"longitude":10.79433,"instagramHandle":"encantowhite_beachrestaurant","websiteURL":"http://www.encantowhite.it/","facebook":"477845092287806","phone":"+390564947126","c":4381},
+{"id":"ov-df8168fcb17b4a0a","name":"DEEP","categoria":"Ristorante","address":"Punta Ala Porto","latitude":42.7995,"longitude":10.75645,"instagramHandle":"deeppuntaala","websiteURL":"http://ristorantedeep.it/","facebook":"97463551951","phone":"+390564923059","c":4381},
+{"id":"osm-w237654817","name":"Ristorante Baia Azzurra","categoria":"Ristorante","address":"Strada Comunale delle Rocchette","latitude":42.77934,"longitude":10.79593,"tags":["italiana","accessibile"],"c":4381},
+{"id":"osm-w237654821","name":"Bar Baia Azzurra","categoria":"Bar","address":"Strada Comunale delle Rocchette","latitude":42.77914,"longitude":10.79605,"tags":["accessibile"],"c":4381},
+{"id":"ov-89261b38ad4d44f4","name":"Ristorante Miraggio","categoria":"Ristorante","address":"Strada Provinciale delle Rocchette 9","latitude":42.78009,"longitude":10.79922,"phone":"+393397790060","c":4381},
+{"id":"ov-dadff4f058ec433c","name":"A-Mare Ristorante Punta Ala","categoria":"Ristorante","address":"Via del porto","latitude":42.7995,"longitude":10.75645,"websiteURL":"https://maps.app.goo.gl/pGJ2bbV3mBK6wdVY6","facebook":"629837546878155","phone":"+393501991202","c":4381},
+{"id":"ov-97cd4c515ee04f78","name":"Baia Azzurra Ristorante Bar","categoria":"Ristorante","address":"via le Rocchette","latitude":42.77667,"longitude":10.79577,"facebook":"1784095965147194","phone":"+393347305544","c":4381}
+]

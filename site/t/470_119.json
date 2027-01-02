@@ -1,0 +1,10 @@
+[
+{"id":"osm-w120527093","name":"Unterholzer Hütte","categoria":"Ristorante","latitude":47.00796,"longitude":11.96243,"c":2748},
+{"id":"osm-n12858959896","name":"Hofschank Waldlechn","categoria":"Ristorante","address":"Am Keilbach 1","latitude":47.00342,"longitude":11.97472,"websiteURL":"https://www.waldlechn.it/","facebook":"HofschankWaldlechn","phone":"+393487636505","c":2748},
+{"id":"osm-n3008473447","name":"Wollbachalm - Malga Rio di Valle","categoria":"Ristorante","address":"Bergl 13","latitude":47.01703,"longitude":11.99039,"c":2748},
+{"id":"osm-w136196072","name":"Bizathütte","categoria":"Ristorante","address":"Frankbach 19","latitude":47.00256,"longitude":11.95431,"tags":["regionale"],"websiteURL":"https://www.suedtirol.info/de/erleben/bizat-huette_activity_67457","facebook":"121507717989444","phone":"+393493622039","hoursText":"May 13-Jul 01: Th-Tu,PH 09:00-19:00; Jul 02-Sep 16: Mo-Su,PH 09:00-19:00; Sep 17-Oct 31: Th-Tu,PH 09:00-19:00","c":2748},
+{"id":"ov-cb504e195d434537","name":"Rifugio Capanna Punta Penia","categoria":"Ristorante","address":"Punta Penia, m 3342 Marmolada","latitude":47.04017,"longitude":11.95311,"websiteURL":"http://www.rifugiomarmolada.it/","facebook":"133905003297333","phone":"+390462601681","c":2748},
+{"id":"osm-n2441592073","name":"Kegelgasslalm","categoria":"Ristorante","address":"Rohrberg 12","latitude":47.00188,"longitude":11.90812,"c":2748},
+{"id":"ov-a27e5db7bf174ba5","name":"Waldlechn Hofsch Nke","categoria":"Ristorante","address":"San Giovanni","latitude":47.00344,"longitude":11.9747,"facebook":"861773650822512","phone":"+390474652256","c":2748},
+{"id":"ov-886d7d84cdc1401f","name":"Ristorante Eden Valeggio","categoria":"Ristorante","address":"Via. D. G. Beltrame","latitude":47.04018,"longitude":11.95312,"instagramHandle":"hoteledenvaleggio","websiteURL":"https://www.albergoedenvaleggio.com/it/home","facebook":"933679586792349","phone":"+390456370850","c":2748}
+]

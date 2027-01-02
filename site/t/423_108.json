@@ -1,0 +1,16 @@
+[
+{"id":"osm-n848818368","name":"La marina di Brizzi","categoria":"Pizza","latitude":42.36512,"longitude":10.87788,"tags":["pizza"],"phone":"+390564804023","c":4387},
+{"id":"ov-0cb5577ef2a9400e","name":"Pasticceria Di Cristina","categoria":"Pasticceria","latitude":42.36679,"longitude":10.88236,"facebook":"201275024089874","c":4387},
+{"id":"osm-n1792667181","name":"Pizzeria Giglio","categoria":"Pizza","address":"Via Marconi 20","latitude":42.36657,"longitude":10.89983,"tags":["pizza"],"facebook":"444434555580278","phone":"+393495537653","c":4387},
+{"id":"osm-n6766189586","name":"Trattoria del Golfo","categoria":"Osteria","address":"Via Provinciale, 26","latitude":42.36606,"longitude":10.88243,"tags":["local","pesce"],"facebook":"1153241631363456","phone":"+3905641836292","c":4387},
+{"id":"ov-d767e8e08cad4270","name":"Ristorante Da Maria","categoria":"Ristorante","address":"Via della Casa Matta 12","latitude":42.36666,"longitude":10.89925,"tags":["italiana"],"websiteURL":"http://www.ristorantedamaria.it","phone":"+390564806062","c":4387},
+{"id":"osm-n1792663428","name":"Da Tony","categoria":"Ristorante","address":"Via della Torre 13","latitude":42.36842,"longitude":10.88213,"facebook":"289554891059650","phone":"+393452345552","c":4387},
+{"id":"ov-3c430845e5b0464c","name":"Chiringuito","categoria":"Bar","address":"Via della Torre, 18","latitude":42.36729,"longitude":10.88179,"instagramHandle":"hotel_campese_official","websiteURL":"http://www.hotelcampese.com/","facebook":"1709739715986122","phone":"+393343518090","c":4387},
+{"id":"osm-n1792665630","name":"Veo Bar","categoria":"Bar","address":"Via di Mezzo Franco","latitude":42.36624,"longitude":10.88053,"c":4387},
+{"id":"osm-n1792669632","name":"Tukul","categoria":"Bar","address":"Via di Mezzo Franco 2","latitude":42.3666,"longitude":10.88123,"facebook":"419958925458019","phone":"+3905641836295","c":4387},
+{"id":"osm-n4585592747","name":"Zio Meino","categoria":"Ristorante","address":"Via di Mezzo Franco, 13","latitude":42.3664,"longitude":10.88106,"instagramHandle":"ziomeino_","facebook":"428847457298283","phone":"+3905641836231","c":4387},
+{"id":"osm-n6766189585","name":"Lo Scoglio","categoria":"Ristorante","address":"Via di Mezzo Franco, 13","latitude":42.36633,"longitude":10.88065,"tags":["local","panini","diner"],"facebook":"115092891888808","phone":"+390564804213","c":4387},
+{"id":"ov-fd53b5da87d14208","name":"La Miniera Total Food","categoria":"Bar","address":"Via di Mezzo Franco, 29","latitude":42.36515,"longitude":10.88074,"facebook":"861979820654315","phone":"+3905641836099","c":4387},
+{"id":"ov-84e0d4c060ac42db","name":"Ristorante La Baia del Sole","categoria":"Ristorante","address":"Via provinciale di Campese","latitude":42.36669,"longitude":10.89992,"facebook":"102290386160619","phone":"+390564809819","c":4387},
+{"id":"ov-35f205db4bb14168","name":"Bar ajo","categoria":"Ristorante","address":"via regina","latitude":42.36646,"longitude":10.89988,"facebook":"439315086159394","phone":"+393494270636","c":4387}
+]

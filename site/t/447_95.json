@@ -1,0 +1,19 @@
+[
+{"id":"osm-n6491422024","name":"Ristorante Delizia","categoria":"Ristorante","latitude":44.72646,"longitude":9.56009,"websiteURL":"http://www.befed.it/","facebook":"2090845854548291","phone":"+390523910330","c":3667},
+{"id":"osm-n6873148285","name":"Ristorante","categoria":"Ristorante","latitude":44.71094,"longitude":9.56959,"c":3667},
+{"id":"ov-bfb2896e5961459e","name":"Torricelle Di Bettola","categoria":"Ristorante","address":"Bettola 45","latitude":44.77119,"longitude":9.59851,"facebook":"190599107688075","c":3653},
+{"id":"ov-b41808b72ade4dcd","name":"Bar Pizzeria Le Miniere","categoria":"Pizza","address":"Corso Roma 10","latitude":44.71325,"longitude":9.57001,"tags":["pizza"],"phone":"+390523922452","c":3667},
+{"id":"ov-d76ca82b9f0f45b3","name":"Ristorante Delizia","categoria":"Ristorante","address":"Località COGNO S.BASSANO","latitude":44.72816,"longitude":9.55172,"phone":"+390523910101","c":3667},
+{"id":"ov-39b1192400274fcc","name":"Il passo","categoria":"Bar","address":"Località Cappelletta, 5","latitude":44.72812,"longitude":9.52286,"instagramHandle":"ilpasso.cappelletta","websiteURL":"http://www.ilpassocappelletta.it/","facebook":"106396845458337","phone":"+3905231820116","c":3667},
+{"id":"ov-afea2c092538423e","name":"Agriturismo La Fattoria","categoria":"Ristorante","address":"Località Caslasca Strada per Ebbio","latitude":44.79193,"longitude":9.59593,"websiteURL":"http://lafattoria.agriturismipiacentini.it","phone":"+393472321016","c":3653},
+{"id":"ov-c1a96028f224402f","name":"Albergo Ristorante dei Cacciatori - Morandi","categoria":"Ristorante","address":"Località Mareto, 47","latitude":44.70179,"longitude":9.50486,"facebook":"210088949029191","phone":"+390523915131","c":3667},
+{"id":"ov-e2bdce3af42c400e","name":"Bar Bello","categoria":"Bar","address":"Località Olmo, 5","latitude":44.73928,"longitude":9.58831,"facebook":"357912278379519","phone":"+393472768149","c":3653},
+{"id":"osm-n9605374117","name":"Dei Cacciatori","categoria":"Ristorante","address":"Località Pellacini, 27","latitude":44.73353,"longitude":9.55373,"facebook":"917416115131079","phone":"+390523910149","c":3667},
+{"id":"ov-f5f3c6fe83904de3","name":"Bar Pizzeria Oasi","categoria":"Pizza","address":"Via Don Silvio Sala, 21","latitude":44.71054,"longitude":9.56925,"facebook":"726662417407030","phone":"+390523910198","c":3667},
+{"id":"ov-cc3d22615ba544a1","name":"Piccolo Ristorante","categoria":"Ristorante","address":"Via Don Silvio Sala, 8","latitude":44.71105,"longitude":9.57001,"tags":["italiana"],"facebook":"636514453199287","phone":"+390523910212","c":3667},
+{"id":"ov-5f3419daf0de4bda","name":"Pisani & Groppi Panificio e Pasticceria","categoria":"Pasticceria","address":"Via Enrico Fermi, 15","latitude":44.75297,"longitude":9.5581,"facebook":"102629105744022","phone":"+393270172326","c":3667},
+{"id":"ov-ba6f97af09e44d56","name":"Bar Sport di Garilli Marco","categoria":"Bar","address":"Via Genova, 28","latitude":44.71376,"longitude":9.56994,"facebook":"112784136098734","phone":"+393392239013","c":3667},
+{"id":"ov-1ee32ae7de0a4987","name":"Bar Bobo","categoria":"Bar","address":"Via Genova, 37","latitude":44.71359,"longitude":9.56972,"instagramHandle":"produitsitaliens","websiteURL":"http://produitsitaliens.fr","facebook":"218624241494080","phone":"+390523910161","c":3667},
+{"id":"ov-77db34548b4948b6","name":"Bar Avenue","categoria":"Bar","address":"Via Libera Repubblica","latitude":44.79934,"longitude":9.59251,"facebook":"107148761097215","c":3653},
+{"id":"ov-95cb8a35c2c74217","name":"Ristorante Bar Agnello","categoria":"Ristorante","address":"piazza colombo","latitude":44.79064,"longitude":9.57182,"facebook":"106225091289741","phone":"+390523917760","c":3653}
+]

@@ -1,0 +1,6 @@
+[
+{"id":"osm-n1794603864","name":"Bar","categoria":"Caffè","latitude":39.71346,"longitude":8.48631,"c":7774},
+{"id":"osm-n8929105218","name":"L'approdo di Capofrasca","categoria":"Pizza","latitude":39.71325,"longitude":8.48613,"tags":["italiana","italian pizza","pizza"],"c":7774},
+{"id":"ov-3b571f5c535a42e0","name":"Front'e Mari Pistis","categoria":"Ristorante","address":"Località pistis","latitude":39.70557,"longitude":8.45567,"tags":["pesce"],"websiteURL":"http://www.frontemari.it/","facebook":"1768898723335624","phone":"+393400666220","c":7774},
+{"id":"osm-n8935057822","name":"La Fillirea","categoria":"Ristorante","address":"Via Mar Ligure, 13","latitude":39.70929,"longitude":8.49059,"tags":["buschenschank","italiana","local"],"websiteURL":"http://www.fillirea.it/","facebook":"255199351515205","phone":"+393420434700","c":7774}
+]

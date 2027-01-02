@@ -1,0 +1,12 @@
+[
+{"id":"ov-c87f07271a1b4570","name":"Bar Il Cacciatore","categoria":"Bar","latitude":42.26769,"longitude":11.89776,"facebook":"115787108514235","phone":"+390766860200","c":4532},
+{"id":"ov-20a98713532f405f","name":"Royaldezi monteromano","categoria":"Caffè","address":"Largo A. Manzoni","latitude":42.26722,"longitude":11.89338,"facebook":"100381742866291","phone":"+3907661800923","c":4532},
+{"id":"ov-ea222fd5f4184a59","name":"Casa Di Luana","categoria":"Ristorante","address":"Via Stoca","latitude":42.26734,"longitude":11.89945,"tags":["americana"],"facebook":"107122618090365","c":4532},
+{"id":"ov-15d42093613c4402","name":"Trattoria Pizzeria Taverna 31","categoria":"Pizza","address":"Via Vittorio Emanuele 29","latitude":42.26888,"longitude":11.89995,"phone":"+393395857003","c":4532},
+{"id":"ov-e789239ceaa24d7c","name":"Forno Il Casareccio","categoria":"Panetteria","address":"Via Vittorio Emanuele, 43","latitude":42.26867,"longitude":11.89958,"facebook":"340618816512099","phone":"+390766860870","c":4532},
+{"id":"ov-ee23c1d13fe64c16","name":"Il Casareccio Di Mancinelli Cesare & C","categoria":"Ristorante","address":"Via Vittorio Emanuele, 43","latitude":42.26767,"longitude":11.89713,"facebook":"117631978294248","phone":"+390766860870","c":4532},
+{"id":"ov-a71cfa3e0c4a40c6","name":"Bar Purcino","categoria":"Bar","address":"Via Vittorio Emanuele, 63","latitude":42.26846,"longitude":11.89916,"facebook":"107040342245267","phone":"+393770831134","c":4532},
+{"id":"ov-eb2c5123052949b4","name":"Privilege Bar","categoria":"Bar","address":"Via Vittorio Emanuele, 63","latitude":42.26871,"longitude":11.89968,"facebook":"453553808396049","phone":"+390766860025","c":4532},
+{"id":"ov-aa61b46498af4582","name":"Bar Gelateria Igloo 2000","categoria":"Gelateria","address":"Via Vittorio Emanuele, 71","latitude":42.2683,"longitude":11.89881,"facebook":"1414530898760019","phone":"+393297373314","c":4532},
+{"id":"ov-95e84b2cde964744","name":"Happy Bar","categoria":"Bar","address":"Via Vittorio Emanuele, 79","latitude":42.2682,"longitude":11.89865,"websiteURL":"http://www.sisal.com","facebook":"1018785041620334","phone":"+390766860242","c":4532}
+]

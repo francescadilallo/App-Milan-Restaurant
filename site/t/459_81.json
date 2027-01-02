@@ -1,0 +1,15 @@
+[
+{"id":"osm-w218623021","name":"Osteria Della Piana","categoria":"Osteria","latitude":45.90485,"longitude":8.14981,"tags":["italiana"],"hours":[null,null,null,null,"11:30-21:00","11:30-21:00","11:30-21:00"],"c":341},
+{"id":"osm-n6187490294","name":"Bar Posta","categoria":"Caffè","address":"Via Monte Rosa 18","latitude":45.99054,"longitude":8.14704,"tags":["dehor"],"phone":"+39324828970","hours":["07:00-21:00","07:00-21:00","07:00-21:00","07:00-21:00","07:00-22:00","07:00-21:00","07:00-19:30"],"c":7346},
+{"id":"osm-n12992001363","name":"Millennium Bar","categoria":"Bar","latitude":45.99012,"longitude":8.14276,"c":7346},
+{"id":"osm-n4543692736","name":"Ristoro Alpe Soi","categoria":"Caffè","latitude":45.96016,"longitude":8.14176,"phone":"+393462319637","c":7346},
+{"id":"osm-n6432356098","name":"Circolo Acli","categoria":"Caffè","latitude":45.98489,"longitude":8.15559,"c":7346},
+{"id":"osm-n1874983662","name":"Hotel Ristorante Fontana","categoria":"Ristorante","address":"Frazione Chiesa","latitude":45.90807,"longitude":8.18153,"phone":"+39016355200","c":368},
+{"id":"osm-n6190260769","name":"Circolo ACLI","categoria":"Ristorante","address":"Frazione San Carlo","latitude":45.98787,"longitude":8.1317,"phone":"+390324828966","c":7405},
+{"id":"ov-e6cae10801f445ea","name":"Agriturismo Valle Sul Fiume","categoria":"Ristorante","address":"Località Due Ponti","latitude":45.99795,"longitude":8.16826,"tags":["italiana"],"facebook":"132687500274250","c":7353},
+{"id":"ov-52520e88529741ef","name":"Passo Baranca","categoria":"Bar","address":"Piazza Monsignor Giovanni Cocchinetti, 6","latitude":45.98415,"longitude":8.1457,"facebook":"815519341889162","phone":"+393427017351","c":7346},
+{"id":"osm-n2213275287","name":"Bar La Farmacia dei Bandarai","categoria":"Caffè","address":"Piazza San Rocco 4","latitude":45.97912,"longitude":8.11088,"facebook":"189799387698635","phone":"+39032489395","c":7405},
+{"id":"ov-e84b058283084af5","name":"Ristorante Concordia","categoria":"Ristorante","address":"Via Monte Rosa 11","latitude":45.99037,"longitude":8.14686,"phone":"+390324828967","c":7346},
+{"id":"osm-n2213272471","name":"Ristorante Pizzeria \"Concordia\"","categoria":"Pizza","address":"Via Valleggio 11","latitude":45.97669,"longitude":8.10513,"tags":["regionale","pizza"],"instagramHandle":"ristoranteconcordia_vanzone","websiteURL":"https://www.ristorantepizzeriaconcordia.com/","phone":"+390324828967","c":7405},
+{"id":"ov-62dacf5c21c1497e","name":"Osteria tirabusù in Albarina","categoria":"Osteria","address":"Via Valleggio, 11","latitude":45.97684,"longitude":8.10542,"facebook":"137245926390852","c":7405}
+]

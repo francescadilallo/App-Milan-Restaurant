@@ -1,0 +1,11 @@
+[
+{"id":"osm-n12489327507","name":"Ke Bar","categoria":"Bar","latitude":44.95997,"longitude":8.73661,"c":1030},
+{"id":"ov-c4707976778d4708","name":"Osteria Santo Stefano","categoria":"Osteria","address":"Sp83","latitude":44.95023,"longitude":8.77863,"facebook":"1800996480198946","phone":"+393404623820","c":989},
+{"id":"osm-n3619145448","name":"Trattoria La Stazione","categoria":"Osteria","address":"Strada Provinciale 82 5a","latitude":44.927,"longitude":8.71787,"tags":["italiana","accessibile"],"c":847},
+{"id":"ov-d1241348035a4a9c","name":"381 Bar & Bistrot","categoria":"Bar","address":"Via Caduti di Nassirya, 1","latitude":44.95905,"longitude":8.73935,"facebook":"104594404843648","phone":"+3901311936061","c":1030},
+{"id":"ov-dcea4018b36b4512","name":"Bistrot Cavour","categoria":"Ristorante","address":"Via Camillo Benso di Cavour 34","latitude":44.96081,"longitude":8.7341,"instagramHandle":"bistrotcavour","websiteURL":"https://bistrotcavour.it/","phone":"+390131517105","c":1030},
+{"id":"ov-04a13f02ee2c4dc6","name":"Bar Sport Lobbi","categoria":"Bar","address":"Via Passalacqua, 34","latitude":44.93211,"longitude":8.71299,"facebook":"201150743758053","phone":"+390131691088","c":847},
+{"id":"ov-57c6e99ac2c74778","name":"Osteria Santo Stefano","categoria":"Osteria","address":"Via San Giuliano, 42","latitude":44.96468,"longitude":8.78484,"facebook":"1800996480198946","phone":"+393454601989","c":989},
+{"id":"ov-2c992b9001454690","name":"Pizzeria Il Cuore di Napoli","categoria":"Pizza","address":"Via Vittorio Veneto Angolo Viale Oliva","latitude":44.95715,"longitude":8.73541,"phone":"+3901311954634","c":1030},
+{"id":"osm-n3619145444","name":"Al Bacioch","categoria":"Ristorante","address":"Via della Repubblica 2","latitude":44.93077,"longitude":8.71605,"tags":["italiana","accessibile"],"c":847}
+]

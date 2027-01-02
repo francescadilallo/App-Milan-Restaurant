@@ -1,0 +1,12 @@
+[
+{"id":"osm-n1908108457","name":"Trattoria Sozzi","categoria":"Osteria","latitude":44.56857,"longitude":9.8844,"tags":["regionale"],"c":3734},
+{"id":"osm-n2848068136","name":"Ristorante Bersè","categoria":"Ristorante","latitude":44.53873,"longitude":9.89793,"c":3699},
+{"id":"ov-9ab6290c88114186","name":"Agriturismo le Querciole","categoria":"Ristorante","address":"Localita San Pietro 3","latitude":44.51037,"longitude":9.80726,"websiteURL":"http://www.agriturismo-lequerciole.it/","facebook":"540409959328791","phone":"+39052596810","c":3701},
+{"id":"ov-a785f99a67f8468e","name":"Bar Ristorante La Sosta","categoria":"Bar","address":"Località Isola di Tiedoli","latitude":44.52263,"longitude":9.85034,"facebook":"1610309145960905","phone":"+393288167459","c":3701},
+{"id":"ov-0f06da55cd8f4604","name":"Chalet del Molinatico","categoria":"Ristorante","address":"Località La Piana, 241","latitude":44.50166,"longitude":9.84442,"facebook":"103132452616758","phone":"+39052597888","c":3701},
+{"id":"ov-feaa25485e6648f3","name":"Stazione Valmozzola","categoria":"Ristorante","address":"Località La Valle, 28","latitude":44.58429,"longitude":9.82821,"facebook":"105258426480866","phone":"+393921805502","c":3734},
+{"id":"ov-29fb470c2619420b","name":"trattoria Pescacciatore","categoria":"Osteria","address":"Località Roccamurata, 9","latitude":44.5325,"longitude":9.8759,"websiteURL":"http://www.turismo.comune.parma.it/it/canali-tematici/ospitalita/dove-mangiare/ristoranti-pizzerie-agriturismi/trattoria-pescacciatore","facebook":"162233590499481","phone":"+39052598124","c":3701},
+{"id":"ov-5d350236a801435a","name":"Vecchio Borgo Tartufi","categoria":"Ristorante","address":"Località Sozzi 6","latitude":44.57104,"longitude":9.85255,"websiteURL":"http://www.emporiodeltartufo.com/","phone":"+393349818382","c":3734},
+{"id":"ov-0495ec1c59ee4d6c","name":"Trattoria città D'Umbria - Tosca Di Varsi","categoria":"Osteria","address":"Mornasso 26/a","latitude":44.59883,"longitude":9.82894,"tags":["italiana"],"instagramHandle":"trattoria_citta_dumbria","websiteURL":"http://www.trattoriacittadumbria.it/","facebook":"240825699947429","phone":"+393386113683","c":3734},
+{"id":"osm-n4756177911","name":"AsterX","categoria":"Pizza","address":"Piazza Giuseppe Molinari 2","latitude":44.56853,"longitude":9.88291,"tags":["pizza"],"facebook":"725759830829764","phone":"+39052567148","c":3734}
+]

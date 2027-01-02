@@ -1,0 +1,10 @@
+[
+{"id":"osm-n13521246823","name":"L'esempio","categoria":"Bar","latitude":39.00046,"longitude":16.66358,"c":6419},
+{"id":"ov-096ac8b7ccc04ddf","name":"G BAR Bistrot","categoria":"Bar","address":"Corso Domenico Olivo","latitude":39.01389,"longitude":16.61293,"facebook":"291851444867537","phone":"+393888348242","c":6376},
+{"id":"ov-253c4fee19b54cb9","name":"Agriturismo Carrozzino di Torchia Rosa","categoria":"Ristorante","address":"LOC. Carrozzino","latitude":39.02598,"longitude":16.68161,"tags":["italiana"],"instagramHandle":"agricarrozzino","websiteURL":"https://tuttigusticarrozzino.vetrina-digitale.com/","facebook":"255017590535","phone":"+393312976855","c":6419},
+{"id":"osm-n13252163886","name":"Contrada Carrozzino - Locanda Sincera","categoria":"Ristorante","address":"Località Carrozzino","latitude":39.02966,"longitude":16.68399,"websiteURL":"https://g.co/kgs/Q3zydk2","facebook":"173701149334527","phone":"+390961936355","c":6419},
+{"id":"osm-n1807871510","name":"Ristorante dell' Agriturismo Carrozzino","categoria":"Ristorante","address":"Località Carrozzino","latitude":39.02996,"longitude":16.68374,"c":6419},
+{"id":"ov-4d2e37c90a6e4a7d","name":"Agriturismo Carrozzino","categoria":"Ristorante","address":"Località Carrozzino","latitude":39.02648,"longitude":16.69753,"phone":"+393333603883","c":6406},
+{"id":"ov-0d730aa4ec7b4f22","name":"Snoopy Disco Pub","categoria":"Pub","address":"Via Guglielmo Marconi","latitude":39.00115,"longitude":16.66509,"phone":"+393342788204","c":6419},
+{"id":"osm-w1276341275","name":"La Pecora Nera","categoria":"Ristorante","address":"Villaggio","latitude":39.07352,"longitude":16.63686,"facebook":"303690900384167","phone":"+393284597501","c":6341}
+]

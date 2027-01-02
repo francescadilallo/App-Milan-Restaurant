@@ -1,0 +1,18 @@
+[
+{"id":"ov-c95c478a81f44bcb","name":"Marea Minoa","categoria":"Ristorante","address":"Eraclea Minoa","latitude":37.44052,"longitude":13.3955,"facebook":"757668544089836","phone":"+393319964413","c":6746},
+{"id":"osm-n13310435940","name":"Bar Moderno","categoria":"Caffè","address":"Piazza Roma, 7","latitude":37.43866,"longitude":13.39566,"facebook":"331818283684789","phone":"+3909221552890","c":6746},
+{"id":"ov-bff964d5b2134f99","name":"Caffettiera La dolce vita","categoria":"Caffè","address":"Piazza Umberto I, 6","latitude":37.43907,"longitude":13.39532,"facebook":"101454841621098","phone":"+393806335561","c":6746},
+{"id":"ov-d6aa3990f73b412e","name":"Sabbia D'oro 2","categoria":"Ristorante","address":"SP30 Collerotondo","latitude":37.42537,"longitude":13.3282,"facebook":"1971414973119488","c":6746},
+{"id":"osm-n13310429821","name":"Baglio Sicilia Antica","categoria":"Pizza","address":"Sp30","latitude":37.41311,"longitude":13.30385,"tags":["pesce","regionale","pizza","senza glutine"],"instagramHandle":"bagliosiciliaantica2023","websiteURL":"https://bagliosiciliaantica.it/","facebook":"252529671928531","phone":"+390922847057","c":6746},
+{"id":"ov-668df60eb66c4b1e","name":"Pizzeria da Nino","categoria":"Pizza","address":"Via Agrigento, 53","latitude":37.43881,"longitude":13.39831,"tags":["pizza"],"websiteURL":"https://www.cattolicaeracleaonline.it/menu-pizzeria-da-nino","facebook":"244686582366753","phone":"+393898544288","c":6746},
+{"id":"osm-n10156871590","name":"Al Casale di Magazzu' Giuseppina","categoria":"Ristorante","address":"Via Collegio 52","latitude":37.43849,"longitude":13.39525,"facebook":"962220273841106","phone":"+390922849551","c":6746},
+{"id":"osm-n14220278688","name":"Panificio Messina","categoria":"Panetteria","address":"Via Garibaldi, 12","latitude":37.43951,"longitude":13.39756,"facebook":"282956322137585","phone":"+393895321164","c":6746},
+{"id":"osm-n10156809881","name":"Magazzu' Vita","categoria":"Panetteria","address":"Via Leonardi 89","latitude":37.43903,"longitude":13.39638,"c":6746},
+{"id":"ov-a340a6d56d7d4295","name":"Bar Tabacchi Riv.5 di Todaro","categoria":"Bar","address":"Via Leonardi Professore, 120","latitude":37.43922,"longitude":13.39709,"facebook":"601204283648822","phone":"+390541963249","c":6746},
+{"id":"ov-e723cbc1d6c9429a","name":"Cento Passi","categoria":"Ristorante","address":"Via Leonardi Professore, 69","latitude":37.43891,"longitude":13.3959,"tags":["italiana"],"facebook":"1057936050984183","phone":"+393203849710","c":6746},
+{"id":"ov-dd7d847211bd45e6","name":"Ristorante Pizzeria O Bagliu","categoria":"Pizza","address":"Via Oreto, 153","latitude":37.44104,"longitude":13.39304,"tags":["pizza"],"facebook":"PizzeriaGastronomiaFingerfoodOBagliu","phone":"+393336330636","c":6746},
+{"id":"ov-332032f5442e462a","name":"Caffetteria Relax","categoria":"Caffè","address":"Via Oreto, 174","latitude":37.44088,"longitude":13.39423,"facebook":"386827378065854","phone":"+390922840425","c":6746},
+{"id":"ov-3873333db9fa4991","name":"Caffetteria Relax","categoria":"Caffè","address":"Via Oreto, 22","latitude":37.44075,"longitude":13.38889,"facebook":"506093312890632","phone":"+390922840425","c":6746},
+{"id":"ov-e040b09e5d7c44d1","name":"Bar Scalia","categoria":"Bar","address":"Via Oreto, 81","latitude":37.44083,"longitude":13.39481,"facebook":"277966045938731","c":6746},
+{"id":"ov-8f20cdc1787a456e","name":"Ristorante Baglio Sicilia Antica","categoria":"Pizza","address":"Via la Piana 8","latitude":37.43964,"longitude":13.39563,"tags":["pizza"],"instagramHandle":"bagliosiciliaantica2023","websiteURL":"http://www.bagliosiciliaantica.it/","facebook":"563653120360094","phone":"+393284691920","c":6746}
+]

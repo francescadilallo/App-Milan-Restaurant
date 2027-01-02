@@ -1,0 +1,20 @@
+[
+{"id":"osm-n10609183081","name":"Bar Sport","categoria":"Caffè","latitude":37.27948,"longitude":14.42838,"c":6860},
+{"id":"osm-n10646897528","name":"Bar San Michele","categoria":"Caffè","latitude":37.28022,"longitude":14.4271,"c":6860},
+{"id":"osm-n7778711711","name":"La Stiva","categoria":"Ristorante","latitude":37.28027,"longitude":14.42062,"tags":["regionale"],"phone":"+390933977070","c":6860},
+{"id":"ov-35dba439692a49ea","name":"Il Casale Trattoria Pizzeria","categoria":"Pizza","latitude":37.27946,"longitude":14.42186,"facebook":"477163845483321","phone":"+393454681983","c":6860},
+{"id":"ov-f3477350996f4788","name":"Azienda Olivicola Poggio Pille","categoria":"Ristorante","address":"C/DA Poggio Pille, 95041 Caltagirone CT","latitude":37.24912,"longitude":14.46738,"websiteURL":"http://www.poggiopille.it/","facebook":"102807711292656","phone":"+393358175496","c":6828},
+{"id":"ov-6b8494bd51724d44","name":"Miro' Di Palmonari Luana & C","categoria":"Bar","address":"Via Cesare Battisti, 10","latitude":37.27969,"longitude":14.42913,"facebook":"781996488523244","phone":"+390933978079","c":6860},
+{"id":"osm-n10646897529","name":"Tropical Village","categoria":"Ristorante","address":"Via Gaetano Bertolini, 21","latitude":37.28083,"longitude":14.42932,"facebook":"533198870204623","phone":"+393397824585","c":6860},
+{"id":"ov-c7ee9061357f4f68","name":"Pasticceria Gallina","categoria":"Pasticceria","address":"Via Nazionale 38","latitude":37.27953,"longitude":14.42948,"instagramHandle":"barnazionalegallina","websiteURL":"http://www.barnazionalegallina.it/","phone":"+390933976216","c":6860},
+{"id":"osm-n10628112018","name":"Bar Nazionale","categoria":"Caffè","address":"Via Nazionale 40","latitude":37.27951,"longitude":14.42952,"phone":"+393394529874","c":6860},
+{"id":"ov-8391c19ae5c346e2","name":"I sapori della spiga","categoria":"Ristorante","address":"Via Salvatore Bergamo, 35","latitude":37.27993,"longitude":14.42636,"tags":["italiana"],"facebook":"105371725037610","phone":"+393397311224","c":6860},
+{"id":"ov-7fcd104ffdc84772","name":"New Garden Chiosco - Bar","categoria":"Bar","address":"Via Salvatore Scarfia, 14","latitude":37.27988,"longitude":14.42891,"facebook":"609327019119226","phone":"+393895376640","c":6860},
+{"id":"osm-n10628112171","name":"Bar Federico","categoria":"Caffè","address":"Via Vittorio Veneto, 26","latitude":37.27937,"longitude":14.42818,"facebook":"755524771240015","phone":"+393339026691","c":6860},
+{"id":"ov-29bcb1f90a484ce9","name":"Panificio Biscottificio Coci","categoria":"Panetteria","address":"Via Vittorio Veneto, 4","latitude":37.2797,"longitude":14.42779,"facebook":"554490054745122","phone":"+390933978024","c":6860},
+{"id":"ov-37d2ed645ef54f8c","name":"Centro cialde SP","categoria":"Caffè","address":"Via Vittorio Veneto, 62","latitude":37.27907,"longitude":14.42855,"websiteURL":"https://goo.gl/maps/QjyMFfujkaG2UR3e7","facebook":"105697864632728","phone":"+393334605871","c":6860},
+{"id":"ov-c23ea42c4ebe4258","name":"Ristorante Pomara","categoria":"Ristorante","address":"Via Vittorio Veneto, 82","latitude":37.27873,"longitude":14.4293,"tags":["italiana"],"websiteURL":"http://www.hotelpomara.it/","facebook":"814772701933019","phone":"+390933978032","c":6860},
+{"id":"osm-n10609183092","name":"Caffetteria 911","categoria":"Caffè","address":"Via Vittorio Veneto, 9/11","latitude":37.27966,"longitude":14.42812,"instagramHandle":"moneygram","websiteURL":"http://moneygram.it/it-locator","facebook":"600536533471588","phone":"+390933978184","c":6860},
+{"id":"osm-n3325485931","name":"U' Canalaru","categoria":"Pizza","address":"ss 124 contrada consorto","latitude":37.28076,"longitude":14.40095,"tags":["pizza"],"facebook":"190038547693829","phone":"+393387792787","c":6860},
+{"id":"ov-4d574aa9b29843d6","name":"Ristorante Pizzeria da Ciko","categoria":"Pizza","address":"via pier santi mattarella","latitude":37.27956,"longitude":14.42341,"tags":["italiana"],"facebook":"641941145669033","phone":"+393401257521","c":6860}
+]

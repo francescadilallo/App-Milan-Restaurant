@@ -1,0 +1,21 @@
+[
+{"id":"osm-n1779171305","name":"Pizzeria","categoria":"Pizza","latitude":42.56626,"longitude":12.96226,"tags":["italiana"],"c":4588},
+{"id":"ov-0d7e5a8d960c4f20","name":"Fara in sabina","categoria":"Ristorante","latitude":42.57111,"longitude":12.97973,"websiteURL":"http://WWW.RISTORANTELACARAVELLA.NET/","facebook":"218551668233578","phone":"+390765386016","c":4588},
+{"id":"ov-b57c023b29604302","name":"Del Pizzo Patrizia","categoria":"Bar","address":"Corso S. Giuseppe 175","latitude":42.56221,"longitude":12.96398,"phone":"+390746922143","c":4588},
+{"id":"ov-ce337af4a04e48d7","name":"Bar Pasticceria Battilocchi","categoria":"Pasticceria","address":"Corso San Giuseppe da Leonessa 40","latitude":42.5646,"longitude":12.96272,"phone":"+390746922265","c":4588},
+{"id":"ov-4e33088e80c843dd","name":"Leon D'oro","categoria":"Ristorante","address":"Corso San Giuseppe da Leonessa, 120","latitude":42.56264,"longitude":12.96353,"tags":["italiana"],"facebook":"304611626322654","phone":"+390746923320","c":4588},
+{"id":"ov-c9337c03e212468d","name":"Ristorante La Genziana","categoria":"Ristorante","address":"Corso San Giuseppe da Leonessa, 3","latitude":42.56648,"longitude":12.99875,"facebook":"239515176230938","phone":"+390746922822","c":4588},
+{"id":"ov-faef1ddfd75e41ad","name":"Trattoria Alesse da Felicetta - Leonessa (Ri)","categoria":"Osteria","address":"Corso San Giuseppe da Leonessa, 61","latitude":42.56399,"longitude":12.96312,"tags":["italiana"],"facebook":"144355649102351","phone":"+390746922130","c":4588},
+{"id":"ov-ce1cfbb1ce9e4d3e","name":"45 Giri","categoria":"Pizza","address":"Frazione Villa Colapietro, 8","latitude":42.58119,"longitude":12.94033,"tags":["pizza"],"facebook":"529641697522940","phone":"+390746922102","c":4588},
+{"id":"ov-21d1079fcb9c4064","name":"Ristorante Da Giuseppe Di Gizzi Alessio","categoria":"Ristorante","address":"Frazione Villa Gizzi, 1","latitude":42.59916,"longitude":12.95458,"websiteURL":"http://www.trattoriadagiuseppe.com/","facebook":"145067815535753","phone":"+390746922285","c":4588},
+{"id":"ov-cfac0a98261e470e","name":"Trattoria Da Peppino","categoria":"Osteria","address":"Piazza 7 Aprile 49","latitude":42.56146,"longitude":12.96339,"facebook":"Italian-Restaurant","phone":"+390746922205","c":4588},
+{"id":"ov-908c6c4b8e3c4ee7","name":"Pizzeria su 'n piazza","categoria":"Pizza","address":"Piazza 7 Aprile, 43","latitude":42.5635,"longitude":12.96489,"facebook":"1607680862891950","phone":"+393403846771","c":4588},
+{"id":"ov-80fce5a8e3d24137","name":"Pub Der Lowe - Leonessa","categoria":"Pub","address":"Piazza VII Aprile, 50","latitude":42.56164,"longitude":12.96343,"facebook":"515709048498998","phone":"+393491840268","c":4588},
+{"id":"ov-7d14b8f2992d49db","name":"Hotel Campo Stella","categoria":"Ristorante","address":"Sp10 10-2016","latitude":42.56581,"longitude":12.96275,"instagramHandle":"hotelcampostella","websiteURL":"http://www.hotelcampostella.it/","phone":"+390746923062","c":4588},
+{"id":"ov-c82a9544682d4698","name":"Le delizie di Nonna Orsola","categoria":"Panetteria","address":"Via Aldo Moro","latitude":42.56937,"longitude":12.96466,"facebook":"1721276911507046","phone":"+393314209483","c":4588},
+{"id":"ov-e5f72e42fc984f3d","name":"Edelweiss","categoria":"Pizza","address":"Via Aldo Moro, 4","latitude":42.56649,"longitude":12.9633,"tags":["pizza"],"facebook":"252148021871670","phone":"+390746923394","c":4588},
+{"id":"ov-209012c2698041bc","name":"Ristorante La Tana Del Lupo","categoria":"Ristorante","address":"Via Capocroce 1","latitude":42.56518,"longitude":12.96452,"websiteURL":"http://www.tanadellupo.net","phone":"+390746925042","c":4588},
+{"id":"ov-1d9ce387681346d6","name":"Bakery La Ghironda","categoria":"Panetteria","address":"Via Mastrozzi, 52A","latitude":42.5635,"longitude":12.96393,"facebook":"107740672066663","phone":"+390746249367","c":4588},
+{"id":"ov-cd848d208adf4b32","name":"Bar Il Cappuccino (Leonessa)","categoria":"Bar","address":"Viale Francesco Crispi, 6","latitude":42.56583,"longitude":12.96268,"facebook":"102908056712036","phone":"+393923667956","c":4588},
+{"id":"ov-b35f30f857bd4e4a","name":"Pizzeria La Ginestra","categoria":"Pizza","address":"Viale Rieti 2","latitude":42.56619,"longitude":12.9622,"tags":["pizza"],"phone":"+390746923068","c":4588}
+]

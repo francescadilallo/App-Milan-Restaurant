@@ -1,0 +1,16 @@
+[
+{"id":"osm-n5655820026","name":"balci","categoria":"Caffè","latitude":44.13698,"longitude":11.68324,"c":3908},
+{"id":"ov-daea56ab3c8a4fc3","name":"Palma Cafe Risto","categoria":"Ristorante","address":"Località 1","latitude":44.10106,"longitude":11.65395,"tags":["italiana"],"phone":"+393427008365","c":4228},
+{"id":"ov-fb78237092ab46bc","name":"Trattoria Giacomela","categoria":"Osteria","address":"Piazza del Ponte, 1/A","latitude":44.11628,"longitude":11.67183,"tags":["italiana"],"websiteURL":"http://www.terredifaenza.it/ospitalita/dove_mangiare/os_ristoranti/081.html","facebook":"2101982359853055","phone":"+39054687016","c":3908},
+{"id":"ov-a18422bc2f5c43a3","name":"Il Poggiolo Agriturismo","categoria":"Ristorante","address":"Strada Comunale della Sintria, 1","latitude":44.19976,"longitude":11.65703,"websiteURL":"https://ilpoggioloagriturismo.it/","facebook":"106420727771152","phone":"+3905461976510","c":3909},
+{"id":"ov-39381a23c67c4b6d","name":"Birrificio Valsenio","categoria":"Pub","address":"Via Breta 15","latitude":44.19988,"longitude":11.60469,"instagramHandle":"birrificiovalsenio","websiteURL":"http://www.birrificiovalsenio.it/","phone":"+393383145276","c":3909},
+{"id":"osm-n4349692698","name":"Agriturismo Cà Nova","categoria":"Ristorante","address":"Via Breta, 29","latitude":44.19489,"longitude":11.60168,"facebook":"251038794981992","phone":"+393394413702","c":3909},
+{"id":"ov-5ebaf42ce4934b9f","name":"Circolo del noce","categoria":"Ristorante","address":"Via Cà di Belli, 2","latitude":44.18533,"longitude":11.68745,"facebook":"480108055525616","c":3908},
+{"id":"osm-n8786731351","name":"Ristorante Croce Daniele","categoria":"Ristorante","address":"Via Monte Romano 43","latitude":44.14582,"longitude":11.63564,"tags":["italiana"],"websiteURL":"https://www.trattoriagilberto.it","facebook":"2238244759760869","phone":"+39054687019","c":3908},
+{"id":"osm-w181937643","name":"Borgo Rossi","categoria":"Ristorante","address":"Via Purocielo 1","latitude":44.17064,"longitude":11.6884,"tags":["regionale"],"instagramHandle":"borgo_rossi_","websiteURL":"https://www.borgorossi.it/","phone":"+39054688163","c":3908},
+{"id":"osm-n3115505723","name":"Trattoria Sant'Eufemia","categoria":"Osteria","address":"Via Rio Co' 7","latitude":44.17066,"longitude":11.69028,"tags":["regionale"],"facebook":"350209191795119","phone":"+39054688072","c":3908},
+{"id":"ov-fc8c3162564c4270","name":"Camino Verde Cooperativa","categoria":"Bar","address":"Via San Cassiano, 27","latitude":44.14827,"longitude":11.68879,"facebook":"106833052197630","phone":"+393497742071","c":3908},
+{"id":"ov-96b28e2ffc1e423f","name":"Ristorante 7 Dollari","categoria":"Bar","address":"Via Strada Casale 7","latitude":44.18241,"longitude":11.69954,"facebook":"1234227039987695","phone":"+39054688070","c":3908},
+{"id":"ov-b0104688a4eb4965","name":"Agriturismo Corte dei Mori","categoria":"Ristorante","address":"Via Valpiana, 4","latitude":44.16514,"longitude":11.68848,"tags":["italiana"],"websiteURL":"http://www.cortedeimori.it","facebook":"131018653614121","phone":"+39054686489","c":3908},
+{"id":"ov-112a7e3bcd53448b","name":"Corte Dei Mori","categoria":"Ristorante","address":"Via Valpiana, 8","latitude":44.16137,"longitude":11.69896,"tags":["italiana"],"websiteURL":"http://www.cortedeimori.it/","facebook":"131018653614121","phone":"+39054686489","c":3908}
+]

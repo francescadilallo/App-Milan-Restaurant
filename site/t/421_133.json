@@ -1,0 +1,14 @@
+[
+{"id":"osm-n10296668427","name":"Ristorante Locanda dell'Arco","categoria":"Ristorante","latitude":42.1172,"longitude":13.33974,"tags":["italiana"],"phone":"+393920251376","c":5476},
+{"id":"ov-a1e42267f639448a","name":"L'Alchimista di cuori","categoria":"Cocktail Bar","latitude":42.10595,"longitude":13.39382,"facebook":"185057088874781","phone":"+393394541999","c":5477},
+{"id":"ov-021f4319c0fe4978","name":"Casali di Cartore","categoria":"Ristorante","address":"A24 Roma-l'Aquila-Teramo","latitude":42.16643,"longitude":13.31095,"instagramHandle":"casalidicartore","websiteURL":"http://www.casalidicartore.com/","facebook":"608648392497719","phone":"+393489819343","c":4562},
+{"id":"ov-a41c0c00e32c4040","name":"Birreria La Grolla","categoria":"Pub","address":"Piazza della Chiesa 6","latitude":42.10916,"longitude":13.39242,"instagramHandle":"birrerialagrolla","phone":"+393277782862","c":5477},
+{"id":"ov-98f8e9449f324055","name":"L'anfiteatro","categoria":"Ristorante","address":"Piazza della Scuola 1","latitude":42.1087,"longitude":13.39211,"websiteURL":"http://ristoranteanfiteatro.jimdo.com/","phone":"+393483169480","c":5477},
+{"id":"ov-08067cb07da841e5","name":"Taverna Velino","categoria":"Ristorante","address":"Piazza della Torre, 16","latitude":42.11778,"longitude":13.33926,"tags":["italiana"],"facebook":"106487968406468","phone":"+393534320818","c":5476},
+{"id":"ov-772c7e6b63554336","name":"Caffe della Torre","categoria":"Caffè","address":"Piazza della Torre, 8","latitude":42.11799,"longitude":13.33915,"facebook":"101931895854682","phone":"+393450687134","c":5476},
+{"id":"ov-5e9b1e096d1b4fed","name":"Ristorante Lo Zodiaco","categoria":"Pizza","address":"Strada Provinciale 24","latitude":42.10117,"longitude":13.39722,"tags":["pizza"],"phone":"+393666860314","c":5477},
+{"id":"ov-9dcba7fdd3a54d25","name":"Agriturismo Il Timo","categoria":"Ristorante","address":"Via Magliano Rosciolo","latitude":42.10139,"longitude":13.35095,"websiteURL":"http://www.iltimo.it/","facebook":"304160559689465","phone":"+3908631931001","c":5476},
+{"id":"ov-6fdffa62ba0d402f","name":"Sapori e Saperi Del Velino","categoria":"Ristorante","address":"Via Monte Velino","latitude":42.11884,"longitude":13.33846,"facebook":"945069905613106","c":5476},
+{"id":"ov-491bd87ea74a4b61","name":"Il Forno Del Velino","categoria":"Panetteria","address":"Via Navona 2","latitude":42.10657,"longitude":13.39544,"phone":"+390863519364","c":5477},
+{"id":"ov-b0308a73e0894f8f","name":"Ristorante Vecchia Fattoria","categoria":"Ristorante","address":"Via Valle Lama 12","latitude":42.11084,"longitude":13.39107,"phone":"+390863510398","c":5477}
+]

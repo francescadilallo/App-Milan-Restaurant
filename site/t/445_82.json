@@ -1,0 +1,10 @@
+[
+{"id":"osm-n7932211494","name":"Quadrifoglio","categoria":"Ristorante","address":"Corso Divisioni Alpine 175","latitude":44.5736,"longitude":8.20038,"tags":["regionale"],"facebook":"2298644777054953","phone":"+390173821182","c":551},
+{"id":"osm-n2285273720","name":"Osteria del Bramante","categoria":"Osteria","address":"Piazza Barbero 6","latitude":44.59243,"longitude":8.27225,"tags":["regionale","dehor"],"instagramHandle":"osteria_del_bramante","websiteURL":"http://www.albergobramante.it/","facebook":"329254853948176","phone":"+39014493046","c":818},
+{"id":"osm-n5739858162","name":"Agriturismo Gallo","categoria":"Ristorante","address":"Strada Serole 20","latitude":44.57419,"longitude":8.20506,"tags":["regionale"],"websiteURL":"https://www.agriturismogallo.it/","facebook":"720057901342683","phone":"+393387467811","c":551},
+{"id":"ov-63c3395111ab452d","name":"Agriturismo La Rocca","categoria":"Ristorante","address":"Via Cortemilia 39","latitude":44.59764,"longitude":8.2158,"phone":"+390173832159","c":639},
+{"id":"ov-60b878a1d9c648b4","name":"Agriturismo La ROCCA","categoria":"Ristorante","address":"Via Cortemilia, 14","latitude":44.59501,"longitude":8.20712,"facebook":"962815697229766","phone":"+393400816556","c":639},
+{"id":"ov-22c0ec5afcdf4c46","name":"Ristorante L'aldila","categoria":"Ristorante","address":"Via Roma 2","latitude":44.59274,"longitude":8.2717,"facebook":"Community","phone":"+39014491701","c":818},
+{"id":"osm-n1823736204","name":"Ristorante della Posta","categoria":"Ristorante","address":"Via Roma 4","latitude":44.58624,"longitude":8.24848,"tags":["regionale"],"websiteURL":"http://www.ristorantedellaposta.it","facebook":"104050992260268","phone":"+390144953613","c":805},
+{"id":"osm-n1877301119","name":"Ristorante della Torre","categoria":"Ristorante","address":"Via Roma, 15","latitude":44.59803,"longitude":8.21531,"facebook":"556823247766487","phone":"+390173832255","c":639}
+]

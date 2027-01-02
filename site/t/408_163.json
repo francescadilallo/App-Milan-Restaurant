@@ -1,0 +1,9 @@
+[
+{"id":"osm-n2651625837","name":"Masseria San Giacomo","categoria":"Ristorante","latitude":40.84036,"longitude":16.35441,"tags":["italiana"],"c":5892},
+{"id":"osm-n2651633651","name":"Agriturismo Borgo Scaringella","categoria":"Ristorante","latitude":40.83658,"longitude":16.37911,"tags":["italiana"],"c":5892},
+{"id":"ov-d310dbe22d534738","name":"Ciacco e Bacco","categoria":"Ristorante","address":"Contrada Lo Cuoccio","latitude":40.83971,"longitude":16.34453,"facebook":"201715480373751","phone":"+393921073990","c":5892},
+{"id":"ov-ceb6bb0d51f1461f","name":"Masseria Sant'Angelo","categoria":"Ristorante","address":"Contrada Sant ' Angelo","latitude":40.83108,"longitude":16.37689,"tags":["italiana"],"websiteURL":"http://www.masseriasantangelo.net/","facebook":"2119840028046940","phone":"+390803264255","c":5892},
+{"id":"ov-6a3ec32acf004383","name":"Ristorante Il Pescofaliero Di Guastamacchia Mauro E C.","categoria":"Ristorante","address":"Pesco Falieri 70024","latitude":40.85755,"longitude":16.34087,"websiteURL":"http://ristoranteilpescofalierodiguastamacchiamauroec.placeweb.site/","facebook":"255980177832151","phone":"+390803250801","c":5892},
+{"id":"ov-f4cfcc26f59f4553","name":"Cavo Events","categoria":"Ristorante","address":"Strada Provinciale 10 per Poggiorsini km. 3,200 BA, 70024 Gravina in Puglia BA","latitude":40.87703,"longitude":16.31445,"websiteURL":"https://www.cavoeventsgravina.it/","facebook":"925812607291034","phone":"+393883693632","c":5892},
+{"id":"ov-e9e1af25a2dc4e0c","name":"Villa Maresciallo Ricevimenti","categoria":"Ristorante","address":"contrada grottamarallo","latitude":40.85654,"longitude":16.39666,"facebook":"197848280814526","phone":"+393343805865","c":5892}
+]

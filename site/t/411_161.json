@@ -1,0 +1,9 @@
+[
+{"id":"osm-n4798077706","name":"Villa Carafa","categoria":"Ristorante","latitude":41.1711,"longitude":16.10286,"c":7509},
+{"id":"ov-48f62b90660644b0","name":"Lama di Luna/Agriturismo","categoria":"Ristorante","address":"Contrada Iazzo Nuovo","latitude":41.145,"longitude":16.15533,"facebook":"703513636751101","phone":"+390883569505","c":7509},
+{"id":"osm-n4421987090","name":"Antichi sapori","categoria":"Ristorante","address":"Piazza Sant'Isidoro 10","latitude":41.17227,"longitude":16.1411,"tags":["buschenschank","regionale","diner"],"instagramHandle":"pietrozito_antichisapori","websiteURL":"https://www.pietrozito.it/","phone":"+390883569529","c":7509},
+{"id":"osm-n11248199911","name":"Le Delizie Dei Massari","categoria":"Caffè","address":"Piazza Sant'Isidoro 3","latitude":41.17238,"longitude":16.14076,"facebook":"1551187741652117","phone":"+393894326694","c":7509},
+{"id":"ov-2f47c08d24b348a6","name":"Orto di Pietro Zito","categoria":"Ristorante","address":"Piazza Sant'Isidoro, 10","latitude":41.17226,"longitude":16.14107,"tags":["italiana"],"instagramHandle":"pietrozito_antichisapori","websiteURL":"http://www.pietrozito.it/","facebook":"1397285333912223","phone":"+390883569529","c":7509},
+{"id":"osm-n13048027825","name":"Borgo Montegrosso","categoria":"Ristorante","address":"Piazza della Libertà","latitude":41.17257,"longitude":16.14014,"facebook":"708677172582556","phone":"+390883569568","c":7509},
+{"id":"osm-n13048002436","name":"Osteria Dei Massari","categoria":"Osteria","address":"Via Baratelle, 10","latitude":41.16961,"longitude":16.14117,"websiteURL":"http://osteriadeimassari.placeweb.site","facebook":"111766155639320","phone":"+393479066163","c":7509}
+]

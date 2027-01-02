@@ -1,0 +1,13 @@
+[
+{"id":"osm-n2408584412","name":"Happy Night Pub","categoria":"Pub","latitude":41.02769,"longitude":15.96745,"c":6110},
+{"id":"osm-n2408599852","name":"Fratelli Casamassima","categoria":"Bar","latitude":41.03041,"longitude":15.96991,"c":6110},
+{"id":"osm-n2408599855","name":"D'Amelio Luigi","categoria":"Bar","latitude":41.03276,"longitude":15.97099,"c":6110},
+{"id":"osm-n2419354996","name":"Caputo Vincenzo","categoria":"Panetteria","latitude":41.02778,"longitude":15.9665,"c":6110},
+{"id":"osm-n2423137335","name":"Caputo Vincenzo","categoria":"Panetteria","latitude":41.03161,"longitude":15.97229,"c":6110},
+{"id":"osm-n2408599853","name":"New café - telefonia Maglio","categoria":"Bar","address":"Corso Camillo Benso Conte di Cavour, 15","latitude":41.03078,"longitude":15.97029,"facebook":"144297085642856","phone":"+390972475109","c":6110},
+{"id":"ov-65455e5427784214","name":"Bar Pasticceria dei Fratelli Casamassima","categoria":"Pasticceria","address":"Corso Cavour 116","latitude":41.02797,"longitude":15.96836,"tags":["pizza"],"phone":"+39097299220","c":6110},
+{"id":"osm-n8959791633","name":"The Old Cave","categoria":"Bar","address":"Piazza Cavour, 72","latitude":41.03147,"longitude":15.97045,"facebook":"391709511681617","phone":"+390972475104","c":6110},
+{"id":"osm-n391649067","name":"Sport","categoria":"Bar","address":"Strada Provinciale Montemilone - Venosa, 72","latitude":41.03234,"longitude":15.97092,"facebook":"374793145902835","c":6110},
+{"id":"ov-df104c10ffd44626","name":"Ristorante la Roulette","categoria":"Ristorante","address":"Via Due Boschi, 75","latitude":41.03257,"longitude":15.97137,"facebook":"352222768954077","phone":"+390971445313","c":6110},
+{"id":"ov-bf59f2c5f10d47a3","name":"Bar D'Amelio _ Gelateria, Pasticceria, Rosticceria","categoria":"Gelateria","address":"Via Giuseppe Verdi, 2","latitude":41.03279,"longitude":15.9711,"facebook":"815484095160604","phone":"+39097299665","c":6110}
+]

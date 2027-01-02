@@ -1,0 +1,20 @@
+[
+{"id":"osm-n4441220995","name":"Trattoria dei Cacciatori","categoria":"Osteria","address":"Via Nicolao Sottile 8","latitude":45.83327,"longitude":8.12437,"tags":["cucina casalinga","prodotti stagionali di produzione propria"],"phone":"+39016375124","hours":["12:00-14:00,19:30-21:00","12:00-14:00,19:30-21:00","12:00-14:00,19:30-21:00","12:00-14:00,19:30-21:00","12:00-14:00,19:30-21:00","12:00-14:00,19:30-21:00","12:00-14:00,19:30-21:00"],"c":372},
+{"id":"osm-n2279239076","name":"La Fublina","categoria":"Pizza","address":"Via Roma 33","latitude":45.88954,"longitude":8.15865,"tags":["italiana","regionale","piedmontese","pizza","dehor","asporto"],"facebook":"228729206990602","phone":"+393534576105","hours":["07:30-19:00","07:30-19:00","07:30-19:00","07:30-19:00","07:30-23:00","07:30-23:00","07:30-22:00"],"c":341},
+{"id":"osm-n7366512690","name":"Agriturismo Il Campetto","categoria":"Ristorante","latitude":45.89749,"longitude":8.14994,"tags":["dehor"],"phone":"+393474907753","c":341},
+{"id":"osm-w218727248","name":"Circolo Oltracqua","categoria":"Caffè","latitude":45.88708,"longitude":8.16226,"phone":"+393405151557","c":341},
+{"id":"ov-148020ff79034a26","name":"Ai Dinelli\" Ristorante Pizzeria","categoria":"Pizza","address":"Frazione Scopetta, 7","latitude":45.80963,"longitude":8.1256,"facebook":"632724943425426","phone":"+39016371516","c":317},
+{"id":"ov-d21e115bd970466f","name":"Nosuggio","categoria":"Caffè","address":"Località Nosuggio","latitude":45.85468,"longitude":8.18495,"facebook":"240036319357613","phone":"+39016355524","c":337},
+{"id":"ov-ab0b51f6b582471f","name":"Gli Amici del Rondo","categoria":"Ristorante","address":"Località Rondo","latitude":45.81205,"longitude":8.19726,"facebook":"104166901743943","phone":"+393451813254","c":387},
+{"id":"osm-n7321375157","name":"Osteria La Piovatta","categoria":"Osteria","address":"Località Sassiglioni","latitude":45.83389,"longitude":8.18297,"tags":["regionale"],"phone":"+39016352286","c":391},
+{"id":"ov-42042269bfae4aa5","name":"Osteria Mont Rosè","categoria":"Osteria","address":"Sp 299","latitude":45.83083,"longitude":8.18732,"instagramHandle":"osteria_montrose","websiteURL":"http://www.osteriamontrose.it","phone":"+393477227630","c":391},
+{"id":"osm-n7322021800","name":"Ristorante Pizzeria Italia Da Gemma","categoria":"Pizza","address":"Strada Provinciale di Alagna","latitude":45.80962,"longitude":8.12552,"facebook":"109700144813811","phone":"+393288541533","c":317},
+{"id":"ov-0147aa67f24645f1","name":"Ristorante Pizzeria Italia di Dealberto Gemma","categoria":"Pizza","address":"Strada Provinciale di Alagna","latitude":45.80647,"longitude":8.1233,"tags":["pizza"],"facebook":"109700144813811","phone":"+393288541533","c":379},
+{"id":"osm-n2460246323","name":"Trattoria Val Poitta","categoria":"Pizza","address":"Via Baraggiolo 4","latitude":45.81885,"longitude":8.13978,"tags":["regionale","pizza"],"phone":"+393342085131","c":317},
+{"id":"osm-n5486541506","name":"Osteria Cervo","categoria":"Caffè","address":"Via Centro 1","latitude":45.88322,"longitude":8.16197,"tags":["dehor"],"phone":"+393392015631","c":332},
+{"id":"osm-n9018003459","name":"Panificio Vulaiga","categoria":"Panetteria","address":"Via Francesco Rizzetti 22","latitude":45.89044,"longitude":8.15644,"phone":"+39016355901","c":341},
+{"id":"osm-n4328399760","name":"Giacomaccio","categoria":"Ristorante","address":"Via Roma","latitude":45.82984,"longitude":8.11452,"websiteURL":"http://www.ilgiacomaccio.it","facebook":"1008754015876319","phone":"+39016375014","c":320},
+{"id":"osm-n4912687692","name":"Bar La Torre","categoria":"Caffè","address":"Via Roma 28","latitude":45.82998,"longitude":8.11414,"c":320},
+{"id":"osm-n9010009938","name":"I Biscutin dal Strii","categoria":"Pasticceria","address":"Via Roma 34","latitude":45.88959,"longitude":8.15846,"websiteURL":"https://www.ibiscutindalstrii.it/fobello.html","facebook":"617931381692693","phone":"+393387181616","c":341},
+{"id":"ov-b54073f5e27f433f","name":"Osteria In Piazza","categoria":"Osteria","address":"Via Roma, 33","latitude":45.88948,"longitude":8.15864,"facebook":"173130054825092","phone":"+393457611666","c":341}
+]

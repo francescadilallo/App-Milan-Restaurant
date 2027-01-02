@@ -1,0 +1,8 @@
+[
+{"id":"osm-n5785044253","name":"Vai... o’ Vini","categoria":"Vineria","address":"Piazza Plebiscito 10","latitude":40.33993,"longitude":15.90004,"facebook":"206023696719579","hours":["17:00-01:00",null,"17:00-01:00","17:00-01:00","17:00-01:00","17:00-01:00","17:00-01:00"],"c":6157},
+{"id":"osm-w1038751265","name":"Pantagruel","categoria":"Pizza","address":"Via Ida Sallorenzo, 12","latitude":40.34924,"longitude":15.90206,"tags":["pizza"],"websiteURL":"http://pantagruel1.placeweb.site","facebook":"484294401626508","phone":"+39097561520","c":6157},
+{"id":"ov-c2f438320bfc4bb7","name":"Bistrot Piano B","categoria":"Ristorante","address":"Via Ida Sallorenzo, 4","latitude":40.3493,"longitude":15.90055,"facebook":"111126456245075","phone":"+393271211442","c":6157},
+{"id":"ov-518962eb176b4080","name":"Gulliver Irish Pub","categoria":"Pub","address":"Via Martiri Ungheresi","latitude":40.34231,"longitude":15.90058,"facebook":"107263297369468","phone":"+393479618162","c":6157},
+{"id":"ov-193d08bee379403c","name":"bar Cita","categoria":"Bar","address":"Via Roma, 18","latitude":40.34,"longitude":15.90047,"websiteURL":"http://www.sisal.com","facebook":"341995932328305","phone":"+393341744073","c":6157},
+{"id":"ov-77369493e52d4068","name":"De Maio catering & banqueting","categoria":"Bar","address":"Via del Lavoro, 9","latitude":40.33563,"longitude":15.90282,"facebook":"102636228628860","phone":"+393294354886","c":6157}
+]

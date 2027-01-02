@@ -1,0 +1,10 @@
+[
+{"id":"osm-w1560110224","name":"Route 106","categoria":"Caffè","latitude":39.91843,"longitude":16.58452,"facebook":"61572284068160","phone":"+390981915599","c":6201},
+{"id":"ov-c31c5ec5dd0a4ace","name":"Agriturismo Masseria Farina","categoria":"Ristorante","address":"Contrada Manca di Falabella 1","latitude":39.97345,"longitude":16.56331,"phone":"+393291085406","c":6201},
+{"id":"ov-ac6edc854f894e9a","name":"La favella Da Melina","categoria":"Ristorante","address":"Contrada Puzzoianni, 1","latitude":39.91313,"longitude":16.52532,"facebook":"177833145684242","phone":"+393516671073","c":6196},
+{"id":"ov-1d71483835494154","name":"Il Posto di Ristoro","categoria":"Ristorante","address":"Contrada Trodio","latitude":39.90683,"longitude":16.50687,"tags":["italiana"],"facebook":"1392434407652091","phone":"+393284027571","c":6196},
+{"id":"ov-180e8d7610704b51","name":"Ristorante La Favella - da Melina","categoria":"Ristorante","address":"Contrada puzzoianni","latitude":39.90991,"longitude":16.51922,"facebook":"442761108919435","phone":"+393716634040","c":6196},
+{"id":"ov-29fe1062e21248a6","name":"BAR Gelateria Murgieri","categoria":"Gelateria","address":"Corso Umberto I, 30","latitude":39.95258,"longitude":16.58036,"websiteURL":"http://locator.sisal.com","facebook":"484673641677699","phone":"+390981911885","c":6201},
+{"id":"ov-e175851313ec46f4","name":"Caffetteria - aperitivi : PILAN CAFFÈ 1969","categoria":"Bar","address":"Corso Umberto, 21","latitude":39.95249,"longitude":16.58117,"facebook":"716591365463040","c":6201},
+{"id":"ov-00c3fdccaed74741","name":"Camping la terrazza sul mare","categoria":"Bar","address":"Sul lungomare di Amendolara nei pressi della storica Torre Spaccata","latitude":39.95,"longitude":16.5833,"facebook":"654968588026854","phone":"+393896324567","c":6201}
+]

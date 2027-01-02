@@ -1,0 +1,20 @@
+[
+{"id":"ov-44dfba79b1884229","name":"Pizzeria Vespri Siciliani","categoria":"Pizza","address":"Via Francesco Bentivegna, 201","latitude":37.81195,"longitude":13.30136,"tags":["pizza"],"websiteURL":"https://pizzeriavesprisiciliani.it/","facebook":"113005018427763","phone":"+393284212043","c":6576,"hours":["12:30-15:30,18:30-23:00",null,"12:30-15:30,18:30-23:00","12:30-15:30,18:30-23:00","12:30-15:30,18:30-23:00","12:30-15:30,18:30-23:00","12:30-15:30,18:30-23:00"],"hoursFrom":"site"},
+{"id":"osm-n3970955678","name":"Saporito g.nni pasta industrial","categoria":"Panetteria","latitude":37.80845,"longitude":13.30252,"c":6576},
+{"id":"osm-n5584464694","name":"I Giovani dell'Antico Borgo","categoria":"Ristorante","latitude":37.88294,"longitude":13.37739,"c":6576},
+{"id":"osm-w860672974","name":"Sala del Pellegrino","categoria":"Caffè","latitude":37.89592,"longitude":13.30403,"c":6591},
+{"id":"ov-4d9d2e68c21f4925","name":"Agriturismo Busambra","categoria":"Ristorante","address":"Contrada Gaetanello","latitude":37.88273,"longitude":13.37731,"facebook":"506568189426507","phone":"+393331841664","c":6576},
+{"id":"ov-6d4399692e014de2","name":"Agriturismo Busambra","categoria":"Ristorante","address":"Contrada Gaetanello","latitude":37.88835,"longitude":13.36522,"facebook":"506568189426507","phone":"+393331841664","c":6591},
+{"id":"ov-95501b17f4024a1f","name":"Pane del Sole","categoria":"Panetteria","address":"Piazza Annunziata","latitude":37.81116,"longitude":13.30207,"facebook":"782568398451149","phone":"+393394296528","c":6576},
+{"id":"ov-df130fca8b22490f","name":"Al Bosco Ficuzza Cocktail Bar & Cucina","categoria":"Cocktail Bar","address":"Piazza Colonnello Russo, Ficuzza","latitude":37.8829,"longitude":13.37747,"tags":["italiana"],"instagramHandle":"alboscoficuzza","websiteURL":"http://www.alboscoficuzza.it/","facebook":"100440621736143","phone":"+390918776123","c":6576},
+{"id":"ov-9182e4e00b084ac1","name":"Drinkeria Nascè","categoria":"Bar","address":"Piazza Nascè, 12","latitude":37.81278,"longitude":13.30077,"facebook":"1586150214979415","phone":"+393245884759","c":6576},
+{"id":"ov-f7ca1ae4730347d3","name":"Pizza Nasce","categoria":"Pizza","address":"Piazza Nascè, 4","latitude":37.81261,"longitude":13.30106,"tags":["pizza"],"facebook":"1594762104108910","phone":"+393492687811","c":6576},
+{"id":"ov-e49a14874ed64db8","name":"Dolceria Iannazzo Vincenzo","categoria":"Panetteria","address":"Piazza Nascè, 6","latitude":37.81254,"longitude":13.30095,"instagramHandle":"dolceria_iannazzo","facebook":"1610896285793168","phone":"+390918461242","c":6576},
+{"id":"ov-bf9d7e9452fa4291","name":"A'Giarra Sala Ricevimenti -Ristorante-Pizzeria","categoria":"Pizza","address":"Sp.80","latitude":37.81359,"longitude":13.30035,"facebook":"178386216855","phone":"+393358175491","c":6576},
+{"id":"ov-ec90843675db4227","name":"Central Bar","categoria":"Pub","address":"Via Francesco Bentivegna, 207","latitude":37.81191,"longitude":13.30143,"facebook":"102187468681275","phone":"+390918464164","c":6576},
+{"id":"osm-n9602777360","name":"Taberna Casa Nostra","categoria":"Ristorante","address":"Via Francesco Crispi 66","latitude":37.81598,"longitude":13.30115,"tags":["italiana"],"phone":"+393773928440","c":6576},
+{"id":"ov-eaaf598db193453c","name":"Gran Caffe Corleone","categoria":"Caffè","address":"Via Papa Giovanni Paolo I 3","latitude":37.81768,"longitude":13.30004,"phone":"+390918463731","c":6576},
+{"id":"ov-4dac2bbf82e1424d","name":"Lounge Bar Cherry Gold Corleone","categoria":"Bar","address":"Via San Giuliano, 38","latitude":37.81096,"longitude":13.30612,"facebook":"108080544329632","phone":"+39091544157","c":6576},
+{"id":"osm-n3970932321","name":"Ristorante Al Capriccio","categoria":"Ristorante","address":"Via Sant'Agostino, 39","latitude":37.81092,"longitude":13.30181,"facebook":"139811889519033","phone":"+393291216746","c":6576},
+{"id":"osm-w113941330","name":"Antica stazione di Ficuzza","categoria":"Ristorante","address":"Via Vecchia Stazione","latitude":37.88452,"longitude":13.37925,"websiteURL":"https://www.anticastazione.it/","facebook":"anticastazioneficuzza","phone":"+390918460000","c":6591}
+]

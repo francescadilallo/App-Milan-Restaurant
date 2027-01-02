@@ -1,0 +1,11 @@
+[
+{"id":"ov-33c9fbc3efcd492f","name":"Pinseria La Regina","categoria":"Pizza","latitude":39.24662,"longitude":16.81747,"tags":["pizza"],"facebook":"636885963617089","phone":"+393285341505","c":7268},
+{"id":"ov-cf22eb35479943f3","name":"Borgo Antico","categoria":"Bar","latitude":39.20912,"longitude":16.8883,"facebook":"212771352136671","phone":"+390962435007","c":7263},
+{"id":"ov-37bda2f9cd994767","name":"Dolci Capricci","categoria":"Panetteria","address":"Corso Giuseppe Garibaldi, 191","latitude":39.21693,"longitude":16.89115,"facebook":"103005265315602","phone":"+39096252364","c":7263},
+{"id":"ov-6a7717f3a54b4a0b","name":"Ristorante Pizzeria L'Arcobaleno","categoria":"Pizza","address":"Frazione Vigne","latitude":39.29313,"longitude":16.85051,"tags":["italiana"],"facebook":"206682466497","phone":"+393471749005","c":7289},
+{"id":"ov-5fe01bd10a874caf","name":"Ristorante Pizzeria Il Ritrovo","categoria":"Pizza","address":"Località Madonna della Scala 1","latitude":39.20656,"longitude":16.88954,"tags":["pizza"],"phone":"+393881877150","c":7263},
+{"id":"ov-ebad1567a84048e3","name":"Circolo Sportivo M.D.A","categoria":"Bar","address":"Madonna dell'arco","latitude":39.20566,"longitude":16.89,"facebook":"1497230577271306","phone":"+393291582640","c":7263},
+{"id":"ov-f5ae2c70014f43f3","name":"Ristorante Chef Pietro Caccamo","categoria":"Ristorante","address":"Via Belvedere, 28","latitude":39.20583,"longitude":16.88971,"facebook":"315701105893311","phone":"+393455746881","c":7263},
+{"id":"ov-471e7d5f1903444c","name":"Valanga Bistrot","categoria":"Pub","address":"Via Castello 76","latitude":39.2074,"longitude":16.88807,"websiteURL":"https://www.va-langa.it/","phone":"+393497027599","c":7263},
+{"id":"ov-0d4a445c9a2f4232","name":"Habanero Ristorante-Pizzeria","categoria":"Pizza","address":"Via Croci, 8","latitude":39.21749,"longitude":16.89176,"tags":["pizza"],"facebook":"670819949780970","phone":"+393452953307","c":7263}
+]

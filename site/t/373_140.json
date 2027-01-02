@@ -1,0 +1,13 @@
+[
+{"id":"osm-n14088721435","name":"Dam's","categoria":"Hamburgheria","latitude":37.33363,"longitude":14.00086,"tags":["italiana","americana","burger","kebab","dehor"],"c":6794},
+{"id":"osm-n14088721436","name":"Street Burger - Sommatino","categoria":"Hamburgheria","latitude":37.33339,"longitude":14.00135,"tags":["italiana","americana","burger","kebab","dehor"],"c":6794},
+{"id":"osm-n14088721438","name":"Bamboo Lounge Bar&Food","categoria":"Bar","latitude":37.33333,"longitude":14.0009,"tags":["dehor"],"c":6794},
+{"id":"osm-n9215770617","name":"Forno Santa Rita","categoria":"Panetteria","address":"Borgata Santa Rita Pisciacane","latitude":37.39263,"longitude":14.01021,"websiteURL":"https://www.fornosantarita.com/","facebook":"109536005876092","phone":"+393397688542","c":6779},
+{"id":"ov-09929040285641f9","name":"Birrificio Semedorato","categoria":"Pub","address":"Contrada Marcato Bianco, SP2","latitude":37.35006,"longitude":14.00621,"facebook":"691009508021163","phone":"+390922871919","c":6779},
+{"id":"osm-n14088721437","name":"Pantheon","categoria":"Bar","address":"Viale Berlinguer, 13","latitude":37.33363,"longitude":14.00158,"tags":["dehor"],"facebook":"630198717610627","c":6794},
+{"id":"osm-n14092260760","name":"Lux Bar","categoria":"Pizza","address":"Viale Berlinguer, 13","latitude":37.33353,"longitude":14.00173,"tags":["pizza","italiana"],"facebook":"106743978523821","phone":"+393923906076","c":6794},
+{"id":"osm-n13606429301","name":"Peccati","categoria":"Bar","address":"Viale Berlinguer, 15","latitude":37.33342,"longitude":14.00197,"tags":["dehor"],"facebook":"1798979793454348","phone":"+390922872155","c":6794},
+{"id":"ov-0ed2596b16354b1c","name":"Euro 2001","categoria":"Ristorante","address":"Viale Enrico Berlinguer, 108","latitude":37.33319,"longitude":14.00178,"facebook":"457366591505407","phone":"+390922872758","c":6794},
+{"id":"ov-b7ec729e142c4561","name":"Cohiba Music Pub","categoria":"Ristorante","address":"Viale Enrico Berlinguer, 108","latitude":37.33347,"longitude":14.00103,"facebook":"128906450625492","phone":"+393383948187","c":6794},
+{"id":"ov-4932a2988c914d17","name":"Sweet Time","categoria":"Pub","address":"viale Enrico Berlinguer, 62","latitude":37.33325,"longitude":14.00139,"facebook":"274683026739209","phone":"+390922627211","c":6794}
+]

@@ -1,0 +1,5 @@
+[
+{"id":"osm-n7869106052","name":"Ristorante Da Zurro","categoria":"Ristorante","address":"Via Crivelli 5","latitude":38.79758,"longitude":15.23866,"websiteURL":"https://www.estateolie.net/isole-eolie/ristorante-da-zurro-stromboli/","facebook":"232865766838981","phone":"+39090986313","c":6665},
+{"id":"osm-n3410180079","name":"Malandrino","categoria":"Bar","address":"Via Marina","latitude":38.79864,"longitude":15.23934,"tags":["dehor"],"facebook":"238220026894211","phone":"+39090986275","c":6665},
+{"id":"osm-n861666154","name":"Amore Mio","categoria":"Gelateria","address":"Via Marina","latitude":38.79905,"longitude":15.23965,"tags":["gelato","dehor","asporto"],"facebook":"192766444115466","phone":"+390909865751","c":6665}
+]

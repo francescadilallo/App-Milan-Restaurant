@@ -1,0 +1,16 @@
+[
+{"id":"osm-n7454204035","name":"Ristorante Il Poggio","categoria":"Ristorante","latitude":42.87155,"longitude":11.87548,"c":4366},
+{"id":"ov-ff02b1bc5b1e403e","name":"Agriturismo Arnaio","categoria":"Ristorante","address":"Loc. Podere Arnaio, 8","latitude":42.82747,"longitude":11.8579,"tags":["italiana"],"phone":"+39056688244","c":4496},
+{"id":"ov-2c36e1f8022345a5","name":"Il Chiosco di Parco Mazzini - Sarteano","categoria":"Cocktail Bar","address":"Parco Mazzini","latitude":42.83166,"longitude":11.85699,"facebook":"110610187935642","phone":"+393482247797","c":4496},
+{"id":"osm-n7454204038","name":"Bar Centrale","categoria":"Caffè","address":"Piazza Giacomo Matteotti 3","latitude":42.87099,"longitude":11.87532,"facebook":"676307995719512","phone":"+39057858234","c":4366},
+{"id":"osm-n7454204039","name":"Ristorante Daniela","categoria":"Ristorante","address":"Piazza Giacomo Matteotti 6","latitude":42.87095,"longitude":11.87541,"websiteURL":"http://www.settequerce.it/il-ristorante-daniela/","facebook":"242518945799238","phone":"+39057858234","c":4366},
+{"id":"osm-n10602803984","name":"Bar Zamperini Marisa","categoria":"Caffè","address":"Via Campo della Fiera 1","latitude":42.86227,"longitude":11.82263,"phone":"+39057853634","c":4366},
+{"id":"osm-n9813168394","name":"La Parolina","categoria":"Ristorante","address":"Via Giacomo Leopardi 1","latitude":42.82155,"longitude":11.86922,"websiteURL":"https://www.laparolina.it/","facebook":"239968682707873","phone":"+390763717130","c":4496},
+{"id":"ov-621736e9caae424e","name":"La Fontanella","categoria":"Ristorante","address":"Via Roma, 38","latitude":42.86632,"longitude":11.87526,"tags":["italiana"],"websiteURL":"https://albergo-la-fontanella-san-casciano-dei-bagni.hotelmix.it","phone":"+39057858300","c":4366},
+{"id":"ov-b8467350cee44c53","name":"Ristorante Chiaro di Luna","categoria":"Ristorante","address":"Via del Poggio, 6","latitude":42.86149,"longitude":11.82062,"tags":["italiana"],"websiteURL":"http://www.alchiaro-diluna.it/","facebook":"418041871689438","phone":"+39057853700","c":4366},
+{"id":"ov-5122b4067ad9490e","name":"Trattoria La Pace","categoria":"Osteria","address":"Via del Teatro 3","latitude":42.86464,"longitude":11.82224,"phone":"+390578779952","c":4366},
+{"id":"osm-n7454204040","name":"Pasticceria Il Campanile","categoria":"Pasticceria","address":"Viale Antonio Gramsci 3","latitude":42.87077,"longitude":11.87576,"c":4366},
+{"id":"osm-w844788631","name":"Pietanze della Fontanella","categoria":"Ristorante","address":"Viale Antonio Gramsci 9","latitude":42.87065,"longitude":11.876,"c":4366},
+{"id":"ov-f0eabccb18694cb4","name":"Metodo Classico Wine Bar & Bistrot","categoria":"Vineria","address":"Viale Antonio Gramsci, 3","latitude":42.87077,"longitude":11.87574,"facebook":"681049991762021","phone":"+3905781982002","c":4366},
+{"id":"ov-d113f0f350c34925","name":"I Sapori Di Gioele","categoria":"Caffè","address":"Viale Arturo Manciati 10","latitude":42.87044,"longitude":11.87734,"phone":"+39057858164","c":4366}
+]

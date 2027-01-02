@@ -1,0 +1,15 @@
+[
+{"id":"osm-n13063488205","name":"Bar Edicola Messina","categoria":"Bar","address":"Via San Rocco, 4","latitude":40.26698,"longitude":15.96712,"facebook":"112162771975478","phone":"+390971954208","hours":["07:00-22:00","07:00-22:00","07:00-22:00","07:00-22:00","07:00-22:00","07:00-22:00","07:00-22:00"],"holidayHours":"07:00-22:00","c":6145},
+{"id":"osm-n13063482024","name":"DiVino","categoria":"Ristorante","address":"Via San Rocco, 45","latitude":40.26834,"longitude":15.9744,"tags":["pizza"],"facebook":"546071542240597","phone":"+390971954635","hours":["12:00-22:00","12:00-22:00","12:00-22:00","12:00-22:00","12:00-22:00","12:00-22:00","12:00-22:00"],"c":6145},
+{"id":"osm-n10016867090","name":"Cocal","categoria":"Ristorante","latitude":40.26866,"longitude":15.96464,"hoursText":"Mo-Su 18:00-22:00+","c":6145},
+{"id":"osm-n4339551289","name":"Masseria Crisci","categoria":"Ristorante","latitude":40.28835,"longitude":15.95538,"c":6111},
+{"id":"osm-n3094246102","name":"Agriturismo Parco Verde","categoria":"Ristorante","address":"Contrada Spineta, 50","latitude":40.28043,"longitude":15.90619,"websiteURL":"http://www.agriturismoparcoverde.it/","facebook":"171906774536","phone":"+393335724074","c":6096},
+{"id":"ov-44972021080748a6","name":"Panificio Le Superbonta Montemurresi","categoria":"Panetteria","address":"Corso Vittorio Emanuele, 67","latitude":40.29608,"longitude":15.98976,"facebook":"437125943055288","phone":"+393331905605","c":6111},
+{"id":"ov-909e49a669b040e5","name":"Ristorante \"La Romantica\" lago del Pertusillo Montemurro","categoria":"Ristorante","address":"Lago del Pertusillo","latitude":40.29665,"longitude":15.99043,"tags":["italiana"],"facebook":"149470235163298","phone":"+393760341374","c":6111},
+{"id":"ov-44aafb7a41aa4e18","name":"Bar Il Campanaro","categoria":"Bar","address":"Piazza Albini G.","latitude":40.29789,"longitude":15.99389,"facebook":"107731148690774","c":6111},
+{"id":"osm-n2452584000","name":"Zaccaria Caffè","categoria":"Caffè","address":"Piazza Plebiscito","latitude":40.26894,"longitude":15.96609,"facebook":"1176670408860023","hoursText":"Mo-Su,PH 07:00-23:00+","c":6145},
+{"id":"ov-da5386d6bec54988","name":"Bar Musica e Magia","categoria":"Bar","address":"Strada Provinciale 23 dell'Intagliata, 25","latitude":40.29718,"longitude":15.99325,"facebook":"407945042691596","phone":"+393341657937","c":6111},
+{"id":"ov-e30a4f05f06f4d44","name":"Bar Pizzeria Ecco Percio","categoria":"Pizza","address":"V.le Regina Elena, 9","latitude":40.29739,"longitude":15.99356,"facebook":"1012215202219865","phone":"+390971753370","c":6111},
+{"id":"ov-13cf86e32ec641b7","name":"Bar Nuovo","categoria":"Bar","address":"Via Andrea De Fina, 17","latitude":40.2988,"longitude":15.9938,"facebook":"368663303774778","phone":"+393498802348","c":6111},
+{"id":"osm-n3705466002","name":"La Romantica","categoria":"Ristorante","address":"Viadotto Sangue Somaro","latitude":40.28435,"longitude":15.96107,"tags":["italiana"],"websiteURL":"http://www.ristorante-la-romantica.de/","facebook":"234953056519336","phone":"+393760341374","c":6111}
+]

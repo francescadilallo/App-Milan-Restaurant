@@ -1,0 +1,8 @@
+[
+{"id":"osm-w262871781","name":"Cavallino Bianco","categoria":"Bar","latitude":41.68138,"longitude":13.90845,"c":4854},
+{"id":"osm-n13152304498","name":"Ristorante Margherita","categoria":"Ristorante","address":"Via Selva 167","latitude":41.60474,"longitude":13.97139,"tags":["regionale"],"phone":"+393335415176","c":4866},
+{"id":"ov-4d625510b4004016","name":"Ristorante Margherita Lago Cardito","categoria":"Ristorante","address":"Via Selva, 166","latitude":41.60051,"longitude":13.97276,"facebook":"1918209145122098","phone":"+393335415176","c":4866},
+{"id":"ov-82e3147cb2294a24","name":"Il Chiosco","categoria":"Bar","address":"Via Venezia","latitude":41.60708,"longitude":13.96318,"facebook":"1438380546474150","phone":"+393392537903","c":4843},
+{"id":"ov-e553337dff484848","name":"Long Street Bar e Tavola Calda","categoria":"Bar","address":"Via provinciale 18","latitude":41.6333,"longitude":13.9167,"facebook":"107701264029312","phone":"+393317614995","c":4832},
+{"id":"ov-b23e59c737cd4da7","name":"Bar Cavallino bianco","categoria":"Bar","address":"Via val canneto","latitude":41.67474,"longitude":13.90283,"facebook":"322492838320246","phone":"+393336322545","c":4854}
+]

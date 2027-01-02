@@ -1,0 +1,6 @@
+[
+{"id":"osm-n470371447","name":"Il Circolo di Cicogna","categoria":"Ristorante","address":"Piazza Mugnana frazione Cicogna","latitude":46.00317,"longitude":8.49173,"tags":["regionale","panini","italiana"],"instagramHandle":"ca_del_pitur","websiteURL":"http://www.cadelpitur.it/circolo-cicogna/","facebook":"113350777937861","phone":"+393663995052","hours":["09:00-22:00","09:00-22:00","09:00-22:00","09:00-22:00","09:00-22:00","09:00-22:00","09:00-22:00"],"c":7361},
+{"id":"osm-n2301778141","name":"Corte Merina","categoria":"Ristorante","latitude":46.00084,"longitude":8.48673,"tags":["regionale"],"websiteURL":"https://cortemerina.it/","phone":"+393355947526","c":7361},
+{"id":"osm-w448209352","name":"Rifugio Laurasca","categoria":"Ristorante","latitude":46.09281,"longitude":8.47839,"facebook":"Rifugio-Laurasca-Valle-Loana-734064610345100","phone":"+393278978172","c":7377},
+{"id":"ov-988915223c774f99","name":"Cave de Cairanne","categoria":"Ristorante","latitude":46.07323,"longitude":8.4375,"instagramHandle":"cavedecairanne","websiteURL":"https://www.cave-cairanne.fr/","facebook":"303782659958751","phone":"+33490308205","c":7377}
+]

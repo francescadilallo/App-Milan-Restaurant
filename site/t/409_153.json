@@ -1,0 +1,17 @@
+[
+{"id":"osm-n12828162208","name":"ZÍ Rocco","categoria":"Ristorante","latitude":40.94748,"longitude":15.32201,"c":5150},
+{"id":"osm-n12828443168","name":"Cicc'Bennett","categoria":"Bar","latitude":40.93322,"longitude":15.32535,"c":5150},
+{"id":"osm-n7416551591","name":"Bar - Ristorante Roma","categoria":"Ristorante","latitude":40.94949,"longitude":15.31968,"c":5150},
+{"id":"osm-n7416551593","name":"Da Gianluca e Giammaria","categoria":"Pizza","latitude":40.94802,"longitude":15.32236,"tags":["pizza"],"c":5150},
+{"id":"osm-n7416551611","name":"Non solo pane","categoria":"Panetteria","latitude":40.93964,"longitude":15.32733,"c":5150},
+{"id":"osm-n7416551612","name":"Bar Jolly","categoria":"Bar","latitude":40.93849,"longitude":15.32733,"c":5150},
+{"id":"osm-n7416551615","name":"Scotece & Scotece Snc","categoria":"Panetteria","latitude":40.93624,"longitude":15.32542,"c":5150},
+{"id":"osm-n7878852346","name":"Da noi altri","categoria":"Pizza","latitude":40.94713,"longitude":15.32217,"tags":["pizza"],"c":5150},
+{"id":"ov-f927b70601fb456c","name":"Pizzeria Da Zio Rocco E Gianmaria","categoria":"Pizza","latitude":40.9479,"longitude":15.32206,"tags":["pizza"],"facebook":"566385610370155","phone":"+39082732609","c":5150},
+{"id":"osm-n7878791055","name":"Di Benedetto (Da Ciccillo Ristorante)","categoria":"Bar","address":"Corso De Sanctis 21","latitude":40.93319,"longitude":15.32533,"facebook":"695883450545705","phone":"+39082732086","c":5150},
+{"id":"osm-n13786410074","name":"Bar Caserta","categoria":"Caffè","address":"Corso Vittorio Veneto 28","latitude":40.93561,"longitude":15.3265,"tags":["dehor"],"c":5150},
+{"id":"ov-ad76e395291d4cc6","name":"Ristorante Roma","categoria":"Ristorante","address":"Via Mattinella 50","latitude":40.94796,"longitude":15.32197,"tags":["italiana"],"phone":"+39082732121","c":5150},
+{"id":"ov-da77c8118ac94537","name":"Pizzeria \"Gianluca e Gianmaria\" (Zì Rocc)","categoria":"Pizza","address":"Via Mattinella, 36","latitude":40.94871,"longitude":15.32139,"tags":["pizza"],"phone":"+393493412584","c":5150},
+{"id":"osm-n13786410182","name":"Planet","categoria":"Ristorante","address":"Via Tenente Giovanni Solimine 23","latitude":40.93453,"longitude":15.32756,"c":5150},
+{"id":"ov-026f8bf72ef845b0","name":"Ristorante Zi Teresa","categoria":"Ristorante","address":"Via Valle Santa Maria, 1","latitude":40.93994,"longitude":15.32599,"tags":["italiana"],"facebook":"1808052262747316","c":5150}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"osm-n13744448744","name":"Lido Malibù","categoria":"Caffè","latitude":40.56124,"longitude":14.89769,"tags":["dehor"],"websiteURL":"https://www.lidomalibu.it/","phone":"+393473531643","c":5279},
+{"id":"ov-fc8b3bec40774fbb","name":"IL Fienile Agriturismo","categoria":"Ristorante","address":"Agriturismo Il Fienile, Via Lago Lucrino, 38","latitude":40.59132,"longitude":14.89407,"tags":["italiana"],"websiteURL":"https://ilfienile.eu/agriturismo","facebook":"1525260024417728","phone":"+393927535709","c":5364},
+{"id":"ov-f42a9d42276a4662","name":"Italian Style Salerno","categoria":"Ristorante","address":"Baia dei Delfini, Via Spineta, 69","latitude":40.5696,"longitude":14.89102,"tags":["italiana"],"facebook":"1453525734885302","phone":"+393280271254","c":5279},
+{"id":"ov-754f82576c584987","name":"Ristorante S Michele Pontecagnano","categoria":"Ristorante","address":"Pontecagnano Faiano 72","latitude":40.58673,"longitude":14.88009,"facebook":"285381665276744","phone":"+39089203500","c":5364},
+{"id":"ov-e519763c0daf440e","name":"Il Fienile Agriturismo","categoria":"Ristorante","address":"Via Lago Lucrino 5","latitude":40.58657,"longitude":14.88146,"websiteURL":"https://ilfienile.eu/agriturismo","phone":"+393927535709","c":5364},
+{"id":"ov-56e447f770dc40c7","name":"Heaven Ristorante Pizzeria","categoria":"Pizza","address":"Via Lago Trasimeno","latitude":40.59796,"longitude":14.86869,"facebook":"246005662172193","phone":"+393392016226","c":5364},
+{"id":"ov-39ab42eca3964548","name":"Buca 1","categoria":"Ristorante","address":"Via Lago Trasimeno, 11","latitude":40.59075,"longitude":14.876,"tags":["italiana"],"websiteURL":"http://quadrifogliovillage.it/","facebook":"105422364302511","phone":"+39089200300","c":5364},
+{"id":"ov-458fe2a834a8420e","name":"Ristorante Mediterraneo","categoria":"Ristorante","address":"Via Lago Trasimeno, 2","latitude":40.59699,"longitude":14.86942,"websiteURL":"http://www.ristorantemediterraneosalerno.it/","facebook":"997319910292452","phone":"+39089203004","c":5364},
+{"id":"ov-3c827d7574624213","name":"Lido Il Panfilo","categoria":"Ristorante","address":"Via Lago Trasimeno, 24","latitude":40.59732,"longitude":14.86912,"tags":["italiana"],"facebook":"458432517501022","phone":"+39089203323","c":5364},
+{"id":"ov-e49f2b3e73e143fa","name":"Tenuta Doria","categoria":"Gelateria","address":"Via litoranea s.p. 175","latitude":40.56697,"longitude":14.89513,"instagramHandle":"tenutadoria","websiteURL":"http://tenutadoria.com","phone":"+390828624646","c":5279}
+]

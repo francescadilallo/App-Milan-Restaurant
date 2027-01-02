@@ -1,0 +1,20 @@
+[
+{"id":"osm-n3607247211","name":"Ristorante Pizzeria da Ida","categoria":"Pizza","latitude":41.47805,"longitude":13.34034,"tags":["pizza"],"phone":"+39077565330","c":4787},
+{"id":"osm-w195091993","name":"Ristorante Pizzeria da Giotto","categoria":"Pizza","latitude":41.46881,"longitude":13.32986,"tags":["pizza"],"phone":"+39077565289","c":4787},
+{"id":"osm-w195117365","name":"PA.VE. Bar Pizzeria","categoria":"Pizza","latitude":41.46757,"longitude":13.33295,"facebook":"pave.bar.9","c":4787},
+{"id":"osm-w355133478","name":"Hosteria Pizzeria La Pineta","categoria":"Pizza","latitude":41.47916,"longitude":13.33981,"tags":["pizza"],"c":4787},
+{"id":"ov-40a90d884dbf4149","name":"Cafe Del Centro","categoria":"Bar","address":"Piazza 11 Febbraio, 1","latitude":41.4672,"longitude":13.33553,"facebook":"256977371350821","phone":"+3907751431987","c":4787},
+{"id":"ov-86a8513389c74eb0","name":"Panificio Subiaco","categoria":"Panetteria","address":"Via Aldo Moro 16","latitude":41.46545,"longitude":13.33384,"phone":"+3907751437523","c":4787},
+{"id":"ov-030f069ce7614367","name":"Pasticceria Gelateria Giuliani","categoria":"Gelateria","address":"Via Colle Cotto, 53","latitude":41.46608,"longitude":13.33012,"facebook":"513012735407128","phone":"+390775658357","c":4787},
+{"id":"ov-294856128b32473a","name":"Bar Braciola","categoria":"Bar","address":"Via Don Luigi Sturzo, 1","latitude":41.46763,"longitude":13.33281,"facebook":"327542217864312","phone":"+393934825219","c":4787},
+{"id":"ov-13436be06a734b94","name":"Ristorante Da Giotto","categoria":"Ristorante","address":"Via Farneti 1","latitude":41.46979,"longitude":13.32665,"tags":["italiana"],"phone":"+39077565289","c":4787},
+{"id":"ov-5308420742d24486","name":"Pizzeria Donghei di Filippi Fausta Lucia","categoria":"Pizza","address":"Via Fontanelle 20","latitude":41.46742,"longitude":13.33709,"tags":["pizza"],"phone":"+39077565330","c":4787},
+{"id":"osm-w178453276","name":"La Perla","categoria":"Caffè","address":"Via Prati, 15","latitude":41.46832,"longitude":13.3353,"websiteURL":"http://locator.sisal.com","facebook":"104176954262174","phone":"+390775619031","c":4787},
+{"id":"ov-abca81dac78840e2","name":"Bladar Pub","categoria":"Pub","address":"Via Pratone","latitude":41.46668,"longitude":13.33154,"facebook":"188732061267041","c":4787},
+{"id":"ov-b8d451fcee734a99","name":"Ristorante Le Fontanelle","categoria":"Ristorante","address":"Via Sant' Angelo, 10","latitude":41.47586,"longitude":13.33822,"tags":["italiana"],"websiteURL":"http://www.ristorantelefontanelle.weebly.com/","facebook":"204021129731739","phone":"+393470020508","c":4787},
+{"id":"ov-8f2b7c4d27474bdd","name":"Bar 5","categoria":"Bar","address":"Viale S. Rocco, 17","latitude":41.46653,"longitude":13.33521,"websiteURL":"http://www.viviamaseno.it/item/bar-5","facebook":"1520514864666524","phone":"+390775658200","c":4787},
+{"id":"ov-db258ce90a894f66","name":"Gelateria Pucci Pink","categoria":"Gelateria","address":"Viale S. Rocco, 23","latitude":41.46615,"longitude":13.33506,"facebook":"250838688927904","phone":"+393471246858","c":4787},
+{"id":"ov-b591cf9350064686","name":"Pizzeria Regina Camilla","categoria":"Pizza","address":"Viale San Rocco, 26","latitude":41.46869,"longitude":13.33495,"tags":["pizza"],"facebook":"353156021906231","phone":"+3907751362489","c":4787},
+{"id":"ov-ea67bfb53fbe4f7a","name":"Prohibition Wine Enoteca","categoria":"Vineria","address":"Viale San Rocco, 7","latitude":41.46531,"longitude":13.33228,"facebook":"108813602137657","phone":"+393316100775","c":4787},
+{"id":"ov-58578612f6d142ab","name":"BAR Centrale","categoria":"Bar","address":"Viale Umberto Iº, 4","latitude":41.46785,"longitude":13.33557,"facebook":"1826981467593040","phone":"+393317431935","c":4787}
+]

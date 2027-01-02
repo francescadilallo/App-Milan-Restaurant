@@ -1,0 +1,9 @@
+[
+{"id":"osm-n1887456001","name":"Il Ristoro","categoria":"Ristorante","latitude":40.71818,"longitude":9.097,"c":7602},
+{"id":"ov-1c8df4d8a6444871","name":"Bar Italy","categoria":"Bar","address":"Corso Umberto, 51","latitude":40.71847,"longitude":9.09896,"facebook":"168692470347624","c":7602},
+{"id":"ov-4f9fc4c9f32042c3","name":"Agriturismo Sa Pigalva","categoria":"Ristorante","address":"Loc. Sa Pigalva","latitude":40.7226,"longitude":9.01384,"instagramHandle":"sapigalva","websiteURL":"http://www.agriturismosapigalva.com/","facebook":"373219826138994","phone":"+393804162406","c":7579},
+{"id":"osm-n6449034662","name":"Il Nuraghe del lago Coghinas","categoria":"Ristorante","address":"Località Lago Coghinas","latitude":40.75964,"longitude":9.08512,"facebook":"989417241263481","c":7602},
+{"id":"ov-acca458384d14d7c","name":"Jaga E Luna","categoria":"Ristorante","address":"Sp2","latitude":40.75732,"longitude":9.00878,"tags":["italiana"],"facebook":"394546817717316","phone":"+393346216008","c":7579},
+{"id":"ov-df07a1f2ebb645cb","name":"SnakBar Rocce Fiorite di budroni Claudio e Lucia","categoria":"Bar","address":"Via Roma, 15","latitude":40.71933,"longitude":9.09938,"facebook":"526486727552121","phone":"+393490688274","c":7602},
+{"id":"ov-bc4cb66bd81f4d00","name":"Trattoria Pes","categoria":"Osteria","address":"Via Umberto I 83","latitude":40.71822,"longitude":9.09672,"tags":["italiana"],"phone":"+393407168796","c":7602}
+]

@@ -1,0 +1,22 @@
+[
+{"id":"osm-n4401627449","name":"Seeber","categoria":"Panetteria","latitude":46.85911,"longitude":12.09968,"hours":["07:00-12:00,15:30-18:00","07:00-12:00,15:30-18:00","07:00-12:00,15:30-18:00","07:00-12:00,15:30-18:00","07:00-12:00,15:30-18:00","07:00-12:00,15:30-18:00",null],"c":2713},
+{"id":"osm-w426148513","name":"Pyramidencafe","categoria":"Ristorante","address":"Schießstandweg - Via Schiesstand 2","latitude":46.815,"longitude":12.00566,"tags":["regionale","caffetteria","gelato","dehor"],"websiteURL":"https://www.pyramidencafe.it","facebook":"150832575123858","phone":"+390474401371","hours":["09:30-18:00","09:30-18:00",null,null,"09:30-18:00","09:30-18:00","09:30-18:00"],"c":2705},
+{"id":"osm-n4394727300","name":"Hofschänke","categoria":"Ristorante","latitude":46.83898,"longitude":12.09488,"c":2713},
+{"id":"osm-n6633318301","name":"Hofstatt Alm","categoria":"Ristorante","latitude":46.82402,"longitude":12.09655,"tags":["regionale","dehor"],"websiteURL":"https://www.hofstatt-alm.com/","phone":"+393400596718","c":2713},
+{"id":"osm-n921277894","name":"Schönblick","categoria":"Ristorante","latitude":46.80136,"longitude":12.00244,"c":2705},
+{"id":"osm-w117489696","name":"Kumpflalm","categoria":"Ristorante","latitude":46.85886,"longitude":12.08693,"c":2713},
+{"id":"osm-w123752609","name":"Lercheralm – Malga Lercher","categoria":"Ristorante","latitude":46.83096,"longitude":12.03158,"tags":["regionale","dehor"],"c":2705},
+{"id":"osm-w139112434","name":"Huberalm - Malga Huber","categoria":"Ristorante","latitude":46.86734,"longitude":12.0297,"c":2676},
+{"id":"osm-w345747874","name":"Tesselberghütte","categoria":"Ristorante","latitude":46.84049,"longitude":12.01756,"c":2676},
+{"id":"osm-w431864281","name":"Malga Gönner Alm","categoria":"Ristorante","latitude":46.81484,"longitude":12.0269,"tags":["regionale","dehor"],"instagramHandle":"gonneralm","websiteURL":"https://www.goenneralm.com/","hoursText":"Jun - Oct: Fr-We 09:00-17:00; PH off","c":2705},
+{"id":"osm-w674515275","name":"Grente Alm","categoria":"Ristorante","latitude":46.84567,"longitude":12.0689,"c":2713},
+{"id":"ov-49846452f33d4f76","name":"Malga Kumpfler","categoria":"Ristorante","address":"Anterselva di Sotto, 6A","latitude":46.83202,"longitude":12.08538,"facebook":"804228326614602","phone":"+390474492197","c":2713},
+{"id":"osm-w674515278","name":"Grentealm","categoria":"Ristorante","address":"Antholz Niedertal 33","latitude":46.8451,"longitude":12.06867,"facebook":"830638517042553","phone":"+393491370220","c":2713},
+{"id":"ov-9e67221786ba4c94","name":"Sankt Walburg • Café & Apartments","categoria":"Caffè","address":"Antholz Niedertal, 11A","latitude":46.83192,"longitude":12.08872,"instagramHandle":"sanktwalburg","websiteURL":"http://www.sanktwalburg.com/","facebook":"147229208623492","phone":"+390474492180","c":2713},
+{"id":"ov-da024a50103c4724","name":"Bergeralm Antholz-Mittertal","categoria":"Ristorante","address":"Bergeralm","latitude":46.84367,"longitude":12.08692,"instagramHandle":"bergerhof_antholz","websiteURL":"http://www.bergerhof.it/","facebook":"239239146689918","phone":"+393455949542","c":2713},
+{"id":"ov-91574f503d3f418a","name":"Dorfmüllerhof","categoria":"Ristorante","address":"Località Dörfl, 8","latitude":46.83899,"longitude":12.09481,"instagramHandle":"dorfmilla.antholz","websiteURL":"http://www.dorfmilla.it/","facebook":"599801056827535","phone":"+390474492165","c":2713},
+{"id":"ov-dcc07353a27b40d2","name":"Gönneralm","categoria":"Ristorante","address":"Oberwielenbach","latitude":46.81537,"longitude":12.00025,"instagramHandle":"gonneralm","websiteURL":"http://www.goenneralm.com/","facebook":"273182259492523","phone":"+393479876876","c":2705},
+{"id":"osm-n4401627447","name":"Restaurant Pizzeria Anger","categoria":"Pizza","address":"St.-Georg-Straße - Via St. Georg 16a","latitude":46.8592,"longitude":12.09997,"tags":["pizza"],"facebook":"450968375694926","phone":"+390474492333","c":2713},
+{"id":"osm-n4401627452","name":"Cafè Egger","categoria":"Caffè","address":"St.-Georg-Straße, 19","latitude":46.85971,"longitude":12.09995,"facebook":"411665675550623","phone":"+393400596718","c":2713},
+{"id":"osm-w361609096","name":"Haidacheralm – Malga Haidacher","categoria":"Ristorante","address":"Valle di","latitude":46.85278,"longitude":12.04917,"tags":["dehor"],"facebook":"166172440118863","phone":"+393480826923","c":2705}
+]

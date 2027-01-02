@@ -1,0 +1,14 @@
+[
+{"id":"osm-n3005348281","name":"Ai Laghetti","categoria":"Ristorante","latitude":40.55013,"longitude":16.32814,"c":6183},
+{"id":"ov-7f7b6612da2e4b0e","name":"Pasticceria Nonna Margherita","categoria":"Gelateria","latitude":40.5167,"longitude":16.3167,"facebook":"598670873478959","phone":"+390835673260","c":6183},
+{"id":"ov-96b03b4c75394e4c","name":"Tenuta Lunoa","categoria":"Ristorante","address":"Contrada Arenacchia 1","latitude":40.52802,"longitude":16.31695,"instagramHandle":"tenutalunoa","websiteURL":"https://tenutalunoa.it/","phone":"+393714240036","c":6183},
+{"id":"ov-b1fca55e94f4457b","name":"Koco Club","categoria":"Bar","address":"Contrada Arenacchia, 1","latitude":40.54179,"longitude":16.31337,"facebook":"392674337273466","phone":"+393717606299","c":6183},
+{"id":"ov-0964eb4a90774daa","name":"Cryptulae Pub Pizzeria","categoria":"Pizza","address":"Largo San Rocco 1","latitude":40.59857,"longitude":16.38633,"phone":"+393497651206","c":6171},
+{"id":"ov-45b4c5c7c7ad4060","name":"Bar Orange","categoria":"Caffè","address":"Piazza San Rocco","latitude":40.52599,"longitude":16.31926,"facebook":"684511371626945","phone":"+3908351974168","c":6183},
+{"id":"ov-d977cc4cc24f4c42","name":"Graziano Iunco","categoria":"Pizza","address":"Piazza San Rocco, 1","latitude":40.52582,"longitude":16.31894,"tags":["pizza"],"facebook":"356626164201195","phone":"+393480343789","c":6183},
+{"id":"ov-774855f072ca466a","name":"Panificio di Branco Maria Giuseppa","categoria":"Panetteria","address":"Rione Case Popolari 20","latitude":40.52668,"longitude":16.32169,"phone":"+390835673029","c":6183},
+{"id":"ov-2c46a6266d334d41","name":"Clavin Pub","categoria":"Pub","address":"Via Regina Margherita, 77","latitude":40.5255,"longitude":16.31868,"facebook":"244130988990015","phone":"+393482420647","c":6183},
+{"id":"ov-bc52e6f50c3b4179","name":"Pasticceria Nonna Margherita","categoria":"Gelateria","address":"Via Regina Margherita, 77","latitude":40.52627,"longitude":16.31972,"facebook":"598670873478959","phone":"+390835673260","c":6183},
+{"id":"ov-83f7b835db144204","name":"Pasticceria Lisanti","categoria":"Pasticceria","address":"Via San Rocco 20","latitude":40.52647,"longitude":16.31934,"websiteURL":"https://pasticcerialisanti.it/","phone":"+393295862722","c":6183},
+{"id":"ov-63a33416d39846e7","name":"VikyAnn","categoria":"Ristorante","address":"Viale della Resistenza, 203","latitude":40.59705,"longitude":16.38987,"tags":["italiana"],"facebook":"1657497937857642","phone":"+393389683489","c":6171}
+]

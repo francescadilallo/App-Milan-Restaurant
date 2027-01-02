@@ -1,0 +1,8 @@
+[
+{"id":"osm-n13227695328","name":"Il Molino","categoria":"Ristorante","latitude":43.8955,"longitude":11.84451,"c":3947},
+{"id":"osm-n766729722","name":"Palazzo Giovannetti","categoria":"Ristorante","latitude":43.88612,"longitude":11.83608,"tags":["regionale"],"c":3923},
+{"id":"ov-b76a63ac8f3f4dca","name":"Chiosco \"La terrazza sul Lago\" presso la diga di Ridracoli","categoria":"Bar","latitude":43.88665,"longitude":11.83661,"websiteURL":"http://www.coopfaredelbene.it/","facebook":"733676013440448","phone":"+393381599077","c":3923},
+{"id":"ov-581515047d6a4c2e","name":"Chioschetto di Poggio","categoria":"Bar","address":"Poggio alla lastra","latitude":43.84942,"longitude":11.89759,"instagramHandle":"chioschettodipoggio","websiteURL":"https://www.trappisa.it/chiosco","facebook":"110787768385360","phone":"+393516215723","c":3923},
+{"id":"ov-5d60477851c4418a","name":"Il Mulino","categoria":"Ristorante","address":"Sp112","latitude":43.89538,"longitude":11.84452,"facebook":"445566782898188","phone":"+390543971221","c":3947},
+{"id":"osm-w297564948","name":"Ristorante Il Capanno","categoria":"Ristorante","address":"Via Fangacci 1","latitude":43.80072,"longitude":11.86716,"facebook":"ristoranteilcapannobadiaprataglia","phone":"0575559437","c":4331}
+]

@@ -1,0 +1,18 @@
+[
+{"id":"ov-08957c39db124258","name":"Phi Ghi Bar","categoria":"Bar","address":"via Brada, 11","latitude":44.8377,"longitude":9.32787,"websiteURL":"http://phi-ghi-bar.poi.place","facebook":"1422398014673231","phone":"+393493513785","c":2402,"hours":["08:00-24:00","08:00-24:00","08:00-24:00","08:00-14:00","17:00-01:00","08:00-03:30","08:00-24:00"],"hoursFrom":"site"},
+{"id":"osm-n3648941078","name":"Ristorante Penice","categoria":"Ristorante","latitude":44.80491,"longitude":9.32433,"tags":["italiana"],"phone":"+390383580065","c":2402},
+{"id":"osm-n3658864589","name":"Ristorante Bar Alpe","categoria":"Ristorante","latitude":44.80821,"longitude":9.32338,"c":2402},
+{"id":"osm-n3675103686","name":"Bar Ristoro Pietra Corva","categoria":"Caffè","latitude":44.82536,"longitude":9.35285,"c":2402},
+{"id":"osm-n4569127272","name":"Arcobaleno","categoria":"Bar","latitude":44.85753,"longitude":9.38672,"c":3695},
+{"id":"osm-w364939010","name":"Pizzeria","categoria":"Pizza","latitude":44.83594,"longitude":9.32571,"c":2402},
+{"id":"ov-19cc1eb85c0844a6","name":"Ristorante Bar Quattro Venti","categoria":"Bar","address":"Località Diga Molato Trebecco 1","latitude":44.89514,"longitude":9.30261,"phone":"+390523990169","c":3695},
+{"id":"ov-2c0ea549731e4667","name":"Al Mulino","categoria":"Pizza","address":"Località Molino Reguzzi 2","latitude":44.89788,"longitude":9.34384,"tags":["pizza"],"websiteURL":"http://www.al-mulino.it","phone":"+390523990196","c":3695},
+{"id":"osm-w184383808","name":"Chalet della volpe","categoria":"Ristorante","address":"Località Sassi Neri","latitude":44.8055,"longitude":9.35138,"tags":["italiana","dehor"],"websiteURL":"http://turismo.provincia.piacenza.it/it/ospitalita/dove-dormire/alberghi-2-stelle/item/chalet-della-volpe.html","facebook":"328098154032880","phone":"+393200375244","c":3654},
+{"id":"ov-caaa4b49f48944a7","name":"Panificio Provendola di Provendola Patrizia","categoria":"Ristorante","address":"Piazza Castello, 2","latitude":44.83772,"longitude":9.3283,"phone":"+390383580425","c":2402},
+{"id":"ov-86dacc21b67b4616","name":"Trattoria Alpina","categoria":"Osteria","address":"Sp70, 16","latitude":44.8424,"longitude":9.3751,"facebook":"253861281297334","phone":"+390523999116","c":3695},
+{"id":"ov-c32b630b9d5a4e34","name":"Hotel Penice","categoria":"Ristorante","address":"Via Casa Piazza 15","latitude":44.80706,"longitude":9.32152,"instagramHandle":"ristorantepenice","websiteURL":"http://www.albergopenice.it/","phone":"+390383580065","c":2402},
+{"id":"ov-9cfe5db1e6444ed4","name":"Ristorante La Colombina","categoria":"Ristorante","address":"Via Cesare Battisti, 11","latitude":44.87556,"longitude":9.3846,"phone":"+390523999127","c":3695},
+{"id":"ov-0e84c44eb1a040c0","name":"Albergo Ristorante Del Pino","categoria":"Ristorante","address":"Via Fontana 22","latitude":44.84335,"longitude":9.37524,"websiteURL":"http://www.hotelalbergodelpino.it","phone":"+390523939215","c":3695},
+{"id":"ov-4beeb81be7834756","name":"GiardinoAlpino","categoria":"Ristorante","address":"Via Fr Pozzallo","latitude":44.8411,"longitude":9.33196,"facebook":"115129538198737","phone":"+3903831970527","c":2402},
+{"id":"ov-2db22307f0014641","name":"La Nuova Usta","categoria":"Ristorante","address":"Via Roma, 2","latitude":44.87582,"longitude":9.38372,"facebook":"106469459219644","phone":"+390523999484","c":3695}
+]

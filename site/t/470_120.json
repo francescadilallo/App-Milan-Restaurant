@@ -1,0 +1,10 @@
+[
+{"id":"osm-n10792425609","name":"Bühelwirt","categoria":"Ristorante","latitude":47.00963,"longitude":12.013,"tags":["regionale","dehor","accessibile"],"c":2748},
+{"id":"osm-n472201994","name":"Waldneralm","categoria":"Ristorante","latitude":47.04655,"longitude":12.093,"c":2710},
+{"id":"osm-n7856622449","name":"Café Bäck","categoria":"Panetteria","latitude":47.01092,"longitude":12.01983,"tags":["accessibile"],"c":2748},
+{"id":"osm-w137238543","name":"Malga Steger","categoria":"Ristorante","latitude":47.02382,"longitude":12.09711,"tags":["regionale"],"instagramHandle":"ahrntal_valleaurina","websiteURL":"https://www.ahrntal.com/de/genuss/essen-trinken/huetten-und-almen/rid-8DDF5D1E838741DA90A6260F9A0E16E9-stegeralm.html","c":2710},
+{"id":"osm-w359400785","name":"Hollenzalm","categoria":"Ristorante","latitude":47.03198,"longitude":12.00539,"c":2748},
+{"id":"osm-n4372458945","name":"Kreuzwirt","categoria":"Ristorante","address":"Ahrner Straße - Via Aurina","latitude":47.00462,"longitude":12.00421,"facebook":"699968950353203","phone":"+390474652144","c":2748},
+{"id":"osm-w136726384","name":"Gasthof Garber","categoria":"Ristorante","address":"St. Jakob, Hauptstraße, 35","latitude":47.01092,"longitude":12.01834,"tags":["regionale"],"websiteURL":"https://www.garber.it/","facebook":"419490581490035","phone":"+390474650133","c":2748},
+{"id":"ov-304638d794a84552","name":"Bäckerei Kordiler","categoria":"Panetteria","address":"St. Peter, 92","latitude":47.01639,"longitude":12.02919,"facebook":"101985865268607","phone":"+390474650230","c":2748}
+]

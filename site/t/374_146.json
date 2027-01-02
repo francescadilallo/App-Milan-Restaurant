@@ -1,0 +1,19 @@
+[
+{"id":"osm-n10695896979","name":"Zza Razia","categoria":"Caffè","latitude":37.46719,"longitude":14.64606,"c":6830},
+{"id":"osm-n10695896980","name":"Bar Tabacchi Santamaria","categoria":"Caffè","latitude":37.47335,"longitude":14.66906,"c":6830},
+{"id":"osm-n10695897001","name":"Drago","categoria":"Pasticceria","latitude":37.47563,"longitude":14.65118,"c":6830},
+{"id":"osm-n10695897272","name":"Chiosco Charleston","categoria":"Street Food","latitude":37.49676,"longitude":14.63449,"c":6830},
+{"id":"osm-n10698455586","name":"Romeo","categoria":"Ristorante","latitude":37.47316,"longitude":14.67091,"c":6830},
+{"id":"osm-n10710768793","name":"Panineria da Matteo","categoria":"Street Food","latitude":37.49419,"longitude":14.65291,"c":6830},
+{"id":"osm-n10710768893","name":"Bar Centrale","categoria":"Caffè","latitude":37.49449,"longitude":14.64691,"c":6830},
+{"id":"osm-w260939651","name":"Mungibeddu","categoria":"Ristorante","latitude":37.49458,"longitude":14.64492,"phone":"+393792671092","c":6830},
+{"id":"ov-b55def4e23e747b6","name":"Bar Carrubbo","categoria":"Bar","latitude":37.4971,"longitude":14.63372,"facebook":"1908994946035744","c":6830},
+{"id":"ov-6e43a11f7d684178","name":"NdÒ ZÙ Pippu","categoria":"Bar","address":"Piazza S. D’acquisto","latitude":37.4924,"longitude":14.63305,"facebook":"116383344743078","phone":"+393425091918","c":6830},
+{"id":"ov-eee6aa6df90b485d","name":"Ndó Zú Pippu","categoria":"Street Food","address":"Piazza Salvo D'Acquisto, 24","latitude":37.49673,"longitude":14.63449,"facebook":"106094005800235","phone":"+393425091918","c":6830},
+{"id":"osm-w1150305125","name":"Chiosco Bar L'Esagono","categoria":"Caffè","address":"Via Caporale Pennisi, 11","latitude":37.47762,"longitude":14.65102,"facebook":"547174958746636","c":6830},
+{"id":"osm-w1151085872","name":"Movida","categoria":"Bar","address":"Via Giuseppe Garibaldi, 4","latitude":37.49625,"longitude":14.64363,"facebook":"855643567876768","phone":"+393208405318","c":6830},
+{"id":"osm-n10710768925","name":"Bar Di Dio","categoria":"Caffè","address":"Via Giuseppe Garibaldi, 59","latitude":37.49506,"longitude":14.64627,"facebook":"272940119762616","phone":"+39095661145","c":6830},
+{"id":"ov-776e8aa8a9334954","name":"La Ginestra","categoria":"Pizza","address":"Via Roma, 193","latitude":37.49604,"longitude":14.6562,"tags":["pizza"],"facebook":"404865152936474","phone":"+39095661474","c":6830},
+{"id":"ov-eaf56b0fc6e5407a","name":"Facepizza Da Nino","categoria":"Ristorante","address":"Via Roma, 78","latitude":37.49448,"longitude":14.65029,"facebook":"1684986281792630","phone":"+393713523252","c":6830},
+{"id":"osm-n10700744726","name":"Bar Spina","categoria":"Caffè","address":"Via Trieste, 11","latitude":37.47576,"longitude":14.65176,"facebook":"634100269793300","phone":"+393295884370","c":6830}
+]

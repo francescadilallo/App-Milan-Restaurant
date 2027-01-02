@@ -1,0 +1,22 @@
+[
+{"id":"osm-n13971785337","name":"Bar Onano","categoria":"Caffè","latitude":39.96014,"longitude":9.18425,"c":7614},
+{"id":"osm-n13972286317","name":"Su Tzilleri de Su Poeta","categoria":"Caffè","latitude":39.95647,"longitude":9.19709,"c":7611},
+{"id":"osm-n13972286324","name":"Torronificio Maxia","categoria":"Pasticceria","latitude":39.9571,"longitude":9.19017,"c":7611},
+{"id":"osm-w296562652","name":"Agriturismo Canale Figu","categoria":"Ristorante","latitude":39.98199,"longitude":9.18717,"c":7614},
+{"id":"ov-1924b209017d4c9d","name":"Agriturismo Aradoni' di Antonello Mameli Manca","categoria":"Ristorante","address":"Agriturismo Aradoni'","latitude":39.95393,"longitude":9.19819,"facebook":"1154278737995148","phone":"+393663880901","c":7611},
+{"id":"osm-n13225497154","name":"Bar Su Zurru","categoria":"Caffè","address":"Corso Umberto 135","latitude":39.95455,"longitude":9.19858,"websiteURL":"http://www.sisal.com","phone":"+3907841947180","c":7611},
+{"id":"osm-n9950812016","name":"S'Iscriscione","categoria":"Ristorante","address":"Corso Umberto 31","latitude":39.9592,"longitude":9.19754,"facebook":"Bar-Pizzeria-Ristorante-SIscriscione-149383691749197","phone":"+393332879824","c":7611},
+{"id":"osm-n13971785336","name":"Ristorante Pizzeria Bigna 'e Carru","categoria":"Pizza","address":"P.za Repubblica","latitude":39.96108,"longitude":9.18443,"tags":["pizza"],"facebook":"403744540480876","phone":"+393477524570","c":7614},
+{"id":"ov-06dded7cf2a84d64","name":"Bar Daga","categoria":"Bar","address":"Via A. Arangino, 2","latitude":39.95574,"longitude":9.19705,"facebook":"393987137323459","phone":"+393332491449","c":7611},
+{"id":"ov-94665bc37fa44422","name":"Dolciaria Arangino","categoria":"Panetteria","address":"Via IV Novembre, 70","latitude":39.96402,"longitude":9.18436,"facebook":"442255589266971","phone":"+390784629681","c":7614},
+{"id":"ov-baff94f906fd4d66","name":"Barbagia Ospitale","categoria":"Caffè","address":"Via Roma 40","latitude":39.95771,"longitude":9.18226,"websiteURL":"http://www.barbagiaospitale.com/","phone":"+393467402408","c":7614},
+{"id":"osm-n13208647549","name":"Bar Centrale","categoria":"Caffè","address":"Via Roma 5","latitude":39.96085,"longitude":9.18456,"phone":"+390784443608","c":7614},
+{"id":"ov-e20c6bb71e134132","name":"Sa Cocoi","categoria":"Panetteria","address":"Via Roma, 109","latitude":39.95824,"longitude":9.18317,"facebook":"524478084308743","phone":"+393337974078","c":7614},
+{"id":"osm-n13228116958","name":"Caffè Centrale","categoria":"Caffè","address":"Via Umberto I, 63","latitude":39.9136,"longitude":9.18507,"facebook":"1562750767317356","phone":"+390784625810","c":7624},
+{"id":"ov-479ac34a654d4b3d","name":"La Perla Nera Gadoni","categoria":"Bar","address":"Via Umberto I, 88","latitude":39.91238,"longitude":9.18463,"facebook":"179234105910377","c":7624},
+{"id":"osm-n13208647520","name":"Garden Bar","categoria":"Caffè","address":"Viale 4 Novembre, 1","latitude":39.96381,"longitude":9.18437,"facebook":"2431326680421143","phone":"+390784629951","c":7614},
+{"id":"ov-4556acf9b6504f74","name":"Abis Sardegna","categoria":"Panetteria","address":"Viale Europa, 73","latitude":39.91069,"longitude":9.18658,"websiteURL":"http://abissardegna.it/","facebook":"789498927820482","phone":"+393402427940","c":7624},
+{"id":"ov-17406cef153d4820","name":"Bar - Pizzeria - Ristorante Da Daddo","categoria":"Pizza","address":"Viale John Fitzgerald Kennedy 14","latitude":39.95759,"longitude":9.18397,"tags":["pizza"],"phone":"+393889289649","c":7614},
+{"id":"ov-8b6ac6a875d44940","name":"Ristorante Pizzeria da Daddo","categoria":"Pizza","address":"Viale Kennedy, 14","latitude":39.95299,"longitude":9.19674,"tags":["italiana"],"facebook":"380191342063362","phone":"+393889289649","c":7611},
+{"id":"ov-e31727aff24f4b55","name":"Sabores Antigos","categoria":"Panetteria","address":"Vico La Marmora, 3","latitude":39.96098,"longitude":9.18471,"facebook":"106694442747072","phone":"+390784628036","c":7614}
+]

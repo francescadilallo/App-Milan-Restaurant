@@ -1,0 +1,21 @@
+[
+{"id":"osm-n12330980138","name":"Agriturismo Nonna Maria","categoria":"Ristorante","address":"Contrada Masticosa","latitude":40.00774,"longitude":16.482,"instagramHandle":"agriturismononnamaria","websiteURL":"http://agriturismononnamaria.eatbu.com/","facebook":"agriturismo.nonnamaria","phone":"+393477950565","hours":["12:00-15:00,19:00-24:00","12:00-15:00,19:00-24:00","12:00-15:00,19:00-24:00","12:00-15:00,19:00-24:00",null,null,null],"c":6221},
+{"id":"osm-n12372392975","name":"Solito Posto","categoria":"Bar","latitude":40.01454,"longitude":16.40341,"instagramHandle":"solitoposto.farneta","c":6221},
+{"id":"osm-n13910490382","name":"Bar K2","categoria":"Caffè","latitude":40.05412,"longitude":16.44631,"c":6275},
+{"id":"ov-677625bfc42b4ddc","name":"Agriturismo Cervinace","categoria":"Ristorante","address":"Contrada Cervinace, 4","latitude":40.03659,"longitude":16.45851,"facebook":"771252759580565","phone":"+393479137756","c":6275},
+{"id":"ov-5185d31161fc42e2","name":"Agriturismo Antico Casale","categoria":"Ristorante","address":"Contrada Santa Marina, 7","latitude":40.0932,"longitude":16.43102,"facebook":"286344491495973","phone":"+393493723198","c":6275},
+{"id":"osm-n13910759999","name":"Bar D'Angelo","categoria":"Caffè","address":"Corso Niccola Giannettasio, 53","latitude":40.05288,"longitude":16.44815,"websiteURL":"http://negozi.sisal.com/punto-vendita/oriolo-via-giannettasio-53-bar-d-angelo","facebook":"479920905509616","phone":"+390981931063","c":6275},
+{"id":"osm-n13910227573","name":"Ristorante La Tavernetta","categoria":"Ristorante","address":"Via Pietro Toscani, 37","latitude":40.05312,"longitude":16.44753,"facebook":"384742395050299","phone":"+393773649659","c":6275},
+{"id":"ov-1be23aead9d04c66","name":"Pizzeria A.Corrado","categoria":"Pizza","address":"Via Pietro Toscano 104","latitude":40.05318,"longitude":16.44476,"tags":["pizza"],"websiteURL":"http://locator.sisal.com","phone":"+390981931498","c":6275},
+{"id":"osm-n13910331818","name":"Bar del Corso","categoria":"Caffè","address":"Via Roma 144","latitude":40.05295,"longitude":16.44672,"phone":"+393477950565","c":6275},
+{"id":"osm-n13808576099","name":"Fornaio \"Pane di Spagna\"","categoria":"Panetteria","address":"Via Roma 206","latitude":40.05187,"longitude":16.44386,"c":6275},
+{"id":"osm-n13808543003","name":"Trattoria \"Da Antonio\"","categoria":"Osteria","address":"Via Roma 214","latitude":40.05177,"longitude":16.4443,"phone":"+393792276519","c":6275},
+{"id":"ov-adf13b345e384db2","name":"Cantuccio Bar","categoria":"Bar","address":"Via Roma, 151","latitude":40.05281,"longitude":16.44414,"facebook":"2265354267024560","c":6275},
+{"id":"ov-14315a35cd29490c","name":"Trattoria Bar Sport","categoria":"Osteria","address":"Via Roma, 214","latitude":40.05173,"longitude":16.44435,"tags":["italiana"],"facebook":"731423576908453","phone":"+393792276519","c":6275},
+{"id":"ov-8958d424bf1b45cd","name":"Bar 900","categoria":"Bar","address":"Via Roma, 37","latitude":40.05182,"longitude":16.44874,"facebook":"1542649596029931","phone":"+390981931007","c":6275},
+{"id":"ov-cbfa1b8506334103","name":"Al Piccolo","categoria":"Pub","address":"Via Roma, 73","latitude":40.05265,"longitude":16.44709,"facebook":"447752082054862","phone":"+393889791014","c":6275},
+{"id":"ov-fa9c2d9cb3db4a49","name":"GATTO MATTO Birreria piadineria","categoria":"Bar","address":"Vico Dell'Olmo","latitude":40.05164,"longitude":16.44838,"facebook":"1625005654453584","c":6275},
+{"id":"ov-ed02bbd8a9c2426d","name":"Pub Gatto Matto","categoria":"Pub","address":"Vico I dell'Olmo, 3","latitude":40.05147,"longitude":16.44858,"facebook":"1625005654453584","c":6275},
+{"id":"ov-acff81f892964c67","name":"Bottega del Gelato Artigianale","categoria":"Ristorante","address":"Vico II dell'Olmo, 10","latitude":40.05148,"longitude":16.44856,"facebook":"310176745820221","c":6275},
+{"id":"ov-785c3928f3c44961","name":"Taverna DEL Borgo\"","categoria":"Ristorante","address":"Vico Terzo Portella, 6","latitude":40.05066,"longitude":16.44998,"facebook":"1727571857531958","phone":"+393473137583","c":6275}
+]

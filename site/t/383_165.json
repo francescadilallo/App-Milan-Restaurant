@@ -1,0 +1,14 @@
+[
+{"id":"osm-w1409685903","name":"Controcorrente","categoria":"Hamburgheria","address":"Via Nazionale snc","latitude":38.38281,"longitude":16.52178,"tags":["burger","dehor"],"hours":["00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00"],"holidayHours":"00:00-24:00","c":6484},
+{"id":"osm-n1813992358","name":"Lido Snake","categoria":"Ristorante","latitude":38.38898,"longitude":16.52839,"tags":["italiana"],"c":6484},
+{"id":"osm-n1842288853","name":"Bar Pasticceria","categoria":"Pasticceria","latitude":38.37968,"longitude":16.51795,"tags":["dehor"],"c":6484},
+{"id":"osm-w170001318","name":"Universal","categoria":"Ristorante","latitude":38.38789,"longitude":16.52521,"tags":["italiana"],"c":6484},
+{"id":"osm-w170246101","name":"Lido Keros","categoria":"Ristorante","latitude":38.38688,"longitude":16.52755,"tags":["italiana"],"c":6484},
+{"id":"ov-b1a8ef8e09a442d1","name":"Lido Al Mare - Ristorante Pizzeria","categoria":"Pizza","address":"Strada Statale 106","latitude":38.39291,"longitude":16.53316,"tags":["italiana"],"phone":"+393493812852","c":6484},
+{"id":"ov-653e32b6e0e04513","name":"Agriturismo A Lanterna","categoria":"Ristorante","address":"Strada Statale Jonica","latitude":38.38878,"longitude":16.52821,"instagramHandle":"agriturismoalanterna","websiteURL":"http://www.alanterna.it/","phone":"+393332300824","c":6484},
+{"id":"osm-n1811515504","name":"L'oasi","categoria":"Caffè","address":"Via Lorenzo Milani, 5","latitude":38.39028,"longitude":16.52295,"facebook":"334333340688657","phone":"+390964770020","c":6484},
+{"id":"osm-n1812914013","name":"Agora","categoria":"Caffè","address":"Via Nazionale","latitude":38.38883,"longitude":16.52835,"facebook":"196313053827549","phone":"+393409548678","c":6484},
+{"id":"osm-w169974619","name":"Hotel Federica","categoria":"Ristorante","address":"Via Nazionale","latitude":38.3916,"longitude":16.53203,"c":6484},
+{"id":"ov-95b2eed9705048e7","name":"Arsimi Shop - Pasticceria Artigianale","categoria":"Gelateria","address":"Via Nazionale","latitude":38.37983,"longitude":16.51806,"facebook":"109168444711552","phone":"+393501546355","c":6484},
+{"id":"ov-fa363ed22f5e4f5d","name":"La Terrazza","categoria":"Ristorante","address":"Via Nazionale","latitude":38.38878,"longitude":16.52821,"tags":["italiana"],"websiteURL":"http://www.ristorantelaterrazzagerace.it","phone":"+393408171060","c":6484}
+]

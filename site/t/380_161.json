@@ -1,0 +1,23 @@
+[
+{"id":"osm-n12685120705","name":"Lo Re","categoria":"Pizza","latitude":38.09223,"longitude":16.15078,"tags":["pizza"],"c":6429},
+{"id":"osm-n1763602937","name":"Bar-Tabacchi","categoria":"Bar","latitude":38.08169,"longitude":16.12328,"c":6429},
+{"id":"osm-n1763660228","name":"Bar-Tabacchi Stazione","categoria":"Bar","latitude":38.08919,"longitude":16.1531,"c":6429},
+{"id":"ov-a74ab9db79b348b9","name":"Stazione di Ferruzzano","categoria":"Caffè","latitude":38.01633,"longitude":16.1345,"facebook":"394711890728709","c":6453},
+{"id":"ov-74d54141c42a4ad4","name":"Bar Pasticceria Gelateria Imperial","categoria":"Gelateria","address":"Africo 78","latitude":38.05045,"longitude":16.13599,"facebook":"350715805704378","c":6421},
+{"id":"ov-5014645d407f436b","name":"Bar F.lli Canturi","categoria":"Bar","address":"P.zza Marconi","latitude":38.08789,"longitude":16.15252,"facebook":"158928044289010","phone":"+390964911928","c":6429},
+{"id":"ov-6742b6511e5e4cfd","name":"Fratelli Modafferi","categoria":"Caffè","address":"Piazza Guglielmo Marconi, 2","latitude":38.08773,"longitude":16.15248,"facebook":"342025763241707","phone":"+390964911539","c":6429},
+{"id":"ov-26e4ffeb6d254586","name":"Yogorino","categoria":"Gelateria","address":"Piazza Guglielmo Marconi, 7","latitude":38.08802,"longitude":16.15262,"instagramHandle":"yogorino.official","websiteURL":"http://www.yogorino.it/","facebook":"1593555760926001","c":6429},
+{"id":"ov-8063a5fcf9f546b2","name":"La Ruota pizzeria","categoria":"Pizza","address":"Via Cristoforo Colombo 41","latitude":38.09283,"longitude":16.1539,"tags":["pizza"],"phone":"+393485827095","c":6429},
+{"id":"ov-4c8da49517cc49e6","name":"Pasticceria La Dolce Arte","categoria":"Gelateria","address":"Via Ex Statale 106 18","latitude":38.09228,"longitude":16.1538,"phone":"+390963265832","c":6429},
+{"id":"ov-065fb66ec4714570","name":"Ristorante Pizzeria da Cesare Bianco-RC","categoria":"Pizza","address":"Via Ex Statale 106, 34","latitude":38.08191,"longitude":16.14581,"facebook":"100540082304850","phone":"+393476486452","c":6429},
+{"id":"ov-2a65227fc6954a2d","name":"Caffè Santo Antonio","categoria":"Caffè","address":"Via Giuseppe Di Vittorio","latitude":38.05098,"longitude":16.13416,"facebook":"174057626763020","phone":"+390964991027","c":6421},
+{"id":"ov-6946a0c4f92f42a5","name":"Lido Le Dune Bianche","categoria":"Ristorante","address":"Via Lungomare","latitude":38.08723,"longitude":16.15402,"facebook":"302559826589541","phone":"+393939045353","c":6429},
+{"id":"ov-10e26e1edf26411f","name":"White Beach","categoria":"Ristorante","address":"Via Miramare","latitude":38.08797,"longitude":16.15358,"tags":["italiana"],"facebook":"141979712340434","phone":"+393923083882","c":6429},
+{"id":"ov-2d372bd0c0fe48c3","name":"Churuata Burger House","categoria":"Hamburgheria","address":"Via Pugliano, 11","latitude":38.08887,"longitude":16.15186,"tags":["burger"],"websiteURL":"https://www.menudigitale.io/churuata","facebook":"108575235408030","phone":"+393510048482","c":6429},
+{"id":"ov-3433936fb7924777","name":"Ristorante Villa Rustica","categoria":"Ristorante","address":"Via Torino, 10","latitude":38.08888,"longitude":16.15091,"tags":["italiana"],"facebook":"297778147457655","phone":"+393474141262","c":6429},
+{"id":"ov-19ff579933f54aab","name":"Caffetteria Del Corso","categoria":"Caffè","address":"Via Vittoria, 27","latitude":38.08826,"longitude":16.15168,"facebook":"1569212303359877","phone":"+393925401884","c":6429},
+{"id":"ov-bdf95c6246d14c27","name":"Il Fornaio","categoria":"Street Food","address":"Via Vittoria, 46","latitude":38.08843,"longitude":16.15124,"tags":["panini"],"facebook":"102232962320973","phone":"+393287476846","c":6429},
+{"id":"ov-48ef7ca2fd39433b","name":"La Conchiglia","categoria":"Ristorante","address":"lungomare calabresi nel mondo, Lungomare","latitude":38.09143,"longitude":16.15518,"facebook":"2175974659351152","c":6429},
+{"id":"ov-5d49d00143814aec","name":"Agriturismo Donna Beatrice","categoria":"Ristorante","address":"strada provinciale Bianco Samo","latitude":38.08353,"longitude":16.13876,"facebook":"1431651520403231","phone":"+393282347125","c":6429},
+{"id":"ov-7c836a71c4e549c2","name":"Le dune bianche","categoria":"Ristorante","address":"via lungomare (lato sud)","latitude":38.09313,"longitude":16.15546,"tags":["italiana"],"facebook":"2253175731435668","phone":"+393939045353","c":6429}
+]

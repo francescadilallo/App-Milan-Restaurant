@@ -1,0 +1,14 @@
+[
+{"id":"ov-449bd4fd637848cd","name":"Nakupenda_loungebar_restaurant","categoria":"Ristorante","address":"Via per Olevano, località Zermagnone","latitude":45.2355,"longitude":8.6881,"instagramHandle":"nakupenda_loungebar_restaurant","websiteURL":"https://nakupenda.nicepage.io/Home.html","facebook":"104735625294496","phone":"+393381647632","c":2316,"hours":[null,"08:00-24:00","08:00-24:00","08:00-24:00","08:00-24:00","08:00-24:00","08:00-24:00"],"hoursFrom":"site"},
+{"id":"osm-n624633509","name":"Ristorante Cascina Bovile","categoria":"Ristorante","latitude":45.26153,"longitude":8.67751,"c":2321},
+{"id":"osm-w119441569","name":"Puntin Russ","categoria":"Ristorante","latitude":45.25967,"longitude":8.60861,"c":2317},
+{"id":"ov-bc394e9d926b4820","name":"Catta-bar","categoria":"Bar","address":"Via Dottor Mazzini, 59","latitude":45.24595,"longitude":8.64416,"facebook":"1649384291983266","c":2417},
+{"id":"osm-n624632056","name":"Sherwood Music Pub","categoria":"Pub","address":"Via Giarone, 7","latitude":45.2878,"longitude":8.6658,"facebook":"201981913164216","phone":"+39038452018","c":2377},
+{"id":"ov-a49332ce98b24540","name":"Ristorante da carmelo","categoria":"Ristorante","address":"Via Isola Sant'Elena, 4","latitude":45.25062,"longitude":8.64676,"tags":["pesce"],"facebook":"397165713752795","phone":"+39038455289","c":2417},
+{"id":"ov-d67ceb352b494346","name":"Cigno","categoria":"Ristorante","address":"Via Milano, 2/6","latitude":45.23346,"longitude":8.68895,"tags":["italiana"],"facebook":"1712490409069369","phone":"+390384256686","c":2316},
+{"id":"ov-fb72d478ffa1438b","name":"Trattoria Italia","categoria":"Osteria","address":"Via Milano, 42","latitude":45.23514,"longitude":8.69167,"tags":["italiana"],"facebook":"1978492232163140","phone":"+390384334479","c":2316},
+{"id":"ov-9996dc8f4ece482f","name":"Bar Baia","categoria":"Bar","address":"Via Milano, 43","latitude":45.23489,"longitude":8.69108,"websiteURL":"http://www.sisal.com","facebook":"491174514329594","phone":"+39038456364","c":2316},
+{"id":"ov-de15c01635bf45b6","name":"Summer Explosion Castelnovetto","categoria":"Bar","address":"Via San Rocco, 1","latitude":45.2529,"longitude":8.61333,"facebook":"806746666055055","phone":"+3283579299","c":2317},
+{"id":"osm-n6788427893","name":"Caffeteria Dell'Orlica","categoria":"Caffè","address":"Vicolo Silvio Pellico","latitude":45.28395,"longitude":8.66863,"facebook":"419771998764092","c":2377},
+{"id":"osm-n10809074089","name":"Locanda La Castellana","categoria":"Ristorante","address":"via Milano 1","latitude":45.23209,"longitude":8.68494,"websiteURL":"http://locandalacastellana.it/","facebook":"1691591261095073","phone":"+39038456036","c":2316}
+]

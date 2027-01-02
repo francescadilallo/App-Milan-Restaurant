@@ -1,0 +1,20 @@
+[
+{"id":"osm-n9930348418","name":"Circoloco","categoria":"Pub","latitude":40.74903,"longitude":8.81946,"c":7536},
+{"id":"ov-146a9bbe70a74f05","name":"GUSTO Bar","categoria":"Cocktail Bar","latitude":40.74334,"longitude":8.82973,"facebook":"673768063009649","phone":"+393913397259","c":7536},
+{"id":"ov-8e1769ad6f3f4a45","name":"Agriturismo Carrucana","categoria":"Ristorante","address":"Località S Ena","latitude":40.77732,"longitude":8.81004,"instagramHandle":"agriturismocarrucana","websiteURL":"http://www.agriturismocarrucana.it","phone":"+393314791806","c":7548},
+{"id":"osm-n8341754028","name":"Red's bar di Ruiu","categoria":"Caffè","address":"Piazza Repubblica 5","latitude":40.7492,"longitude":8.81896,"websiteURL":"http://arst.sardegna.it/index.html","facebook":"158533740893003","phone":"+393923750805","c":7536},
+{"id":"ov-1b72f30108e543be","name":"Antico Bar","categoria":"Caffè","address":"Piazza della Vittoria 2","latitude":40.75159,"longitude":8.8199,"phone":"+393515158228","c":7536},
+{"id":"osm-n14501128853","name":"Caffè Rally","categoria":"Caffè","address":"Strada Statale 672 Sassari-Tempio","latitude":40.72959,"longitude":8.81449,"facebook":"1278662118816643","phone":"+393403465551","c":7536},
+{"id":"ov-649cef30b689409a","name":"L'Angolino","categoria":"Bar","address":"Via Cagliari, 33","latitude":40.77844,"longitude":8.80655,"websiteURL":"http://langolinopub.weebly.com/","facebook":"104858492356760","phone":"+39079566325","c":7548},
+{"id":"ov-6e23256becd64675","name":"Cincinnato","categoria":"Ristorante","address":"Via Capitano Amadio 7","latitude":40.74838,"longitude":8.82685,"websiteURL":"https://cincinnatoristorantepizzeria.eatbu.com/?lang=it","phone":"+390796152953","c":7536},
+{"id":"ov-54fe21aa7557449c","name":"Burrai Melchiorre","categoria":"Ristorante","address":"Via Capitano Giovanni Amadio 33","latitude":40.74829,"longitude":8.8266,"websiteURL":"http://www.agriturismospinalva.com","c":7536},
+{"id":"ov-87539c3bee3a4106","name":"Gusto - Pizza & Grill","categoria":"Ristorante","address":"Via Caporale Amadio, 7B","latitude":40.74818,"longitude":8.8266,"facebook":"109226545372158","phone":"+393533707409","c":7536},
+{"id":"osm-n8341678401","name":"Panificio Sanna Snc","categoria":"Panetteria","address":"Via Giorgio Asproni 13","latitude":40.74882,"longitude":8.81666,"c":7536},
+{"id":"ov-80f1f64839f847c0","name":"Freccia Gialla","categoria":"Ristorante","address":"Via Guglielmo Marconi, 32","latitude":40.74759,"longitude":8.82026,"facebook":"920943681261314","phone":"+39079568014","c":7536},
+{"id":"ov-f7cd81fd02a646e9","name":"Turbo pizza","categoria":"Pizza","address":"Via Piave, 6","latitude":40.74936,"longitude":8.81871,"tags":["pizza"],"instagramHandle":"turbopizzeria","websiteURL":"https://turbopizzachiaramonti.it/","facebook":"101415495521149","phone":"+393289742069","c":7536},
+{"id":"osm-n8341678402","name":"Pizzeria D'asporto L'arco","categoria":"Pizza","address":"Via San Matteo","latitude":40.74907,"longitude":8.81797,"tags":["pizza"],"instagramHandle":"pizzeria_arco","websiteURL":"http://Pizzeria-asporto-arco.eatbu.com/","phone":"+393404885812","c":7536},
+{"id":"ov-0eb2cafe25f7427b","name":"Nicole's bar","categoria":"Bar","address":"Via San Matteo, 23","latitude":40.74934,"longitude":8.81869,"facebook":"102252468613216","c":7536},
+{"id":"ov-c55fbc70a8bf4584","name":"Fioreria giardini di marzo","categoria":"Bar","address":"Via San Matteo, 9","latitude":40.74929,"longitude":8.81808,"facebook":"1866039050293108","phone":"+393772626359","c":7536},
+{"id":"ov-2f6ee01f11b84e9a","name":"Birra Amistade","categoria":"Pub","address":"loc. Sa Tedaia","latitude":40.7508,"longitude":8.8204,"facebook":"465620900244623","phone":"+393477717641","c":7536},
+{"id":"ov-dd93fa6c9c1f4f2c","name":"Caffè Rally","categoria":"Bar","address":"strada statale 672 Sassari - Tempio","latitude":40.74334,"longitude":8.82973,"facebook":"103748159139108","c":7536}
+]

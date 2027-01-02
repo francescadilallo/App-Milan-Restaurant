@@ -1,0 +1,13 @@
+[
+{"id":"osm-n13624995677","name":"Bar Centrale","categoria":"Caffè","latitude":39.77985,"longitude":9.21532,"c":7866},
+{"id":"osm-n13624995695","name":"Pasticceria Mulas","categoria":"Pasticceria","latitude":39.78069,"longitude":9.21115,"c":7866},
+{"id":"osm-n13626582672","name":"Bar Secci","categoria":"Caffè","latitude":39.71111,"longitude":9.2285,"c":7834},
+{"id":"osm-n13626582702","name":"Pizzeria Sa Muraglia","categoria":"Pizza","address":"Corso Italia 26","latitude":39.70863,"longitude":9.23096,"tags":["pizza"],"phone":"+393917313185","c":7834},
+{"id":"osm-n13626573048","name":"Bar Pasticceria Da Bruno","categoria":"Pasticceria","address":"Corso Italia, 100","latitude":39.71006,"longitude":9.22891,"tags":["pastry"],"websiteURL":"https://www.sardiniaecommerce.it/it/shop/pasticcerialatti/?fbclid=PAAabX_iy0FiqRAR2lZbhUz0XkZS-VNLl0gaHfb389V73Ia0x8WiGMxl_mv38","facebook":"288443601782655","phone":"+390782849727","c":7834},
+{"id":"ov-103bccef77174391","name":"L'insolito","categoria":"Caffè","address":"Corso Italia, 201, 09059 Nurri SU, Italia","latitude":39.71274,"longitude":9.22875,"facebook":"493741617697812","c":7834},
+{"id":"osm-n13626582690","name":"Bar Caffè San Michele","categoria":"Gelateria","address":"Corso Italia, 87","latitude":39.70973,"longitude":9.22898,"tags":["gelato"],"websiteURL":"http://locator.sisal.com","facebook":"140679102616397","phone":"+390782849746","c":7834},
+{"id":"ov-cf149ab1033248ee","name":"Ristorante Pizzeria \"IS Cangialis\"","categoria":"Pizza","address":"Località Taccu","latitude":39.71108,"longitude":9.22858,"tags":["pizza"],"facebook":"284010295362025","phone":"+393899826166","c":7834},
+{"id":"ov-8db987548d294320","name":"Caffè 115","categoria":"Caffè","address":"Sp10, 115","latitude":39.71108,"longitude":9.22858,"facebook":"413516812449895","c":7834},
+{"id":"osm-n13752106401","name":"Agriturismo Su Coili - Sadali","categoria":"Ristorante","address":"Strada Statale 198 di Seui e Lanusei","latitude":39.77013,"longitude":9.25151,"tags":["italiana","mediterranean","regionale"],"instagramHandle":"agriturismo_su_coili_sadali","websiteURL":"https://sucoili.com/","facebook":"sucoilisadali","phone":"+393296173528","c":7841},
+{"id":"ov-b426e44dd2704f54","name":"Bar Bandino","categoria":"Bar","address":"Via Roma, 91","latitude":39.78035,"longitude":9.28331,"facebook":"149868421765618","phone":"+39078255302","c":7818}
+]

@@ -1,0 +1,13 @@
+[
+{"id":"ov-0177f3f3092f45e3","name":"Lercara Friddi (Pa)","categoria":"Ristorante","latitude":37.75254,"longitude":13.59907,"facebook":"169503726420292","c":6587},
+{"id":"ov-60af16022f0945f7","name":"Pub 51","categoria":"Pub","address":"Cortile Francesco Nicolosi, Via Francesco Orlando, 5","latitude":37.74915,"longitude":13.5996,"facebook":"972796099421513","phone":"+390918248801","c":6587},
+{"id":"ov-100757f15f3a44bd","name":"Il Fagiano Lercara Friddi","categoria":"Pizza","address":"Lercara Friddi","latitude":37.74336,"longitude":13.59356,"tags":["pizza"],"facebook":"299585247215479","phone":"+390918213343","c":6587},
+{"id":"ov-8154472a6293460e","name":"Pescheria Sant'Anna","categoria":"Ristorante","address":"Lercara Friddi 82","latitude":37.75028,"longitude":13.59984,"facebook":"101666068700570","phone":"+393287788371","c":6587},
+{"id":"ov-760e9be7b5d44537","name":"Calice E Gusto","categoria":"Vineria","address":"Piazzetta Indipendenza","latitude":37.7489,"longitude":13.59901,"facebook":"862973533804754","phone":"+393283584902","c":6587},
+{"id":"ov-ccf0132cedcc49fa","name":"Ristorante Il Fagiano","categoria":"Ristorante","address":"Strada Statale 189","latitude":37.75364,"longitude":13.59636,"phone":"+390918213343","c":6620},
+{"id":"ov-ae231e2080a94873","name":"Pasticceria Franco Vento","categoria":"Pasticceria","address":"Via Autonomia Siciliana, 23","latitude":37.74734,"longitude":13.59917,"facebook":"634631943266227","phone":"+390918251119","c":6587},
+{"id":"ov-b0ca4c8cda1e4601","name":"Bar Pasticceria Gino","categoria":"Pasticceria","address":"Via Duca degli Abruzzi, 5","latitude":37.74925,"longitude":13.59891,"facebook":"112010287147449","phone":"+393209348233","c":6587},
+{"id":"ov-a2dd1496f2114099","name":"Espressamente Caffè Di La Barbera","categoria":"Caffè","address":"Via Duca degli Abruzzi, 65","latitude":37.75004,"longitude":13.59775,"facebook":"249982012004475","phone":"+390918251375","c":6587},
+{"id":"ov-43e81cd4992a45c5","name":"Noisette","categoria":"Panetteria","address":"Via Vittorio Emanuele III, 27","latitude":37.74913,"longitude":13.5985,"facebook":"101801925721880","phone":"+393899594256","c":6587},
+{"id":"ov-97dd7e03e91047aa","name":"Sfizio Express","categoria":"Ristorante","address":"Viale delle Rose 31","latitude":37.74871,"longitude":13.597,"tags":["italiana"],"phone":"+390918213246","c":6587}
+]

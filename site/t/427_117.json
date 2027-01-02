@@ -1,0 +1,11 @@
+[
+{"id":"osm-n12716213578","name":"Maccalè","categoria":"Ristorante","latitude":42.75461,"longitude":11.76369,"c":4401},
+{"id":"osm-n942701364","name":"bar trattoria pizzeria","categoria":"Pizza","latitude":42.70406,"longitude":11.73769,"c":4401},
+{"id":"ov-88232f7966644a60","name":"Agriturismo Il Vecchio Fienile","categoria":"Ristorante","address":"Loc. Citerno vecchio, 58010","latitude":42.71939,"longitude":11.76187,"tags":["italiana"],"websiteURL":"http://www.agriturismoilvecchiofienile.it/","facebook":"501007586743669","phone":"+390564638787","c":4401},
+{"id":"ov-bec5a16bb2254029","name":"Aia del Tufo","categoria":"Ristorante","address":"Località Poggio la Mezzadria, 8","latitude":42.71305,"longitude":11.74652,"tags":["italiana"],"websiteURL":"http://www.aiadeltufo.com/","facebook":"110761305166","phone":"+393290805559","c":4401},
+{"id":"ov-bcd0b82f969e4b38","name":"Il Tagliere Maremmano","categoria":"Ristorante","address":"Piazza Trieste 13","latitude":42.74559,"longitude":11.70641,"phone":"+393409406601","c":4401},
+{"id":"ov-7d5ec0769564487d","name":"Ristorante La Botte","categoria":"Pizza","address":"Strada Provinciale Pitigliano-Santa Fiora, 19","latitude":42.73141,"longitude":11.76269,"tags":["pizza"],"facebook":"100944001649703","phone":"+393668957639","c":4401},
+{"id":"ov-e6ba53d1150e4100","name":"Ristorante La Botte","categoria":"Pizza","address":"Strada Provinciale Pitigliano-Santa Fiora, 19","latitude":42.7519,"longitude":11.70719,"tags":["pizza"],"facebook":"100944001649703","phone":"+393668957639","c":4401},
+{"id":"ov-eb1b61eb9be5409a","name":"Club da Mario","categoria":"Bar","address":"Via de Amicis, 2","latitude":42.70415,"longitude":11.73783,"facebook":"112303997192282","phone":"+393881677830","c":4401},
+{"id":"ov-eb32e57f11d74ec1","name":"enosteria ristorante l'ottavarima","categoria":"Vineria","address":"Via del borgo,25","latitude":42.73127,"longitude":11.75343,"phone":"+393498024196","c":4401}
+]

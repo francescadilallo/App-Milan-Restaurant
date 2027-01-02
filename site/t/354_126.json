@@ -1,0 +1,22 @@
+[
+{"id":"osm-w263591192","name":"La carnezzeria","categoria":"Ristorante","latitude":35.49831,"longitude":12.60951,"c":6752},
+{"id":"osm-w264375239","name":"Lounge Bar Sbarcatoio","categoria":"Bar","latitude":35.49979,"longitude":12.60711,"c":6752},
+{"id":"ov-05608ec1d8ff41c5","name":"Isla bonita food & drinks","categoria":"Cocktail Bar","address":"Isla Bonita Lampedusa","latitude":35.49895,"longitude":12.6002,"facebook":"104440915659511","phone":"+393468252445","c":6752},
+{"id":"osm-n12152503101","name":"Le Mille e Una Notte","categoria":"Ristorante","address":"Lungomare Luigi Rizzo 117","latitude":35.49829,"longitude":12.60901,"websiteURL":"https://www.lampedusa-licciardi.it/ristorante","facebook":"225509124150322","phone":"+390922970678","c":6752},
+{"id":"osm-n6354819967","name":"Playa De Palme","categoria":"Bar","address":"Lungomare Luigi Rizzo, 11","latitude":35.49905,"longitude":12.60908,"facebook":"636053940112708","phone":"+393474530726","c":6752},
+{"id":"ov-6b6b12b8b3eb49c7","name":"La Baracca Ristorante & Cocktail Bar","categoria":"Cocktail Bar","address":"Lungomare Luigi Rizzo, 143","latitude":35.49828,"longitude":12.60932,"websiteURL":"https://www.jardinbaracca.com/","facebook":"574792229052542","phone":"+393337692469","c":6752},
+{"id":"osm-n4411102609","name":"Ristorante La Nigra","categoria":"Ristorante","address":"Lungomare Luigi Rizzo, 19","latitude":35.49978,"longitude":12.60638,"facebook":"104686542273182","phone":"+393501139116","c":6752},
+{"id":"ov-d48b655bc83c4939","name":"Pescheria da Mario","categoria":"Ristorante","address":"Lungomare Luigi Rizzo, 217","latitude":35.49785,"longitude":12.60745,"tags":["pesce"],"facebook":"1610198079284323","phone":"+393511483753","c":6752},
+{"id":"ov-ef2c166fad464afa","name":"Bar Santuzza Lampedusa","categoria":"Bar","address":"Molo Favaloro","latitude":35.49853,"longitude":12.60281,"facebook":"234268069777054","phone":"+393277537297","c":6752},
+{"id":"ov-77cebdeccde540e8","name":"Ameca Lampedusa","categoria":"Ristorante","address":"Via Alessandro Volta, 8","latitude":35.49983,"longitude":12.6015,"facebook":"1034520009952248","phone":"+393290055419","c":6752},
+{"id":"ov-c36fafbc40fb43e1","name":"Porto M","categoria":"Ristorante","address":"Via Filippo Turati, s.n","latitude":35.49927,"longitude":12.60562,"websiteURL":"https://portom.reservio.com/","facebook":"1650896398479492","phone":"+393501674582","c":6752},
+{"id":"ov-9ec92cb2f6224a39","name":"El Mosaico del Sol","categoria":"Cocktail Bar","address":"Via Francesco Riso","latitude":35.49896,"longitude":12.60959,"websiteURL":"http://www.elmosaicodelsol.it","facebook":"467470666691621","phone":"+393393851246","c":6752},
+{"id":"ov-ba9f844c7f4542b6","name":"U Calacciuni","categoria":"Ristorante","address":"Via Lido Azzurro","latitude":35.49972,"longitude":12.60042,"websiteURL":"https://u-calacciuni.myshopify.com/","facebook":"1653471938231889","phone":"+393394350300","c":6752},
+{"id":"osm-n9904824518","name":"Sbarcatoio","categoria":"Bar","address":"Via Sbarcatoio 41","latitude":35.49989,"longitude":12.60681,"facebook":"1561866497411097","phone":"+390922628422","c":6752},
+{"id":"osm-w263824290","name":"Ristorante Il Balenottero","categoria":"Ristorante","address":"Via Sbarcatoio, 40","latitude":35.49995,"longitude":12.60648,"facebook":"165471196858791","phone":"+390922970830","c":6752},
+{"id":"ov-3cb42da21d964196","name":"Cacio & Pepe Trattoria Romana a Lampedusa","categoria":"Osteria","address":"Via Stazzone, 2","latitude":35.49985,"longitude":12.60717,"tags":["italiana"],"websiteURL":"https://cacioepepelampedusa.it/","facebook":"101664139467732","phone":"+393334015413","c":6752},
+{"id":"osm-n12162079801","name":"Pani Cunzato Santuzza","categoria":"Bar","address":"Via Terranova 57","latitude":35.49942,"longitude":12.60175,"c":6752},
+{"id":"ov-f1e89513d1714c76","name":"O'scià - Acqua di Lipadusa","categoria":"Bar","address":"Via Vittorio Emanuele, 37","latitude":35.49974,"longitude":12.60979,"facebook":"1048624741934365","phone":"+393209381326","c":6752},
+{"id":"ov-2ced732a3b3e4d70","name":"Chiosco Cala Francese Da Jerry","categoria":"Bar","address":"Via cala francese","latitude":35.49686,"longitude":12.6246,"facebook":"1554304547949400","phone":"+393279337713","c":6752},
+{"id":"ov-74adf48cb9044093","name":"La gassa d’amante Lampedusa","categoria":"Cocktail Bar","address":"Via cala francese","latitude":35.49627,"longitude":12.6184,"facebook":"325729153961368","phone":"+393318147362","c":6752}
+]

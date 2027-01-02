@@ -1,0 +1,21 @@
+[
+{"id":"osm-n10802187875","name":"Pizzeria Rivetta","categoria":"Pizza","latitude":44.48701,"longitude":8.58725,"c":1234},
+{"id":"osm-w125313040","name":"La Betulla","categoria":"Ristorante","latitude":44.45724,"longitude":8.55086,"tags":["regionale"],"websiteURL":"https://www.parks.it/agt/la.betulla/","phone":"+393402240876","c":1226},
+{"id":"osm-w125313042","name":"Rifugio Albergo Monte Cucco","categoria":"Ristorante","latitude":44.46747,"longitude":8.55609,"c":1226},
+{"id":"ov-15555f0c4bb543a2","name":"Il Baretto","categoria":"Caffè","latitude":44.48688,"longitude":8.58685,"websiteURL":"https://il-baretto.it/","facebook":"1760117227554058","phone":"+390187812381","c":1234},
+{"id":"osm-n11375830117","name":"Pensione Sciatori","categoria":"Ristorante","address":"Località Alberola 8","latitude":44.46859,"longitude":8.5593,"phone":"+39019727047","c":1226},
+{"id":"osm-n3792697395","name":"Pizzeria Ristorante San Giovanni","categoria":"Pizza","address":"Località Avilla 4","latitude":44.48118,"longitude":8.50363,"tags":["italiana"],"facebook":"483788275038512","phone":"+39019724486","c":1226},
+{"id":"osm-n934822907","name":"Baccere Baciccia","categoria":"Ristorante","address":"Piazza IV Novembre 17","latitude":44.40337,"longitude":8.53464,"tags":["italiana"],"facebook":"98090344008","phone":"+393501568161","c":1236},
+{"id":"osm-n934822854","name":"Ai Cacciatori","categoria":"Ristorante","address":"Piazza IV novembre, 14","latitude":44.40344,"longitude":8.53415,"tags":["italiana"],"websiteURL":"http://www.trattoriaaicacciatori.it","facebook":"110828877318939","phone":"+39019918368","c":1236},
+{"id":"osm-n3723760103","name":"Bar dell'Alpicella","categoria":"Caffè","address":"Via 4 Novembre, 15","latitude":44.40344,"longitude":8.53421,"tags":["dehor","asporto"],"facebook":"114911814837805","phone":"+393661576031","c":1236},
+{"id":"osm-n11375836238","name":"Agriturismo Castello d'Alpicella","categoria":"Ristorante","address":"Via Ceresa 17","latitude":44.40465,"longitude":8.53519,"c":1236},
+{"id":"ov-b413f7f115aa4639","name":"Bar Franco","categoria":"Ristorante","address":"Via Chiesa, 1","latitude":44.48749,"longitude":8.54917,"tags":["italiana"],"facebook":"144945212214721","phone":"+393919727000","c":1226},
+{"id":"osm-n13988044269","name":"Locanda Il fungo","categoria":"Ristorante","address":"Via Manzin 28","latitude":44.45944,"longitude":8.57962,"tags":["italiana","accessibile"],"facebook":"177871738936013","phone":"+393491655328","c":1226},
+{"id":"ov-6f21f81d68c34279","name":"Ristorante Pizzeria Dai Monelli","categoria":"Pizza","address":"Via Molana 27","latitude":44.48789,"longitude":8.54847,"facebook":"1903627826426649","phone":"+39019727505","c":1226},
+{"id":"osm-n11376038755","name":"Albergo Monte Beigua","categoria":"Ristorante","address":"Via Monte Beigua 19","latitude":44.4326,"longitude":8.56377,"phone":"+39019931304","c":1236},
+{"id":"osm-n11375836239","name":"Il Piccolo Ranch","categoria":"Ristorante","address":"Via Monte Beigua 7","latitude":44.41503,"longitude":8.52305,"facebook":"408642782611811","phone":"+393474843415","c":1236},
+{"id":"osm-w152798841","name":"Agriturismo La Tana degli Orsi","categoria":"Ristorante","address":"Via Pratorotondo, 3","latitude":44.40079,"longitude":8.56763,"websiteURL":"http://www.latanadegliorsi.wordpress.com/","facebook":"125448277520412","phone":"+393491046583","c":1236},
+{"id":"osm-n3441205409","name":"L'alpino","categoria":"Ristorante","address":"Via Stefano Ramorino, 13","latitude":44.4877,"longitude":8.58753,"tags":["italiana","accessibile"],"facebook":"360080554614107","phone":"+39019726067","c":1234},
+{"id":"osm-n11375952328","name":"Agriturismo La Fonda","categoria":"Ristorante","address":"Via al Deserto 13","latitude":44.40497,"longitude":8.57541,"tags":["italiana"],"phone":"+39019918201","c":1236},
+{"id":"ov-3d9f0b850b544d50","name":"Pizza e Fichi","categoria":"Pizza","address":"loc avilla, 4","latitude":44.48112,"longitude":8.50356,"tags":["pizza"],"facebook":"296818130375713","phone":"+390199120010","c":1226}
+]

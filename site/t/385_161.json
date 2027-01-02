@@ -1,0 +1,22 @@
+[
+{"id":"ov-460225a9a2ea4e73","name":"Dolce Reale.","categoria":"Panetteria","address":"Largo San Giovanni, 28","latitude":38.56453,"longitude":16.19493,"websiteURL":"http://www.Pasticceriacognetta.com/","facebook":"352583321768769","phone":"+393882556075","c":7296,"hours":["08:00-20:00","08:00-20:00","08:00-20:00","08:00-20:00","08:00-20:00","08:00-20:00","08:00-13:00"],"hoursFrom":"site"},
+{"id":"osm-n11581848176","name":"Tenuta del Barone","categoria":"Ristorante","latitude":38.56642,"longitude":16.19142,"c":7296},
+{"id":"osm-n3705270525","name":"Bar Mercuri","categoria":"Bar","latitude":38.52784,"longitude":16.14783,"c":7297},
+{"id":"osm-n3705279897","name":"Bar Panetta","categoria":"Bar","latitude":38.52332,"longitude":16.13448,"c":6495},
+{"id":"osm-n3718220664","name":"Happy Mood","categoria":"Bar","latitude":38.52707,"longitude":16.14781,"facebook":"100076962300838","c":7297},
+{"id":"ov-3f870298a8e24cf9","name":"Il castello","categoria":"Ristorante","latitude":38.53605,"longitude":16.19968,"tags":["italiana"],"instagramHandle":"il_castello_ristorantepizzeria","facebook":"547048038712068","phone":"+393393804279","c":7290},
+{"id":"ov-c7e8614f6a254c63","name":"Franzone Vittorio","categoria":"Bar","latitude":38.51236,"longitude":16.10072,"facebook":"232929924123457","phone":"+390966995061","c":6507},
+{"id":"ov-756470d1c879409b","name":"San Pantaleone","categoria":"Ristorante","address":"Contrada Tulupa, 89020","latitude":38.51299,"longitude":16.10664,"facebook":"1777228969207874","phone":"+393341349117","c":6507},
+{"id":"ov-986a0e9dceb5430b","name":"Dolce e Salato Pasticceria Artigianale","categoria":"Pasticceria","address":"Corso Umberto I","latitude":38.55717,"longitude":16.1906,"facebook":"1538560756446882","phone":"+393489122743","c":7290},
+{"id":"ov-4fc101c9ce0e4770","name":"Dasà - Vibo Valentia","categoria":"Ristorante","address":"Dasà 78","latitude":38.5657,"longitude":16.1956,"tags":["italiana"],"facebook":"370844872988939","c":7296},
+{"id":"ov-d78ecca0a3f9415a","name":"Bar Millenium","categoria":"Bar","address":"Piazza Capitano Scarano, 75","latitude":38.51562,"longitude":16.16371,"facebook":"370323023177671","phone":"+390966907016","c":7297},
+{"id":"ov-5425595558d644fa","name":"Bar Odeon","categoria":"Bar","address":"Piazza Don Moricca","latitude":38.51231,"longitude":16.10051,"instagramHandle":"barodeon_","facebook":"966123106912073","phone":"+390966444344","c":6507},
+{"id":"ov-a8db1a4842264979","name":"Gemelli Pizzeria","categoria":"Pizza","address":"Strada Statale Diciotto 14","latitude":38.52287,"longitude":16.13303,"tags":["pizza"],"phone":"+390966774209","c":6495},
+{"id":"ov-742ab339f72a44ee","name":"Bar Bruni","categoria":"Bar","address":"Via Cannazzi","latitude":38.56434,"longitude":16.19355,"facebook":"1973089296347949","phone":"+393277505319","c":7296},
+{"id":"ov-dc4434569e4d4e8c","name":"Tre Angeli","categoria":"Pizza","address":"Via Domenico Calcaterra, 26","latitude":38.55911,"longitude":16.18591,"tags":["pizza"],"facebook":"114661721709193","phone":"+393894486514","c":7290},
+{"id":"ov-9d3de2ac45ea49ac","name":"Pasticceria Iaconis","categoria":"Pasticceria","address":"Via Olefici","latitude":38.55504,"longitude":16.18952,"facebook":"1237613476361822","phone":"+390963354481","c":7290},
+{"id":"ov-fe8fd46aebbe4697","name":"Panetta Giovanni Angelo","categoria":"Bar","address":"Via Umberto I 51","latitude":38.52506,"longitude":16.14316,"phone":"+390966904015","c":6495},
+{"id":"osm-n3705269069","name":"Pugliese Paolo Andreas","categoria":"Bar","address":"Viale del Re","latitude":38.52734,"longitude":16.14772,"c":7297},
+{"id":"ov-a27a6c7b00ff4f92","name":"Bar Chiosco Principato","categoria":"Bar","address":"Viale delle Rimembranze, 1","latitude":38.51236,"longitude":16.10185,"facebook":"112656238137975","phone":"+393890273401","c":6507},
+{"id":"ov-3972c1c1f54f4871","name":"La locanda dei Sapori","categoria":"Ristorante","address":"Vico montesanto","latitude":38.56474,"longitude":16.19725,"facebook":"628675610823277","phone":"+393280975394","c":7296}
+]

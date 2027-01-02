@@ -1,0 +1,6 @@
+[
+{"id":"osm-n5580354025","name":"Ristorante Il Palazzo","categoria":"Ristorante","address":"Strada Palazzo 19","latitude":43.83334,"longitude":12.16783,"websiteURL":"https://www.ristoranteilpalazzo.com/","facebook":"palazzosantagatafeltria","phone":"+390541929670","hours":[null,null,null,null,"19:00-24:00","09:30-24:00","09:30-24:00"],"holidayHours":"09:30-24:00","c":7250},
+{"id":"ov-4a4388cdc8534170","name":"Trattoria Ciccioni","categoria":"Osteria","address":"Località Pereto 15","latitude":43.82144,"longitude":12.17363,"tags":["italiana"],"phone":"+390541929633","c":7250},
+{"id":"osm-n2162814140","name":"Trattoria Ciccioni","categoria":"Osteria","address":"Località Pereto Ville, 12","latitude":43.83442,"longitude":12.19349,"tags":["italiana"],"facebook":"1452040518249514","phone":"+390541929633","c":7250},
+{"id":"ov-8c727f2974c14969","name":"Giuditta Ristorante Locanda","categoria":"Ristorante","address":"Piazza San Francesco 1","latitude":43.81119,"longitude":12.10903,"tags":["italiana"],"websiteURL":"http://www.locandagiuditta.com/","phone":"+390543910021","c":3952}
+]

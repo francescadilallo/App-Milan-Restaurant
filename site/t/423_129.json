@@ -1,0 +1,23 @@
+[
+{"id":"osm-w719675828","name":"Bar La Piccola Svizzera","categoria":"Caffè","address":"Via Reatina 1","latitude":42.33199,"longitude":12.93066,"tags":["accessibile"],"hours":["08:30-20:00","08:30-20:00","08:30-20:00","08:30-20:00","08:30-20:00","08:00-15:00","08:00-15:00"],"holidayHours":"off","c":4589},
+{"id":"osm-n5863856904","name":"Maneggio S. Nicola","categoria":"Pizza","latitude":42.3425,"longitude":12.94396,"tags":["pizza"],"c":4578},
+{"id":"osm-n919762854","name":"Bag Pipe","categoria":"Pub","latitude":42.3875,"longitude":12.94762,"c":4571},
+{"id":"osm-n919770879","name":"Bar Angioino","categoria":"Caffè","latitude":42.3871,"longitude":12.94924,"c":4571},
+{"id":"ov-5ffd607fc7f6494b","name":"La Fraschetta di Borgo Sala - RI","categoria":"Ristorante","address":"Borgo sala - Rieti","latitude":42.38438,"longitude":12.90807,"facebook":"116975621430991","phone":"+393470635179","c":4614},
+{"id":"osm-n2532674159","name":"La Torre","categoria":"Ristorante","address":"Corso Giuseppe Mazzini 1","latitude":42.38826,"longitude":12.95214,"tags":["italiana"],"websiteURL":"http://pizzerialatorre.placeweb.site","phone":"+390746601140","c":4571},
+{"id":"osm-n2532674160","name":"Pasta da Leoni","categoria":"Ristorante","address":"Corso Giuseppe Mazzini, 45","latitude":42.38784,"longitude":12.95085,"tags":["italiana"],"facebook":"1547309615493374","c":4571},
+{"id":"osm-w1282571695","name":"L'Agri Saletto","categoria":"Ristorante","address":"Loc. Osteria Mattioni","latitude":42.32276,"longitude":12.95874,"tags":["regionale","italiana","senza glutine"],"phone":"3319783239","c":4589},
+{"id":"osm-n919770581","name":"Distratto Caffe","categoria":"Caffè","address":"Piazza del Popolo","latitude":42.3868,"longitude":12.94879,"facebook":"104278268364016","phone":"+390746763310","c":4571},
+{"id":"ov-64efb1fe53b241a4","name":"Agrisaletto Agriturismo km0","categoria":"Ristorante","address":"Roccaranieri, località Osteria Mattioni","latitude":42.32143,"longitude":12.956,"tags":["italiana"],"facebook":"377381955453314","phone":"+393319783239","c":4589},
+{"id":"ov-b312e164405f42c4","name":"Chioschetti Porchetta","categoria":"Caffè","address":"Terme di Cotilia, Via Seconda Nazionale, 28","latitude":42.37655,"longitude":12.99874,"facebook":"537183213361434","c":4570},
+{"id":"ov-3f5e167e034b4fc7","name":"DolceVita","categoria":"Ristorante","address":"Via Nazionale Strada Statale 150","latitude":42.3869,"longitude":12.94564,"phone":"+393398636896","c":4571},
+{"id":"ov-5cd04d9921174e19","name":"Bar San Magno","categoria":"Caffè","address":"Via San Francesco, 4","latitude":42.38871,"longitude":12.9538,"phone":"+390746601125","c":4571},
+{"id":"osm-n5863719795","name":"Roxy Bar (closed)","categoria":"Caffè","address":"Via dell'Immagine","latitude":42.33188,"longitude":12.96603,"tags":["dehor"],"c":4589},
+{"id":"ov-5898a94a55d648df","name":"Bivio Concerviano","categoria":"Bar","address":"Via della Dogana","latitude":42.32671,"longitude":12.9877,"facebook":"879719999033338","c":4578},
+{"id":"ov-c11283357b3648ce","name":"Agriturismo Agripantano Concerviano","categoria":"Ristorante","address":"Via della Dogana 12","latitude":42.33321,"longitude":12.96613,"tags":["italiana"],"phone":"+393296891744","c":4589},
+{"id":"osm-w628813998","name":"Agriturismo Agripantano","categoria":"Ristorante","address":"Via della Dogana, 12","latitude":42.32927,"longitude":12.98527,"facebook":"1434741236790178","phone":"+393296891744","c":4578},
+{"id":"osm-n2533526986","name":"La Tagliata","categoria":"Ristorante","address":"Viale Duca degli Abruzzi, 28","latitude":42.38229,"longitude":12.95888,"facebook":"1427342764146857","phone":"+393409842271","c":4571},
+{"id":"osm-n2533523493","name":"Bar Ducale","categoria":"Caffè","address":"Viale degli Abruzzi 1","latitude":42.3882,"longitude":12.95352,"tags":["dehor"],"websiteURL":"http://locator.sisal.com","facebook":"593116730716322","phone":"+390746605023","c":4571},
+{"id":"ov-2f985fda382e4c2d","name":"Agriturismo le Mocette","categoria":"Ristorante","address":"ponzano di cittaducale","latitude":42.38654,"longitude":12.94526,"facebook":"1493524914276172","phone":"+393281174553","c":4571},
+{"id":"ov-7b2c0465aa6d4a6a","name":"La Piccola Svizzera BAR","categoria":"Bar","address":"via reatina 12","latitude":42.33131,"longitude":12.9284,"facebook":"487749391644621","phone":"+393343739618","c":4589}
+]

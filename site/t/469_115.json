@@ -1,0 +1,9 @@
+[
+{"id":"osm-n4493099390","name":"Lanz","categoria":"Caffè","address":"Brennerautobahn - Autostrada del Brennero","latitude":46.99504,"longitude":11.5016,"tags":["panini","breakfast","sausage","tea","cake","vegano"],"websiteURL":"http://www.lanz-suedtirol.it","phone":"+390472611132","hours":["06:00-22:00","06:00-22:00","06:00-22:00","06:00-22:00","06:00-22:00","06:00-22:00","06:00-22:00"],"c":2652},
+{"id":"osm-n478771265","name":"Pretzhof","categoria":"Ristorante","address":"Tulfer 259","latitude":46.90368,"longitude":11.50788,"tags":["regionale"],"websiteURL":"https://www.pretzhof.com/","phone":"+390472764455","hours":[null,null,"12:00-16:00","12:00-21:00","12:00-21:00","12:00-21:00","12:00-20:00"],"c":2747},
+{"id":"osm-n2491234706","name":"Marktbar","categoria":"Caffè","address":"Via San Valentino, 55","latitude":46.99918,"longitude":11.50207,"instagramHandle":"marktbar_brenner","websiteURL":"https://marktbar.com/","facebook":"1308313819217114","phone":"+390472670580","c":2652,"hours":[null,null,"08:00-18:00","08:00-18:00","08:00-18:00","08:00-18:00","08:00-18:00"],"hoursFrom":"site"},
+{"id":"osm-w226051464","name":"Gasthof Simeler","categoria":"Ristorante","latitude":46.91571,"longitude":11.51319,"tags":["regionale"],"c":2747},
+{"id":"osm-w389851370","name":"Drassbergalm","categoria":"Ristorante","latitude":46.9361,"longitude":11.56815,"c":2747},
+{"id":"ov-9ff2783ba4ed41de","name":"Brennero [I] / Gries am Brenner [A]","categoria":"Bar","address":"A22","latitude":46.99437,"longitude":11.50096,"facebook":"1824960930906555","c":2652},
+{"id":"ov-78970fceb0b14d50","name":"Albergo Pfitscherhof","categoria":"Ristorante","address":"Frazione Caminata, 124","latitude":46.96503,"longitude":11.5815,"websiteURL":"http://www.pfitscherhof.it","facebook":"561774330976246","phone":"+390472630115","c":2747}
+]

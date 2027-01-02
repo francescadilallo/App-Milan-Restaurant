@@ -1,0 +1,19 @@
+[
+{"id":"osm-n12523520605","name":"Arquata Cafè","categoria":"Caffè","latitude":42.77643,"longitude":13.29405,"hours":["08:30-12:30","08:30-12:30","08:30-12:30","08:30-12:30","08:30-12:30","08:30-12:30",null],"holidayHours":"off","c":4108},
+{"id":"osm-n12523062976","name":"Bar Ciccio","categoria":"Bar","latitude":42.77419,"longitude":13.29835,"c":4108},
+{"id":"osm-n13145776633","name":"Momy","categoria":"Caffè","latitude":42.7126,"longitude":13.2578,"c":4556},
+{"id":"osm-n13145776693","name":"Buon Monte","categoria":"Panetteria","latitude":42.71354,"longitude":13.25835,"c":4556},
+{"id":"osm-n12344079317","name":"Bar Sibilla","categoria":"Bar","address":"AREA SAE","latitude":42.74528,"longitude":13.26858,"c":4108},
+{"id":"osm-n12344079318","name":"Osteria del Castello","categoria":"Osteria","address":"AREA SAE","latitude":42.74537,"longitude":13.26871,"websiteURL":"http://www.ostariadelcastello.it/","facebook":"217924845676606","phone":"+393385993283","c":4108},
+{"id":"ov-90a3b2197d844127","name":"Accumuli Ristorante La Ruota","categoria":"Ristorante","address":"Accumoli","latitude":42.7309,"longitude":13.27017,"facebook":"512997112508935","c":4556},
+{"id":"ov-db5c841528344559","name":"Bar Sibilla","categoria":"Bar","address":"Area SAE Pescara del Tronto","latitude":42.75238,"longitude":13.27246,"facebook":"219055762219377","phone":"+393496046085","c":4108},
+{"id":"ov-8734926917884fb2","name":"La Vecchia Ruota","categoria":"Ristorante","address":"Frazione Grisciano","latitude":42.73083,"longitude":13.27005,"tags":["italiana"],"instagramHandle":"lavecchiaruota","websiteURL":"http://www.lavecchiaruota.com","facebook":"102155438759046","phone":"+39074680403","c":4556},
+{"id":"ov-b296b739f2d64257","name":"Omar","categoria":"Caffè","address":"Frazione Spelonga 168c","latitude":42.76186,"longitude":13.2984,"websiteURL":"https://www.arquatacaffe.it","phone":"+393358435404","c":4108},
+{"id":"ov-b0625a707d19414b","name":"Rifugio degli Alpini","categoria":"Ristorante","address":"Loc. Forca di Presta","latitude":42.78822,"longitude":13.26014,"facebook":"1406944742873258","phone":"+390736809278","c":4108},
+{"id":"ov-e4c556c1985a4620","name":"Rifugio degli Alpini","categoria":"Ristorante","address":"Loc. Forca di Presta","latitude":42.77466,"longitude":13.29734,"facebook":"1406944742873258","phone":"+390736809278","c":4108},
+{"id":"osm-n12344079316","name":"L'antico Bar","categoria":"Bar","address":"SP 89","latitude":42.78651,"longitude":13.29901,"c":4108},
+{"id":"osm-n12141611436","name":"Rifugio Degli Alpini","categoria":"Ristorante","address":"Strada Provinciale 89 Valfluvione 72","latitude":42.79581,"longitude":13.29988,"tags":["dehor","accessibile"],"phone":"+393804991615","hoursText":"\"solo pranzo, chiuso di sera\"","c":4108},
+{"id":"ov-4cd9d658678a47c2","name":"L'isola Del Panino","categoria":"Ristorante","address":"Via Salaria, 3","latitude":42.77169,"longitude":13.29633,"facebook":"1447594162214959","phone":"+393293479633","c":4108},
+{"id":"ov-262f442992164fde","name":"Osteria del castello","categoria":"Osteria","address":"Via Salaria, 5","latitude":42.77616,"longitude":13.2927,"tags":["italiana"],"websiteURL":"http://www.ostariadelcastello.it/","facebook":"902657873181736","phone":"+393385993283","c":4108},
+{"id":"osm-n12523107259","name":"Bar Alimentari Marella","categoria":"Bar","address":"fraz. Spelonga Villaggio Sae Bar Marella","latitude":42.75822,"longitude":13.2989,"facebook":"785668335139399","phone":"+393314020729","c":4108}
+]

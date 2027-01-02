@@ -1,0 +1,17 @@
+[
+{"id":"osm-n1383505481","name":"Barretto","categoria":"Caffè","latitude":42.50899,"longitude":11.7698,"tags":["caffetteria"],"c":4515},
+{"id":"osm-n441149474","name":"Eldorado","categoria":"Caffè","latitude":42.51138,"longitude":11.77499,"c":4515},
+{"id":"osm-n441149480","name":"Luisella","categoria":"Caffè","latitude":42.50993,"longitude":11.77057,"c":4515},
+{"id":"osm-n9883331905","name":"Ristorante Pizzeria Ranuccio II","categoria":"Pizza","address":"Piazza Immacolata 26","latitude":42.54485,"longitude":11.75393,"c":4526},
+{"id":"osm-n9883386621","name":"Bar Del Giglio","categoria":"Bar","address":"Piazza Regina Margherita 26","latitude":42.54425,"longitude":11.75298,"facebook":"125370534778115","phone":"+390761424920","c":4526},
+{"id":"ov-45cf4f12a4064813","name":"Trattoria da Salvatore","categoria":"Osteria","address":"Piazza Regina Margherita, 13","latitude":42.54426,"longitude":11.75345,"tags":["italiana"],"facebook":"125958967441811","phone":"+393343925501","c":4526},
+{"id":"ov-56c512464af5456c","name":"L’Officina Del Macellaio","categoria":"Ristorante","address":"S.S. Castrense Km 24,00","latitude":42.50593,"longitude":11.78542,"tags":["italiana"],"instagramHandle":"l_officina_del_macellaio","phone":"+390761451445","c":4515},
+{"id":"ov-f6e415230c334a2a","name":"Eat Drink & Fun","categoria":"Bar","address":"Via Cesare Battisti, 17","latitude":42.5502,"longitude":11.72607,"facebook":"314170709063837","phone":"+390761458398","c":4521},
+{"id":"ov-9394089109c44854","name":"Bar San Leonardo","categoria":"Bar","address":"Via G. Marconi, 161","latitude":42.511,"longitude":11.7746,"facebook":"106034281136157","phone":"+393801527940","c":4515},
+{"id":"osm-n538206720","name":"Rokkabar","categoria":"Bar","address":"Via Principe Amedeo, 123","latitude":42.54993,"longitude":11.72357,"facebook":"220784761270210","phone":"+393318026209","c":4521},
+{"id":"ov-8058a27bed2f4506","name":"Ristorante Pizzeria La Fiaba","categoria":"Pizza","address":"Via Roma, 107","latitude":42.54374,"longitude":11.76044,"tags":["italiana"],"facebook":"775113629191187","phone":"+390761425806","c":4526},
+{"id":"ov-0d14564562fe48b1","name":"Pasticceria Brizzi","categoria":"Pasticceria","address":"Via Roma, 97","latitude":42.54388,"longitude":11.76072,"facebook":"1488649428066554","phone":"+390761425189","c":4526},
+{"id":"ov-bc0b811456fc4fb6","name":"Pizzeria Il Giardinetto","categoria":"Pizza","address":"Via S. Magno, 20","latitude":42.54907,"longitude":11.72401,"tags":["italiana"],"facebook":"1168988939831012","phone":"+390761458342","c":4521},
+{"id":"osm-n6734704967","name":"Piazzetta del Sole","categoria":"Ristorante","address":"Via XX Settembre, 129","latitude":42.54895,"longitude":11.72226,"facebook":"49763713266","phone":"+393929893879","c":4521},
+{"id":"osm-n9883331904","name":"Sterbini Elisa","categoria":"Panetteria","address":"Via di Cellere 5","latitude":42.54413,"longitude":11.75361,"c":4526}
+]

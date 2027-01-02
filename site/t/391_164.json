@@ -1,0 +1,23 @@
+[
+{"id":"osm-n9091033942","name":"Trattoria e Paninoteca da Gepy","categoria":"Osteria","latitude":39.16273,"longitude":16.48422,"tags":["italiana","dehor"],"c":6281},
+{"id":"ov-925d6ea566eb46e7","name":"Angel Bar","categoria":"Bar","latitude":39.10071,"longitude":16.41052,"websiteURL":"https://negozi.sisal.com/punto-vendita/bianchi-piazza-matteotti-5-veratta-mauro","facebook":"1404527989820615","phone":"+390984987643","c":6206},
+{"id":"ov-6c8a6b8ac14a4144","name":"Bianchi Tenuta Elia","categoria":"Ristorante","address":"Bianchi 78","latitude":39.11216,"longitude":16.42267,"facebook":"1324726220988898","c":6206},
+{"id":"ov-a9ff276832274414","name":"Ristorante il Riccio","categoria":"Ristorante","address":"Contrada Ceramelaro","latitude":39.16476,"longitude":16.40857,"facebook":"101953094874802","phone":"+393356405682","c":6281},
+{"id":"osm-w1012838766","name":"Il Riccio","categoria":"Ristorante","address":"Contrada Marcillera 31","latitude":39.15555,"longitude":16.4181,"c":6281},
+{"id":"ov-cbd3dd5f7b254620","name":"Melobuono Panificio","categoria":"Panetteria","address":"Contrada Melobuono, 5","latitude":39.16763,"longitude":16.4195,"facebook":"1774073736245544","phone":"+390984965714","c":6292},
+{"id":"ov-3a834867f989493a","name":"La Botte","categoria":"Ristorante","address":"Località Bocca di Piazza","latitude":39.16193,"longitude":16.48355,"tags":["italiana"],"facebook":"785260434969940","phone":"+393469484139","c":6281},
+{"id":"osm-w1349254763","name":"La Fattoria da Umberto","categoria":"Ristorante","address":"Località Fondo Maurizio","latitude":39.12094,"longitude":16.43204,"facebook":"314672368696896","phone":"+393345490401","c":6206},
+{"id":"osm-n12475607371","name":"Panificio Saliano","categoria":"Panetteria","address":"Piazza Municipio 25","latitude":39.16358,"longitude":16.4103,"c":6281},
+{"id":"ov-ee8813d0d74e4f2f","name":"Scarlett Bar","categoria":"Bar","address":"Piazza Roma, 2","latitude":39.10135,"longitude":16.4108,"facebook":"493548364424172","phone":"+393409833891","c":6206},
+{"id":"osm-w1349213982","name":"Agriturismo Tenuta Elia","categoria":"Ristorante","address":"Staglio","latitude":39.11089,"longitude":16.4228,"c":6206},
+{"id":"ov-4f7ea7abe2aa46ee","name":"Panificio Pascuzzo di Saverio M. & Romano Veltri","categoria":"Panetteria","address":"Via Chiusa, 5","latitude":39.16328,"longitude":16.41157,"instagramHandle":"pascuzzosrl","websiteURL":"http://www.pascuzzo.it/","facebook":"284922134872855","phone":"+390984965002","c":6281},
+{"id":"osm-n10919985634","name":"Wood's Pub","categoria":"Pub","address":"Via Grotti 19","latitude":39.1622,"longitude":16.41276,"instagramHandle":"woods_pub","facebook":"WoodspubdiJonathanAvolio","phone":"+393409656763","c":6281},
+{"id":"ov-196df55f8d0741a8","name":"Melobuono Panificio","categoria":"Panetteria","address":"Via Melobuono, 29","latitude":39.1743,"longitude":16.41645,"facebook":"1774073736245544","phone":"+390984965714","c":6292},
+{"id":"ov-7a035ab00f244898","name":"stuzzicheria di Bianco Iside","categoria":"Ristorante","address":"Via Roma, 4","latitude":39.10144,"longitude":16.41067,"facebook":"554686188012064","phone":"+390984967095","c":6206},
+{"id":"osm-n12475097887","name":"Bar Ciak","categoria":"Caffè","address":"Via Silana","latitude":39.1617,"longitude":16.41389,"tags":["dehor"],"c":6281},
+{"id":"osm-n12474306221","name":"Speedy Food & Drink","categoria":"Pizza","address":"Via Silana 162","latitude":39.16154,"longitude":16.41437,"tags":["pizza"],"facebook":"108940764221538","phone":"+393714476335","c":6281},
+{"id":"osm-n10919985638","name":"Bar Pasticceria Gelateria di Fuoco Angela","categoria":"Gelateria","address":"Via Silana 168","latitude":39.16152,"longitude":16.41456,"c":6281},
+{"id":"osm-n10919985627","name":"Bar Silano","categoria":"Caffè","address":"Via Silana 37","latitude":39.16343,"longitude":16.4106,"facebook":"barsilanoparenti","phone":"+390984965509","c":6281},
+{"id":"ov-11092b8f510349e4","name":"Angel & Flower","categoria":"Gelateria","address":"Via Silana, 168","latitude":39.16182,"longitude":16.4147,"websiteURL":"http://goloasi.it/","facebook":"382973772236258","phone":"+393475307504","c":6281},
+{"id":"osm-n10919985632","name":"La Petrara","categoria":"Pizza","address":"Via della Fontana","latitude":39.16291,"longitude":16.41079,"tags":["pizza"],"facebook":"100509668869654","phone":"+393420054085","c":6281}
+]

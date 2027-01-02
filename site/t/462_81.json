@@ -1,0 +1,10 @@
+[
+{"id":"osm-n10272893866","name":"Bar Jolly","categoria":"Bar","latitude":46.24956,"longitude":8.19302,"c":7406},
+{"id":"ov-dc1069b08fab48dd","name":"Rifugio 2000","categoria":"Ristorante","address":"Alpe Ciamporino","latitude":46.26008,"longitude":8.19412,"facebook":"183544728410355","phone":"+39032472466","c":7406},
+{"id":"ov-3552991447ba470b","name":"Bar Ristorante Paglino","categoria":"Ristorante","address":"E62 62-74","latitude":46.2053,"longitude":8.19157,"phone":"+39032479151","c":7402},
+{"id":"ov-a1d0c0e1e8c6491c","name":"Ristorante Pizzeria Diei","categoria":"Pizza","address":"Frazione S. Domenico","latitude":46.25026,"longitude":8.18942,"tags":["italiana"],"phone":"+393483925872","c":7406},
+{"id":"ov-2af3c9a8c10c46dc","name":"Larice Bistrot Alpino","categoria":"Ristorante","address":"Frazione S. Domenico, 58","latitude":46.24971,"longitude":8.19197,"facebook":"298813563791809","phone":"+393317605803","c":7406},
+{"id":"ov-7704266d74544ff3","name":"Al 44","categoria":"Pub","address":"Frazione San Domenico","latitude":46.24987,"longitude":8.19248,"websiteURL":"http://www.al-44.com/","facebook":"339443026129564","phone":"+390324066047","c":7406},
+{"id":"osm-n4409995231","name":"Ristorante Posta","categoria":"Ristorante","address":"Via Sempione 25","latitude":46.20548,"longitude":8.19292,"phone":"+39032479190","c":7402},
+{"id":"osm-n4409995410","name":"Bar Trattoria Oscella Alimentari","categoria":"Osteria","address":"Via Sempione 39","latitude":46.20525,"longitude":8.1919,"facebook":"acbacreditagricolebank","phone":"+393403055675","c":7402}
+]

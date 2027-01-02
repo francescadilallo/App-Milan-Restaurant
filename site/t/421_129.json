@@ -1,0 +1,16 @@
+[
+{"id":"ov-586706ab3af74952","name":"Orvinio Il Forno","categoria":"Ristorante","address":"Orvinio 62","latitude":42.13076,"longitude":12.93764,"facebook":"213178348699805","c":4602},
+{"id":"ov-895c0eee1c0c40cf","name":"Locanda Belvedere","categoria":"Ristorante","address":"Piazza Mareri, snc","latitude":42.19558,"longitude":12.99675,"tags":["italiana"],"facebook":"271330239874773","phone":"+393485203334","c":4559},
+{"id":"ov-bc071e57d5f24cb1","name":"Agriturismo Cliternia","categoria":"Ristorante","address":"Piazza Vittorio Emanuele 20","latitude":42.15264,"longitude":12.99819,"phone":"+393288006731","c":4613},
+{"id":"osm-w431615358","name":"La Capannina","categoria":"Street Food","address":"SP Turanense km 29.800","latitude":42.19951,"longitude":12.98694,"tags":["regionale","asporto"],"phone":"+393358061813","c":4559},
+{"id":"ov-f396b316958343f8","name":"Orvinio Belvedere","categoria":"Bar","address":"Via Della Passeggiata","latitude":42.13225,"longitude":12.93989,"facebook":"111568990631348","c":4602},
+{"id":"ov-96f0c7127e584750","name":"TAKA PIZZA Orvinio","categoria":"Pizza","address":"Via Giovanni Manenti, 23","latitude":42.13183,"longitude":12.93823,"tags":["pizza"],"facebook":"1084076461630775","phone":"+393669058281","c":4602},
+{"id":"ov-556de73b76f04196","name":"La Ripetta","categoria":"Ristorante","address":"Via Manenti, 31","latitude":42.13169,"longitude":12.93914,"facebook":"1191277367725925","phone":"+3907651885400","c":4602},
+{"id":"ov-3203f444e04843eb","name":"Il Forno di Ranalli Rosina","categoria":"Panetteria","address":"Via Roma, 41","latitude":42.13069,"longitude":12.93778,"facebook":"349274532484824","phone":"+39076592028","c":4602},
+{"id":"ov-4adb1c872d8c4fe6","name":"Pizzeria Qualita e Cortesia","categoria":"Pizza","address":"Via Roma, 7","latitude":42.15913,"longitude":12.96442,"tags":["italiana"],"facebook":"122872477895507","phone":"+390765934058","c":4613},
+{"id":"ov-49b226daebd845b0","name":"La Locanda del Macellaio","categoria":"Ristorante","address":"Via Roma, 8","latitude":42.13149,"longitude":12.93777,"facebook":"101997028629121","phone":"+390765681087","c":4602},
+{"id":"ov-9f67dc3a06fd4da4","name":"Cammini sull'Acqua Home Restaurant","categoria":"Ristorante","address":"Via Umberto I","latitude":42.19043,"longitude":12.99805,"facebook":"104500078136864","phone":"+393382529761","c":4603},
+{"id":"ov-692d53198e744a1f","name":"Panificio Valturano","categoria":"Panetteria","address":"Viale Trieste, 3","latitude":42.18989,"longitude":12.99693,"facebook":"189756021563307","phone":"+393471429110","c":4603},
+{"id":"ov-10c1a2bc42ad457c","name":"Rito Paganico HomeRestaurant","categoria":"Ristorante","address":"Viale Trieste, 33","latitude":42.1898,"longitude":12.99647,"instagramHandle":"rito.paganico.homerestaurant","websiteURL":"http://ritopaganico.it/","facebook":"109628085355558","phone":"+393715268732","c":4603},
+{"id":"ov-e4768ea476fb417a","name":"Pit Stop La Quiete","categoria":"Pizza","address":"via lago del turano 7 pietraforte","latitude":42.1516,"longitude":12.99741,"tags":["pizza"],"facebook":"112053093904403","phone":"+393770845298","c":4613}
+]

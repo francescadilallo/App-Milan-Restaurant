@@ -1,0 +1,16 @@
+[
+{"id":"osm-n11602510496","name":"La Bakery","categoria":"Caffè","latitude":40.582,"longitude":9.11033,"c":7560},
+{"id":"osm-w304307649","name":"Bar Ristorante \"Lo Chalet\"","categoria":"Ristorante","address":"Parco Salvatore Pala","latitude":40.5793,"longitude":9.10209,"tags":["dehor"],"c":7560},
+{"id":"ov-b89edef101314a64","name":"Agriturismo Montrigos","categoria":"Ristorante","address":"Strada Provinciale 10m","latitude":40.51318,"longitude":9.1725,"instagramHandle":"montrigos","websiteURL":"http://www.montrigos.it","facebook":"453273118765040","phone":"+393409100398","c":7553},
+{"id":"ov-b856313163e54743","name":"Hotel La Pineta","categoria":"Ristorante","address":"Via Belvedere, 1","latitude":40.579,"longitude":9.10466,"facebook":"416645131865025","phone":"+39079755140","c":7560},
+{"id":"ov-40032b6b24124adb","name":"Blasco Bar","categoria":"Bar","address":"Via Duca D'Aosta, 76","latitude":40.58083,"longitude":9.1096,"facebook":"513894572315828","c":7560},
+{"id":"ov-da794b5a62fc4474","name":"Tomas Pub","categoria":"Pub","address":"Via Francesco Crispi, 36","latitude":40.58279,"longitude":9.11028,"facebook":"102577498882185","phone":"+393339639749","c":7560},
+{"id":"osm-w501732032","name":"Virdis","categoria":"Panetteria","address":"Via Ichnusa, 13","latitude":40.58123,"longitude":9.10813,"instagramHandle":"panificiovirdis1964","websiteURL":"http://www.panificiovirdis.com/","facebook":"1426874770898788","phone":"+390794464467","c":7560},
+{"id":"ov-5c0fdc32df3c4ba2","name":"New Bar Di Canu Daniele","categoria":"Caffè","address":"Via Roma 21","latitude":40.58254,"longitude":9.1104,"phone":"+393404755676","c":7560},
+{"id":"osm-w501731991","name":"Ristorante \"Liberty\"","categoria":"Ristorante","address":"Via San Martino","latitude":40.58197,"longitude":9.11084,"tags":["regionale","italiana","asporto"],"phone":"+393979755384","c":7560},
+{"id":"ov-185b2b17968a41b5","name":"Porqueddu Giovanna Antonia","categoria":"Bar","address":"Via Vittorio Emanuele 68 24","latitude":40.58165,"longitude":9.10999,"websiteURL":"http://arst.sardegna.it/index.html","phone":"+39079756062","c":7560},
+{"id":"osm-w501732014","name":"Pizzeria","categoria":"Pizza","address":"Via Vittorio Veneto","latitude":40.58372,"longitude":9.11117,"c":7560},
+{"id":"ov-fb03f6d821e74034","name":"Dolci Ricami di Campus Francesca","categoria":"Pasticceria","address":"Via arborea 19","latitude":40.58151,"longitude":9.10943,"phone":"+393403712984","c":7560},
+{"id":"ov-6281ebd154bb4904","name":"Lo Chalet - Pattada","categoria":"Ristorante","address":"Viale Guglielmo Marconi","latitude":40.58944,"longitude":9.12861,"facebook":"1889208567789683","phone":"+393491283715","c":7560},
+{"id":"ov-a182e349f03443a7","name":"Bar isola che'","categoria":"Bar","address":"su cuccuru","latitude":40.58357,"longitude":9.11243,"facebook":"949785095058408","phone":"+393393468962","c":7560}
+]

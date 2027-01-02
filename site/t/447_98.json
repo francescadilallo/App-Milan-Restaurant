@@ -1,0 +1,18 @@
+[
+{"id":"ov-ceac0f012e9d4f41","name":"Ristorante Bar Lago Blu","categoria":"Ristorante","address":"Strada Ceriato, 82","latitude":44.73122,"longitude":9.88727,"instagramHandle":"ristorantebarlagobleu_","websiteURL":"http://www.ristorantelagoblu.it/","facebook":"1325471964131897","phone":"+393334370278","c":3722,"hours":[null,null,null,null,null,"08:00-22:00","08:00-22:00"],"hoursFrom":"site"},
+{"id":"osm-n3853560810","name":"AL bIvacco","categoria":"Caffè","latitude":44.79942,"longitude":9.82955,"tags":["caffetteria"],"c":3690},
+{"id":"osm-n3853585453","name":"Circolo Be Happy","categoria":"Bar","latitude":44.78835,"longitude":9.82554,"tags":["dehor"],"c":3690},
+{"id":"osm-n3857568285","name":"La bottega del pane","categoria":"Panetteria","latitude":44.79777,"longitude":9.82949,"c":3690},
+{"id":"ov-31e676021101467d","name":"Ristorante La Diga","categoria":"Ristorante","address":"Loc. Diga di Mignano, 29010","latitude":44.77102,"longitude":9.80326,"tags":["italiana"],"facebook":"106137728336660","phone":"+393479644074","c":3690},
+{"id":"ov-4ac47c171e72494f","name":"Trattoria Botteghino","categoria":"Osteria","address":"Località Franchini 3","latitude":44.78149,"longitude":9.86338,"tags":["italiana"],"phone":"+390523895136","c":3690},
+{"id":"ov-f0c399f1a6554f5c","name":"La Diga dei Briganti","categoria":"Ristorante","address":"Località Magnani, 7","latitude":44.7743,"longitude":9.86049,"tags":["italiana"],"facebook":"1922243114766313","phone":"+3905231820087","c":3690},
+{"id":"ov-61b9f0c6c6a64511","name":"Besozzola Town","categoria":"Ristorante","address":"Pellegrino Parmense 45","latitude":44.75663,"longitude":9.89294,"facebook":"101380989967116","c":3722},
+{"id":"ov-6d5e07d3156d49eb","name":"Vernasca Al Bivaco Bar","categoria":"Bar","address":"Piazza Vittoria, 4","latitude":44.7995,"longitude":9.82977,"facebook":"273561046090629","c":3690},
+{"id":"ov-209cf03af74d4703","name":"La Diga Dei Briganti","categoria":"Ristorante","address":"Strada Comunale Mignano 8","latitude":44.77596,"longitude":9.80107,"phone":"+3905231820087","c":3690},
+{"id":"ov-86858fed6e084ecf","name":"La Locanda dei 2","categoria":"Ristorante","address":"Via Pione, 2","latitude":44.75699,"longitude":9.81243,"tags":["italiana"],"websiteURL":"http://www.lalocandadei2.it/","facebook":"51821194840","phone":"+390523899003","c":3690},
+{"id":"ov-5e43fc70b90549d5","name":"Agriturismo la Fornace","categoria":"Ristorante","address":"Via San Colombano, 1","latitude":44.79871,"longitude":9.83018,"facebook":"1857845904440750","phone":"+393333733772","c":3690},
+{"id":"ov-7920145d80f54a8a","name":"Trattoria Il Giardino di Borla","categoria":"Osteria","address":"Via Silvani 50","latitude":44.78053,"longitude":9.85614,"facebook":"262195980584928","c":3690},
+{"id":"ov-b317aadfeb944076","name":"Panificio di Bussandri P.& Ferri R.","categoria":"Panetteria","address":"Via Silvani Borla 95 F","latitude":44.77994,"longitude":9.85693,"phone":"+390523898154","c":3690},
+{"id":"osm-n11641197366","name":"Trattoria di Trinità","categoria":"Osteria","address":"Via Trinità, 13","latitude":44.78832,"longitude":9.87341,"tags":["italiana","regionale"],"facebook":"100042369735247","phone":"+390523898133","c":3690},
+{"id":"ov-f1206472920c4ab8","name":"Ristorante La Rocca di Pozzolo","categoria":"Ristorante","address":"località Villa Conti, 33","latitude":44.73219,"longitude":9.82509,"tags":["italiana"],"facebook":"2165593500331072","phone":"+39052579679","c":3700}
+]

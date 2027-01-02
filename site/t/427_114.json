@@ -1,0 +1,13 @@
+[
+{"id":"osm-n13048991468","name":"Bar Lo Stollo","categoria":"Bar","latitude":42.78426,"longitude":11.48388,"phone":"+393479563716","c":4395},
+{"id":"osm-n13048991469","name":"Trattoria Il Cacciatore","categoria":"Osteria","latitude":42.78424,"longitude":11.48382,"tags":["italiana"],"phone":"+393479563716","c":4395},
+{"id":"osm-n5118056575","name":"Ristorante Pizzeria Parco Castagni","categoria":"Pizza","latitude":42.79294,"longitude":11.41578,"tags":["pizza"],"c":4395},
+{"id":"osm-w726556879","name":"L'Asino Vola","categoria":"Ristorante","latitude":42.73288,"longitude":11.41015,"tags":["italiana"],"websiteURL":"https://www.asinovola.com/","c":4398},
+{"id":"ov-8752b642c6454928","name":"Agriturismo \"Il Fantone\"","categoria":"Ristorante","address":"Località Fantone, 132","latitude":42.71419,"longitude":11.43592,"tags":["italiana"],"instagramHandle":"toscanagriturismoilfantone","websiteURL":"http://www.fantone.it/","facebook":"1376721505987225","phone":"+390564519081","c":4398},
+{"id":"ov-9bcbb05681c74f4c","name":"La Locanda De' Medici","categoria":"Ristorante","address":"Piazza del Popolo, 5","latitude":42.79607,"longitude":11.42501,"websiteURL":"http://www.locandademedici.it/","phone":"+390564410744","c":4395},
+{"id":"osm-n13031252484","name":"Trattoria Da Beppe","categoria":"Osteria","address":"Piazzetta dei Fiori 9","latitude":42.79262,"longitude":11.46963,"tags":["italiana"],"facebook":"305872416480038","phone":"+3905641930380","c":4395},
+{"id":"ov-e240679269a5413d","name":"Trattoria Le Mandorlaie","categoria":"Osteria","address":"Strada Provinciale Amiatina 11","latitude":42.74575,"longitude":11.40864,"tags":["italiana"],"phone":"+3905641837733","c":4398},
+{"id":"osm-n271739912","name":"Da noi a Cana","categoria":"Ristorante","address":"Via Giuseppe Garibaldi 146","latitude":42.79651,"longitude":11.42671,"tags":["regionale"],"websiteURL":"http://www.da-noi-a-cana.com/","phone":"+390564982199","c":4395},
+{"id":"osm-n8788367463","name":"Trattoria Da Carla","categoria":"Osteria","address":"Via Giuseppe Garibaldi, 1","latitude":42.73309,"longitude":11.4106,"facebook":"798564880225630","phone":"+390564519003","c":4398},
+{"id":"osm-n13031252483","name":"Bar Sport","categoria":"Bar","address":"Via IV Novembre 54","latitude":42.79284,"longitude":11.46953,"phone":"+390564980212","c":4395}
+]

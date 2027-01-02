@@ -1,0 +1,11 @@
+[
+{"id":"ov-0cfdcb19b88f40a6","name":"Ristorante Mistral","categoria":"Ristorante","address":"Loc. mutas","latitude":39.65783,"longitude":9.35273,"websiteURL":"http://www.mistralweb.it/","facebook":"381534865346553","phone":"+393471066885","c":7816,"hours":["09:30-23:30","09:30-23:30","09:30-23:30","09:30-23:30","09:30-23:30","09:30-23:30","09:30-23:30"],"hoursFrom":"site"},
+{"id":"osm-n13627157131","name":"Bar Centrale","categoria":"Caffè","latitude":39.6244,"longitude":9.35214,"c":7816},
+{"id":"osm-n13627157132","name":"Bar La Piazza","categoria":"Caffè","latitude":39.62566,"longitude":9.35536,"c":7816},
+{"id":"ov-de87c8bbc68a4cbc","name":"BAR MOI ESCALAPLANO","categoria":"Bar","address":"Corso Sardegna","latitude":39.62971,"longitude":9.35734,"phone":"+393421648971","c":7816},
+{"id":"ov-dd7c3bc7cbc248d5","name":"Bar Pizzeria","categoria":"Pizza","address":"Corso Sardegna 268","latitude":39.62147,"longitude":9.34652,"phone":"+393278513381","c":7816},
+{"id":"ov-84805cd30ce04018","name":"Il buongustaio di Daniela e Carlo","categoria":"Pizza","address":"Corso Sardegna, 254","latitude":39.6249,"longitude":9.35452,"tags":["pizza"],"facebook":"180761505449827","phone":"+393297815220","c":7816},
+{"id":"osm-n13627167088","name":"Pizzeria da Fausto","categoria":"Pizza","address":"Corso Sardegna, 268","latitude":39.62515,"longitude":9.35475,"tags":["pizza"],"facebook":"352720924878456","phone":"+393278513381","c":7816},
+{"id":"osm-n13627167109","name":"Scal'e Oru","categoria":"Gelateria","address":"Piazza E Sedda, 3","latitude":39.62566,"longitude":9.35477,"tags":["gelato"],"facebook":"346146948811240","phone":"+393293955431","c":7816},
+{"id":"ov-904884c5b24d4eba","name":"Panificio Marrocu","categoria":"Panetteria","address":"Via Azuni, 20","latitude":39.62374,"longitude":9.34962,"facebook":"111313410738271","phone":"+393701110829","c":7816}
+]

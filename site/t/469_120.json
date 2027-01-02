@@ -1,0 +1,21 @@
+[
+{"id":"osm-n1630022138","name":"Sonnenbar","categoria":"Bar","address":"Via Unterstatt, 12","latitude":46.94601,"longitude":12.06332,"facebook":"901499329711887","phone":"+393485128984","hours":["08:30-19:00","08:30-19:00","08:30-19:00","08:30-19:00","08:30-19:00","08:30-19:00","08:30-19:00"],"c":2659},
+{"id":"osm-n1633027933","name":"Jausenstation Angerer","categoria":"Ristorante","latitude":46.94343,"longitude":12.08138,"tags":["regionale"],"c":2659},
+{"id":"osm-n4375796559","name":"Unterbergeralm","categoria":"Ristorante","latitude":46.98441,"longitude":12.00194,"tags":["regionale","vegetariano","dehor"],"c":2748},
+{"id":"osm-w113501840","name":"Knuttenalm – Malga Knutten","categoria":"Ristorante","latitude":46.98198,"longitude":12.09887,"tags":["regionale"],"instagramHandle":"knuttenalm","websiteURL":"https://www.knuttenalm.it","facebook":"knuttenalm","phone":"+393356508309","hoursText":"May 18-Nov 04: Mo-Su,PH 09:00-16:00 \"Warme Küche 10:00-15:00\"","c":2659},
+{"id":"osm-w127383642","name":"Bärentalalm","categoria":"Ristorante","latitude":46.98569,"longitude":12.02463,"c":2748},
+{"id":"osm-w127383644","name":"Hochfeldalm","categoria":"Ristorante","latitude":46.98938,"longitude":12.01952,"c":2748},
+{"id":"osm-w127383658","name":"Tischleralm","categoria":"Ristorante","latitude":46.99172,"longitude":12.01812,"websiteURL":"https://www.suedtirol.info/de/erleben/tischleralm_activity_71900","phone":"+393407060438","hoursText":"2026 Jun 21-2026 Oct 04: Su-Fr,PH 09:00-17:00","c":2748},
+{"id":"osm-w150068169","name":"Säge","categoria":"Pizza","latitude":46.94084,"longitude":12.08615,"tags":["pizza"],"c":2659},
+{"id":"osm-w150226556","name":"Durra Alm","categoria":"Ristorante","latitude":46.97522,"longitude":12.08013,"tags":["regionale","dehor"],"c":2659},
+{"id":"osm-w259542416","name":"Sonnalp Rein","categoria":"Ristorante","latitude":46.95449,"longitude":12.05934,"tags":["dehor"],"c":2659},
+{"id":"osm-w259542422","name":"Unterrieseralm","categoria":"Ristorante","latitude":46.94731,"longitude":12.04391,"tags":["regionale","dehor"],"c":2659},
+{"id":"osm-w259542420","name":"Jausenstation Interederhof","categoria":"Ristorante","address":"27","latitude":46.94184,"longitude":12.09163,"tags":["regionale"],"websiteURL":"https://www.jausenstation-inderederhof.com/","phone":"+390474672609","c":2659},
+{"id":"ov-23abbe627dbf43f8","name":"Knuttenalm","categoria":"Pub","address":"Knuttenalm, Riva di Tures, 7","latitude":46.95979,"longitude":12.07039,"instagramHandle":"knuttenalm","websiteURL":"http://www.knuttenalm.it/","facebook":"104270976450787","phone":"+393356508309","c":2659},
+{"id":"osm-n2649493423","name":"Pizzeria Florian","categoria":"Pizza","address":"Località Durreck, 9","latitude":46.94801,"longitude":12.0596,"tags":["pizza"],"websiteURL":"https://garni-florian.com/restaurant-pizzeria-rein-in-taufers-sand-in-taufers/","facebook":"195369197150441","phone":"+390474672510","c":2659},
+{"id":"osm-n299495914","name":"Reinerhof","categoria":"Ristorante","address":"Rein 64","latitude":46.94862,"longitude":12.06123,"phone":"+39047467252","c":2659},
+{"id":"ov-28a67af85a2c40a8","name":"Gasthof Toblhof","categoria":"Ristorante","address":"Reintalstraße 42","latitude":46.94117,"longitude":12.0519,"websiteURL":"http://toblhof.it/","facebook":"114579621560587","phone":"+390474678009","c":2659},
+{"id":"ov-2e358dbfd97f4838","name":"Ristoro Angerer","categoria":"Ristorante","address":"V. Bachertal, 23","latitude":46.9433,"longitude":12.08152,"instagramHandle":"jausenstation_angerer","websiteURL":"http://www.jausenstation-angerer.com","facebook":"121105008574515","phone":"+390474672524","c":2659},
+{"id":"osm-n299497543","name":"Jausenstation Säge","categoria":"Pizza","address":"V. Bachertal, 31","latitude":46.94084,"longitude":12.08615,"tags":["pizza"],"websiteURL":"http://www.saege.it/","facebook":"550259781670762","phone":"+390474672601","c":2659},
+{"id":"ov-ec4575e7de784799","name":"Durra Alm Malga Durra","categoria":"Ristorante","address":"Via Unterstatt, 19","latitude":46.94968,"longitude":12.06811,"websiteURL":"http://www.knuttenalm.it","facebook":"1090602087779978","phone":"+393356508309","c":2659}
+]

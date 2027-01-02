@@ -1,0 +1,20 @@
+[
+{"id":"osm-n10000109301","name":"La bottega del pane","categoria":"Panetteria","latitude":41.81254,"longitude":14.48681,"c":5712},
+{"id":"osm-n7448259268","name":"Campari","categoria":"Bar","latitude":41.80153,"longitude":14.4089,"c":6960},
+{"id":"ov-671dc82a33c949d4","name":"Ristorante Pizzeria da Ninì","categoria":"Pizza","latitude":41.82391,"longitude":14.42226,"tags":["pizza"],"facebook":"105511751252999","phone":"+393333070453","c":6962},
+{"id":"osm-w678420650","name":"Lagonero","categoria":"Ristorante","address":"Contrada Santa Maria La Noce","latitude":41.84964,"longitude":14.40137,"tags":["italiana","regionale"],"c":6962},
+{"id":"ov-841c5dedca364820","name":"Antica Trattoria Vittoria","categoria":"Osteria","address":"Frazione Valloni 66","latitude":41.84048,"longitude":14.49075,"websiteURL":"http://www.turismoinabruzzo.it/sch_trattvittoria.html","phone":"+390873970250","c":5712},
+{"id":"osm-n6176791369","name":"Antica Trattoria Vittoria","categoria":"Osteria","address":"Frazione Valloni, 5","latitude":41.84818,"longitude":14.49629,"tags":["italiana","regionale"],"facebook":"176175675873382","phone":"+390873970250","c":5712},
+{"id":"osm-n9062495377","name":"Roxy Bar","categoria":"Caffè","address":"Piazza Caduti d'Ungheria","latitude":41.81351,"longitude":14.4863,"c":5712},
+{"id":"osm-n11199289978","name":"Caffè Risorgimento","categoria":"Caffè","address":"Piazza Risorgimento 7","latitude":41.82465,"longitude":14.42277,"tags":["dehor"],"facebook":"1412330672339805","phone":"+393926130179","c":6962},
+{"id":"ov-4c4718c65fe8444c","name":"La Casa Del Pane","categoria":"Pasticceria","address":"Piazza della Repubblica 8","latitude":41.86734,"longitude":14.449,"phone":"+393397387138","c":5644},
+{"id":"osm-n13098686233","name":"I Templi Italici","categoria":"Ristorante","address":"Schiavi d'Abruzzo, Via per Taverna, 1","latitude":41.80353,"longitude":14.48481,"facebook":"500351210142840","phone":"+390873976173","c":5712},
+{"id":"ov-d6c71ca79a1f4e6b","name":"Mille 81","categoria":"Pub","address":"Via Fonte Lava, 21","latitude":41.86759,"longitude":14.45356,"facebook":"1339458002819195","phone":"+390873978771","c":5644},
+{"id":"osm-n9853036938","name":"Palucci","categoria":"Ristorante","address":"Via Istonia, 18","latitude":41.86851,"longitude":14.45472,"facebook":"108985890822559","phone":"+390873978793","c":5644},
+{"id":"osm-n9079942378","name":"L'altro bar","categoria":"Caffè","address":"Via Roma, 9","latitude":41.8681,"longitude":14.45327,"facebook":"571045969673583","phone":"+390873675082","c":5644},
+{"id":"osm-w678147709","name":"Ristorante La Vecchia Quercia","categoria":"Ristorante","address":"Via del santuario","latitude":41.8861,"longitude":14.4831,"tags":["italiana","regionale"],"facebook":"600620333389730","phone":"+390873953290","c":5658},
+{"id":"osm-n9079942377","name":"Messer Caffè","categoria":"Bar","address":"Via istoria, 7","latitude":41.86825,"longitude":14.45406,"facebook":"309911852196789","phone":"+390873978418","c":5644},
+{"id":"osm-n10000109287","name":"Il rifugio dei lupi","categoria":"Ristorante","address":"Via monte pizzuto, snc","latitude":41.82691,"longitude":14.48861,"websiteURL":"https://il-rifugio-dei-lupi-bar-ristorante.metadaesplorare.top","facebook":"161648267353907","phone":"+390873979071","c":5712},
+{"id":"osm-n11135709368","name":"L'angolo della bontà","categoria":"Panetteria","address":"Viale Kennedy, 17","latitude":41.86907,"longitude":14.45303,"facebook":"106073701374939","phone":"+393288297893","c":5644},
+{"id":"osm-n11135709564","name":"Bar Usa 94","categoria":"Caffè","address":"Viale Principessa Maria","latitude":41.81515,"longitude":14.48605,"c":5712}
+]

@@ -1,0 +1,11 @@
+[
+{"id":"osm-w845468483","name":"Ristorante La Betulla","categoria":"Ristorante","latitude":39.62907,"longitude":15.94,"c":6317},
+{"id":"ov-2417e74d72134640","name":"Tavola dei Briganti","categoria":"Ristorante","address":"C.da Alvani SNC","latitude":39.62627,"longitude":15.98685,"facebook":"443585039039633","phone":"+393400752421","c":6317},
+{"id":"ov-987e98aa2cda43b3","name":"Convito Ristorante Tipico","categoria":"Ristorante","address":"Località Pietrabianca 11","latitude":39.60444,"longitude":15.91329,"websiteURL":"http://www.convito.it","phone":"+39098296333","c":6303},
+{"id":"ov-c823db4509b74544","name":"Bar Marisa","categoria":"Ristorante","address":"Piazza Caduti","latitude":39.60493,"longitude":15.91291,"facebook":"1812090792365544","c":6303},
+{"id":"ov-4a8778fae4c24640","name":"Al Mio Bar Di Servidio Piero","categoria":"Bar","address":"Piazza Vittorio Emanuele II, 20","latitude":39.62039,"longitude":15.98296,"facebook":"606790899448524","phone":"+39098162014","c":6317},
+{"id":"ov-f11a421dbe574163","name":"Tavola dei Briganti","categoria":"Bar","address":"Sp263","latitude":39.62664,"longitude":15.99805,"facebook":"377589559510287","c":6317},
+{"id":"ov-94da9a41736b4cac","name":"Ramses PUB","categoria":"Pub","address":"Traversa Prima di Viale Mario Aragona, 20","latitude":39.60421,"longitude":15.91341,"facebook":"201758753707288","phone":"+39098296600","c":6303},
+{"id":"ov-e7529fba3670422f","name":"Meluccio Pasta & Pizza","categoria":"Ristorante","address":"Via Giovanni XXIII","latitude":39.60432,"longitude":15.91329,"phone":"+393490925042","c":6303},
+{"id":"ov-9afe471f30d643a4","name":"RistoPub Vecchio Borgo","categoria":"Pub","address":"Via borgo fontana vecchia, 6","latitude":39.6204,"longitude":15.98348,"facebook":"170903886809692","phone":"+393490531374","c":6317}
+]

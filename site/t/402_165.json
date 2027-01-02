@@ -1,0 +1,20 @@
+[
+{"id":"ov-e67a554c40ff4ade","name":"Agriturismo Le Tre Colonne","categoria":"Ristorante","address":"Contrada Piano Amendola","latitude":40.24059,"longitude":16.50775,"tags":["italiana"],"websiteURL":"http://www.agriturismoletrecolonne.it","facebook":"182762271906132","phone":"+390835532659","c":6188},
+{"id":"ov-4ae25ad5c5954bd6","name":"Il Gatto e la Volpe","categoria":"Pizza","address":"Corso Carlo Alberto, 38","latitude":40.29168,"longitude":16.56215,"tags":["pizza"],"facebook":"417829924921304","phone":"+393319107475","c":6175},
+{"id":"ov-b794426fd90d48ed","name":"Ristorante La Capannina","categoria":"Ristorante","address":"Lungo mare lato destro","latitude":40.20707,"longitude":16.59968,"facebook":"270214679745056","phone":"+393663274047","c":6188},
+{"id":"ov-93c0a3ed20054a09","name":"SMOO Frozen","categoria":"Gelateria","address":"P.za Cirillo","latitude":40.29182,"longitude":16.55936,"facebook":"107352484329094","phone":"+393409145184","c":6175},
+{"id":"ov-e23ee6ed3ec74e37","name":"Bistrò","categoria":"Ristorante","address":"P.za Vittoria, 9","latitude":40.29143,"longitude":16.56481,"tags":["italiana"],"facebook":"705571909302591","phone":"+390835402466","c":6175},
+{"id":"ov-56baa88efc944122","name":"Alterego Baguetteria Creperia Salsamenteria","categoria":"Street Food","address":"Piazza Girolamo Savonarola 3","latitude":40.29176,"longitude":16.55997,"tags":["panini"],"phone":"+393409145184","c":6175},
+{"id":"ov-c97cbef0a8e24ad2","name":"Bar Manca","categoria":"Panetteria","address":"Piazza Risorgimento, 12","latitude":40.28899,"longitude":16.56765,"websiteURL":"http://www.sisal.com","facebook":"1242644249103252","phone":"+390835691349","c":6175},
+{"id":"ov-ad28571724d64968","name":"Nonnandò","categoria":"Ristorante","address":"Strada Provinciale Policoro","latitude":40.21997,"longitude":16.5876,"websiteURL":"http://www.nonnando.it/","facebook":"2128690037350884","phone":"+393774155688","c":6188},
+{"id":"ov-11b3aa6bdbb14293","name":"D'Accardi & Asprella","categoria":"Panetteria","address":"Via Armando Miele, 4","latitude":40.2893,"longitude":16.56754,"facebook":"1723426697930872","phone":"+390835239437","c":6175},
+{"id":"ov-ea1f97d4421f4b76","name":"Di Pinto Maria","categoria":"Street Food","address":"Via Armando Miele, 52","latitude":40.29044,"longitude":16.56597,"facebook":"468449173898984","phone":"+390835593760","c":6175},
+{"id":"ov-6dec97dc2dec44ef","name":"Pizzeria Ristorante Bar Levante","categoria":"Pizza","address":"Via Dante Alighieri 18","latitude":40.2914,"longitude":16.56054,"tags":["italiana"],"websiteURL":"http://Ristorante-levante.de/","phone":"+393711154598","c":6175},
+{"id":"ov-8545823ef2ef4db9","name":"Street Food","categoria":"Ristorante","address":"Via Milazzo, 40","latitude":40.28766,"longitude":16.56659,"facebook":"1052845488159995","phone":"+393423650136","c":6175},
+{"id":"ov-1aeed9595a594ab2","name":"Gran Caffe","categoria":"Caffè","address":"Via Napoli","latitude":40.29071,"longitude":16.56576,"facebook":"1573967352830387","phone":"+390835692425","c":6175},
+{"id":"ov-400bb55549a24d20","name":"292 Duenovedue","categoria":"Ristorante","address":"Via San Leonardo 2","latitude":40.29211,"longitude":16.55916,"websiteURL":"http://292-duenovedue.paqe.io","phone":"+393337094437","c":6175},
+{"id":"ov-4b684b4734fb4707","name":"A tavola con Gioia","categoria":"Ristorante","address":"Viale Sacro Cuore di Gesù, 85","latitude":40.28672,"longitude":16.57067,"facebook":"100221538641077","phone":"+393929323501","c":6175},
+{"id":"ov-fdfad9e9fd144ec2","name":"Bar Europa","categoria":"Cocktail Bar","address":"Viale Varese 3","latitude":40.29084,"longitude":16.57765,"phone":"+393450506398","c":6175},
+{"id":"ov-a0b1765487b74a1b","name":"Hollywood Cafe","categoria":"Pub","address":"Viale dei Caduti, 42","latitude":40.29107,"longitude":16.56469,"facebook":"285190941590742","phone":"+390835593746","c":6175},
+{"id":"ov-91f01783e0f64801","name":"Dal Ghiottone","categoria":"Ristorante","address":"j.co, Via Torino, 35/B","latitude":40.28824,"longitude":16.56954,"tags":["italiana"],"facebook":"297494014363120","phone":"+393770855334","c":6175}
+]

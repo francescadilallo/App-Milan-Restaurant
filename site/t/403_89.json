@@ -1,0 +1,20 @@
+[
+{"id":"osm-n3217503887","name":"Bar Pizzeria Stella Di Deledda Giovanni E Sale Snc","categoria":"Pizza","address":"Via Stazione 90","latitude":40.32372,"longitude":8.9619,"tags":["pizza"],"facebook":"840744259311261","phone":"+39078542275","hours":[null,"07:30-14:00,17:00-24:00","07:30-14:00,17:00-24:00","07:30-14:00,17:00-24:00","07:30-14:00,17:00-24:00","07:30-14:00,17:00-24:00","07:30-14:00,17:00-24:00"],"c":7617},
+{"id":"osm-n2052076402","name":"Benvenuto bar","categoria":"Caffè","latitude":40.38598,"longitude":8.99088,"c":7540},
+{"id":"osm-w296806206","name":"Hotel Ristorante Badderosa","categoria":"Ristorante","address":"Località Minadorzu","latitude":40.31769,"longitude":8.96585,"instagramHandle":"hotelbadderosa","websiteURL":"https://www.hotelbadderosa.com/","c":7617},
+{"id":"osm-n12806356169","name":"Ristobar Birreria Su Monumentu","categoria":"Pub","address":"Piazza Cortebella","latitude":40.32752,"longitude":8.95919,"websiteURL":"https://www.scoutmenu.it/dettagli-locale.php?id=1609","facebook":"263341110687837","phone":"+393922094486","c":7617},
+{"id":"ov-2a4d820e01604cc3","name":"Pizzeria S'incontru","categoria":"Pizza","address":"Piazza Emanuele Filiberto","latitude":40.39053,"longitude":8.99439,"tags":["pizza"],"facebook":"1554409611303290","phone":"+393290403025","c":7532},
+{"id":"ov-dab1ba382d304a12","name":"Bar 2G","categoria":"Bar","address":"Piazza Emanuele Filiberto, 5","latitude":40.39058,"longitude":8.99432,"facebook":"148832752392022","c":7532},
+{"id":"osm-n3245062744","name":"Caffetteria","categoria":"Caffè","address":"Piazza del Popolo 7","latitude":40.32793,"longitude":8.95894,"c":7617},
+{"id":"ov-fd224ed8c3374aef","name":"The Sword Pub","categoria":"Pub","address":"Piazza del Popolo 8","latitude":40.32789,"longitude":8.95903,"facebook":"TheSwordPub","c":7617},
+{"id":"ov-3b22cafd16074fd9","name":"Sapori Antichi di Sardegna","categoria":"Panetteria","address":"Strada Statale 129 Trasversale Sarda, 12","latitude":40.30558,"longitude":8.96892,"instagramHandle":"saporiantichisardegna","websiteURL":"http://www.saporiantichi.info/","facebook":"122884234236527","phone":"+393458343549","c":7617},
+{"id":"osm-n11341421892","name":"Midway Bar","categoria":"Caffè","address":"Via Badde Salighes","latitude":40.32878,"longitude":8.95451,"c":7617},
+{"id":"ov-d56ebc2b11794d95","name":"Il Girasole \" Di Longu Ramona","categoria":"Bar","address":"Via Badde Salighes, 64","latitude":40.32778,"longitude":8.95601,"facebook":"156719791536421","phone":"+393208319122","c":7617},
+{"id":"ov-5019622dbc454756","name":"Birrificio Agricolo Liera","categoria":"Pub","address":"Via Badde Salighes, 99","latitude":40.32923,"longitude":8.95396,"facebook":"109640271517825","phone":"+393501299569","c":7617},
+{"id":"ov-7f6caa35d25749e1","name":"Bar Sanna Riccardo","categoria":"Bar","address":"Via Pio IX","latitude":40.38916,"longitude":8.99518,"phone":"+393457664170","c":7532},
+{"id":"osm-n3217528747","name":"Ristorante pizzeria Sa Ziminera","categoria":"Pizza","address":"Via Roma 24","latitude":40.32854,"longitude":8.959,"tags":["pizza"],"c":7617},
+{"id":"osm-n13273571586","name":"Sa Ziminera","categoria":"Ristorante","address":"Via Roma, 24","latitude":40.32797,"longitude":8.95939,"facebook":"539913629359064","phone":"+393471860158","c":7617},
+{"id":"ov-fe17000fc6094934","name":"Contorta Cake Lab","categoria":"Panetteria","address":"Via Stazione, 110","latitude":40.32213,"longitude":8.96338,"facebook":"104829645990201","phone":"+393516245813","c":7617},
+{"id":"ov-99a4ccc2c98748ef","name":"La Casa della Nonna di Rita & Rita","categoria":"Panetteria","address":"Via Umberto I, 32","latitude":40.32895,"longitude":8.95778,"facebook":"107500309309526","phone":"+393462326840","c":7617},
+{"id":"ov-1687fce88680440a","name":"Bar Filia","categoria":"Bar","address":"Via Vittorio Emanuele, 27","latitude":40.32825,"longitude":8.95823,"facebook":"194989834244182","phone":"+393470744768","c":7617}
+]

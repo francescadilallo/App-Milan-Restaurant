@@ -1,0 +1,9 @@
+[
+{"id":"ov-31c305082608411e","name":"Bar Palermo","categoria":"Bar","latitude":37.80888,"longitude":14.50794,"facebook":"684013131784148","phone":"+390935931599","c":6805},
+{"id":"ov-493648464db043e8","name":"Trattoria B&B da Carmelina","categoria":"Osteria","address":"Corso Roma 127","latitude":37.80902,"longitude":14.50901,"phone":"+390935931209","c":6805},
+{"id":"ov-512469d97c604be5","name":"Industria Dei Sapori","categoria":"Ristorante","address":"Corso Roma 51","latitude":37.80799,"longitude":14.50722,"websiteURL":"http://www.industriadeisapori.it/","phone":"+393505739552","c":6805},
+{"id":"ov-d34f5154cfd74e1c","name":"Pizzeria Keramos","categoria":"Pizza","address":"Corso Roma, 67","latitude":37.80838,"longitude":14.50752,"tags":["italiana"],"facebook":"142278555923371","phone":"+390935931351","c":6805},
+{"id":"ov-1f6cf700b5d541bc","name":"La Fenice","categoria":"Pizza","address":"Largo Europa, 1","latitude":37.80949,"longitude":14.50834,"tags":["pizza"],"facebook":"259693474747951","phone":"+393420936490","c":6805},
+{"id":"ov-41827e8c46b84a08","name":"BAR EUROPA - Cerami","categoria":"Bar","address":"Largo Europa, 5","latitude":37.80944,"longitude":14.50822,"facebook":"139301176175484","phone":"+393200463990","c":6805},
+{"id":"ov-54bcb9ee21c045a9","name":"Rosticceria Gastropoli","categoria":"Ristorante","address":"Via Luigi Einaudi 14","latitude":37.80923,"longitude":14.50932,"phone":"+390921426121","c":6805}
+]

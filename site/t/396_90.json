@@ -1,0 +1,13 @@
+[
+{"id":"osm-n13598727234","name":"Snack Bar Gelateria La Perla","categoria":"Gelateria","latitude":39.64411,"longitude":9.00563,"tags":["gelato"],"c":7801},
+{"id":"osm-n13598727473","name":"Bar Pizzeria Sebastian","categoria":"Pizza","latitude":39.64518,"longitude":9.00198,"tags":["pizza"],"c":7801},
+{"id":"osm-n3591712996","name":"Matta","categoria":"Panetteria","latitude":39.69862,"longitude":9.09814,"c":7820},
+{"id":"ov-4fde257737d3439c","name":"Agriturismo Su Gagliardu Villanovafranca","categoria":"Ristorante","latitude":39.64486,"longitude":9.01356,"websiteURL":"http://www.cercaagriturismo.it/sardegna/cagliari/villanovafranca/agriturismo-su-gagliardu.php","facebook":"561346797539413","phone":"+390709367427","c":7801},
+{"id":"ov-c71377312fc94350","name":"Agriturismo Su Pinnettu","categoria":"Ristorante","address":"Agriturismo Su Pinnettu di Olzai, SP17bis, 08020 Olzai NU","latitude":39.64149,"longitude":9.0029,"facebook":"173702926147156","phone":"+393683655668","c":7801},
+{"id":"osm-n13598727421","name":"Panificio Pasticceria Mura","categoria":"Pasticceria","address":"Piazza Eleonora d'Arborea, 10","latitude":39.64662,"longitude":9.00098,"facebook":"1612099509080898","phone":"+393804986080","c":7801},
+{"id":"ov-7389cbf6ef56486b","name":"Nuova Godot Libreria Caffè Letterario","categoria":"Caffè","address":"Via Dante 46","latitude":39.69998,"longitude":9.09703,"instagramHandle":"nuovagodotisili","websiteURL":"http://www.nuovagodot.it/","phone":"+393284003217","c":7820},
+{"id":"ov-917fbfbbec5444a9","name":"ASD Blue Angels","categoria":"Bar","address":"Via Dante Alighieri, 6","latitude":39.64503,"longitude":9.00376,"facebook":"1804612063107854","phone":"+393420099209","c":7801},
+{"id":"ov-940d10213f6f4242","name":"Ristorante Da Eugenio","categoria":"Ristorante","address":"Via Strada Provinciale 7","latitude":39.64206,"longitude":9.00151,"phone":"+393391323590","c":7801},
+{"id":"osm-n13598727233","name":"Ristorante PIzzeria La Perla","categoria":"Pizza","address":"Via XX Settembre 61","latitude":39.64409,"longitude":9.00586,"tags":["italiana","pizza"],"websiteURL":"http://ristorantepizzerialaperla.it/","phone":"+390709367623","c":7801},
+{"id":"ov-b4eba950a6f04c69","name":"Agriturismo Su Gagliardu Villanovafranca","categoria":"Ristorante","address":"Villanovafranca 88","latitude":39.64532,"longitude":9.0017,"websiteURL":"http://www.cercaagriturismo.it/sardegna/cagliari/villanovafranca/agriturismo-su-gagliardu.php","facebook":"561346797539413","phone":"+390709367427","c":7801}
+]

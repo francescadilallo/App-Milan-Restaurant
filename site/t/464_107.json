@@ -1,0 +1,9 @@
+[
+{"id":"osm-w29334866","name":"Al Fontanin","categoria":"Ristorante","address":"loc coler","latitude":46.41994,"longitude":10.77355,"tags":["regionale"],"websiteURL":"http://www.alfontanin.it/","facebook":"578986158912255","phone":"+390463984017","hours":[null,null,null,null,null,"12:00-14:00,19:00-20:30","12:00-14:00,19:00-20:30"],"c":2852},
+{"id":"osm-n292397135","name":"Höchsterhütte am Grünsee - Rifugio Canziani al Lago Verde","categoria":"Ristorante","latitude":46.48251,"longitude":10.79904,"c":2744},
+{"id":"osm-w438163683","name":"Malga Fratte Bassa","categoria":"Ristorante","latitude":46.41172,"longitude":10.7794,"tags":["italiana","dehor"],"websiteURL":"http://www.malgafratte.com","phone":"+393392868811","c":2852},
+{"id":"osm-n616524688","name":"Al Molin","categoria":"Ristorante","address":"Località Acidule, 167","latitude":46.40844,"longitude":10.79775,"tags":["regionale"],"websiteURL":"https://www.almolin.it/","facebook":"1241213302564801","phone":"+39463985020","c":2852},
+{"id":"ov-0c7eaf45c79c40ad","name":"Al Molin - Ristorante e Affittacamere","categoria":"Ristorante","address":"Località Plan 167","latitude":46.41144,"longitude":10.78844,"phone":"+390463985020","c":2852},
+{"id":"osm-w29334896","name":"Malga Stablasolo","categoria":"Ristorante","address":"Località Stablasolo","latitude":46.43003,"longitude":10.76881,"facebook":"558021700936699","phone":"+393316412213","c":2852},
+{"id":"ov-bf10ea81085e4b1b","name":"Malga Fratte Val di Rabbi","categoria":"Ristorante","address":"Malga Fratte","latitude":46.41179,"longitude":10.77952,"websiteURL":"http://www.malgafratte.it/","facebook":"824197801043151","phone":"+393314633633","c":2852}
+]

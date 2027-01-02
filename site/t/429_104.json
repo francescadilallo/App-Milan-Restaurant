@@ -1,0 +1,9 @@
+[
+{"id":"osm-n9631480021","name":"Cocktail Bar","categoria":"Cocktail Bar","latitude":42.9897,"longitude":10.49188,"c":4260},
+{"id":"osm-w916031782","name":"Calamoresca Beach","categoria":"Ristorante","address":"Località Calamoresca, 1","latitude":42.93513,"longitude":10.49943,"websiteURL":"https://www.ristorantecalamorescabeach.it","facebook":"102234083201324","phone":"+39056542029","c":4260},
+{"id":"ov-80024ccd906748c3","name":"Ristorante @ Torre di Baratti Bio Resort","categoria":"Ristorante","address":"Strada Comunale di Populonia, 3","latitude":42.99109,"longitude":10.49817,"tags":["italiana"],"facebook":"102916101277804","phone":"+393484192327","c":4260},
+{"id":"osm-n9631480020","name":"Lieviti & Co","categoria":"Panetteria","address":"Via S. Giovanni, 16","latitude":42.98957,"longitude":10.49175,"facebook":"100991519014290","phone":"+393381587990","c":4260},
+{"id":"osm-n9631480032","name":"Osteria Torre di Populonia","categoria":"Osteria","address":"Via San Giovanni 14","latitude":42.9895,"longitude":10.49159,"websiteURL":"http://www.osteriatorredipopulonia.it/","phone":"+3905651953110","c":4260},
+{"id":"osm-n1101077142","name":"Taverna di Populonia","categoria":"Caffè","address":"Via San Giovanni, 2","latitude":42.98935,"longitude":10.4914,"facebook":"723976551128089","phone":"+393339710708","c":4260},
+{"id":"ov-f9ff86889cba4680","name":"Gattarossa oltrebar davanti alle isole - Calamoresca","categoria":"Bar","address":"via dei cavalleggeri località Calamoresca","latitude":42.93614,"longitude":10.49964,"facebook":"190617810981557","phone":"+393299179227","c":4260}
+]

@@ -1,0 +1,19 @@
+[
+{"id":"osm-n1358160632","name":"Il Provencale","categoria":"Ristorante","latitude":44.75328,"longitude":7.28934,"tags":["italiana"],"c":489},
+{"id":"osm-n2164159112","name":"Osteria San Bernardo","categoria":"Osteria","latitude":44.79603,"longitude":7.26494,"tags":["italiana"],"c":23},
+{"id":"osm-n2164243816","name":"Agriturismo Pra'd'Mill","categoria":"Ristorante","latitude":44.73643,"longitude":7.25765,"tags":["italiana"],"c":489},
+{"id":"osm-n7176635543","name":"Snow Bar","categoria":"Ristorante","latitude":44.75605,"longitude":7.21806,"phone":"+393454563090","c":489},
+{"id":"ov-6ebfa4bf002c4c02","name":"Locanda I Faunet","categoria":"Ristorante","address":"Borgata Bossa di agliasco 70","latitude":44.70222,"longitude":7.26165,"facebook":"534170883404427","phone":"+393474662221","c":635},
+{"id":"ov-106b43f8db77437e","name":"Locanda San Bernardo","categoria":"Ristorante","address":"Località San Bernardo snc, Bibiana 10060 (TO)","latitude":44.79105,"longitude":7.26648,"tags":["italiana"],"facebook":"104265435410567","phone":"+393715860076","c":23},
+{"id":"ov-415b044ed476438a","name":"Chamois d'or Montoso","categoria":"Ristorante","address":"Piazza Martiri della Libertà, 10","latitude":44.76387,"longitude":7.24989,"tags":["italiana"],"facebook":"1376929402529513","phone":"+390175340013","c":489},
+{"id":"ov-6d44847293c04761","name":"El drago pizzeria kebab","categoria":"Pizza","address":"Piazza S. Marcellino, 34","latitude":44.79845,"longitude":7.28822,"tags":["pizza"],"facebook":"112849611656138","phone":"+393512294258","c":23},
+{"id":"ov-3bc447e5823f45b0","name":"El Drago Pizzeria Kebab","categoria":"Pizza","address":"Piazza San Marcellino 31","latitude":44.79276,"longitude":7.26943,"tags":["pizza"],"phone":"+393512294258","c":23},
+{"id":"ov-d717ad85728949a7","name":"L'arancera","categoria":"Ristorante","address":"Tenuta Berroni 11","latitude":44.79414,"longitude":7.28342,"tags":["italiana"],"facebook":"639558273166702","c":23},
+{"id":"ov-a1f2886cdb6e4396","name":"La Stela d' Catlina","categoria":"Ristorante","address":"Via Balma Oro, 6","latitude":44.7354,"longitude":7.26096,"tags":["vegetariano"],"facebook":"102333925424686","phone":"+393343177992","c":489},
+{"id":"ov-cac4628dc88848b0","name":"La Bergera","categoria":"Ristorante","address":"Via Bergera, 93","latitude":44.76984,"longitude":7.28099,"tags":["italiana"],"websiteURL":"http://www.labergera.it/","facebook":"362396277122697","phone":"+393383978547","c":489},
+{"id":"osm-w385013636","name":"Hostaria dei Borghi","categoria":"Pizza","address":"Via Cave 600","latitude":44.76382,"longitude":7.24536,"tags":["regionale","pizza"],"facebook":"1949130365322544","phone":"+393420241369","c":489},
+{"id":"ov-af8e9b11be7149d8","name":"La Nuova Societa","categoria":"Bar","address":"Via Ospedale, 29","latitude":44.7967,"longitude":7.28865,"facebook":"104978798068931","phone":"+393396097283","c":23},
+{"id":"osm-n2114820740","name":"Tre Spighe","categoria":"Panetteria","address":"Via Pinerolo 18","latitude":44.79937,"longitude":7.2887,"facebook":"173613000962233","phone":"+39012155397","c":23},
+{"id":"ov-04381fa34fc34eb1","name":"Bar da Vito","categoria":"Bar","address":"Via San Secondo, 36","latitude":44.79812,"longitude":7.28862,"facebook":"886094041454717","phone":"+393386224738","c":23},
+{"id":"ov-0122eae23bff486d","name":"Agrigelateria Dolce Giardino","categoria":"Gelateria","address":"Via del Vescovo, 38","latitude":44.78793,"longitude":7.28383,"facebook":"529382170583506","phone":"+393388070869","c":23}
+]

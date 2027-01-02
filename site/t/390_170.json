@@ -1,0 +1,20 @@
+[
+{"id":"osm-n12083491366","name":"Centrale","categoria":"Caffè","latitude":39.07213,"longitude":17.02929,"c":7272},
+{"id":"ov-2c1847cee5dc4db6","name":"Agriturismo Leonia - La Masseria Zurlo","categoria":"Ristorante","address":"Contrada Gallopà 30","latitude":39.05291,"longitude":17.08433,"phone":"+393283856265","c":7272},
+{"id":"osm-n4656541106","name":"On The Road","categoria":"Caffè","address":"Loc. Poggio Pudano","latitude":39.05861,"longitude":17.09555,"tags":["italiana"],"facebook":"279676055730573","phone":"+393939682797","c":7272},
+{"id":"ov-a7186d9ea8614e3c","name":"Kuta Restaurant Winehouse","categoria":"Ristorante","address":"Via Dell'Erica, 14","latitude":39.01544,"longitude":17.08244,"tags":["italiana"],"facebook":"192242624590985","phone":"+393938650007","c":7275},
+{"id":"ov-d8dcf40dbe924dbe","name":"Eurospin Italia","categoria":"Pizza","address":"Via Fiume Esaro, 36","latitude":39.07261,"longitude":17.09951,"tags":["pizza"],"instagramHandle":"eurospin_italia_official","websiteURL":"https://www.eurospin.it/","facebook":"104098964494321","phone":"+39800595595","c":7272},
+{"id":"ov-e3203922842c4f95","name":"La Conchiglia Ristorante-Pizzeria-Bar-Gelateria-Sala da ballo","categoria":"Gelateria","address":"Via Lungomare S. Pugliese 2","latitude":39.05349,"longitude":17.07868,"phone":"+393382134809","c":7272},
+{"id":"ov-70309ecc14584b1a","name":"Lumare Raffaela Antonia","categoria":"Gelateria","address":"Via Pietà 72","latitude":39.07031,"longitude":17.02463,"facebook":"129518657099309","phone":"+39096269935","c":7272},
+{"id":"ov-50cbac48f2794e6d","name":"Bar Del Corso","categoria":"Bar","address":"Via Pietá, 16","latitude":39.07135,"longitude":17.02703,"facebook":"1170737426332965","phone":"+39096284599","c":7272},
+{"id":"ov-55adba37e0df4366","name":"Tropical Bar","categoria":"Bar","address":"Via Pietá, 37","latitude":39.07104,"longitude":17.02649,"facebook":"529555927094551","phone":"+393770815622","c":7272},
+{"id":"ov-8ee42a9246d542e4","name":"The Bat Bar","categoria":"Bar","address":"Via Pietá, 52","latitude":39.07061,"longitude":17.02524,"facebook":"1867472366901134","phone":"+393441270220","c":7272},
+{"id":"ov-79ba1880771d4401","name":"Pasticceria Mignon","categoria":"Pasticceria","address":"Via Pietá, 72","latitude":39.07045,"longitude":17.02475,"facebook":"364365610277439","phone":"+39096269935","c":7272},
+{"id":"ov-3ca2cf1206624142","name":"Red Passion","categoria":"Pizza","address":"Via Pietá, 8","latitude":39.07149,"longitude":17.02735,"tags":["pizza"],"facebook":"110657483739689","phone":"+390962981686","c":7272},
+{"id":"ov-2f875aaf7bd7419f","name":"Panificio F.lli Trocino","categoria":"Panetteria","address":"Via S. Nicola","latitude":39.07206,"longitude":17.02986,"facebook":"1420740591589839","c":7272},
+{"id":"ov-ad7f78f234474598","name":"La Tana Dei Sapori","categoria":"Pizza","address":"Via Tanaro 1","latitude":39.08477,"longitude":17.05264,"tags":["pizza"],"phone":"+393286961640","c":7272},
+{"id":"ov-c8c9fc1b43fd467c","name":"Dalù Pizzeria","categoria":"Pizza","address":"Via ada negri 4","latitude":39.06784,"longitude":17.02235,"tags":["pizza"],"facebook":"112641653641992","phone":"+393775980559","c":7272},
+{"id":"ov-89e43e66468047d4","name":"Ristorante Pinseria Il Magnifico di Audia Iris","categoria":"Ristorante","address":"Viale Aldo Moro 241","latitude":39.05812,"longitude":17.09368,"phone":"+393713812243","c":7272},
+{"id":"osm-w224345362","name":"Le Lanterne","categoria":"Pizza","address":"poggio pudano","latitude":39.0588,"longitude":17.09418,"tags":["pizza"],"facebook":"330331077023383","phone":"+390962948004","c":7272},
+{"id":"ov-940625ac443943c7","name":"Ristorante IL PINO - isola di capo rizzuto","categoria":"Ristorante","address":"strada statale 106 km 232","latitude":39.00493,"longitude":17.07463,"tags":["italiana"],"facebook":"121889671223654","phone":"+393485613673","c":7275}
+]

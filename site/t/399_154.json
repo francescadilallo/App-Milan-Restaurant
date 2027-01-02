@@ -1,0 +1,5 @@
+[
+{"id":"osm-n4816224725","name":"Azienda agricola Oasi Infreschi","categoria":"Ristorante","address":"Degli Infreschi","latitude":39.99719,"longitude":15.41993,"tags":["diner","pasta","italiana"],"facebook":"1411900049125558","phone":"+393479066482","hours":["09:00-19:00","09:00-19:00","09:00-19:00","09:00-19:00","09:00-19:00","09:00-19:00","09:00-19:00"],"c":5286},
+{"id":"ov-c4aaa6d5ddde4abc","name":"Il Pirata di Porto Infreschi","categoria":"Ristorante","address":"Loc. Porto Infreschi","latitude":39.99799,"longitude":15.4252,"facebook":"318144378287702","phone":"+393894671057","c":5286},
+{"id":"osm-n2377088033","name":"Ristoro Pozzallo","categoria":"Caffè","address":"Località Pozzallo, Snc","latitude":39.99754,"longitude":15.40764,"tags":["regionale"],"websiteURL":"https://ristoroilpozzallo.myadj.it/v/ristoroilpozzallo","facebook":"220577167990326","phone":"+3909741926297","c":5286}
+]

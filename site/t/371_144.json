@@ -1,0 +1,11 @@
+[
+{"id":"ov-a3c1e42710ff4753","name":"Birrificio Terre a Sud Est","categoria":"Pub","address":"C.da, Str. Vicinale Fonte Apa","latitude":37.14206,"longitude":14.42697,"facebook":"759838134049748","phone":"+393803433222","c":6788},
+{"id":"ov-465f5cb90d4b46b0","name":"Ristorante Clichè Sicilia","categoria":"Ristorante","address":"C/da Vituso regia Stizza","latitude":37.15179,"longitude":14.42246,"tags":["italiana"],"facebook":"214068198963231","phone":"+393802565132","c":6788},
+{"id":"ov-703db1d7fe2d4bce","name":"Morus Alba Caltagirone","categoria":"Ristorante","address":"Contrada Galletto, SP62","latitude":37.15068,"longitude":14.49045,"tags":["italiana"],"facebook":"681801462192293","phone":"+393911597699","c":6828},
+{"id":"ov-ae02ddd8db124d22","name":"Contrada Pilacane","categoria":"Bar","address":"Contrada Pilacane","latitude":37.15646,"longitude":14.40211,"facebook":"359324257896006","c":6788},
+{"id":"ov-77368be7bc214d82","name":"Ristorante Cliché","categoria":"Ristorante","address":"Contrada Vituso (zona Stizza","latitude":37.15406,"longitude":14.45262,"tags":["italiana"],"facebook":"214068198963231","phone":"+393802565132","c":6788},
+{"id":"ov-ab720caeecf54e14","name":"Tenuta Bellaprima","categoria":"Ristorante","address":"Strada Provinciale 227","latitude":37.12637,"longitude":14.46396,"websiteURL":"http://www.tenutabellaprima.it/","facebook":"457328171116842","phone":"+393890334422","c":6788},
+{"id":"ov-21ec2f97e0cd42dc","name":"Villa Sofia Niscemi","categoria":"Pizza","address":"Strada Provinciale Niscemi-Caltanissetta","latitude":37.14678,"longitude":14.41326,"tags":["pizza"],"facebook":"478709212508121","c":6788},
+{"id":"ov-98f3f8522fa84e0a","name":"SoundGarden Music Pub","categoria":"Ristorante","address":"Strada Vicinale Fonte Apa","latitude":37.14227,"longitude":14.42679,"facebook":"143891036151445","c":6788},
+{"id":"ov-d8acea937987461d","name":"Antichi Sapori Mediterranei","categoria":"Ristorante","address":"Via Federico Ozanam 9","latitude":37.10363,"longitude":14.49626,"phone":"+393665036987","c":6828}
+]

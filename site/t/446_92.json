@@ -1,0 +1,13 @@
+[
+{"id":"osm-n3503689772","name":"Bar Torre","categoria":"Bar","latitude":44.60451,"longitude":9.29161,"c":1266},
+{"id":"osm-n7154417792","name":"Albergo Ristorante Capannette di Pej","categoria":"Ristorante","latitude":44.68002,"longitude":9.20524,"c":3693},
+{"id":"osm-n874176008","name":"Agriturismo Capanne di Carrega","categoria":"Ristorante","latitude":44.60172,"longitude":9.20496,"tags":["italiana"],"phone":"+393479790789","c":877},
+{"id":"osm-w339558563","name":"Bar ristorante","categoria":"Ristorante","latitude":44.69028,"longitude":9.21419,"c":2415},
+{"id":"ov-6578bf54f98045c7","name":"Albergo Ristorante Locanda Belvedere Pey","categoria":"Ristorante","address":"Frazione Pey 22","latitude":44.67871,"longitude":9.21921,"websiteURL":"https://www.locandabelvederepey.it/","phone":"+393463882147","c":3693},
+{"id":"ov-be66202603a443a3","name":"Osteria La Scianza","categoria":"Osteria","address":"Località Scianza, Via Lisamara","latitude":44.66573,"longitude":9.28608,"tags":["italiana"],"facebook":"1769276849838177","phone":"+393492342730","c":3693},
+{"id":"ov-55df0e62b46a4532","name":"Rifugio Cielo - Monte Chiappo","categoria":"Ristorante","address":"Sentiero Dalla","latitude":44.68666,"longitude":9.20154,"instagramHandle":"rifugiomontechiappo","websiteURL":"http://www.rifugiocielo.it/","facebook":"111054537368894","phone":"+393517965973","c":2415},
+{"id":"ov-1476b9f269674bce","name":"Locanda Dei Giorgi","categoria":"Ristorante","address":"Via Capoluogo 5","latitude":44.6049,"longitude":9.29276,"instagramHandle":"locandadeigiorgi","websiteURL":"https://www.locandadeigiorgi.it/","phone":"+393426589334","c":1266},
+{"id":"osm-n3503689771","name":"hotel Miramonti bar ristorante","categoria":"Bar","address":"Via Capoluogo, 15","latitude":44.60504,"longitude":9.2927,"facebook":"645334692637516","c":1266},
+{"id":"ov-267e742f7d934944","name":"Circolo Sportivo Cerreto Alpi","categoria":"Bar","address":"Via Piana","latitude":44.64904,"longitude":9.29574,"facebook":"1758132611095161","c":3693},
+{"id":"ov-37eedf6480ad4339","name":"Ristorante Pian del Poggio","categoria":"Ristorante","address":"fraz. pian del poggio","latitude":44.6894,"longitude":9.21558,"facebook":"391204351214541","phone":"+390383551673","c":2415}
+]

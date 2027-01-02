@@ -1,0 +1,6 @@
+[
+{"id":"osm-w153701640","name":"Lazaun Hütte","categoria":"Ristorante","address":"Baita lazaun 2427m","latitude":46.75251,"longitude":10.76602,"instagramHandle":"welovelazaun","websiteURL":"http://www.lazaun.it/","facebook":"102473818917359","phone":"+393355373649","hours":[null,"09:30-17:00","09:30-17:00","09:30-17:00","09:30-17:00","09:30-17:00","09:30-17:00"],"c":2731},
+{"id":"osm-n3684673664","name":"Piccolo Hotel Gurschler","categoria":"Ristorante","latitude":46.75701,"longitude":10.78228,"c":2731},
+{"id":"osm-w153702844","name":"Teufelsegg Hütte","categoria":"Bar","latitude":46.7744,"longitude":10.78316,"tags":["dehor"],"facebook":"350893138871395","phone":"+390473669652","c":2731},
+{"id":"ov-174d66d6573c4e30","name":"Oberraindls Platzl Bar","categoria":"Bar","address":"Via Centro 12c Fraz, Kurzras","latitude":46.75716,"longitude":10.78183,"instagramHandle":"deroberraindlhof","websiteURL":"http://www.oberraindlhof.com/","facebook":"1615983972031580","phone":"+393334221366","c":2731}
+]

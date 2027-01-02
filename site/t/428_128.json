@@ -1,0 +1,7 @@
+[
+{"id":"ov-73fb9aa9fa864cbb","name":"Trattoria Passo d’Acera","categoria":"Osteria","latitude":42.82291,"longitude":12.82416,"tags":["italiana"],"phone":"+390743050737","c":4408},
+{"id":"osm-n9019846637","name":"home and restaurant Adelmo e Rina","categoria":"Ristorante","address":"Cammoro","latitude":42.8924,"longitude":12.85209,"facebook":"112690423886903","phone":"+393490531103","c":4451},
+{"id":"osm-n1171177174","name":"Casaletto","categoria":"Ristorante","address":"Casaletto Di Sellano","latitude":42.89975,"longitude":12.83194,"tags":["italiana","dehor","accessibile"],"facebook":"798105016923881","phone":"074397146","c":4451},
+{"id":"ov-f0c3537ede4c474a","name":"Home restaurant Le rose di Sesta","categoria":"Ristorante","address":"Località Fonni, 6","latitude":42.86666,"longitude":12.89424,"tags":["italiana"],"facebook":"119156591279410","phone":"+393393677476","c":4451},
+{"id":"osm-n11854182204","name":"Agriturismo Pettino","categoria":"Ristorante","address":"via Pettino 31","latitude":42.86355,"longitude":12.81432,"facebook":"342484039243189","phone":"+390743276021","c":4408}
+]

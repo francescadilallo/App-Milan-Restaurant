@@ -1,0 +1,9 @@
+[
+{"id":"osm-n12459216330","name":"Agriturismo Solinio Village","categoria":"Ristorante","latitude":40.8516,"longitude":16.69289,"tags":["vegano","vegetariano"],"c":5885},
+{"id":"osm-n5342340140","name":"Sala Chinunno","categoria":"Ristorante","latitude":40.87757,"longitude":16.66242,"c":5877},
+{"id":"osm-w347103533","name":"La Selva di Diana","categoria":"Ristorante","address":"Foresta Mercadante","latitude":40.89146,"longitude":16.69985,"tags":["italiana"],"facebook":"177169418965593","phone":"+390803466100","c":5885},
+{"id":"ov-b07df57721134153","name":"Villa Lucrezia Ricevimenti","categoria":"Ristorante","address":"Sp18","latitude":40.8873,"longitude":16.65687,"facebook":"110272582330501","phone":"+393880943119","c":5877},
+{"id":"ov-a15021cd403048c8","name":"Agriturismo Ristorante Cirie","categoria":"Ristorante","address":"Strada Provinciale Cassano delle Murge-Mercadante 141","latitude":40.89771,"longitude":16.69672,"tags":["italiana"],"instagramHandle":"agriturismocirie","websiteURL":"https://xn--agriturismociri-8mb.it/","phone":"+393357529360","c":5885},
+{"id":"ov-db5498e003254664","name":"Masseria Chinunno","categoria":"Ristorante","address":"Via Per Foresta Mercadante - km 10 - S.p. 18 - contrada Chinunno","latitude":40.87769,"longitude":16.66008,"instagramHandle":"masseria_chinunno","websiteURL":"http://www.masseriachinunno.it/","facebook":"367185513326089","phone":"+390803140185","c":5877},
+{"id":"osm-n5208013757","name":"Il Tronco","categoria":"Pizza","address":"Via della, Via Riconciliazione dei Cristiani","latitude":40.89075,"longitude":16.69904,"tags":["caffetteria","italiana","pizza"],"facebook":"175715485872106","phone":"+390803466397","c":5885}
+]

@@ -1,0 +1,21 @@
+[
+{"id":"ov-9c161c99942a4026","name":"Verticalblù - Viù","categoria":"Bar","address":"Frazione Mondrezza 40","latitude":45.23786,"longitude":7.3894,"instagramHandle":"verticalbluviu","websiteURL":"https://piscinaverticalblu.it","phone":"+390123696232","c":306,"hours":["10:00-19:00","10:00-19:00","10:00-19:00","10:00-19:00","10:00-19:00","10:00-19:00","10:00-19:00"],"hoursFrom":"site"},
+{"id":"osm-n1302986526","name":"Ristorante Bar La Baita","categoria":"Ristorante","latitude":45.20643,"longitude":7.37736,"c":306},
+{"id":"osm-n6416956696","name":"Vertical Blu","categoria":"Ristorante","latitude":45.23684,"longitude":7.38408,"tags":["dehor"],"facebook":"Verticalblu.Viu","phone":"+390123696232","c":306},
+{"id":"osm-n6416929974","name":"La Nuova Cà Bassa","categoria":"Pizza","address":"1","latitude":45.23891,"longitude":7.37626,"tags":["pizza","regionale","italiana","dehor"],"facebook":"319515315497577","phone":"+393348320179","c":306},
+{"id":"osm-n6416964498","name":"Ristorante Moderno","categoria":"Pizza","address":"4","latitude":45.23873,"longitude":7.3766,"tags":["italiana","pizza","regionale","dehor"],"facebook":"1518951338348675","phone":"+390123696172","c":306},
+{"id":"osm-n6416964499","name":"Belle Epoque","categoria":"Caffè","address":"4","latitude":45.23875,"longitude":7.37666,"tags":["dehor"],"c":306},
+{"id":"osm-n6416929940","name":"Caffè Rocciamelone","categoria":"Caffè","address":"6","latitude":45.23859,"longitude":7.37387,"tags":["dehor","accessibile"],"facebook":"CaffeRocciamelone","phone":"+390123696170","c":306},
+{"id":"osm-n3322925509","name":"Il Runch","categoria":"Ristorante","address":"60","latitude":45.24965,"longitude":7.33752,"tags":["regionale"],"websiteURL":"http://www.ilrunch.biz","phone":"+393333762418","c":306},
+{"id":"osm-n6417385262","name":"La Comba","categoria":"Ristorante","address":"75","latitude":45.21603,"longitude":7.3756,"tags":["regionale"],"facebook":"756757604446214","phone":"+390123697737","c":306},
+{"id":"ov-ff2df5c95e81491b","name":"Tempelier","categoria":"Ristorante","address":"Via Sabbione, 3","latitude":45.29198,"longitude":7.39808,"tags":["italiana"],"instagramHandle":"tempelier_mezzenile","websiteURL":"http://www.menudigitale.io/tempelier","facebook":"185964453516831","phone":"+390123581883","c":148},
+{"id":"osm-n12961073701","name":"Forno San Martino","categoria":"Panetteria","address":"Via Torino 3","latitude":45.23934,"longitude":7.37691,"c":306},
+{"id":"osm-n6416802349","name":"Bar Della Pace","categoria":"Caffè","address":"Via Torino 80","latitude":45.22241,"longitude":7.31535,"phone":"+39012360210","c":129},
+{"id":"osm-n12961073801","name":"Pane e delizie","categoria":"Panetteria","address":"Via Torino 9","latitude":45.23916,"longitude":7.37697,"facebook":"102994542498574","phone":"+393929143502","c":306},
+{"id":"osm-n2986844170","name":"Cioccolato Poretti","categoria":"Pasticceria","address":"Via Villa Inferiore 52","latitude":45.295,"longitude":7.39459,"websiteURL":"https://www.cioccolatoporetti.it/","phone":"+390123581003","c":148},
+{"id":"osm-n5045107618","name":"Il Vecchio Borgo","categoria":"Ristorante","address":"Via Villa Inferiore 52","latitude":45.29505,"longitude":7.39461,"tags":["regionale"],"websiteURL":"http://ilvecchioborgo.to.it","facebook":"1449320818721324","phone":"+390123581809","c":148},
+{"id":"osm-n6416929967","name":"Osteria dello Stambecco","categoria":"Osteria","address":"Viale Rimembranza 3","latitude":45.23753,"longitude":7.37613,"tags":["italiana"],"facebook":"315620498595053","phone":"+39012382837","c":306},
+{"id":"osm-n6416929941","name":"La Cuccagna","categoria":"Caffè","address":"Viale V.E. Pavaglione 30","latitude":45.23823,"longitude":7.37471,"phone":"+390123696355","c":306},
+{"id":"osm-n6416929952","name":"Garden Bar","categoria":"Caffè","address":"Viale V.E. Pavaglione 5","latitude":45.23844,"longitude":7.3756,"tags":["dehor"],"facebook":"124800537533566","c":306},
+{"id":"ov-c99803bf64d04cca","name":"Pizza al taglio da ex perotti angolo del gusto","categoria":"Ristorante","address":"Viale Vittorio Emanuele Pavaglione, 3","latitude":45.23774,"longitude":7.37169,"facebook":"2246251052102767","phone":"+393401562903","c":306}
+]

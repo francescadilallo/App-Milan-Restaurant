@@ -1,0 +1,6 @@
+[
+{"id":"osm-n309294194","name":"Tenuta Leone","categoria":"Ristorante","latitude":41.17748,"longitude":16.03126,"c":7512},
+{"id":"ov-a2f5a5f9289c4d7f","name":"Cucina Cefalicchio","categoria":"Ristorante","address":"Contrada Cefalicchio, SP143, km 3","latitude":41.1918,"longitude":16.04039,"websiteURL":"http://www.cefalicchio.it/","facebook":"272764582889369","phone":"+393896472852","c":7512},
+{"id":"osm-n4663256387","name":"Masseria Barbera","categoria":"Ristorante","address":"SP230, Snc","latitude":41.14979,"longitude":16.08607,"tags":["italiana"],"websiteURL":"http://www.pugliaimperiale.com/turismo/planyourtrip/ristoranti/index.asp?categoria=&citta=7&Submit=CERCA&offset=5","facebook":"181853635177736","phone":"+390883692095","c":7514},
+{"id":"ov-ea7c803fb99e4faf","name":"Casa Scesciola","categoria":"Ristorante","address":"Vico III, Via Vescovado","latitude":41.13507,"longitude":16.03248,"websiteURL":"https://casascesciola.com/","facebook":"230223395579870","phone":"+390883412984","c":7514}
+]

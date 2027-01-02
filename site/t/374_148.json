@@ -1,0 +1,7 @@
+[
+{"id":"osm-n10753595108","name":"Bar Self Express","categoria":"Caffè","latitude":37.45026,"longitude":14.83863,"c":6854},
+{"id":"ov-a2a619c8975b4279","name":"Al Vicolo Pizza&Vino Delivery","categoria":"Pizza","latitude":37.45851,"longitude":14.88167,"tags":["pizza"],"instagramHandle":"alvicolopizzaevino","websiteURL":"http://www.alvicologroup.com/","facebook":"105656738679173","phone":"+390957046331","c":6824},
+{"id":"ov-7c7678f2a1004d51","name":"Agriturismo Oasi di Francesca","categoria":"Ristorante","address":"Contrada Finocchiaro","latitude":37.4337,"longitude":14.89967,"instagramHandle":"oasidifrancesca","websiteURL":"http://www.agriturismooasidifrancesca.it/","facebook":"521486087886636","phone":"+393387089401","c":6824},
+{"id":"ov-1141bf53a2404853","name":"Agriturismo Masseria Portiere Stella","categoria":"Ristorante","address":"Contrada Portiere Stella","latitude":37.45697,"longitude":14.87734,"websiteURL":"http://www.masseriaportierestella.it/","facebook":"161720613871057","phone":"+393393378809","c":6850},
+{"id":"ov-64c44b29f2aa414d","name":"Fattoria Jannarella","categoria":"Ristorante","address":"S.S. 192, Km 65","latitude":37.45127,"longitude":14.84716,"tags":["italiana"],"facebook":"136481723224696","phone":"+393925197200","c":6850}
+]

@@ -1,0 +1,13 @@
+[
+{"id":"osm-n10103181686","name":"Chalet Grill & more","categoria":"Street Food","latitude":46.69918,"longitude":12.08535,"c":2651},
+{"id":"osm-n9867781372","name":"Emmas Bistro","categoria":"Pizza","latitude":46.69803,"longitude":12.08382,"tags":["caffetteria","regionale","panini","pizza","german","vegetariano"],"instagramHandle":"hotellagodibraies","websiteURL":"https://www.lagodibraies.com/de/kulinarik/emmas-bistrot-p21.html","c":2651},
+{"id":"osm-w237734752","name":"Ücia Pices Fanes","categoria":"Ristorante","latitude":46.61702,"longitude":12.01375,"c":2689},
+{"id":"osm-w254880745","name":"Üćia de Fodara Vedla - Schutzhütte Fodara Vedla - Rifugio Fodara Vedla","categoria":"Ristorante","address":"43","latitude":46.63564,"longitude":12.06095,"websiteURL":"http://www.fodara.it","c":2689},
+{"id":"osm-w368645471","name":"Lavarellahütte - Rifugio Lavarella","categoria":"Ristorante","address":"Fanes 4","latitude":46.61123,"longitude":12.00699,"tags":["local"],"websiteURL":"https://lavarella.it","phone":"+390474501094","c":2689},
+{"id":"osm-n821986763","name":"Grünwaldalm - Malga Foresta","categoria":"Ristorante","address":"Grünwaldalm","latitude":46.69224,"longitude":12.0654,"facebook":"893484414041055","phone":"+393407106895","c":2651},
+{"id":"ov-43805dbe78d64e16","name":"Rifugio Malga Ra Stua","categoria":"Ristorante","address":"Località Ra Stua","latitude":46.61718,"longitude":12.09581,"instagramHandle":"malgarastua","websiteURL":"http://www.rifugiomalgarastua.it/","facebook":"105840899014144","phone":"+3904365753","c":3149},
+{"id":"ov-801e7f8c196743a7","name":"Malga Ra Stua","categoria":"Ristorante","address":"Località Ra Stua","latitude":46.62562,"longitude":12.09876,"websiteURL":"http://www.malgarastua.com","facebook":"186317358214729","phone":"+3904365753","c":3149},
+{"id":"osm-w237733855","name":"Ücia dles Muntagnoles","categoria":"Ristorante","address":"Localité Fanes 11","latitude":46.6148,"longitude":12.01331,"websiteURL":"https://muntagnoles.com/","phone":"+393475214753","c":2689},
+{"id":"ov-50b8577dde6f4431","name":"Rifugio Sennes","categoria":"Ristorante","address":"Sennes-Fodara Vedla","latitude":46.65364,"longitude":12.05951,"websiteURL":"https://www.sennes.com/","phone":"+390474501092","c":2689},
+{"id":"osm-w147410828","name":"Üćia Pederü - Berggasthaus Pederü - Rifugio Pederü","categoria":"Ristorante","address":"Strada Val dei Tamersc 16","latitude":46.6384,"longitude":12.04137,"tags":["local","dehor"],"instagramHandle":"pederue_albergoalpino","websiteURL":"http://www.pederue.it","phone":"+390474501086","c":2689}
+]

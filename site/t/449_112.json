@@ -1,0 +1,13 @@
+[
+{"id":"osm-n2944731516","name":"Ristorante Pizzeria \"Dai Sabbioni\"","categoria":"Pizza","latitude":44.93507,"longitude":11.23586,"c":3803},
+{"id":"ov-bf6578acb6934111","name":"Pizzeria Grano Tenero","categoria":"Pizza","address":"Via Giovanni Amendola 1","latitude":44.99949,"longitude":11.29661,"tags":["pizza"],"phone":"+393455198084","c":2632},
+{"id":"ov-b6299dd96bc44826","name":"Pizzeria da Robbi","categoria":"Pizza","address":"Via Giovanni Amendola, 1","latitude":44.99954,"longitude":11.2969,"websiteURL":"http://pizzeria-da-robbi.paqe.io","facebook":"196357274305174","phone":"+393663264622","c":2632},
+{"id":"ov-0142ec758df842d1","name":"L'Oliva Sgarbata","categoria":"Bar","address":"Via Guido Reni, 30","latitude":44.94906,"longitude":11.28573,"facebook":"306668092809494","phone":"+393406181258","c":3885},
+{"id":"ov-dbb08deb9c9d4716","name":"La Luia Kaffetteria","categoria":"Bar","address":"Via Imperiale, 517","latitude":44.92812,"longitude":11.25701,"facebook":"777364508992856","phone":"+39053531166","c":3803},
+{"id":"ov-d852872682cb423f","name":"Pizzeria Pomo d'Oro","categoria":"Pizza","address":"Via Luigi Carlo Farini, 41","latitude":44.94545,"longitude":11.28799,"tags":["pizza"],"facebook":"1877280019212536","phone":"+3905321774565","c":3885},
+{"id":"ov-7c5641553d4b45d9","name":"Agriturismo Sagoni Tinti","categoria":"Ristorante","address":"Via Vallazza 6","latitude":44.99526,"longitude":11.21488,"phone":"+39038655113","c":2602},
+{"id":"ov-0a2173af2a8842ac","name":"Bar Pizzeria Dai Fratelli","categoria":"Pizza","address":"Via Valli S. Martino Spino, 520","latitude":44.93545,"longitude":11.23476,"facebook":"1160450050801229","phone":"+39053531788","c":3803},
+{"id":"ov-42f87606f2b94743","name":"Bar Due Mori","categoria":"Caffè","address":"Via Valli S. Martino Spino, 642","latitude":44.93448,"longitude":11.23787,"facebook":"101060044944438","phone":"+39053531126","c":3803},
+{"id":"osm-n11878615188","name":"Dogana","categoria":"Ristorante","address":"Via Virgiliana, 1","latitude":44.94666,"longitude":11.27827,"tags":["dehor","accessibile"],"instagramHandle":"ristorantedoganapilastri","websiteURL":"https://www.ristorantedogana.com/","facebook":"1904726046415219","phone":"+390532883569","c":3885},
+{"id":"ov-f8cf3ac5eb4c41da","name":"Barcsòn Vècc Is Dead.","categoria":"Bar","address":"Via Zanzur, 36B","latitude":44.91933,"longitude":11.22439,"facebook":"427300770695622","phone":"+393711625276","c":3803}
+]

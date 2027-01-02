@@ -1,0 +1,16 @@
+[
+{"id":"osm-n2426625203","name":"Bar Hotel Centrale","categoria":"Caffè","latitude":38.16712,"longitude":15.83608,"c":6503},
+{"id":"osm-n2426625204","name":"Cai","categoria":"Ristorante","latitude":38.16647,"longitude":15.83514,"c":6503},
+{"id":"osm-n2426643089","name":"Ristorante Hotel Centrale","categoria":"Ristorante","latitude":38.16718,"longitude":15.83601,"c":6503},
+{"id":"ov-3fb51ac0633a4f83","name":"Ristorante Bar Il Ritrovo Romeo","categoria":"Ristorante","address":"Corso Garibaldi, 15","latitude":38.16251,"longitude":15.83628,"phone":"+390965743021","c":6483},
+{"id":"ov-a626eb5e5a04456c","name":"Bar Gelateria Pasticceria \"LA Genziana\"","categoria":"Gelateria","address":"Enel X Way, Via Giuseppe Garibaldi, 6","latitude":38.16772,"longitude":15.83557,"facebook":"596442564353238","phone":"+390965743049","c":6503},
+{"id":"ov-57bdd84233dc4626","name":"La Tavernetta","categoria":"Ristorante","address":"Piazza Carmelo Magneruca 2","latitude":38.16711,"longitude":15.83688,"phone":"+390965615827","c":6503},
+{"id":"ov-1e9286aa79114292","name":"Gambarie Sapori Di Calabria","categoria":"Panetteria","address":"Piazza Carmelo Magneruca, 10","latitude":38.16743,"longitude":15.83607,"facebook":"1584696301809136","phone":"+393939153126","c":6503},
+{"id":"osm-w363045564","name":"Chiosco Tre Aie","categoria":"Caffè","address":"SP3 Contrada Tre Aie Basilicó snc","latitude":38.15691,"longitude":15.83294,"tags":["regionale","dehor"],"facebook":"155421931710397","phone":"+390965612768","c":6483},
+{"id":"osm-w1414380724","name":"Penna","categoria":"Panetteria","address":"Traversa 1ᴼ Via Nazionale, 24 Cucullaro","latitude":38.17198,"longitude":15.82028,"facebook":"401954033273423","phone":"+390965740490","c":6503},
+{"id":"ov-72b7f03734ca410e","name":"Bar \"Il Ritrovo\" (Romeo)","categoria":"Bar","address":"Via Giuseppe Garibaldi, 15","latitude":38.16725,"longitude":15.83565,"facebook":"148451168567862","phone":"+390965743021","c":6503},
+{"id":"ov-37649faa0ffa4d0a","name":"Frachea Pizzeria Rosticceria e Gastronomia","categoria":"Pizza","address":"Via Nazionale 111","latitude":38.17597,"longitude":15.80401,"tags":["pizza"],"phone":"+390966500676","c":6503},
+{"id":"ov-8c1ac4bffdb245a0","name":"Al Terrazzo","categoria":"Ristorante","address":"Via delle Ville, 20","latitude":38.16723,"longitude":15.83389,"tags":["italiana"],"instagramHandle":"alterrazzo","websiteURL":"http://www.alterrazzo.it/","facebook":"130778966961935","phone":"+390965743093","c":6503},
+{"id":"ov-8ae3eba441524191","name":"Rifugio Husky","categoria":"Ristorante","address":"Viale degli Abeti","latitude":38.16451,"longitude":15.84012,"tags":["italiana"],"facebook":"1094248280635860","phone":"+393492351243","c":6503},
+{"id":"ov-a9f9a7a1b400472f","name":"L'Angolo del Gusto","categoria":"Ristorante","address":"piazza carmelo, mangeruca","latitude":38.16712,"longitude":15.83612,"tags":["italiana"],"facebook":"1607390022860948","phone":"+393939043809","c":6503}
+]

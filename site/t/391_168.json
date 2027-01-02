@@ -1,0 +1,14 @@
+[
+{"id":"osm-w1178733964","name":"al bar","categoria":"Caffè","latitude":39.18266,"longitude":16.88224,"c":7284},
+{"id":"ov-dda1584080a94660","name":"Resort Villa Maria","categoria":"Ristorante","address":"\"39.19926513369454, 16.876046243481184 39.19926513369454, 16.876046243481184\"","latitude":39.19947,"longitude":16.87651,"websiteURL":"http://www.resortvillamaria.it/","facebook":"1384087518484429","phone":"+39096252441","c":7267},
+{"id":"ov-ab1d5c5aa4f84375","name":"Cafè Noir","categoria":"Pub","address":"Campodenaro","latitude":39.18435,"longitude":16.85257,"facebook":"232867847503718","phone":"+393284895722","c":7284},
+{"id":"ov-ac74c96243104a6f","name":"Le Ricette Dell'Agriturismo Armiro'","categoria":"Ristorante","address":"Località Armirò","latitude":39.16423,"longitude":16.89257,"websiteURL":"http://www.agriturismoarmiro.it/","facebook":"161210970565164","c":7284},
+{"id":"ov-cb0c190e30974ea0","name":"Ristor'art","categoria":"Ristorante","address":"Via Enrico Berlinguer 41","latitude":39.13136,"longitude":16.85372,"phone":"+393669922684","c":7280},
+{"id":"ov-5592deefcee845f1","name":"Caffè Italia","categoria":"Bar","address":"Via Fischia","latitude":39.13428,"longitude":16.86964,"facebook":"1359614134177441","phone":"+393806974907","c":7280},
+{"id":"osm-w297502774","name":"Le Giarre","categoria":"Ristorante","address":"Via Giardini, 12","latitude":39.13173,"longitude":16.85414,"instagramHandle":"legiarre","websiteURL":"https://www.barlegiarre.com/","facebook":"115740315143491","phone":"+39096257019","c":7280},
+{"id":"ov-096dd7f086c54b49","name":"FreeTime Roccabernarda","categoria":"Bar","address":"Via S. Francesco, 55","latitude":39.13674,"longitude":16.87396,"facebook":"166599393517959","phone":"+39096257053","c":7280},
+{"id":"ov-ebb239aa90724398","name":"General Bar","categoria":"Bar","address":"Via nazionale","latitude":39.10169,"longitude":16.81765,"facebook":"136992846685230","phone":"+390962433479","c":7279},
+{"id":"ov-feea5f122c394865","name":"Speedy Pizza","categoria":"Ristorante","address":"Viale Aldo Moro, 50","latitude":39.13265,"longitude":16.85413,"facebook":"277143979114385","phone":"+39096256538","c":7280},
+{"id":"ov-933caab957754a28","name":"Favarolo","categoria":"Ristorante","address":"Viale dei Bizantini, 13","latitude":39.1429,"longitude":16.87782,"facebook":"107343780743766","phone":"+393393619867","c":7280},
+{"id":"ov-28bb89d2262844c9","name":"Le Giarre Nuova Gestione","categoria":"Ristorante","address":"via Giardini","latitude":39.11991,"longitude":16.8564,"facebook":"819163778153376","phone":"+3909621876483","c":7280}
+]

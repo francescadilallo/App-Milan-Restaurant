@@ -1,0 +1,17 @@
+[
+{"id":"osm-w181519424","name":"Obergasserhof","categoria":"Ristorante","address":"7a","latitude":46.78369,"longitude":11.70062,"tags":["regionale"],"websiteURL":"https://www.obergasserhof.com/hofschank.html","facebook":"Obergasserhof-1690515734557390","phone":"+390472454108","hours":["07:30-10:00,12:00-14:00,19:00-21:00","07:30-10:00,12:00-14:00,19:00-21:00","07:30-10:00,12:00-14:00,19:00-21:00","07:30-10:00,12:00-14:00,19:00-21:00","07:30-10:00,12:00-14:00,19:00-21:00","07:30-10:00,12:00-14:00,19:00-21:00","07:30-10:00,12:00-14:00,19:00-21:00"],"c":2717},
+{"id":"osm-n1487564673","name":"Niedristhof","categoria":"Ristorante","latitude":46.75421,"longitude":11.70018,"tags":["regionale"],"c":2686},
+{"id":"osm-n5193441128","name":"Bar Kaser","categoria":"Bar","latitude":46.74907,"longitude":11.74294,"tags":["dehor"],"c":2686},
+{"id":"osm-n9122979529","name":"Rastnerhütte","categoria":"Ristorante","latitude":46.77639,"longitude":11.78231,"tags":["regionale"],"websiteURL":"http://www.rastnerhuette.com/","phone":"+390472546422","c":2717},
+{"id":"osm-w201630832","name":"Ackerbodenalm","categoria":"Ristorante","latitude":46.72827,"longitude":11.71348,"tags":["vegano","vegetariano","dehor"],"c":2653},
+{"id":"osm-w60582939","name":"Gasthof Tulper","categoria":"Ristorante","latitude":46.76334,"longitude":11.75453,"c":2686},
+{"id":"ov-f8f49788800545b6","name":"Ochsenalm","categoria":"Ristorante","latitude":46.7175,"longitude":11.72727,"facebook":"676083259157767","phone":"+393288433955","c":2653},
+{"id":"ov-c2b897ad36cb414e","name":"Ahner Berghof","categoria":"Ristorante","address":"Ahnerberg 9, 39037","latitude":46.79488,"longitude":11.70887,"instagramHandle":"ahner.berghof","websiteURL":"http://www.ahner-berghof.com/","facebook":"145246535900814","phone":"+393487447690","c":2717},
+{"id":"osm-n9122935512","name":"Starkenfeldhütte - Rifiugio Starkenfeld","categoria":"Ristorante","address":"Almweg - Via della Malga 13","latitude":46.77152,"longitude":11.78802,"websiteURL":"https://www.starkenfeld.com/","phone":"+393313513049","c":2717},
+{"id":"ov-2d0775d91d554acf","name":"Restaurant 1908","categoria":"Ristorante","address":"Dorf 18","latitude":46.74567,"longitude":11.76069,"websiteURL":"https://www.restaurant1908.com","c":2686},
+{"id":"osm-n2755778695","name":"Joasenhof","categoria":"Bar","address":"Flittner Strasse - Via Flitt 5","latitude":46.74031,"longitude":11.77953,"c":2686},
+{"id":"ov-6245cb2c1c8745b9","name":"Oberhauser Hütte","categoria":"Ristorante","address":"Monte, 15","latitude":46.77607,"longitude":11.73374,"instagramHandle":"oberhauserhuette","websiteURL":"http://www.oberhauserhuette.com/","facebook":"451261241686885","phone":"+390472677670","c":2686},
+{"id":"ov-d605d9699195457f","name":"Starkenfeldhütte Pluna","categoria":"Ristorante","address":"Rodenecker Alm","latitude":46.77319,"longitude":11.77613,"tags":["italiana"],"instagramHandle":"starkenfeld","websiteURL":"http://www.starkenfeld.com","phone":"+393487066323","c":2686},
+{"id":"ov-c8821106a50a4cac","name":"Bäckerei Gasser","categoria":"Panetteria","address":"Via Preisn, 1","latitude":46.748,"longitude":11.75606,"instagramHandle":"baeckerei.gasser","websiteURL":"http://www.gasserbrothers.it/","facebook":"198307216879819","phone":"+390472414080","c":2686},
+{"id":"ov-d58f1c600e0b492e","name":"Lusina Ristorante Pizzeria","categoria":"Pizza","address":"Vicolo Dorf, 12","latitude":46.74534,"longitude":11.76095,"facebook":"429438453595731","phone":"+393297008908","c":2686}
+]

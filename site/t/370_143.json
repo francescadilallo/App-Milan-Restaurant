@@ -1,0 +1,7 @@
+[
+{"id":"osm-n6140152603","name":"Contatto","categoria":"Pizza","latitude":37.06922,"longitude":14.33275,"tags":["regionale","pizza"],"phone":"+390933911998","c":6782},
+{"id":"osm-n8768435623","name":"Agriristò Cuntissa","categoria":"Ristorante","address":"CONTRADA FEUDO NOBILE km279,700","latitude":37.04068,"longitude":14.38844,"websiteURL":"https://www.agriristocuntissa.it/","facebook":"108113870984388","phone":"+393348483003","c":6782},
+{"id":"osm-w222472050","name":"Spinasanta","categoria":"Caffè","address":"Contrada Spinasanta, Gela, CL 93012","latitude":37.05232,"longitude":14.31413,"tags":["dehor"],"facebook":"648388858896825","phone":"+390933919481","c":6782},
+{"id":"ov-3be2ddca362b410f","name":"Villa Giocolano","categoria":"Ristorante","address":"S.S.115 Gela -Vittoria","latitude":37.06913,"longitude":14.33271,"facebook":"1782451855343345","phone":"+393406043155","c":6782},
+{"id":"ov-5ee7a9ce0360449c","name":"Colle degli Ulivi Gela","categoria":"Ristorante","address":"SS 115 Gela-Vittoria c/da priolo sottano","latitude":37.06214,"longitude":14.34612,"facebook":"336853930359398","phone":"+393442993264","c":6782}
+]

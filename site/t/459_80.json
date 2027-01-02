@@ -1,0 +1,8 @@
+[
+{"id":"osm-n12179754464","name":"Rifugio G.P. Majerna","categoria":"Ristorante","latitude":45.91933,"longitude":8.06241,"hoursText":"Jun-Jul Sa,Su; Aug Mo-Su","c":326},
+{"id":"osm-n4914331982","name":"Ristorante Bargé","categoria":"Ristorante","latitude":45.90882,"longitude":8.05039,"c":326},
+{"id":"osm-w216723973","name":"La Frangalla","categoria":"Caffè","address":"3","latitude":45.90848,"longitude":8.04826,"instagramHandle":"la.frangalla","websiteURL":"https://lafrangalla.com/","facebook":"138315660223000","phone":"+393403796586","c":326},
+{"id":"osm-n6188177513","name":"Bar Monterosa","categoria":"Caffè","address":"Largo Guglielmo Marconi 1","latitude":45.97111,"longitude":8.07069,"phone":"+390324890107","c":7359},
+{"id":"ov-1ec1fdaa76684420","name":"Ristorante 1304","categoria":"Ristorante","address":"Località Casa del ponte 3\\u002Fb","latitude":45.90934,"longitude":8.05059,"instagramHandle":"ristorante1304","websiteURL":"https://ristorante1304.wixsite.com/1304-carcoforo","phone":"+3901631741462","c":326},
+{"id":"ov-e8b69cbb67cf4e5c","name":"Alpenrose","categoria":"Caffè","address":"Località Tetto Minocco, 12","latitude":45.90778,"longitude":8.05054,"facebook":"403874309671005","phone":"+39016395646","c":326}
+]

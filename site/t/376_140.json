@@ -1,0 +1,9 @@
+[
+{"id":"ov-27386b384a754be2","name":"Pizzeria Delle Palme di Calabrese Alfonso e C.","categoria":"Pizza","address":"Largo Aldo Moro, 9","latitude":37.67693,"longitude":14.03109,"tags":["pizza"],"facebook":"316735779019705","phone":"+390934673302","c":6789},
+{"id":"ov-bce4e8c572ed4832","name":"Pasticceria Peccati di Gola","categoria":"Pasticceria","address":"Resuttano 82","latitude":37.67841,"longitude":14.02776,"facebook":"1925737054412596","phone":"+393201146936","c":6789},
+{"id":"ov-c31066504f694f1f","name":"Joker di Gulino Pietro","categoria":"Caffè","address":"Via Castelnuovo 116","latitude":37.67868,"longitude":14.02728,"websiteURL":"https://vm.tiktok.com/ZMNDCVqDG","phone":"+390934673511","c":6789},
+{"id":"ov-35ceb2e51a624916","name":"Bar Ippolito","categoria":"Caffè","address":"Via Giovanni Falcone, 3","latitude":37.67725,"longitude":14.02903,"facebook":"716270555166664","c":6789},
+{"id":"ov-9a2a8feb12e64f28","name":"Betaland the joker","categoria":"Bar","address":"Via Gravina, 15","latitude":37.67877,"longitude":14.02732,"facebook":"326890194090375","phone":"+393287436417","c":6789},
+{"id":"ov-6a310f24389642e2","name":"Q-Shopping Online","categoria":"Bar","address":"Via Luigi Russo, 1","latitude":37.67728,"longitude":14.02858,"facebook":"722413337841773","phone":"+390934673165","c":6789},
+{"id":"ov-191f59b357ca4226","name":"Panificio Battaglia Antonino","categoria":"Panetteria","address":"Via Vittorio Emanuele II, 68","latitude":37.67896,"longitude":14.02772,"facebook":"102523114798948","phone":"+393299622038","c":6789}
+]

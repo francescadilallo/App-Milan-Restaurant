@@ -1,0 +1,11 @@
+[
+{"id":"ov-dde7d10acca54c6f","name":"Biondo Bar Tabacchi","categoria":"Ristorante","address":"Via Roma, 221","latitude":39.8398,"longitude":9.32332,"instagramHandle":"restaurant_biondo","websiteURL":"http://www.restaurant-biondo.de/","facebook":"349414098443807","phone":"+39078254289","c":7773,"hours":["18:00-23:00","18:00-23:00","18:00-23:00","18:00-23:00","18:00-23:00","18:00-23:00",null],"hoursFrom":"site"},
+{"id":"osm-n13015165125","name":"M Cafè","categoria":"Caffè","latitude":39.8393,"longitude":9.32407,"c":7773},
+{"id":"osm-n10690375946","name":"agriturismo Carrighera","categoria":"Ristorante","address":"Agriturismo carrighera","latitude":39.89207,"longitude":9.34732,"tags":["regionale"],"facebook":"1444314685667505","phone":"+393319380057","c":7773},
+{"id":"ov-413b6ac6fb894ffb","name":"Home restaurant Sa Tanca","categoria":"Ristorante","address":"Via Foscolo, 15","latitude":39.80933,"longitude":9.39296,"tags":["italiana"],"facebook":"101420121691971","phone":"+393336839794","c":7771},
+{"id":"ov-7decd198c6d142da","name":"Bar Chessa Maria","categoria":"Bar","address":"Via Nazionale 178","latitude":39.80994,"longitude":9.39505,"phone":"+39078255822","c":7771},
+{"id":"ov-0ef5338d245045d2","name":"Ristorante Pizzeria Da Salvatore","categoria":"Pizza","address":"Via Roma","latitude":39.84209,"longitude":9.31551,"tags":["italiana"],"facebook":"852674435087931","phone":"+39078254636","c":7773},
+{"id":"ov-704f1874af9b4307","name":"M Cafè Seui","categoria":"Caffè","address":"Via Roma, 285","latitude":39.83931,"longitude":9.32407,"facebook":"1555416974670696","phone":"+393487482247","c":7773},
+{"id":"ov-3bbb957a0206468d","name":"Bar Degli Amici","categoria":"Ristorante","address":"Via Roma, 46","latitude":39.84092,"longitude":9.31958,"facebook":"194190607368200","phone":"+39078254447","c":7773},
+{"id":"osm-n11565310336","name":"Caffe Notte","categoria":"Caffè","address":"Via della Sapienza, 29","latitude":39.83996,"longitude":9.3239,"facebook":"120446178671483","phone":"+39078254267","c":7773}
+]

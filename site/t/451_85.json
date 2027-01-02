@@ -1,0 +1,18 @@
+[
+{"id":"osm-n10061775287","name":"Caffè Castello","categoria":"Caffè","latitude":45.19154,"longitude":8.52073,"c":355},
+{"id":"osm-n11287143386","name":"Bar La Tortora","categoria":"Caffè","latitude":45.17876,"longitude":8.59399,"c":2305},
+{"id":"osm-n13911849562","name":"Ristorante Ponte Sesia","categoria":"Ristorante","latitude":45.17646,"longitude":8.55652,"c":2305},
+{"id":"osm-n973738127","name":"Ristorante Tex-Mex Peperoncino Rosso","categoria":"Ristorante","latitude":45.10099,"longitude":8.58223,"tags":["messicana"],"c":1016},
+{"id":"ov-66d30f51a97a4f92","name":"Ponte Sesia","categoria":"Ristorante","latitude":45.17479,"longitude":8.58554,"facebook":"2086405171659754","phone":"+39038474098","c":2305},
+{"id":"ov-767a0ebe3a6f4c31","name":"Bar Sport Frassineto Po","categoria":"Bar","address":"Frassineto Po, Corso 20 Settembre, 85","latitude":45.13364,"longitude":8.5343,"facebook":"107233161961240","c":914},
+{"id":"ov-37a04e5fad6346e2","name":"Santabeach","categoria":"Bar","address":"Frazione Santa Maria Del Tempio","latitude":45.11779,"longitude":8.50496,"facebook":"214814021896976","c":882},
+{"id":"ov-f4c8ee50fdab4864","name":"Mely&Vins Cafè","categoria":"Caffè","address":"Piazza Castello, 16","latitude":45.19153,"longitude":8.52078,"facebook":"283242281529684","phone":"+393387958369","c":355},
+{"id":"osm-n6186434313","name":"New Road","categoria":"Pizza","address":"Piazza San Carlo 31","latitude":45.17601,"longitude":8.59452,"tags":["pizza"],"facebook":"106481939382840","phone":"+390384334353","c":2305},
+{"id":"osm-w365087893","name":"I Pioppi","categoria":"Ristorante","address":"Piazza Vittorio Veneto 3","latitude":45.1341,"longitude":8.53399,"websiteURL":"http://www.ipioppi.com/","phone":"+390142482102","c":914},
+{"id":"ov-661a95ad4a3c4cb5","name":"Pitipizza pizzeria da asporto","categoria":"Pizza","address":"Piazza Vittorio Veneto 36","latitude":45.13367,"longitude":8.53425,"phone":"+393791077473","c":914},
+{"id":"ov-555122524b0345ca","name":"Bar Italia","categoria":"Caffè","address":"Via Avvocato Giuseppe Rampini, 1","latitude":45.1767,"longitude":8.59477,"websiteURL":"http://www.sisal.com","facebook":"554917438021185","phone":"+39038474118","c":2305},
+{"id":"ov-96bf813de7f64d69","name":"Caffè Sport","categoria":"Caffè","address":"Via Cavour, 19","latitude":45.17576,"longitude":8.59593,"websiteURL":"https://www.comune.candialomellina.pv.it/it-it/vivere-il-comune/dove-mangiare/caffe-sport-di-buzio-marco-32643-1-e97156a72f28f8e222885193350a810d","facebook":"150632138309510","phone":"+393381049166","c":2305},
+{"id":"ov-ee7f987f5d49461c","name":"Losteria Gil","categoria":"Ristorante","address":"Via Maestra 103","latitude":45.16386,"longitude":8.52357,"tags":["italiana"],"phone":"+390142805381","c":882},
+{"id":"ov-17871b4876f04c64","name":"Osteria Dal Cantune","categoria":"Osteria","address":"Via Regione Cuna 31","latitude":45.19497,"longitude":8.52337,"phone":"+393482542097","c":355},
+{"id":"osm-n2906054304","name":"Ristorante Pizzeria Rendez Vous","categoria":"Pizza","address":"Via Vittorio Emanuele II 2","latitude":45.10158,"longitude":8.58198,"tags":["italiana","pizza"],"phone":"+390142410257","c":1016}
+]

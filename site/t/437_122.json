@@ -1,0 +1,14 @@
+[
+{"id":"osm-n6872910286","name":"Il Mandriano","categoria":"Ristorante","address":"Via Cantoniera 70","latitude":43.78578,"longitude":12.29904,"facebook":"102520381582553","phone":"+39072277676","hours":["08:00-23:00","08:00-23:00","08:00-23:00","08:00-23:00","08:00-23:00","08:00-23:00","08:00-23:00"],"c":3959},
+{"id":"osm-n4221984481","name":"Caffé della Piazza","categoria":"Bar","latitude":43.7085,"longitude":12.2969,"facebook":"684450424954524","phone":"+393662785281","c":4334},
+{"id":"osm-n9942369729","name":"Bar tabacchi","categoria":"Bar","latitude":43.71825,"longitude":12.22137,"c":4334},
+{"id":"osm-n9942395806","name":"Bar alimentari","categoria":"Bar","latitude":43.71275,"longitude":12.20011,"c":4334},
+{"id":"ov-29cc39a1dc2a4feb","name":"Oasi Cocchiola","categoria":"Ristorante","address":"Località Cocchiola 26","latitude":43.78443,"longitude":12.20227,"tags":["italiana"],"websiteURL":"http://www.oasicocchiola.it/","phone":"+390575714349","c":4307},
+{"id":"ov-d6a0a181d74b412a","name":"Sottobosco Ristorante","categoria":"Ristorante","address":"Località Svolta del Podere 14","latitude":43.78473,"longitude":12.20188,"phone":"+390575714240","c":4307},
+{"id":"ov-6e147fd3eee04ad0","name":"Filippelli Pasticceria","categoria":"Pasticceria","address":"Piazza del Mercato, 15","latitude":43.70715,"longitude":12.29495,"instagramHandle":"pasticceriafilippelli","websiteURL":"http://www.pasticceriafilippelli.it","phone":"+390575772691","c":4334},
+{"id":"ov-f7c7271ce0da410b","name":"Agriturismo il Poderino","categoria":"Ristorante","address":"SP49, 18/b","latitude":43.70344,"longitude":12.2729,"facebook":"653112048123098","phone":"+393337545475","c":4334},
+{"id":"ov-69f076f6c61a4512","name":"Agriturismo La Torre","categoria":"Ristorante","address":"Strada Per Castello di Bascio 6","latitude":43.76657,"longitude":12.20025,"tags":["italiana"],"phone":"+393482620337","c":7248},
+{"id":"ov-ff47d1cd79484988","name":"Pizzeria Ristorante Dai Toscani Di Grassi Mirko","categoria":"Pizza","address":"Via Marche, 28","latitude":43.70847,"longitude":12.29891,"tags":["italiana"],"facebook":"221204018064520","phone":"+393662479593","c":4334},
+{"id":"ov-27d86b243c9f43de","name":"La Vigna di Nove","categoria":"Ristorante","address":"Via Ponte Isauro, 6","latitude":43.70812,"longitude":12.2964,"tags":["italiana"],"websiteURL":"http://www.lavignadinove.eatbu.com/","facebook":"357586701613404","phone":"+393913255477","c":4334},
+{"id":"ov-38f6cdd16e0f4878","name":"Rifugio Capinera","categoria":"Ristorante","address":"via Cantoniera","latitude":43.7846,"longitude":12.29814,"facebook":"494304130432575","phone":"+393200848442","c":3959}
+]

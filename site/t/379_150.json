@@ -1,0 +1,11 @@
+[
+{"id":"osm-n5912282188","name":"Bar Amici","categoria":"Bar","latitude":37.91772,"longitude":15.0552,"c":6668},
+{"id":"osm-n5912282982","name":"Trattoria Bar Tavola Calda","categoria":"Bar","latitude":37.91763,"longitude":15.05509,"c":6668},
+{"id":"osm-n6638376293","name":"Le delizie dell'Alcantara","categoria":"Panetteria","latitude":37.90384,"longitude":15.0473,"c":6677},
+{"id":"ov-c51fe7c7ace946ae","name":"Agriturismo Valle dell'Etna","categoria":"Ristorante","address":"C.da Buonvassallo - Grotticelli","latitude":37.91299,"longitude":15.0208,"tags":["italiana"],"instagramHandle":"agriturismovalledelletna","websiteURL":"http://www.agriturismovalledelletna.it/","facebook":"1503633786537403","phone":"+393319008666","c":6698},
+{"id":"ov-2e33eabecd3b47ce","name":"Caffe Maimdne","categoria":"Caffè","address":"Piazza Guglielmo Marconi 4","latitude":37.91715,"longitude":15.05535,"phone":"+390942726402","c":6668},
+{"id":"osm-n5519345721","name":"Bar Las Vegas","categoria":"Bar","address":"Via Cesare Battisti","latitude":37.9328,"longitude":15.0084,"facebook":"134135833342533","phone":"+390942558709","c":6698},
+{"id":"ov-dc1569476f6c4f87","name":"Via lunga - Malvagna","categoria":"Ristorante","address":"Via Lunga Malvagna","latitude":37.91834,"longitude":15.05637,"tags":["francese"],"facebook":"138056850202125","c":6668},
+{"id":"ov-9a33ddaeafa34310","name":"Bar Tabacchi Pica's","categoria":"Bar","address":"Via Umberto I, 2","latitude":37.93273,"longitude":15.00862,"facebook":"113632390371199","phone":"+393286566354","c":6698},
+{"id":"osm-n4071565036","name":"Bar Europa","categoria":"Caffè","address":"Viale Europa, 21","latitude":37.90071,"longitude":15.05292,"instagramHandle":"bareuropa97","websiteURL":"http://www.europabar.it","facebook":"111121830635707","phone":"+390942796013","c":6677}
+]

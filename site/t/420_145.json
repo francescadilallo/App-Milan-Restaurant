@@ -1,0 +1,22 @@
+[
+{"id":"osm-n13238895633","name":"Le Castellane","categoria":"Ristorante","latitude":42.08729,"longitude":14.59737,"tags":["italiana","regionale"],"c":5711},
+{"id":"ov-af2aba4da72f4eb5","name":"Taverna Toscá","categoria":"Ristorante","latitude":42.09723,"longitude":14.59882,"instagramHandle":"tavernatosca","websiteURL":"http://tavernatosca.eatbu.com/","facebook":"100101341540738","phone":"+393287124932","c":5711},
+{"id":"osm-w661175795","name":"La Locanda del Brigante","categoria":"Ristorante","address":"Contrada Pelliccione","latitude":42.00567,"longitude":14.58673,"tags":["italiana","regionale"],"phone":"+393293298395","c":5662},
+{"id":"ov-1e582b5bcb0d4115","name":"Osteria La Frasca","categoria":"Pizza","address":"Contrada San Giacomo 165","latitude":42.09951,"longitude":14.58284,"tags":["pizza"],"instagramHandle":"osterialafrasca","websiteURL":"https://www.lafrascascerni.it/","phone":"+390873512988","c":5711},
+{"id":"ov-d7b235d6b154486f","name":"Bar Del Corso di D'Alessandro Antonella","categoria":"Caffè","address":"Corso Vittorio Emanuele II 26","latitude":42.01797,"longitude":14.54203,"phone":"+390873937769","c":5665},
+{"id":"ov-ea9d6645339a4772","name":"Ristorante Pizzeria Dal Cianci","categoria":"Pizza","address":"Corso Vittorio Emanuele II 94","latitude":42.02,"longitude":14.54467,"tags":["pizza"],"phone":"+39087393103","c":5665},
+{"id":"ov-101140f8e9b04317","name":"Bar Coyote Cafe","categoria":"Bar","address":"Corso Vittorio Emanuele II, 59","latitude":42.02001,"longitude":14.54492,"facebook":"282818845135054","phone":"+39087393411","c":5665},
+{"id":"ov-da14435577bf44da","name":"Bar Gelateria Soriano","categoria":"Gelateria","address":"Corso Vittorio Emanuele II, 79","latitude":42.01983,"longitude":14.54463,"facebook":"692488594263830","phone":"+39087393415","c":5665},
+{"id":"ov-d5e6400506714566","name":"Hamburgheria little italy","categoria":"Hamburgheria","address":"Piazza Alcide De Gasperi, 2","latitude":42.01862,"longitude":14.54332,"facebook":"1881795648735263","phone":"+390873675294","c":5665},
+{"id":"ov-eb60fdfc44a04d55","name":"Panificio di Santo Marisa","categoria":"Panetteria","address":"Via Italia 117","latitude":42.01245,"longitude":14.54599,"phone":"+39087393330","c":5665},
+{"id":"ov-9f5b9e892fa240c9","name":"Hotel Ristorante Santa Lucia","categoria":"Ristorante","address":"Via Italia, 108E, 66052 Gissi CH, Italia","latitude":42.01615,"longitude":14.54591,"facebook":"204898259628418","phone":"+390873937380","c":5665},
+{"id":"ov-a7524d1551c94706","name":"La Bottega del Pane","categoria":"Panetteria","address":"Via Italia, 11","latitude":42.01916,"longitude":14.54466,"facebook":"157311140965227","phone":"+390873937933","c":5665},
+{"id":"ov-f7c4373b5a3a4a4e","name":"Pasticceria La Deliziosa","categoria":"Pasticceria","address":"Via Italia, 110","latitude":42.01594,"longitude":14.5459,"facebook":"314804685861810","phone":"+39087393287","c":5665},
+{"id":"ov-a0031de482464361","name":"Trattoria Paperino","categoria":"Osteria","address":"Via Italia, 133","latitude":42.01143,"longitude":14.54749,"tags":["italiana"],"facebook":"400326890082108","phone":"+393473307427","c":5665},
+{"id":"ov-cf7ae9a1866e4b86","name":"Ristorante La Griglia","categoria":"Ristorante","address":"Via Italia, 158","latitude":42.01346,"longitude":14.54676,"tags":["italiana"],"facebook":"Ristorante-La-Griglia-3-311109112400822","phone":"+393498815704","c":5665},
+{"id":"ov-306cd4a987054f15","name":"Million bar Gissi","categoria":"Bar","address":"Via Italia, 72","latitude":42.01846,"longitude":14.54579,"facebook":"391967998089068","phone":"+390873937603","c":5665},
+{"id":"ov-0950d08f54794b91","name":"Bar Ristorante West","categoria":"Bar","address":"Via Madonna dell'Asilo, 13","latitude":42.0133,"longitude":14.50651,"facebook":"292615074113235","phone":"+393392365781","c":5635},
+{"id":"ov-ac09c3d1be3049d9","name":"Ristorante N'donio","categoria":"Ristorante","address":"Via Salita Castello, 5B","latitude":42.02126,"longitude":14.54567,"facebook":"116908845009864","phone":"+390873937547","c":5665},
+{"id":"ov-ed116d6472604468","name":"Bar Maila","categoria":"Bar","address":"Via Zona Industriale, Gissi, CH 66052","latitude":42.06296,"longitude":14.59111,"facebook":"1043637122425418","phone":"+393383103760","c":5665},
+{"id":"ov-56cd75481448484f","name":"Bar Ristorante L'incontro","categoria":"Ristorante","address":"Zona Industriale, Traversa B","latitude":42.06487,"longitude":14.59178,"tags":["italiana"],"facebook":"204624442884269","phone":"+393209190956","c":5665}
+]

@@ -1,0 +1,19 @@
+[
+{"id":"osm-n5076280013","name":"Ristorante Il Giglio","categoria":"Ristorante","latitude":37.8236,"longitude":13.85611,"c":6611},
+{"id":"osm-n5956338904","name":"Autogrill","categoria":"Ristorante","address":"Autostrada, A19 Palermo - Catania, 19","latitude":37.85931,"longitude":13.8986,"tags":["italiana","regionale"],"instagramHandle":"autogrill","websiteURL":"http://www.autogrill.it/","facebook":"162490824328277","phone":"+390921663320","c":6623},
+{"id":"ov-93b55a196fbc44b5","name":"Trattoria L'antico Caltavuturo","categoria":"Osteria","address":"Caltavuturo 82","latitude":37.8148,"longitude":13.89571,"facebook":"156140654968386","c":6557},
+{"id":"ov-9516b548af4c40a8","name":"Terrazza Costantino","categoria":"Ristorante","address":"Rione Sant'Antonio, 24","latitude":37.82353,"longitude":13.85614,"tags":["italiana"],"instagramHandle":"terrazzacostantino","websiteURL":"http://terrazzacostantino.com/","facebook":"1681195582162513","phone":"+393391155915","c":6611},
+{"id":"ov-60e2461e374f4fda","name":"Area Di Servizio Scillato","categoria":"Bar","address":"Scillato 82","latitude":37.85945,"longitude":13.89859,"facebook":"127967134508386","c":6623},
+{"id":"ov-14c421d197614d97","name":"Alter Ego","categoria":"Ristorante","address":"Via Gioacchino Rossini, 1","latitude":37.81922,"longitude":13.89165,"tags":["italiana"],"facebook":"271255643734121","phone":"+390921541210","c":6557},
+{"id":"ov-c25770886d81444f","name":"Pasticceria Granata","categoria":"Pasticceria","address":"Via Giovanni Falcone 110","latitude":37.81989,"longitude":13.89077,"phone":"+393290257614","c":6557},
+{"id":"ov-aba08121d3a94a67","name":"BAR Capuano Caltavuturo pasticceria gelateria gastronomia","categoria":"Gelateria","address":"Via Giovanni Falcone, 56","latitude":37.81961,"longitude":13.88965,"websiteURL":"http://championbar.weebly.com/","facebook":"548908055254288","phone":"+393382999148","c":6557},
+{"id":"ov-32d2a56b113d4cc2","name":"Rouge Lounge Bar","categoria":"Bar","address":"Via Giovanni Falcone, 61","latitude":37.81821,"longitude":13.89177,"facebook":"762923157071647","phone":"+390921541465","c":6557},
+{"id":"ov-c99865bf01274233","name":"Pasticceria Siragusa","categoria":"Pasticceria","address":"Via Giuseppe Mazzini, 25","latitude":37.81949,"longitude":13.89145,"facebook":"232608723607941","phone":"+390921540470","c":6557},
+{"id":"ov-659e4e952c2f4d0c","name":"Panificio Antichi Sapori","categoria":"Panetteria","address":"Via Giuseppe Mazzini, 7","latitude":37.81939,"longitude":13.89041,"facebook":"410044552704757","phone":"+393802360360","c":6557},
+{"id":"ov-a5a5c999f1984343","name":"Bar Sport Zanghì","categoria":"Bar","address":"Via Piersanti Mattarella, 8","latitude":37.81758,"longitude":13.89176,"facebook":"103846704965059","c":6557},
+{"id":"ov-ef7a80d5691741af","name":"Sala biliardi e the coffee shop","categoria":"Caffè","address":"Via Umberto I, 6","latitude":37.81996,"longitude":13.89023,"facebook":"562931090392185","phone":"+393289153596","c":6557},
+{"id":"ov-594f0c9796a14896","name":"Cathe","categoria":"Ristorante","address":"Via Vittorio Emanuele, 12","latitude":37.82068,"longitude":13.89004,"tags":["italiana"],"facebook":"100676758909127","phone":"+393314759988","c":6557},
+{"id":"ov-b4833e275cf24964","name":"Dolce e Salato","categoria":"Pasticceria","address":"Via Vittorio Emanuele, 21","latitude":37.82098,"longitude":13.88998,"facebook":"890874861040288","phone":"+393806805522","c":6557},
+{"id":"ov-45c2b77ae8d44762","name":"Mediterraneo Pub","categoria":"Pub","address":"Via Vittorio Emanuele, 35","latitude":37.82133,"longitude":13.88981,"facebook":"1029823977086318","phone":"+393293215129","c":6557},
+{"id":"ov-fba292b2a43841db","name":"Higel","categoria":"Gelateria","address":"Viale Regina Elena 2","latitude":37.82113,"longitude":13.85516,"instagramHandle":"lelunettemondello","websiteURL":"http://www.lelunette.it","phone":"+390916841861","c":6611}
+]

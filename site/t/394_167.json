@@ -1,0 +1,8 @@
+[
+{"id":"osm-n6768758444","name":"Noi Greco Srl","categoria":"Ristorante","latitude":39.4165,"longitude":16.76092,"c":6208},
+{"id":"ov-66a3e7b9a0534188","name":"ボッキリエーロ","categoria":"Ristorante","latitude":39.41666,"longitude":16.75,"tags":["italiana"],"websiteURL":"http://www.comune.bocchigliero.cs.it","facebook":"132019346989923","c":6208},
+{"id":"ov-9004daac087b4cd7","name":"Agriturismo San Rocco - Bocchigliero - Sila","categoria":"Ristorante","address":"Contrada Marmare","latitude":39.40619,"longitude":16.7381,"facebook":"1005354159565349","phone":"+393248959777","c":6208},
+{"id":"ov-3dabfe4b6b8f4306","name":"Agriturismo IL Castagno","categoria":"Ristorante","address":"C|da Dema","latitude":39.49526,"longitude":16.75088,"facebook":"1412207825678485","phone":"+39098363029","c":6212},
+{"id":"ov-e45e694aef81405c","name":"Il Vicoletto","categoria":"Ristorante","address":"Piazza Arento","latitude":39.41785,"longitude":16.75502,"tags":["italiana"],"facebook":"102807025914308","c":6208},
+{"id":"osm-n11784661680","name":"Bar Capalbo","categoria":"Bar","address":"Piazza del Popolo, 4","latitude":39.41769,"longitude":16.75224,"tags":["dehor"],"facebook":"151986565410917","phone":"+39098392839","c":6208}
+]

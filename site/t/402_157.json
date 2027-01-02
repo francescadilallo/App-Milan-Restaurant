@@ -1,0 +1,7 @@
+[
+{"id":"osm-n2995667354","name":"La Roccia","categoria":"Ristorante","address":"Corso Vittorio Emanuele III","latitude":40.27647,"longitude":15.70356,"tags":["regionale","italiana"],"facebook":"1363881320296170","phone":"+393356436086","c":5341},
+{"id":"ov-4de47989c3e84048","name":"Caffetteria Vassallo","categoria":"Bar","address":"Via Filippo Gagliardi, 1","latitude":40.2766,"longitude":15.70238,"facebook":"104800391350314","phone":"+390975865190","c":5341},
+{"id":"ov-6606fb65e773469f","name":"Panificio Tardiano","categoria":"Panetteria","address":"Via Mazziotto, 78","latitude":40.24688,"longitude":15.76451,"instagramHandle":"panificiotardiano","websiteURL":"http://www.panificiotardiano.it/","facebook":"180890069122602","phone":"+390975864255","c":5341},
+{"id":"ov-43af42dbaf0e4181","name":"Sauzì","categoria":"Street Food","address":"via Caradonna","latitude":40.27672,"longitude":15.70373,"tags":["panini"],"websiteURL":"http://www.sauzi.it/","facebook":"110475771258691","phone":"+393890096459","c":5341},
+{"id":"ov-61109f3b911e4e08","name":"Panificio Sfizi Di Pane Montesano S/M","categoria":"Panetteria","address":"via vallone","latitude":40.27547,"longitude":15.70666,"facebook":"405269903277950","phone":"+393496768673","c":5341}
+]

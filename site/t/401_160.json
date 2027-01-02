@@ -1,0 +1,9 @@
+[
+{"id":"ov-32351e12242545e9","name":"Trattoria Pizzeria La Colla","categoria":"Pizza","address":"Corso Regina Elena, 103","latitude":40.18969,"longitude":16.07813,"tags":["pizza"],"facebook":"585276354679631","phone":"+393518037921","c":6133},
+{"id":"ov-36404c32695a4405","name":"Jolly Bar","categoria":"Caffè","address":"Piazza Roma","latitude":40.19041,"longitude":16.07684,"websiteURL":"http://locator.sisal.com","c":6133},
+{"id":"ov-b8c0d36874ac49f4","name":"Cotton Club","categoria":"Pub","address":"Strada Provinciale 40 di Carbone","latitude":40.14111,"longitude":16.09136,"facebook":"467164366680125","phone":"+393339819577","c":6078},
+{"id":"ov-03983a2ed0f040b6","name":"Pasticceria Mille Voglie","categoria":"Gelateria","address":"Via Roma 45","latitude":40.19034,"longitude":16.07549,"phone":"+393478224153","c":6133},
+{"id":"ov-634b4e436dbc4d8b","name":"Plaza","categoria":"Caffè","address":"Via Roma, 32","latitude":40.1902,"longitude":16.07667,"facebook":"735139709842940","phone":"+390973631456","c":6133},
+{"id":"ov-24635f8b3928400b","name":"Pizzeria IL Giardino","categoria":"Pizza","address":"Via San Rocco","latitude":40.19066,"longitude":16.07863,"tags":["pizza"],"facebook":"640848215988082","phone":"+390973834071","c":6133},
+{"id":"ov-a03fb57e3fe74457","name":"Budcafe21","categoria":"Bar","address":"Via Vittorio Veneto, 31","latitude":40.14119,"longitude":16.08891,"facebook":"100389588930463","phone":"+393382767818","c":6078}
+]

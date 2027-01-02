@@ -1,0 +1,14 @@
+[
+{"id":"osm-n9866720659","name":"A la Playa","categoria":"Ristorante","address":"Località Cala Sapone","latitude":39.00974,"longitude":8.38548,"tags":["pesce","dehor"],"facebook":"596262483848380","phone":"+393473719560","hours":["12:30-15:00,18:30-23:00","12:30-15:00,18:30-23:00","12:30-15:00,18:30-23:00","12:30-15:00,18:30-23:00","12:30-15:00,18:30-23:00","12:30-15:00,18:30-23:00","12:30-15:00,18:30-23:00"],"c":7891},
+{"id":"osm-n2574597013","name":"Mercury Boutique Hotel","categoria":"Ristorante","latitude":39.01529,"longitude":8.37995,"tags":["regionale"],"c":7891},
+{"id":"osm-w278406656","name":"Ristoro Calalunga","categoria":"Ristorante","latitude":39.02521,"longitude":8.37817,"c":7891},
+{"id":"ov-f25a11aa8f37407d","name":"Calasetta, Scogliera Di Macori","categoria":"Bar","latitude":39.06312,"longitude":8.35762,"facebook":"357493007724496","c":7873},
+{"id":"osm-w277789776","name":"Banana Bar","categoria":"Caffè","address":"Le Saline","latitude":39.09696,"longitude":8.36401,"facebook":"790691184282478","phone":"+390781899005","c":7873},
+{"id":"ov-cbb798abe81d4c65","name":"Frascas Chiringuito Mediterraneo Cala Lunga","categoria":"Bar","address":"Localita Cala Lunga","latitude":39.02364,"longitude":8.37467,"websiteURL":"http://www.frascascalalunga.it/","facebook":"623901684150370","phone":"+393275512762","c":7891},
+{"id":"ov-d3b0b6e332464e68","name":"Aquamare Beach Bar","categoria":"Bar","address":"Località Spiaggia Grande","latitude":39.04979,"longitude":8.36505,"facebook":"217343655054083","phone":"+393461408589","c":7873},
+{"id":"ov-065789dbfdb64d71","name":"calalungabeachclub","categoria":"Bar","address":"Spiaggia di Calalunga","latitude":39.02363,"longitude":8.37462,"instagramHandle":"calalungabeachclub","facebook":"101115945632042","phone":"+393275512762","c":7891},
+{"id":"osm-n3079110592","name":"Molo13","categoria":"Ristorante","address":"Strada Comunale Cala Sapone","latitude":39.00805,"longitude":8.38618,"tags":["regionale","vegetariano","dehor"],"facebook":"539764729230950","phone":"+393446512293","c":7891},
+{"id":"ov-b20e56eea6874a35","name":"Mario e Pinella","categoria":"Ristorante","address":"Strada Comunale Cala Sapone","latitude":39.00812,"longitude":8.38616,"tags":["italiana"],"facebook":"840795975950697","phone":"+393446512293","c":7891},
+{"id":"ov-086e9dd9fd564d4d","name":"V&V","categoria":"Ristorante","address":"Strada Mercureddu, 17","latitude":39.0916,"longitude":8.39736,"tags":["vegetariano"],"facebook":"294151434264640","phone":"+393382336631","c":7873},
+{"id":"ov-656790ce886948dd","name":"Da Ayentos","categoria":"Ristorante","address":"strada mercureddu 37","latitude":39.07137,"longitude":8.36259,"websiteURL":"https://ayentosrestaurant.wixsite.com/ayentos/menus","facebook":"436882546867745","phone":"+393485526343","c":7873}
+]

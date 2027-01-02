@@ -1,0 +1,20 @@
+[
+{"id":"osm-n1820809880","name":"Ristorante Stella Alpina","categoria":"Ristorante","latitude":44.24889,"longitude":9.84605,"c":1315},
+{"id":"osm-n5046531023","name":"Bar","categoria":"Bar","latitude":44.29523,"longitude":9.84335,"c":4149},
+{"id":"ov-b179aa1597994dc8","name":"Tranci di madrignano","categoria":"Ristorante","latitude":44.20688,"longitude":9.85606,"facebook":"707411849435570","phone":"+390187935023","c":1315},
+{"id":"ov-feb4cbfeb0e0471c","name":"Trattoria Bar Al Torchio","categoria":"Osteria","address":"Frazione Usurana, 1","latitude":44.21272,"longitude":9.82841,"phone":"+390187936305","c":1315},
+{"id":"ov-8ea57b6773bb45d8","name":"Ristorante Bellavista","categoria":"Ristorante","address":"Località Posticcio 11","latitude":44.20085,"longitude":9.8518,"phone":"+390187935488","c":1315},
+{"id":"ov-58f40609fa2d4981","name":"Ristorante Caminetto","categoria":"Ristorante","address":"Località Tranci, 12","latitude":44.20679,"longitude":9.85559,"tags":["italiana"],"facebook":"776235465741983","phone":"+393283896886","c":1315},
+{"id":"ov-b9eb53c989b245f2","name":"Locanda L'aia Di Piero","categoria":"Pizza","address":"Località Valdonica 64","latitude":44.21069,"longitude":9.84996,"tags":["pizza"],"websiteURL":"http://www.locandadapiero.it","phone":"+390187935463","c":1315},
+{"id":"ov-7d52648884084063","name":"Agriturismo Il Campaccio","categoria":"Ristorante","address":"Località Villagrossa 76","latitude":44.25657,"longitude":9.82906,"tags":["italiana"],"phone":"+390187936471","c":1315},
+{"id":"ov-acc370b692654018","name":"Ristorante Alfonso","categoria":"Ristorante","address":"Piazza Angelo Rizzoli 5","latitude":44.29678,"longitude":9.84283,"websiteURL":"http://ristorantepiazzangelio.com/","phone":"+390583392907","c":4149},
+{"id":"ov-9f98b246011b4074","name":"Trattoria del Cacciatore","categoria":"Osteria","address":"Valdonica-castello di madrignano","latitude":44.2105,"longitude":9.84683,"facebook":"212079448910588","phone":"+390187935422","c":1315},
+{"id":"osm-n1148686760","name":"Trattoria dei Cacciatori","categoria":"Osteria","address":"Valico dei Casoni","latitude":44.27881,"longitude":9.80889,"tags":["casalinga"],"phone":"+390187890024","c":1332},
+{"id":"ov-ae39e8161b8c451c","name":"Ristorante Le Due Marelle di Bucchioni Silvia","categoria":"Pizza","address":"Via Provinciale 16","latitude":44.24327,"longitude":9.83711,"tags":["pizza"],"phone":"+390187935493","c":1315},
+{"id":"ov-d283a93471b54a78","name":"Ospitale1453","categoria":"Ristorante","address":"Via Tresana, 74","latitude":44.25708,"longitude":9.88945,"facebook":"337312662805195","phone":"+393314416850","c":4152},
+{"id":"ov-be2bce33797544f3","name":"Ristorante Un Ottima Annata","categoria":"Ristorante","address":"Via Vaggi, 26","latitude":44.2067,"longitude":9.87083,"tags":["italiana"],"instagramHandle":"ottimaannata_location","websiteURL":"https://www.ristoranteottimannata.it/","facebook":"1608639309464463","phone":"+390187945277","c":4150},
+{"id":"ov-a39a44afd8d142e4","name":"Agriturismo DiLaJe","categoria":"Ristorante","address":"Via casanuova, 7","latitude":44.27588,"longitude":9.80881,"facebook":"112627423764002","phone":"+393486276053","c":1332},
+{"id":"osm-n1423427641","name":"Ristorante Gerla D'Oro","categoria":"Ristorante","address":"Viale Luigi Einaudi, 1","latitude":44.29583,"longitude":9.8424,"tags":["italiana"],"websiteURL":"http://www.montereggio.it","facebook":"158605070864401","phone":"+390187839316","c":4149},
+{"id":"ov-b2ac8fa27707454a","name":"Baita della Luna","categoria":"Bar","address":"località Bruscarolo","latitude":44.22315,"longitude":9.86247,"facebook":"980159272052805","phone":"+393934875779","c":1315},
+{"id":"ov-320aa74fabfa4b70","name":"Il Ristorante di Ale","categoria":"Ristorante","address":"via Boschetto, 70, Podenzana (MS)","latitude":44.20237,"longitude":9.87398,"tags":["italiana"],"facebook":"832875043741695","phone":"+390187953342","c":4150}
+]

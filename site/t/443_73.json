@@ -1,0 +1,15 @@
+[
+{"id":"osm-n1727057985","name":"Classe 1964","categoria":"Pizza","latitude":44.31789,"longitude":7.30478,"tags":["pizza"],"c":557},
+{"id":"osm-n4342797872","name":"Bar Genzianella","categoria":"Bar","latitude":44.3198,"longitude":7.39,"c":601},
+{"id":"osm-n4342797873","name":"Bar Il Portichetto","categoria":"Bar","latitude":44.31828,"longitude":7.38798,"c":601},
+{"id":"osm-n7819914692","name":"Di Vino","categoria":"Vineria","latitude":44.30009,"longitude":7.34509,"c":557},
+{"id":"osm-n8050113280","name":"Andata e Ritorno","categoria":"Caffè","latitude":44.35137,"longitude":7.39807,"c":660},
+{"id":"ov-199274ee209c43a9","name":"La Truna Agriturismo","categoria":"Ristorante","latitude":44.31651,"longitude":7.34724,"facebook":"599700523464059","phone":"+393477879860","c":557},
+{"id":"ov-894e90e1dca543ce","name":"La Truna Agriturismo","categoria":"Ristorante","latitude":44.31419,"longitude":7.33645,"facebook":"599700523464059","phone":"+393477879860","c":557},
+{"id":"osm-n3184836403","name":"Tre Colombe","categoria":"Ristorante","address":"17","latitude":44.3379,"longitude":7.37336,"tags":["regionale"],"websiteURL":"http://www.trecolombe.it/","facebook":"334156150112230","phone":"+39017172918","c":713},
+{"id":"osm-n1531964021","name":"Locanda Fungo Reale","categoria":"Ristorante","address":"9","latitude":44.3376,"longitude":7.37374,"tags":["regionale"],"websiteURL":"https://fungoreale.it/","facebook":"fungorealevalloriate","phone":"+390171717010","c":713},
+{"id":"ov-a4ccb687915f4af9","name":"Agriturismo 'l Perol","categoria":"Ristorante","address":"Frazione Pianetto 7","latitude":44.31095,"longitude":7.36625,"tags":["italiana"],"phone":"+390171717127","c":601},
+{"id":"osm-w489214112","name":"A l'Ubac","categoria":"Ristorante","address":"Via Chiardola, 1 Centro Fondo, Via Festiona","latitude":44.30423,"longitude":7.34219,"tags":["regionale"],"websiteURL":"https://www.festiona.it/bar-ristorante-a-lubac/","facebook":"1799885223594957","phone":"+39017195315","c":557},
+{"id":"ov-0a5c30a78114436b","name":"Snack Bar da Pina di Dimitri Costanzo","categoria":"Ristorante","address":"Via Maggiore Borello 36","latitude":44.31606,"longitude":7.30528,"phone":"+393455807204","c":557},
+{"id":"osm-n7592623825","name":"Osteria della Pace","categoria":"Osteria","address":"Via Vittorio Veneto 12","latitude":44.35065,"longitude":7.39959,"tags":["dehor"],"phone":"+393667273454","c":660}
+]

@@ -1,0 +1,21 @@
+[
+{"id":"osm-n2084794255","name":"Pizzeria di Pezzana","categoria":"Pizza","address":"Via Giacomo Matteotti 26","latitude":45.26217,"longitude":8.48535,"tags":["italiana","pizza"],"hours":[null,"18:00-23:00","18:00-23:00","18:00-23:00","18:00-23:00","18:00-23:00","18:00-23:00"],"c":360},
+{"id":"osm-n10894994317","name":"Bar Italia","categoria":"Caffè","latitude":45.26009,"longitude":8.40603,"tags":["dehor"],"c":316},
+{"id":"osm-n12400111118","name":"Sarni Way","categoria":"Caffè","latitude":45.2523,"longitude":8.44759,"c":316},
+{"id":"osm-n3824499993","name":"Lux Lounge Bar","categoria":"Caffè","latitude":45.25966,"longitude":8.46411,"c":360},
+{"id":"osm-n9623562212","name":"Bar Trattoria La Fenice","categoria":"Caffè","latitude":45.26063,"longitude":8.4081,"tags":["dehor"],"facebook":"bartrattoria.asigliano","c":316},
+{"id":"osm-n963236926","name":"Sarni","categoria":"Caffè","latitude":45.28651,"longitude":8.47033,"c":364},
+{"id":"osm-n9890554856","name":"Il Castello","categoria":"Pizza","latitude":45.26041,"longitude":8.40868,"tags":["pizza"],"c":316},
+{"id":"osm-n10894994316","name":"Bar Leon d'Oro","categoria":"Caffè","address":"Piazza Vittorio Veneto 3","latitude":45.26138,"longitude":8.40717,"tags":["dehor"],"c":316},
+{"id":"osm-n1453785712","name":"Bar Trattoria Centrale","categoria":"Osteria","address":"Piazza del Popolo 1","latitude":45.28175,"longitude":8.47758,"facebook":"464717360741344","phone":"+393481864362","c":364},
+{"id":"osm-n12714189964","name":"Il Garage della Birra","categoria":"Pub","address":"Piazza don bodo, 3","latitude":45.23456,"longitude":8.42039,"facebook":"ilgaragedellabirra","phone":"+393894965594","c":359},
+{"id":"ov-da38ec9476ba4331","name":"Chocolate cafe’","categoria":"Caffè","address":"Strada regionale 31","latitude":45.2362,"longitude":8.45763,"facebook":"749802588747596","c":382},
+{"id":"osm-n7810863091","name":"Osteria dal Cantuné","categoria":"Osteria","address":"Strada regionale, 31","latitude":45.25961,"longitude":8.46422,"facebook":"1464270587163891","phone":"+393482542097","c":360},
+{"id":"osm-n2192479157","name":"Ristorante Dal Piemunteis","categoria":"Ristorante","address":"Via Costanzana 8a","latitude":45.25885,"longitude":8.4011,"instagramHandle":"ristorante_dal_piemunteis","facebook":"Ristorante-Dal-Piemunteis-1651599858316857","phone":"+393802035924","c":316},
+{"id":"osm-n11971942219","name":"Trattoria Pizzeria Da Marcolino","categoria":"Pizza","address":"Via D. Carenzo, 1","latitude":45.23178,"longitude":8.4548,"tags":["italiana","pizza","dehor"],"instagramHandle":"da_marcolino","websiteURL":"https://tinyurl.com/ycywucc2","facebook":"327345317118332","phone":"+393481864362","c":382},
+{"id":"ov-5f72e38569094175","name":"Pizzeria Il Castello","categoria":"Pizza","address":"Via Edmondo de Amicis 1","latitude":45.25786,"longitude":8.41376,"tags":["pizza"],"facebook":"689792258057810","phone":"+393341171104","c":316},
+{"id":"osm-n2084794245","name":"Bar Celoria","categoria":"Caffè","address":"Via Giacomo Matteotti 25","latitude":45.26218,"longitude":8.48624,"facebook":"316805678368491","phone":"+390161319674","c":360},
+{"id":"osm-n2349459505","name":"Bar Les Amis","categoria":"Caffè","address":"Via Giacomo Matteotti 56","latitude":45.26186,"longitude":8.48402,"c":360},
+{"id":"ov-c0c11cb07e3b4ad0","name":"Domus Zymurga Associazione Brassicola","categoria":"Pub","address":"Via Giacomo Matteotti, 97","latitude":45.26132,"longitude":8.48136,"facebook":"165209417360739","phone":"+393284837842","c":360},
+{"id":"osm-n5115259396","name":"I 2 Re","categoria":"Caffè","address":"Via Giuseppe Mazzini 12","latitude":45.23137,"longitude":8.45519,"facebook":"110329625172299","phone":"+393441204277","c":382}
+]

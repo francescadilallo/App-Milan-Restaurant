@@ -1,0 +1,5 @@
+[
+{"id":"osm-w214208155","name":"Villa Valania","categoria":"Ristorante","latitude":46.50617,"longitude":10.31283,"instagramHandle":"chaletvillavalania","websiteURL":"https://chaletvillavalania.it","phone":"+390342919434","c":1692},
+{"id":"osm-w214208114","name":"Ristoro Solena","categoria":"Ristorante","address":"Cancano - Valle di Fraele","latitude":46.51919,"longitude":10.32251,"tags":["local"],"instagramHandle":"ristororifugiosolena","websiteURL":"https://ristorosolena.it/","facebook":"350520444814909","phone":"+393487366439","c":1692},
+{"id":"osm-n13009526698","name":"Ristoro Monte Scale","categoria":"Ristorante","address":"Località Cancano","latitude":46.51418,"longitude":10.31638,"tags":["regionale","accessibile"],"facebook":"106496644341177","phone":"+390342904660","c":1692}
+]

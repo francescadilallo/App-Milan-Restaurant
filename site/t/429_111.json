@@ -1,0 +1,11 @@
+[
+{"id":"osm-n5259936478","name":"Arnaione","categoria":"Ristorante","latitude":42.91622,"longitude":11.13293,"c":4396},
+{"id":"ov-780d0515921142f2","name":"Casetta Santini","categoria":"Ristorante","latitude":42.9167,"longitude":11.1333,"instagramHandle":"casetta_santini2016","websiteURL":"http://www.casettasantini.it/","facebook":"1677644982487299","phone":"+393356194798","c":4396},
+{"id":"ov-03149defb14841de","name":"Tenuta Di Maro","categoria":"Ristorante","address":"Località Porcareccia, snc","latitude":42.92897,"longitude":11.13299,"tags":["italiana"],"instagramHandle":"tenuta_di_maro","websiteURL":"https://www.tenutadimaro.com/","facebook":"186066154769964","phone":"+393519987029","c":4396},
+{"id":"ov-8e37409362ba441a","name":"Ristorante Pizzeria Il Frantoio","categoria":"Pizza","address":"Piazza Vittorio Veneto, 1","latitude":42.92262,"longitude":11.14155,"tags":["italiana"],"instagramHandle":"il_frantoio_","websiteURL":"http://ilfrantoiodisticciano.it/","facebook":"308944035868285","phone":"+390564577091","c":4396},
+{"id":"osm-n5259936473","name":"Casetta Santini","categoria":"Ristorante","address":"Sp157","latitude":42.93426,"longitude":11.12387,"instagramHandle":"casetta_santini2016","websiteURL":"http://www.casettasantini.it/","facebook":"493028407566890","phone":"+393485347211","c":4396},
+{"id":"osm-n1602629497","name":"La Rosa Blu","categoria":"Ristorante","address":"Via Provinciale","latitude":42.99698,"longitude":11.14785,"websiteURL":"http://larosablu.areasiti.it","facebook":"772447889570681","phone":"+390564563331","c":4396},
+{"id":"ov-11d4d570ab41405e","name":"Coffee House","categoria":"Caffè","address":"Via dei Mille 53","latitude":42.92851,"longitude":11.12135,"phone":"+393204046112","c":4396},
+{"id":"osm-n2380606871","name":"Bar Sport","categoria":"Caffè","address":"Via dei Mille, 2","latitude":42.92875,"longitude":11.11919,"facebook":"148600438527116","phone":"+393206114439","c":4396},
+{"id":"osm-n5127088024","name":"La Stanzetta","categoria":"Ristorante","address":"Via dei Mille, 31","latitude":42.92851,"longitude":11.12004,"tags":["dehor","asporto"],"facebook":"1381404928578171","phone":"+3905641829122","c":4396}
+]

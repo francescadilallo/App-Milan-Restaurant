@@ -1,0 +1,17 @@
+[
+{"id":"osm-n6574583685","name":"Pizzeria Gian Battista","categoria":"Pizza","address":"70 corso Vittorio Emanuele II","latitude":39.81084,"longitude":9.49935,"tags":["italian pizza","italiana","vegetariano","dehor"],"phone":"+393978279319","hours":[null,"18:00-22:00","18:00-22:00","18:00-22:00","18:00-22:00","18:00-22:00","18:00-22:00"],"c":7769},
+{"id":"osm-n14334204304","name":"Aura Bar","categoria":"Bar","address":"Corso Vittorio Emanuele Secondo 85","latitude":39.81079,"longitude":9.49964,"tags":["vegano","vegetariano"],"hours":["06:00-20:00","06:00-20:00","06:00-20:00","06:00-20:00","06:00-20:00","06:30-20:00",null],"c":7769},
+{"id":"osm-n13157963617","name":"Salis Marco","categoria":"Caffè","latitude":39.85899,"longitude":9.46617,"tags":["dehor"],"c":7756},
+{"id":"osm-n14051445701","name":"Ristorante Asfodelo","categoria":"Ristorante","latitude":39.85338,"longitude":9.46138,"tags":["italiana"],"c":7756},
+{"id":"osm-n9931726817","name":"Risto-pub Ferro E Fuoco","categoria":"Hamburgheria","latitude":39.81137,"longitude":9.49999,"tags":["burger","cake","pollo","deli","grill","gelato"],"c":7769},
+{"id":"osm-w136409145","name":"Niala","categoria":"Ristorante","latitude":39.86278,"longitude":9.41423,"tags":["regionale"],"c":7771},
+{"id":"osm-w171267118","name":"Su Bullicciu","categoria":"Ristorante","latitude":39.81542,"longitude":9.48809,"tags":["regionale"],"facebook":"859912630802906","phone":"+39078279859","c":7769},
+{"id":"ov-b67947e7ecc94dfc","name":"Caffè da Paolo","categoria":"Ristorante","address":"Corso Vittorio Emanuele 73","latitude":39.8112,"longitude":9.49941,"phone":"+393889285731","c":7769},
+{"id":"osm-n13322548111","name":"Bar Pizzeria da Sergio","categoria":"Pizza","address":"Localita Funtana Ursa, 1","latitude":39.81967,"longitude":9.49768,"facebook":"511553622377443","phone":"+39078279673","c":7769},
+{"id":"ov-6417402c151049b8","name":"Niala Ristoro e Tradizioni","categoria":"Ristorante","address":"Località Niala","latitude":39.85972,"longitude":9.4103,"tags":["italiana"],"websiteURL":"http://nialaristoroetradizioni.it/","facebook":"107516154861096","phone":"+393331880935","c":7771},
+{"id":"ov-35d917cf9e904f86","name":"Kiosco Internet Caffe","categoria":"Caffè","address":"Piazza Barigau","latitude":39.81008,"longitude":9.4971,"facebook":"382910389002299","phone":"+393335215574","c":7769},
+{"id":"ov-03890a838c884976","name":"FIKO Atipical Bistrot","categoria":"Ristorante","address":"Via Monsignor Depau, 2","latitude":39.81186,"longitude":9.49892,"instagramHandle":"fiko_atipical_bistrot","facebook":"113764795055868","phone":"+393515787926","c":7769},
+{"id":"ov-fdb6797fd32e41ee","name":"Serra Gianvittorio","categoria":"Bar","address":"Via Roma","latitude":39.8222,"longitude":9.49672,"websiteURL":"http://arst.sardegna.it/index.html","phone":"+39078279039","c":7763},
+{"id":"ov-6d50d58919a2463b","name":"Le Mani In Pasta","categoria":"Street Food","address":"Via San Sebastiano, 96","latitude":39.81034,"longitude":9.49979,"facebook":"215906312209730","phone":"+393203066033","c":7769},
+{"id":"ov-23097ec2e5914d09","name":"Hotel Ristorante Scala San Giorgio","categoria":"Ristorante","address":"loc.Taccu","latitude":39.8172,"longitude":9.45875,"facebook":"863951970349442","phone":"+393475750614","c":7763}
+]

@@ -1,0 +1,8 @@
+[
+{"id":"osm-w196586339","name":"Ristorante Pizzeria Bar Serena","categoria":"Pizza","latitude":46.60203,"longitude":12.52325,"tags":["pizza","italiana"],"c":3148},
+{"id":"osm-w196586355","name":"Malga Melin","categoria":"Ristorante","latitude":46.64223,"longitude":12.55148,"tags":["regionale","dehor"],"facebook":"771945792846689","phone":"+393393535459","c":3171},
+{"id":"osm-w196590729","name":"Malga Dignas","categoria":"Ristorante","latitude":46.64302,"longitude":12.59108,"instagramHandle":"malga_dignas","websiteURL":"https://caseariatome.wixsite.com/my-site-1","c":3172},
+{"id":"ov-e30fe37a75624250","name":"Rifugio Forcella Zovo","categoria":"Ristorante","latitude":46.60285,"longitude":12.59088,"websiteURL":"http://www.rifugioforcellazovo.com/","facebook":"275735249445904","phone":"+393881848737","c":3172},
+{"id":"ov-9156c00b7b3d4f91","name":"Rifugio De Doo","categoria":"Ristorante","address":"Loc, Via Monte Zovo","latitude":46.60077,"longitude":12.5535,"instagramHandle":"rifugiodedoo","websiteURL":"http://www.rifugiodedoo.it/","facebook":"2127847827461995","phone":"+393208355928","c":3171},
+{"id":"osm-n5313775138","name":"Bar al Cavallino","categoria":"Caffè","address":"Via VI Novembre, 12","latitude":46.60241,"longitude":12.52444,"facebook":"190126901879574","phone":"+39043568028","c":3148}
+]

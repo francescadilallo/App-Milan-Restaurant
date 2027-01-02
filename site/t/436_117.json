@@ -1,0 +1,15 @@
+[
+{"id":"osm-n1706211619","name":"Il Capriccio","categoria":"Ristorante","latitude":43.60108,"longitude":11.78777,"c":4336},
+{"id":"ov-1a969499f9204fea","name":"San Piero In Frassino","categoria":"Pizza","address":"Lo Molino San Piero In Frassino","latitude":43.68823,"longitude":11.76308,"tags":["pizza"],"facebook":"1681630765464786","c":4329},
+{"id":"ov-2af6c3aa9b2e4061","name":"Asterix Ristorante Pizzeria Osteria Di Tiezzi Marco","categoria":"Pizza","address":"Localita Pieve A Socana 21","latitude":43.65346,"longitude":11.78774,"tags":["pizza"],"phone":"+390575539249","c":4312},
+{"id":"osm-n7685976240","name":"Nonna Giuditta","categoria":"Ristorante","address":"Località Castel Focognano 39","latitude":43.6543,"longitude":11.7883,"phone":"+390575592592","c":4312},
+{"id":"ov-402cd463f71b49cd","name":"L'Orcello","categoria":"Ristorante","address":"Piazza Guido Monaco, 22","latitude":43.60127,"longitude":11.78783,"facebook":"129892420396787","phone":"+393772814327","c":4336},
+{"id":"ov-9b0568c398f6402b","name":"Convivio Dei Corsi","categoria":"Ristorante","address":"Piazza San Michele 3","latitude":43.68875,"longitude":11.76449,"c":4329},
+{"id":"osm-n6041061839","name":"Ristorante Convivio dei Corsi","categoria":"Ristorante","address":"Piazza San Michele, 3","latitude":43.67682,"longitude":11.71136,"tags":["regionale"],"instagramHandle":"raggiolo","facebook":"424322787701633","phone":"+393533823039","c":4329},
+{"id":"ov-722ed6adf6f5498c","name":"Rosy Caffè","categoria":"Caffè","address":"Piazzetta del Sale 5","latitude":43.60052,"longitude":11.78729,"facebook":"rosycaffebibbienastazione","phone":"+393354070053","c":4336},
+{"id":"ov-e8ccf574911f4feb","name":"Paneolio Alimentari","categoria":"Bar","address":"Quota, 71","latitude":43.68519,"longitude":11.72584,"websiteURL":"http://www.paneolio.org/","facebook":"411477635566744","phone":"+393492241038","c":4331},
+{"id":"osm-n13070728537","name":"Le Note di Guido","categoria":"Ristorante","address":"Via Cesare Battisti 18","latitude":43.60134,"longitude":11.78878,"tags":["italiana","regionale"],"websiteURL":"https://www.casentinoshopping.it/attivita/le-note-di-guido-talla.html","facebook":"168396557133749","phone":"+393312509663","c":4336},
+{"id":"ov-d2d866b7f4af45e6","name":"Pizzeria IL GLICINE..CARDECIO","categoria":"Pizza","address":"Via G. Garibaldi, 54/56","latitude":43.68838,"longitude":11.76329,"tags":["pizza"],"facebook":"273513666620477","phone":"+390575514306","c":4329},
+{"id":"ov-d3df0d217f7446ec","name":"La Brigata Di Raggiolo","categoria":"Ristorante","address":"Via Piana 6","latitude":43.67658,"longitude":11.71097,"websiteURL":"http://www.raggiolo.it/","phone":"+393792787684","c":4329},
+{"id":"ov-ddbb14b3ffd9428c","name":"Il Pino Osteria Pizzeria","categoria":"Pizza","address":"Via dei Campi Alti 23","latitude":43.67681,"longitude":11.70983,"phone":"+390571486021","c":4329}
+]

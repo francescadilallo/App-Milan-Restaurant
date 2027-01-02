@@ -1,0 +1,10 @@
+[
+{"id":"osm-w1560204284","name":"River","categoria":"Bar","latitude":40.65174,"longitude":15.92231,"c":6153},
+{"id":"ov-c9f3a0e5fb544c0c","name":"Fontanili Ristorante e Ricevimenti","categoria":"Ristorante","address":"Contrada Fontanili","latitude":40.64734,"longitude":15.98737,"tags":["italiana"],"facebook":"341436019273523","phone":"+39360279944","c":6149},
+{"id":"ov-62e6821a5f5641fe","name":"Il Ristoro del Brigante","categoria":"Ristorante","address":"Parco Grancia","latitude":40.60925,"longitude":15.93896,"facebook":"1120100284724862","c":6073},
+{"id":"ov-5b876c7c022643a7","name":"Pizzeria Borsalino di Antonio Biscione","categoria":"Pizza","address":"Rione Fontana Vecchia 10","latitude":40.68272,"longitude":15.98771,"tags":["pizza"],"phone":"+390971737664","c":6149},
+{"id":"ov-20c8519864b049de","name":"Tenuta Bochicchio","categoria":"Ristorante","address":"Sp96","latitude":40.67841,"longitude":15.97629,"tags":["italiana"],"facebook":"2058871287769609","phone":"+390971737156","c":6149},
+{"id":"ov-7f9f3cc923c6435e","name":"Utilia Bar","categoria":"Bar","address":"Via Carmine, 28","latitude":40.66765,"longitude":15.91854,"facebook":"385773048113357","phone":"+393453572003","c":6153},
+{"id":"ov-660ac24c84cd40fa","name":"Bar Biscione","categoria":"Bar","address":"Via Mario Pagano 90","latitude":40.66692,"longitude":15.91991,"websiteURL":"http://locator.sisal.com","phone":"+390971487880","c":6153},
+{"id":"ov-a695b213cb0f49ee","name":"Panificio Lievito Madre","categoria":"Panetteria","address":"Via Vergara, 51","latitude":40.66713,"longitude":15.92016,"facebook":"101883849608019","phone":"+390971487056","c":6153}
+]

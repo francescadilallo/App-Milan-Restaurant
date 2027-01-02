@@ -1,0 +1,18 @@
+[
+{"id":"osm-w418329626","name":"Ristorante Romè","categoria":"Ristorante","latitude":45.06961,"longitude":8.87051,"phone":"+39038488018","hours":["08:30-24:00",null,null,"08:30-24:00","08:30-24:00","08:30-24:00","08:30-24:00"],"c":2364},
+{"id":"ov-e66f3e6cbb9f4251","name":"La Bottega Dei Sapori","categoria":"Ristorante","address":"Sp211","latitude":45.04807,"longitude":8.81005,"tags":["italiana"],"facebook":"567234893446679","phone":"+393283249964","c":2387},
+{"id":"ov-6b574bbb4e6a44dc","name":"Il Buongustaio","categoria":"Ristorante","address":"Strada Statale 221, 36","latitude":45.04808,"longitude":8.81002,"tags":["italiana"],"facebook":"222801514840928","phone":"+39038487026","c":2387},
+{"id":"osm-w325239187","name":"Ristorante Manuela","categoria":"Ristorante","address":"Sul navigatore digitare, Via Ponte sul Po, 31","latitude":45.03538,"longitude":8.82528,"websiteURL":"http://www.ristorantedamanuela.it","facebook":"167345596616820","phone":"+390131857177","c":927},
+{"id":"ov-905104e7a9fb4700","name":"La Stella","categoria":"Pub","address":"Via 20 Settembre, 64","latitude":45.0491,"longitude":8.80946,"websiteURL":"https://img.italiaonline.it/0WO5p000002s9zQGAQ_BARLASTELLA-LOGO.png","facebook":"125396421482465","phone":"+39038487066","c":2387},
+{"id":"ov-b115c6e7777d4fe1","name":"Ristorante Isolabella","categoria":"Ristorante","address":"Via Cascina Isolabella, 1","latitude":45.01671,"longitude":8.82587,"facebook":"391614614342630","phone":"+393792235873","c":927},
+{"id":"ov-6dd1c420755f466c","name":"Pizzeria Farinata Dal Felix","categoria":"Pizza","address":"Via Cavalier Meardi 5","latitude":45.02394,"longitude":8.89288,"tags":["pizza"],"instagramHandle":"pizzeria_dalfelix","phone":"+390131854243","c":935},
+{"id":"ov-8df2af7e9f9348b5","name":"Bar Sport","categoria":"Bar","address":"Via Giuseppe Mazzini, 47","latitude":45.02871,"longitude":8.84979,"facebook":"479568405506573","phone":"+390131857569","c":927},
+{"id":"ov-f4cd0d7e16af4e4e","name":"Birrificio CascinaMotta","categoria":"Pub","address":"Via Guazzora, 17","latitude":45.00021,"longitude":8.83161,"instagramHandle":"birrificio_cascinamotta","websiteURL":"http://www.cascinamotta.it/","facebook":"401812559899952","phone":"+393514816046","c":989},
+{"id":"osm-n9316307914","name":"Kaleen cafe","categoria":"Caffè","address":"Via Roma 12","latitude":45.06037,"longitude":8.84347,"c":2364},
+{"id":"ov-c9865018cbca4b58","name":"Impastando Pasta","categoria":"Ristorante","address":"Via Roma, 117","latitude":45.05,"longitude":8.80316,"tags":["italiana"],"facebook":"100106096358515","phone":"+393477854366","c":2387},
+{"id":"ov-fbe3a8a747aa4587","name":"Tiffany Cafe","categoria":"Caffè","address":"Via Roma, 99","latitude":45.04969,"longitude":8.80286,"facebook":"631905433597740","phone":"+393256635261","c":2387},
+{"id":"ov-b408c2d08dea4429","name":"Ristorante Villa Paradiso","categoria":"Ristorante","address":"Via Silvio Balduzzi 70","latitude":45.03217,"longitude":8.8433,"phone":"+390131857441","c":927},
+{"id":"ov-acb142bd2eab4ac1","name":"Balduzzi Fabio Pasticceria Panetteria","categoria":"Pasticceria","address":"Via Sorelle Carena, 39","latitude":45.02553,"longitude":8.8902,"instagramHandle":"pasticceriapanetteria_balduzzi","facebook":"145817705503225","phone":"+393421866516","c":935},
+{"id":"ov-9f9b58506a464175","name":"Panetteria Non Solo...pane","categoria":"Ristorante","address":"Via Virgilio, 19","latitude":45.03014,"longitude":8.85175,"phone":"+390376408645","c":927},
+{"id":"osm-n4579887028","name":"Fior di Loto","categoria":"Pizza","address":"Viale G.Ponte 13","latitude":45.05428,"longitude":8.8078,"tags":["pizza","cinese"],"websiteURL":"http://fiordiloto1.placeweb.site","phone":"+39038487717","c":2387}
+]

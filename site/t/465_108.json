@@ -1,0 +1,12 @@
+[
+{"id":"osm-w168971620","name":"Hermann’s Spelunke","categoria":"Ristorante","latitude":46.58104,"longitude":10.81874,"hours":["10:00-22:00","10:00-22:00","10:00-22:00","10:00-22:00","10:00-22:00","10:00-22:00","10:00-22:00"],"c":2679},
+{"id":"osm-n1492565344","name":"Obere Flimalm","categoria":"Ristorante","latitude":46.54875,"longitude":10.80982,"c":2691},
+{"id":"osm-n305577577","name":"Kaserfeld-Alm","categoria":"Ristorante","latitude":46.50795,"longitude":10.89171,"tags":["regionale"],"facebook":"1119140364918220","c":2744},
+{"id":"osm-w168971622","name":"Morterer Alm","categoria":"Ristorante","latitude":46.57122,"longitude":10.84246,"tags":["regionale"],"c":2679},
+{"id":"osm-w169002189","name":"Tarscher Alm","categoria":"Ristorante","latitude":46.58044,"longitude":10.88898,"tags":["regionale","dehor"],"websiteURL":"https://tarscher-alm.it/","phone":"+393343160221","c":2679},
+{"id":"osm-w240776362","name":"Schusterhütte","categoria":"Ristorante","latitude":46.50855,"longitude":10.87547,"tags":["regionale","dehor"],"facebook":"1552585121643216","c":2744},
+{"id":"osm-w95099702","name":"Obere Flatschbergalm","categoria":"Ristorante","latitude":46.51637,"longitude":10.85456,"tags":["regionale"],"c":2744},
+{"id":"ov-dfaf6c0fd13c4f44","name":"Tarscher See","categoria":"Ristorante","address":"Bergstation Sessellift Tarscher Alm","latitude":46.58043,"longitude":10.88879,"tags":["italiana"],"websiteURL":"https://www.almlounge.it","facebook":"1466916110293382","c":2679},
+{"id":"osm-w169002173","name":"Berggasthof Tarscher Alm","categoria":"Ristorante","address":"Obermühlweg - Via Molino di Sopra 44","latitude":46.58126,"longitude":10.88798,"tags":["regionale","dehor"],"phone":"+393387276600","c":2679},
+{"id":"osm-w169002177","name":"Latscher Alm - Malga di Laces","categoria":"Ristorante","address":"Via Valtneid 140","latitude":46.57817,"longitude":10.87657,"instagramHandle":"latscheralm","websiteURL":"https://www.latscheralm.com","phone":"+393405478949","c":2679}
+]

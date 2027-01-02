@@ -1,0 +1,14 @@
+[
+{"id":"osm-n5098878733","name":"Anto's","categoria":"Ristorante","latitude":39.73,"longitude":16.5062,"c":6218},
+{"id":"osm-n5098897023","name":"Peperoncino Beach","categoria":"Bar","latitude":39.73045,"longitude":16.51757,"c":6218},
+{"id":"osm-n5098923729","name":"Mary Gyu Restaurante","categoria":"Ristorante","latitude":39.73596,"longitude":16.50483,"c":6218},
+{"id":"osm-n5098949421","name":"Oleandro","categoria":"Ristorante","latitude":39.72776,"longitude":16.51384,"c":6218},
+{"id":"osm-w625005221","name":"Lido Aurora","categoria":"Pizza","address":"Contrada Foggia","latitude":39.70186,"longitude":16.5257,"tags":["italiana","pizza","pesce","dehor"],"instagramHandle":"_lidoaurora_","websiteURL":"https://www.lidoaurora.it/","facebook":"349978248487716","phone":"+390983851341","c":6340},
+{"id":"ov-2dfa1f7190ba4d03","name":"Lux by White","categoria":"Ristorante","address":"Contrada Laghi di Sibari","latitude":39.72948,"longitude":16.50632,"facebook":"300570579803277","phone":"+393333168810","c":6218},
+{"id":"ov-36335f7b8ce540b4","name":"Molo 21 Lounge Bar","categoria":"Bar","address":"Contrada Laghi di Sibari, 16","latitude":39.72901,"longitude":16.50648,"facebook":"844270649299593","phone":"+390766379903","c":6218},
+{"id":"ov-8f1c30b5a6cc47a9","name":"Marinabaylaghidisibari","categoria":"Cocktail Bar","address":"Laghi di Sibari","latitude":39.72789,"longitude":16.51399,"websiteURL":"http://www.hoteloleandro.it/","facebook":"404143953482710","phone":"+393515033959","c":6218},
+{"id":"ov-a87a448eab614916","name":"Ristoranto's","categoria":"Ristorante","address":"Località Laghi di Sibari","latitude":39.72997,"longitude":16.5063,"tags":["italiana"],"websiteURL":"http://www.ristorantos.it/","facebook":"850919781634899","phone":"+393899869801","c":6218},
+{"id":"ov-6ef19e0ee34b4da6","name":"Ristoranto's","categoria":"Pizza","address":"Località Laghi di Sibari In Frazione Laghi di Sibari","latitude":39.72181,"longitude":16.51869,"tags":["pizza"],"websiteURL":"http://www.ristorantos.it/","phone":"+393899869801","c":6218},
+{"id":"ov-165f23d6fcbb4ea1","name":"La Vecchia Marina","categoria":"Ristorante","address":"ctr. Casone Laghi Di Sibari, Cassano Allo Ionio, CS 87011","latitude":39.72763,"longitude":16.5138,"facebook":"1889059244474161","phone":"+393343136267","c":6218},
+{"id":"ov-11f30116fafb4e37","name":"Monkeylaghidisibari","categoria":"Bar","address":"laghi di sibari","latitude":39.72892,"longitude":16.50642,"instagramHandle":"monkeylaghidisibari","facebook":"505745269904167","phone":"+393889203042","c":6218}
+]

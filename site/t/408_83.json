@@ -1,0 +1,11 @@
+[
+{"id":"osm-n13919406601","name":"Bar dei Due Mari","categoria":"Caffè","latitude":40.81362,"longitude":8.35931,"hours":["05:40-21:00","05:40-21:00","05:40-21:00","05:40-21:00","05:40-21:00","05:40-21:00",null],"c":7568},
+{"id":"osm-w1435683464","name":"McDonald's","categoria":"Hamburgheria","address":"Via dell'Industria","latitude":40.82907,"longitude":8.39922,"tags":["burger","vegano","vegetariano","asporto"],"instagramHandle":"mcdonaldsitalia","websiteURL":"https://www.mcdonalds.it/","phone":"+390794142107","hours":["08:00-01:00","08:00-01:00","11:30-01:00","08:00-01:00","08:00-01:00","08:00-02:00","08:00-01:00"],"c":7563},
+{"id":"osm-w279212335","name":"Ristorante \"La Marinella\"","categoria":"Ristorante","latitude":40.83602,"longitude":8.37917,"c":7563},
+{"id":"ov-574f6b145dae4a0c","name":"PorTo Birra 07046pt","categoria":"Ristorante","address":"Piazza Marconi","latitude":40.83522,"longitude":8.39883,"tags":["italiana"],"facebook":"203179113111464","c":7563},
+{"id":"ov-0386518a7c9b483f","name":"Agriturismo Cuile de Molino","categoria":"Ristorante","address":"Sp57","latitude":40.8104,"longitude":8.3172,"tags":["italiana"],"facebook":"226516500790049","phone":"+393389832159","c":7563},
+{"id":"osm-n4377717804","name":"Mangia & bevi","categoria":"Caffè","address":"Via Ponte Romano 61","latitude":40.83721,"longitude":8.39997,"c":7563},
+{"id":"osm-n4377717011","name":"Rozzo","categoria":"Pasticceria","address":"Via Ponte Romano 63","latitude":40.83721,"longitude":8.39989,"phone":"+39079510405","c":7563},
+{"id":"osm-n12630709601","name":"Coco Bambù Lounge Caffè","categoria":"Caffè","address":"Via Ponte Romano 73","latitude":40.8372,"longitude":8.39968,"c":7563},
+{"id":"ov-f5dec8e9d8074b2f","name":"McCafé","categoria":"Caffè","address":"Via dellIndustria","latitude":40.82928,"longitude":8.39889,"websiteURL":"https://www.mcdonalds.it/ristorante/sardegna/sassari/porto-torres","c":7563}
+]

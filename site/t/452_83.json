@@ -1,0 +1,19 @@
+[
+{"id":"osm-n1710318375","name":"Bar Corona","categoria":"Caffè","latitude":45.23495,"longitude":8.32633,"c":383},
+{"id":"osm-n2535439041","name":"Lago degli Amici","categoria":"Bar","address":"365249, 45.295833, 8","latitude":45.29579,"longitude":8.36561,"facebook":"100219448483360","phone":"+393389521519","c":350},
+{"id":"osm-n1409591681","name":"La Rada","categoria":"Ristorante","address":"Corso Giuseppe Garibaldi 70","latitude":45.28607,"longitude":8.34335,"tags":["italiana"],"c":350},
+{"id":"osm-n2490090298","name":"Caffetteria Garibaldi","categoria":"Caffè","address":"Corso Giuseppe Garibaldi, 10","latitude":45.28585,"longitude":8.34571,"websiteURL":"https://www.viefrancigene.org/it/resource/accomodation/3912/","facebook":"101084622055987","phone":"+393519033906","c":350},
+{"id":"osm-n11099646546","name":"La Spiga","categoria":"Pizza","address":"Corso Guglielmo Marconi 17","latitude":45.26906,"longitude":8.35783,"tags":["pizza"],"c":340},
+{"id":"osm-n7011523268","name":"Osteria del Vecchio Asilo","categoria":"Osteria","address":"Corso Guglielmo Marconi 21","latitude":45.23406,"longitude":8.32496,"instagramHandle":"osteriavecchioasilo","websiteURL":"http://www.osteriadelvecchioasilo.eu/","facebook":"37627944276","phone":"+390161817486","c":383},
+{"id":"osm-n11099646548","name":"L'impronta","categoria":"Caffè","address":"Corso Guglielmo Marconi 34","latitude":45.26921,"longitude":8.35816,"facebook":"649473688526719","phone":"+390161240953","c":340},
+{"id":"osm-n7055154593","name":"Panetteria Francese","categoria":"Panetteria","address":"Corso Guglielmo Marconi 47","latitude":45.26989,"longitude":8.35881,"c":340},
+{"id":"ov-705e0c1ca8b24240","name":"Bar da Mitch","categoria":"Bar","address":"Corso Guglielmo Marconi, 58","latitude":45.23412,"longitude":8.32521,"facebook":"115975668040697","phone":"+3901611629246","c":383},
+{"id":"osm-n2431619927","name":"Caffè Tizzoni","categoria":"Caffè","address":"Piazza Castello, 14/15","latitude":45.26842,"longitude":8.35683,"facebook":"107036847687084","phone":"+393341973915","c":340},
+{"id":"ov-9750295f456c4fd9","name":"Agriturismo Oryza","categoria":"Ristorante","address":"Piazza Castello, 6","latitude":45.26844,"longitude":8.35735,"tags":["italiana"],"instagramHandle":"riso.tenutacastello","websiteURL":"http://www.tenutacastello.com","facebook":"178870312163334","phone":"+390161318565","c":340},
+{"id":"ov-9ac0d090c26a41ac","name":"Innovative Seafood","categoria":"Ristorante","address":"Strada per Ronsecco, 7","latitude":45.23671,"longitude":8.32651,"tags":["pesce"],"facebook":"559312944163471","phone":"+390161807863","c":383},
+{"id":"osm-n1710318398","name":"Caffè della Piazza","categoria":"Caffè","address":"Via 4 Novembre, 7","latitude":45.2337,"longitude":8.3248,"facebook":"165549051782376","phone":"+393395703515","c":383},
+{"id":"ov-dcb986a93bf54fd2","name":"Dulcis In Forno","categoria":"Pasticceria","address":"Via Martiri della Libertà 15","latitude":45.23801,"longitude":8.36566,"phone":"+393385291698","c":336},
+{"id":"ov-0b91ef1f0ffb4c17","name":"Bar ristorante Eni cafe","categoria":"Ristorante","address":"Via Vercelli, 56","latitude":45.20454,"longitude":8.30075,"facebook":"103907762148392","c":384},
+{"id":"ov-58571079fe394106","name":"Cascina Valdemino","categoria":"Ristorante","address":"strada Ghemme Valdemino","latitude":45.26067,"longitude":8.3036,"websiteURL":"http://www.cascinavaldemino1904.it/","facebook":"167959323380616","phone":"+390161318237","c":371},
+{"id":"ov-9e73e0cfd15b4b62","name":"Cascina Valdemino","categoria":"Ristorante","address":"strada Ghemme Valdemino","latitude":45.25623,"longitude":8.30902,"websiteURL":"http://www.cascinavaldemino1904.it/","facebook":"167959323380616","phone":"+390161318237","c":340}
+]

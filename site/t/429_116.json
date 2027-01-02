@@ -1,0 +1,17 @@
+[
+{"id":"osm-n4047909737","name":"Da David","categoria":"Panetteria","latitude":42.93347,"longitude":11.64059,"c":4347},
+{"id":"osm-n4142411137","name":"Il Castagno","categoria":"Street Food","latitude":42.93356,"longitude":11.64007,"tags":["italiana"],"c":4347},
+{"id":"osm-w115099071","name":"Ristorante Pizzeria Fiora","categoria":"Pizza","latitude":42.93426,"longitude":11.63802,"tags":["italiana","pizza","regionale","asporto"],"phone":"+390577776285","c":4347},
+{"id":"osm-w476630223","name":"L’Osteria","categoria":"Ristorante","address":"Località Petrineri","latitude":42.92875,"longitude":11.68746,"tags":["italiana"],"instagramHandle":"lospugnone.osteria.camere","websiteURL":"https://www.lospugnone.it/osteria/","c":4347},
+{"id":"ov-3ca3b47466bb418e","name":"Il Cerchio Delle Streghe","categoria":"Ristorante","address":"Podere Casella, 8","latitude":42.99718,"longitude":11.61551,"tags":["italiana"],"facebook":"364927856980445","phone":"+3905771503133","c":4347},
+{"id":"ov-c7ba326ef2c2498b","name":"Ristorante I Lecci","categoria":"Ristorante","address":"Strada Provinciale 18/D Monte Amiata KM 4 4","latitude":42.95694,"longitude":11.62969,"facebook":"337527993850910","phone":"+390577887287","c":4347},
+{"id":"osm-n4142403999","name":"Bar di Sotto","categoria":"Caffè","address":"Via Amiata 85, Loc Vivo D orcia Castiglione d orcia","latitude":42.93357,"longitude":11.63949,"facebook":"2089914817913122","phone":"+393271386016","c":4347},
+{"id":"osm-n12401133386","name":"Locanda Val d'Orcia","categoria":"Ristorante","address":"Via Campotondo 3","latitude":42.94819,"longitude":11.66605,"websiteURL":"https://www.locandavaldorcia.it/","phone":"+3905771393204","c":4347},
+{"id":"ov-71d9e07d369b4f11","name":"I Tre Rioni","categoria":"Ristorante","address":"Via Capotondo, 3","latitude":42.94813,"longitude":11.666,"facebook":"135356826607121","phone":"+390577872015","c":4347},
+{"id":"osm-w641707103","name":"Bar Panini Ai Sapori Di Una Volta","categoria":"Caffè","address":"Via Cassia 22","latitude":42.99733,"longitude":11.68337,"c":4347},
+{"id":"osm-w1210796953","name":"Bar L'Antica Quercia","categoria":"Caffè","address":"Via Fiume 1","latitude":42.9484,"longitude":11.6646,"facebook":"1204513336371157","phone":"+393294478013","c":4347},
+{"id":"osm-n787124517","name":"Bar Il Girasole","categoria":"Caffè","address":"Via Fiume 3","latitude":42.94659,"longitude":11.66727,"tags":["dehor"],"phone":"+393389240376","c":4347},
+{"id":"osm-n4047905719","name":"Bar Caffè Fonte Vecchia","categoria":"Caffè","address":"Via Fontevecchia 27","latitude":42.93349,"longitude":11.64084,"phone":"+390577873646","c":4347},
+{"id":"osm-n4142413591","name":"La Taverna del Pian delle Mura","categoria":"Ristorante","address":"Via delle casine 12","latitude":42.93121,"longitude":11.64249,"tags":["regionale"],"websiteURL":"http://www.tavernapiandellemura.it","c":4347},
+{"id":"ov-9719519524484cfa","name":"Le Notti di Campiglia","categoria":"Ristorante","address":"via Fiume","latitude":42.94666,"longitude":11.66729,"facebook":"229588903875415","phone":"+393338572476","c":4347}
+]

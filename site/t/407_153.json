@@ -1,0 +1,10 @@
+[
+{"id":"osm-n11243616040","name":"Agriturismo Lu Craparizzo","categoria":"Ristorante","latitude":40.711,"longitude":15.35684,"c":5385},
+{"id":"ov-786bc3604be54d6b","name":"Agriturismo la Vammora di Luciano Piserchia","categoria":"Ristorante","address":"Contrada Vammora","latitude":40.78537,"longitude":15.30668,"facebook":"897724747002672","phone":"+393664680135","c":5328},
+{"id":"ov-1f92a62c6fcd4ac5","name":"Gelateria Punto G","categoria":"Gelateria","address":"V. Aldo Moro, 7","latitude":40.78933,"longitude":15.31031,"facebook":"163739523817584","c":5328},
+{"id":"ov-691181be55464ac0","name":"Rosticceria magna che ti passa","categoria":"Ristorante","address":"V. Aldo Moro, 7","latitude":40.79097,"longitude":15.30959,"tags":["italiana"],"websiteURL":"https://www.menudigitale.io/wfvxw","facebook":"107557357629667","phone":"+393481142755","c":5328},
+{"id":"ov-5913e3bc539344f8","name":"Bar - L'incrocio","categoria":"Bar","address":"Via Aldo Moro, 1","latitude":40.78537,"longitude":15.30668,"facebook":"1802261906751536","phone":"+393287414148","c":5328},
+{"id":"ov-2d72606ac437451b","name":"Il Carbonaio","categoria":"Ristorante","address":"Via Giuseppe Mazzini, 2","latitude":40.78474,"longitude":15.30517,"tags":["italiana"],"facebook":"479432402259500","phone":"+393457119494","c":5328},
+{"id":"ov-2cf115ce61bb4912","name":"Bar King's","categoria":"Bar","address":"Via Rocco Scotellaro","latitude":40.78932,"longitude":15.31092,"facebook":"1415341302042352","c":5328},
+{"id":"ov-22c5f541f94243d7","name":"Ristorante Pizzeria Sant'Agata","categoria":"Pizza","address":"Via Sant'Agata, 35","latitude":40.78836,"longitude":15.31112,"tags":["pizza"],"websiteURL":"http://www.ristorantesantagata.it/","facebook":"343817826033743","phone":"+390828915266","c":5328}
+]

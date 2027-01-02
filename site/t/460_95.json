@@ -1,0 +1,18 @@
+[
+{"id":"osm-n4315400862","name":"Rifugio Salmurano","categoria":"Ristorante","address":"Località Pianone di Salmurano","latitude":46.02813,"longitude":9.57355,"tags":["regionale","asporto"],"hours":["08:00-23:00","08:00-23:00","08:00-23:00","08:00-23:00","08:00-23:00","08:00-23:00","08:00-23:00"],"c":1653},
+{"id":"osm-n2591178889","name":"Osteria Stella Alpine","categoria":"Osteria","latitude":46.04877,"longitude":9.55894,"c":1653},
+{"id":"osm-n4357827589","name":"Bitto storico","categoria":"Ristorante","latitude":46.06034,"longitude":9.55131,"tags":["regionale"],"c":1653},
+{"id":"osm-n7090599227","name":"Bar Terry","categoria":"Caffè","latitude":46.06049,"longitude":9.55062,"c":1653},
+{"id":"osm-w103035764","name":"Agriturismo Ferdy","categoria":"Ristorante","latitude":46.00107,"longitude":9.55822,"c":1977},
+{"id":"osm-w233769486","name":"Al Ciar","categoria":"Caffè","latitude":46.00595,"longitude":9.5982,"c":1919},
+{"id":"ov-b3a605f48a3c41d3","name":"Modavegia","categoria":"Ristorante","address":"Alpe Culino- RASURA","latitude":46.09638,"longitude":9.53562,"tags":["italiana"],"instagramHandle":"modavegia","websiteURL":"https://www.modavegia.com/","facebook":"1632248810385271","c":1676},
+{"id":"ov-92edc451c72d431d","name":"Rifugio FALC","categoria":"Ristorante","address":"Bocchetta di Varrone","latitude":46.02844,"longitude":9.51656,"tags":["italiana"],"websiteURL":"http://www.rifugiofalc.it/","facebook":"1579210452368505","phone":"+393317884452","c":7124},
+{"id":"osm-w70873168","name":"RistOrobie","categoria":"Ristorante","address":"Loc. Piani dell'Avaro Cusio","latitude":46.0052,"longitude":9.59586,"tags":["regionale"],"websiteURL":"http://www.altobrembo.it/","facebook":"472349862839788","phone":"+393313489492","c":1919},
+{"id":"osm-w317367122","name":"Baita al Ronco","categoria":"Ristorante","address":"Località Piazza 2","latitude":46.09896,"longitude":9.54986,"tags":["regionale"],"websiteURL":"http://baitaalronco.it/","facebook":"380356492092067","phone":"+393487291062","c":1676},
+{"id":"ov-42b9f73ab30a4402","name":"Rifugio Cesare Benigni","categoria":"Bar","address":"Parco Alpi Orobiche-Bergamasche","latitude":46.02139,"longitude":9.56194,"websiteURL":"http://www.cai.it/","facebook":"153871807986840","c":1977},
+{"id":"ov-6552d6d5213b48ee","name":"Antica Trattoria Pizzo Tre Signori","categoria":"Bar","address":"Piazza Pizzo Tre Signori, 2","latitude":46.05931,"longitude":9.5514,"websiteURL":"http://www.albergopizzotresignori.com/","facebook":"355023084513578","phone":"+393335311027","c":1653},
+{"id":"osm-n1816462427","name":"Cioky Bar","categoria":"Caffè","address":"Strada comunale per","latitude":46.03799,"longitude":9.5706,"websiteURL":"https://www.pescegallovalgerola.it/fupes/servizi/rifugi-ristoro/cioky-bar","facebook":"385330404814395","phone":"+393488129594","c":1653},
+{"id":"ov-8c622c70d03941db","name":"Stella Alpina Fenile (Gerola Alta)","categoria":"Ristorante","address":"Via Fenile, 1","latitude":46.04876,"longitude":9.55893,"facebook":"355850027767909","phone":"+390342690017","c":1653},
+{"id":"ov-277504cb5d184675","name":"Gestion Colli","categoria":"Bar","address":"Via Nazionale 28","latitude":46.06164,"longitude":9.55035,"websiteURL":"http://www.ristopbar.it","phone":"+390342682189","c":1653},
+{"id":"ov-b72ae94d00604183","name":"Il Piccolo Paese","categoria":"Ristorante","address":"Via Nazionale, 1319","latitude":46.0824,"longitude":9.55104,"websiteURL":"http://www.valtellina.it/info/1697/ristorante_piccolo_paese_pedesina.html","facebook":"474792282625601","phone":"+390342690224","c":1668}
+]

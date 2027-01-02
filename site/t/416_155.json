@@ -1,0 +1,13 @@
+[
+{"id":"osm-n1010398946","name":"Bar Gaggiano","categoria":"Caffè","latitude":41.67556,"longitude":15.58652,"tags":["italiana","accessibile"],"hours":[null,"08:00-15:00","08:00-15:00","08:00-15:00","08:00-15:00","08:00-12:00","08:00-15:00"],"c":5852},
+{"id":"ov-6c7ec55603d74612","name":"Tenimento Tancredi","categoria":"Ristorante","address":"Contrada Cavallo","latitude":41.66435,"longitude":15.57986,"tags":["italiana"],"websiteURL":"http://www.laprovinciadifoggia.it/aziende/ristorazione-e-sale-ricevimento/tenimento-tancredi-rignano-garganico.html","facebook":"159510354239011","phone":"+393891548415","c":5852},
+{"id":"ov-576374e3db4e411e","name":"Tenimento Tancredi","categoria":"Ristorante","address":"Contrada Cavallo 9","latitude":41.65103,"longitude":15.55842,"websiteURL":"http://www.laprovinciadifoggia.it/aziende/ristorazione-e-sale-ricevimento/tenimento-tancredi-rignano-garganico.html","phone":"+393891548415","c":5852},
+{"id":"ov-74111870547c425b","name":"Novelli Pizzeria 2020","categoria":"Pizza","address":"Contrada Montesacro, 10","latitude":41.67727,"longitude":15.58786,"tags":["pizza"],"facebook":"101384518519555","phone":"+393402140066","c":5852},
+{"id":"ov-5495c93fed804161","name":"Bar Pizzeria Baronale Di Draisci Luigi","categoria":"Pizza","address":"Largo Palazzo, 1","latitude":41.67529,"longitude":15.58658,"tags":["pizza"],"facebook":"978187448868069","phone":"+390882820027","c":5852},
+{"id":"ov-f6b712148ea64d3f","name":"Tenuta Corigliano","categoria":"Ristorante","address":"Località Villanova","latitude":41.66996,"longitude":15.56806,"tags":["italiana"],"websiteURL":"http://www.tenutacorigliano.com","phone":"+390882820835","c":5852},
+{"id":"ov-3410cb42a461426c","name":"Braceria Da Gregorio","categoria":"Ristorante","address":"Piazza Sandro Pertini 10","latitude":41.68109,"longitude":15.58978,"phone":"+393291834096","c":5852},
+{"id":"ov-aef9389a244a43c5","name":"Corigliano Bar & Piscina","categoria":"Bar","address":"Tenuta Corigliano, Contrada Corigliano","latitude":41.6698,"longitude":15.56789,"facebook":"667112320034737","phone":"+393493119375","c":5852},
+{"id":"ov-b9aa68d9548e42c5","name":"Paradise Bar","categoria":"Bar","address":"Via Abate Fazzini, 1","latitude":41.67675,"longitude":15.58759,"facebook":"836244553379586","phone":"+390882224027","c":5852},
+{"id":"ov-2892c38462c7434a","name":"RONI CAFÉ","categoria":"Bar","address":"Via Leonardo da Vinci, 12","latitude":41.67831,"longitude":15.58911,"facebook":"336933776165951","c":5852},
+{"id":"ov-a9996ba5cb2940fb","name":"La Torretta","categoria":"Ristorante","address":"Via Torretta 13","latitude":41.67469,"longitude":15.58782,"tags":["pesce"],"websiteURL":"http://latorrettapeschici.com","c":5852}
+]

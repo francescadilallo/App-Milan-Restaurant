@@ -1,0 +1,22 @@
+[
+{"id":"osm-n1771942173","name":"Trattoria Rocchin (restaurant)","categoria":"Osteria","latitude":44.42229,"longitude":9.38715,"c":1245},
+{"id":"osm-n1771943406","name":"Minaella - forno","categoria":"Panetteria","latitude":44.42065,"longitude":9.38863,"c":1245},
+{"id":"osm-n7796313686","name":"Pizzeria Marré n.15","categoria":"Pizza","latitude":44.42191,"longitude":9.38757,"c":1245},
+{"id":"ov-3212ed356efb4d82","name":"Ristorante Pepen","categoria":"Ristorante","address":"Largo Guglielmo Marconi 1","latitude":44.42223,"longitude":9.38678,"tags":["italiana"],"websiteURL":"http://www.ristorantepepen.it/","phone":"+390185319010","c":1245},
+{"id":"osm-n13206176958","name":"Ristorante Paretin","categoria":"Ristorante","address":"Località Cabanne 28","latitude":44.49203,"longitude":9.33989,"websiteURL":"http://www.ospitalitaaltavia.it/","phone":"+39018586650","c":1288},
+{"id":"osm-n9911188117","name":"Tropical","categoria":"Ristorante","address":"Località Cabanne, 46","latitude":44.49447,"longitude":9.345,"tags":["italiana","latin american"],"facebook":"1370485713083952","phone":"+393791799150","c":1288},
+{"id":"ov-b84c45ba01484545","name":"Agriturismo ö Bulacco","categoria":"Ristorante","address":"Località Levaggi, 16a","latitude":44.41647,"longitude":9.37875,"facebook":"524451434408614","phone":"+393451774203","c":1245},
+{"id":"ov-ee4697dd7ba54508","name":"Antica Trattoria Rocchin","categoria":"Osteria","address":"Piazza Marconi Guglielmo, 2","latitude":44.42236,"longitude":9.38659,"tags":["italiana"],"facebook":"1558965217485341","phone":"+390185340147","c":1245},
+{"id":"ov-87991b45cdf0401c","name":"Panificio Silvie Artigiani","categoria":"Panetteria","address":"Piazza Severino, 11","latitude":44.42195,"longitude":9.38719,"facebook":"109354117521647","phone":"+3901851631973","c":1245},
+{"id":"osm-n1261119870","name":"Bar Copa Cabanne","categoria":"Bar","address":"Ss586, 17","latitude":44.49276,"longitude":9.34138,"facebook":"1440049836081235","phone":"+393492551837","c":1288},
+{"id":"osm-n6513291885","name":"Trattoria Colomba","categoria":"Osteria","address":"Strada Provinciale 42 di Romaggi","latitude":44.40209,"longitude":9.34649,"facebook":"640332129338268","phone":"+393395495390","c":1293},
+{"id":"ov-917ecb5a0de24ea0","name":"La Pizza A Borzo","categoria":"Pizza","address":"Via Angelo Grilli 18","latitude":44.42173,"longitude":9.38723,"tags":["pizza"],"phone":"+390185340767","c":1245},
+{"id":"osm-n1771943760","name":"Bar - Pasticceria Macera","categoria":"Pasticceria","address":"Via Angelo Grilli, 13","latitude":44.42169,"longitude":9.38742,"websiteURL":"http://ruettemacera.it/","facebook":"1390788400963122","phone":"+390185340013","c":1245},
+{"id":"ov-bddf56a604714eaf","name":"Pub Poker d'Assi","categoria":"Pub","address":"Via Angelo Grilli, 2","latitude":44.42194,"longitude":9.38722,"facebook":"1397751997150487","phone":"+390185343059","c":1245},
+{"id":"ov-4629c222fb124377","name":"Ristorante Dell' Agriturismo Ra Pria","categoria":"Ristorante","address":"Via Belpiano Rapietra 22","latitude":44.43128,"longitude":9.36158,"phone":"+393288362086","c":1245},
+{"id":"ov-0c68305fbbcd49f7","name":"Agriturismo a Ca Veggia","categoria":"Ristorante","address":"Via Belpiano, 19","latitude":44.43547,"longitude":9.3804,"websiteURL":"https://www.agrirapria.it","facebook":"338305152959340","phone":"+393314804624","c":1245},
+{"id":"ov-01b3c24bd21241f6","name":"Agriturismo Ape Bianca","categoria":"Ristorante","address":"Via Giuseppe Devoto, 67","latitude":44.40403,"longitude":9.34109,"tags":["italiana"],"facebook":"110432336980593","phone":"+3901851500018","c":1293},
+{"id":"ov-8ac7db01869b4ac0","name":"Trattoria Da Noemi","categoria":"Osteria","address":"Via Giuseppe Devoto, 68","latitude":44.40401,"longitude":9.34054,"tags":["italiana"],"facebook":"1205235502664954","phone":"+393312645132","c":1293},
+{"id":"osm-w204740530","name":"Agriturismo Da O Cason de Larvego","categoria":"Ristorante","address":"Via del Ramaceto 20","latitude":44.42264,"longitude":9.31166,"tags":["regionale"],"websiteURL":"http://www.casondelarvego.it/","facebook":"225006731028554","phone":"+393332121161","c":1293},
+{"id":"ov-3e5bb5ae8b384f60","name":"Circolo Acli Il Ramaceto","categoria":"Ristorante","address":"Via del Ramaceto, 91","latitude":44.42263,"longitude":9.31158,"websiteURL":"http://circoloacliilramaceto1.placeweb.site","facebook":"186686808152448","phone":"+393478419779","c":1293}
+]

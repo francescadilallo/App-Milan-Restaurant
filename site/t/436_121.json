@@ -1,0 +1,8 @@
+[
+{"id":"osm-n11262159689","name":"Bar L'Alpe","categoria":"Caffè","address":"Passo di Viamaggio, Via Alpe, 1","latitude":43.68239,"longitude":12.11645,"facebook":"107729810976341","phone":"+3905751740540","hours":["07:00-20:00",null,"07:00-20:00","07:00-20:00","07:00-20:00","07:00-20:00","07:00-20:00"],"c":4330},
+{"id":"osm-w330219354","name":"Calisti","categoria":"Ristorante","latitude":43.61711,"longitude":12.18092,"c":4333},
+{"id":"ov-4b28007cdd284982","name":"Fattoria di Germagnano","categoria":"Ristorante","address":"Fraz. Montagna","latitude":43.61575,"longitude":12.17478,"websiteURL":"http://www.fattoriadigermagnano.it/","facebook":"130968787558194","phone":"+393280231921","c":4333},
+{"id":"osm-w330241891","name":"Osteria in Aboca","categoria":"Osteria","address":"Frazione Aboca, 11","latitude":43.6266,"longitude":12.11899,"websiteURL":"http://www.osteriaaboca.it/","facebook":"2021967584746376","phone":"+390575749125","c":4333},
+{"id":"ov-fdf7b26612cc45b1","name":"Ristoro Calisti _ La Montagna","categoria":"Ristorante","address":"Frazione Montagna","latitude":43.61189,"longitude":12.17922,"tags":["italiana"],"facebook":"370544515528","phone":"+393331874689","c":4333},
+{"id":"osm-w330219350","name":"Da Vasco","categoria":"Ristorante","address":"Via della Montagna 33","latitude":43.61689,"longitude":12.18144,"tags":["regionale"],"c":4333}
+]

@@ -1,0 +1,11 @@
+[
+{"id":"ov-65cfcad597f8499a","name":"Bar La Mola di Bonanni Nicoletta","categoria":"Bar","address":"Via Guglielmo Marconi 61","latitude":42.01884,"longitude":13.10752,"phone":"+390863998018","c":4642},
+{"id":"ov-0be29947e15a46c6","name":"I Pizzicuni","categoria":"Ristorante","address":"Via Tiburtina Valeria 35","latitude":42.09814,"longitude":13.15889,"tags":["italiana"],"phone":"+393381858783","c":5448},
+{"id":"ov-2aaddbf49c664219","name":"PorcaVacca Braceria","categoria":"Panetteria","address":"Via Tiburtina Valeria Km 69.200","latitude":42.09625,"longitude":13.16038,"phone":"+393479455007","c":5448},
+{"id":"ov-bc1507049c654226","name":"Ld Enoteca - Ld Beverage","categoria":"Vineria","address":"Via Tiburtina Valeria, Km. 69","latitude":42.09769,"longitude":13.15794,"websiteURL":"https://www.ldenoteca.it/","phone":"+390863995064","c":5448},
+{"id":"ov-dc900299825840c7","name":"Pizzeria Bar Pelle Nera","categoria":"Pizza","address":"Via Variante Tiburtina Valeria 6","latitude":42.0966,"longitude":13.15959,"tags":["pizza"],"phone":"+390863997772","c":5448},
+{"id":"osm-n2343454913","name":"Rifugio Fagus","categoria":"Ristorante","address":"Via del Campo 1","latitude":42.0699,"longitude":13.18605,"instagramHandle":"rifugiofagus","websiteURL":"http://www.rifugiofagus.com/","facebook":"593187190535022","phone":"+393497597056","c":5522},
+{"id":"ov-f24d6a11343142fa","name":"Il Chiosco","categoria":"Bar","address":"Via della Fonte Vecchia, 63","latitude":42.05466,"longitude":13.10571,"facebook":"106547282146456","phone":"+393472745255","c":5490},
+{"id":"ov-2496289cc58e4fc5","name":"Bar One Food and Drinks","categoria":"Bar","address":"Via della Pace","latitude":42.01856,"longitude":13.10592,"facebook":"352997371855855","phone":"+393514892760","c":4642},
+{"id":"ov-56e73c05b7334298","name":"Bar Del Moro","categoria":"Bar","address":"piazza del popolo","latitude":42.01888,"longitude":13.1081,"facebook":"102148378705297","phone":"+393935209832","c":4642}
+]

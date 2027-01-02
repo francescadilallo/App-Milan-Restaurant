@@ -1,0 +1,20 @@
+[
+{"id":"osm-n9710285414","name":"A Niviera","categoria":"Ristorante","address":"Via Piave 24","latitude":37.12437,"longitude":14.84978,"instagramHandle":"a_niviera_buccheri","websiteURL":"https://www.niviera.it/","phone":"+390931586176","c":6890,"hours":["19:30-23:00","19:30-23:00","19:30-23:00",null,"19:30-23:00","19:30-23:00","12:30-14:30,19:30-23:00"],"hoursFrom":"site"},
+{"id":"ov-72688172f1254d96","name":"Ristorante Pizzeria da Mimmo","categoria":"Pizza","address":"Via Piersanti Mattarella, 37","latitude":37.12386,"longitude":14.85206,"tags":["italiana"],"websiteURL":"https://www.ristorantepizzeriadamimmo.it/","facebook":"361290370605716","phone":"+390931880024","c":6890,"hours":["12:00-15:00,19:00-22:00","12:00-15:00,19:00-22:00",null,"12:00-15:00,19:00-22:00","12:00-15:00,19:00-22:00","12:00-15:00,19:00-23:00","12:00-15:00,19:00-22:00"],"hoursFrom":"site"},
+{"id":"osm-n5247562993","name":"Mazzacana","categoria":"Caffè","latitude":37.12531,"longitude":14.85202,"c":6890},
+{"id":"osm-n5247568344","name":"Aubergine","categoria":"Pub","latitude":37.12493,"longitude":14.85191,"c":6890},
+{"id":"osm-n5248351221","name":"Montelauro","categoria":"Caffè","latitude":37.12521,"longitude":14.85241,"c":6890},
+{"id":"osm-n5248796622","name":"Panificio Calisti","categoria":"Panetteria","latitude":37.12539,"longitude":14.85228,"c":6890},
+{"id":"osm-n9885373045","name":"Chioscoristoro","categoria":"Street Food","latitude":37.1212,"longitude":14.83172,"c":6890},
+{"id":"osm-w1443261811","name":"Da Antonio","categoria":"Ristorante","latitude":37.15629,"longitude":14.89695,"facebook":"149958858494949","phone":"+393335910409","c":6890},
+{"id":"ov-1f5952539bff4799","name":"Ristorante Pizzeria La Pineta","categoria":"Pizza","address":"Ctr. Pineta","latitude":37.12896,"longitude":14.84691,"tags":["italiana"],"websiteURL":"http://www.la-pineta.it","facebook":"755119274529136","phone":"+390931880125","c":6890},
+{"id":"osm-n5247568343","name":"Bar Giovanna","categoria":"Caffè","address":"Piazza Roma, 17","latitude":37.12485,"longitude":14.85221,"tags":["dehor"],"facebook":"121817378374119","phone":"+390931880120","c":6890},
+{"id":"ov-01f95ad5b9e44d3c","name":"Piazza roma Buccheri","categoria":"Caffè","address":"Piazza Roma, 17","latitude":37.12489,"longitude":14.85218,"facebook":"169415409796672","c":6890},
+{"id":"osm-n8262329096","name":"Caffè degli Artisti","categoria":"Caffè","address":"Piazza Roma, 2","latitude":37.12517,"longitude":14.85191,"facebook":"483260795159560","phone":"+393337088336","c":6890},
+{"id":"osm-n603885244","name":"Osteria U Locale","categoria":"Osteria","address":"Via Cardinale Dusmet, 14","latitude":37.1259,"longitude":14.85073,"tags":["italiana"],"websiteURL":"http://www.ulocale.com","facebook":"1539959159589459","phone":"+390931873923","c":6890},
+{"id":"ov-dffc146c55ba46bc","name":"Lo Zafferaneto","categoria":"Ristorante","address":"Via Francesco Buccheri 4","latitude":37.12621,"longitude":14.84743,"instagramHandle":"masserialozafferaneto","websiteURL":"http://www.lozafferaneto.it/","phone":"+390931969458","c":6890},
+{"id":"ov-d78c210c53e1436c","name":"Masseria fortificata Lo Zafferaneto","categoria":"Ristorante","address":"Via Francesco Buccheri, 4","latitude":37.1521,"longitude":14.88961,"instagramHandle":"masserialozafferaneto","facebook":"103507158570025","phone":"+390931969458","c":6890},
+{"id":"osm-n11652806851","name":"U Furnu a Ligna","categoria":"Panetteria","address":"Via Umberto I, 28","latitude":37.12521,"longitude":14.85138,"facebook":"1642891409318843","phone":"+393315213018","c":6890},
+{"id":"ov-59c2e5d5d12e4ba2","name":"Il Grifone Bar","categoria":"Bar","address":"Via Vittorio Emanuele 42","latitude":37.12396,"longitude":14.8482,"facebook":"397453520358455","c":6890},
+{"id":"ov-33c02ac708b74628","name":"𝗧𝗔𝗣𝗣𝗜𝗧𝗜𝗧𝗧𝗔","categoria":"Gelateria","address":"Via Vittorio Emanuele, 42","latitude":37.12611,"longitude":14.85086,"websiteURL":"http://www.tappititta.com/","facebook":"422268380959553","phone":"+393396970273","c":6890}
+]

@@ -1,0 +1,8 @@
+[
+{"id":"ov-5c4a039426c7406e","name":"Al Casone","categoria":"Ristorante","latitude":41.56138,"longitude":15.89012,"tags":["italiana"],"facebook":"108372499500492","phone":"+393493167401","c":5841},
+{"id":"ov-f4f1115946a84ca1","name":"Reginella","categoria":"Ristorante","address":"Corso del Sole, 1","latitude":41.52927,"longitude":15.89727,"tags":["pesce"],"facebook":"102025194743336","phone":"+393348363977","c":5841},
+{"id":"ov-c9724f3bd7414d51","name":"B&b Oasi Lago Salso - Ristorante Pizzeria","categoria":"Pizza","address":"Delle Saline Km.7 141","latitude":41.53271,"longitude":15.89598,"tags":["pizza"],"phone":"+10884231005","c":5841},
+{"id":"ov-3f50d856683a498f","name":"Ristorante La Bussola","categoria":"Ristorante","address":"S.P. 141 Delle Saline (Ex S.S. 159), KM 7,100","latitude":41.54772,"longitude":15.89526,"websiteURL":"http://www.la-bussola.it/","facebook":"150414065026587","phone":"+390884571046","c":5841},
+{"id":"osm-n1422428880","name":"Oasi Lago Salso","categoria":"Ristorante","address":"SP141 delle Saline","latitude":41.54154,"longitude":15.89047,"tags":["italiana","pasta","pesce","pie","accessibile"],"facebook":"751048391632345","phone":"+390884231005","c":5841},
+{"id":"ov-846a2300182c44ae","name":"Marachero","categoria":"Ristorante","address":"Viale dei Gelsomini","latitude":41.53229,"longitude":15.89908,"instagramHandle":"pizzeriamaracherofoggia","websiteURL":"https://marachero.it/","facebook":"2436087780004034","phone":"+393282004200","c":5841}
+]

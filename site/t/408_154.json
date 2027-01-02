@@ -1,0 +1,13 @@
+[
+{"id":"osm-n2755858936","name":"Il Coyote","categoria":"Bar","latitude":40.88247,"longitude":15.43821,"c":5162},
+{"id":"osm-n2755858941","name":"Pizzeria Pinto","categoria":"Pizza","latitude":40.88816,"longitude":15.42942,"c":5162},
+{"id":"osm-n2777070874","name":"Internet C@fé","categoria":"Caffè","latitude":40.89949,"longitude":15.44095,"tags":["dehor"],"c":5162},
+{"id":"osm-n301222083","name":"Bar Cetta","categoria":"Caffè","latitude":40.89893,"longitude":15.4387,"c":5162},
+{"id":"ov-27d9810bf25740f5","name":"Panetteria Di Milia","categoria":"Panetteria","address":"Contrada Isca-Ficocchia","latitude":40.88515,"longitude":15.43127,"facebook":"276734193029540","phone":"+390827318587","c":5162},
+{"id":"osm-n2177079894","name":"Golden Mill","categoria":"Pizza","address":"Largo San Bernardino","latitude":40.8999,"longitude":15.44213,"tags":["pizza"],"websiteURL":"http://www.goldenmill.it/","facebook":"343020625777639","phone":"+393450802990","c":5162},
+{"id":"ov-8177ea1dbd6e4309","name":"Agriturismo Caperroni","categoria":"Ristorante","address":"S.S. Ofantina km17 + 300","latitude":40.83572,"longitude":15.40241,"websiteURL":"https://agriturismocaperroni.com/","facebook":"1551506958451383","phone":"+393888110870","c":6117},
+{"id":"osm-n815475060","name":"Agriturismo Valle Ofanto","categoria":"Ristorante","address":"SS Ofantina, km 23","latitude":40.89266,"longitude":15.49043,"instagramHandle":"agriturismovalleofanto","websiteURL":"https://www.valleofanto.com/","facebook":"1722018071391856","phone":"+39097696314","c":6124},
+{"id":"osm-n1501590716","name":"Locanda dell'Arco","categoria":"Ristorante","address":"Via Giuseppe Tozzoli","latitude":40.89945,"longitude":15.43917,"tags":["italiana"],"instagramHandle":"lalocandadellarco","websiteURL":"https://locandadellarcocal.wixsite.com/locandadellarco","facebook":"154920955164","phone":"+390827310951","c":5162},
+{"id":"osm-n2754941838","name":"Di Napoli Antonella","categoria":"Panetteria","address":"Via Giuseppe Verdi 4","latitude":40.89944,"longitude":15.44182,"phone":"+39082734770","c":5162},
+{"id":"osm-n3086354692","name":"Il forno del borgo","categoria":"Panetteria","address":"Via Immacolata Concezione, 13","latitude":40.89775,"longitude":15.43896,"websiteURL":"http://ilfornodelborgo.placeweb.site","facebook":"579268352269705","phone":"+39082738019","c":5162}
+]

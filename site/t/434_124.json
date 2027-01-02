@@ -1,0 +1,19 @@
+[
+{"id":"osm-n1817887528","name":"Bar","categoria":"Bar","latitude":43.44214,"longitude":12.43752,"c":4444},
+{"id":"osm-n1817918845","name":"Bar Tinca","categoria":"Bar","latitude":43.44275,"longitude":12.43724,"c":4444},
+{"id":"osm-n1817918850","name":"Covo di NordEst bar","categoria":"Caffè","latitude":43.44304,"longitude":12.43727,"c":4444},
+{"id":"osm-n1817918855","name":"Forno Morodei","categoria":"Panetteria","latitude":43.44316,"longitude":12.43747,"c":4444},
+{"id":"osm-n1887420058","name":"Hosteria La Pineta piz. rist.","categoria":"Osteria","latitude":43.43494,"longitude":12.42589,"c":4444},
+{"id":"osm-n2932634212","name":"Locanda dei Fiorucci","categoria":"Ristorante","address":"Corso Matteotti 3","latitude":43.44196,"longitude":12.43677,"phone":"+390759460021","c":4444},
+{"id":"ov-599834a50da149e4","name":"Panificio Pasticceria Manuali Daniele","categoria":"Pasticceria","address":"Piazza VII Maggio","latitude":43.44216,"longitude":12.43705,"facebook":"595801010847304","phone":"+390759460521","c":4444},
+{"id":"ov-e491abd520544a1b","name":"LocAle Ristorante Guest House","categoria":"Ristorante","address":"Piazza VII Maggio, 3/A","latitude":43.44205,"longitude":12.43699,"tags":["italiana"],"facebook":"661674567614869","phone":"+390759280614","c":4444},
+{"id":"ov-d5d18200714f43ec","name":"Bar Gelateria Albergo da Benito","categoria":"Gelateria","address":"Pietralunga 55","latitude":43.44249,"longitude":12.43722,"instagramHandle":"dabenitonorcia","websiteURL":"https://norciahotelbenito.it/","facebook":"109358347435142","phone":"+393661113484","c":4444},
+{"id":"ov-eefedfbe89694cad","name":"Lo Scacciapensieri","categoria":"Ristorante","address":"Via Bruno Buozzi, 77","latitude":43.43662,"longitude":12.43398,"tags":["italiana"],"instagramHandle":"loscacciapensieri77","websiteURL":"http://www.loscacciapensieri77.it/","facebook":"872113859500742","phone":"+390759460100","c":4444},
+{"id":"osm-n12546591769","name":"Bar Il Boschetto","categoria":"Bar","address":"Via Bruno Buozzi, 81","latitude":43.43645,"longitude":12.43408,"facebook":"1139233936114652","phone":"+390759460058","c":4444},
+{"id":"osm-n1817918879","name":"Bar Asia","categoria":"Bar","address":"Via G. Marconi, 12","latitude":43.44257,"longitude":12.43739,"facebook":"763098997073415","c":4444},
+{"id":"osm-n1818772051","name":"Locanda del Borgo","categoria":"Ristorante","address":"Via Roma, 139","latitude":43.44286,"longitude":12.44582,"tags":["italiana"],"websiteURL":"http://www.locandadelborgo.com/","facebook":"158194710874508","phone":"+390759460798","c":4444},
+{"id":"osm-n1817887536","name":"Il Triangolo","categoria":"Pizza","address":"Via Roma, 2","latitude":43.44212,"longitude":12.4374,"tags":["pizza"],"websiteURL":"http://agriturismotoscanaumbria.valtiberinaonline.it/dove-mangiare/Il_Triangolo/welcome.html","facebook":"340277232785105","phone":"+390759460715","c":4444},
+{"id":"osm-n11775968438","name":"Ristorante Mandrelli","categoria":"Ristorante","address":"Via Vocabolo Castelfranco, A3","latitude":43.48561,"longitude":12.45671,"facebook":"380309572024","phone":"+39075933000","c":4444},
+{"id":"ov-4591c9cb73aa4108","name":"Complesso Turistico Sportivo di Candeleto","categoria":"Bar","address":"Vocabolo Candeleto","latitude":43.43495,"longitude":12.4254,"facebook":"376576329206614","phone":"+390759460185","c":4444},
+{"id":"ov-7e55e0ef8ec44390","name":"Agriturismo La cima","categoria":"Ristorante","address":"Vocabolo Fontinelle","latitude":43.42069,"longitude":12.44251,"websiteURL":"https://agriturismolacima.com/","facebook":"457322587646743","phone":"+393472354006","c":4444}
+]

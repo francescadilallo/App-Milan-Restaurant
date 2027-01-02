@@ -1,0 +1,14 @@
+[
+{"id":"osm-n1815934256","name":"Trattoria di Case Contini","categoria":"Osteria","latitude":44.68362,"longitude":9.98232,"tags":["regionale"],"c":3735},
+{"id":"ov-20f718a14e6440a7","name":"LA FOPLA","categoria":"Ristorante","address":"Località Fopla di Solignano","latitude":44.65814,"longitude":9.98847,"facebook":"67427671302","phone":"+39052558160","c":3727},
+{"id":"ov-c649d4f14d634216","name":"Trattoria Dancing Tiffany","categoria":"Osteria","address":"Località Murolo, 56","latitude":44.61333,"longitude":9.92241,"tags":["italiana"],"websiteURL":"http://www.turismo.comune.parma.it/it/canali-tematici/ospitalita/dove-mangiare/ristoranti-pizzerie-agriturismi/trattoria-tiffany","facebook":"617955998296810","phone":"+39052554220","c":3736},
+{"id":"ov-d200bd773570483b","name":"Hobby Bar","categoria":"Bar","address":"Sp308","latitude":44.61293,"longitude":9.97732,"websiteURL":"http://locator.sisal.com","facebook":"56348423120","phone":"+390525511911","c":3727},
+{"id":"osm-n1453795040","name":"Alba","categoria":"Ristorante","address":"Str. di Specchio, 13","latitude":44.66078,"longitude":9.94839,"tags":["italiana"],"facebook":"292211044954978","phone":"+393397860523","c":3727},
+{"id":"osm-n441355793","name":"Trattoria Fopla","categoria":"Osteria","address":"Str. di Specchio, 211","latitude":44.65951,"longitude":9.96789,"websiteURL":"http://trattoriafopladagelsy1.placeweb.site/","facebook":"481094638673342","phone":"+39052558160","c":3727},
+{"id":"osm-n1441960525","name":"La Variante","categoria":"Ristorante","address":"Strada Contile Pessola 171","latitude":44.6821,"longitude":9.90517,"tags":["regionale"],"phone":"+390525750300","c":3736},
+{"id":"ov-9241922377a24fc8","name":"Red Bar","categoria":"Cocktail Bar","address":"Via Fondovalle 34","latitude":44.61383,"longitude":9.97784,"phone":"+39052554503","c":3727},
+{"id":"osm-n4330810629","name":"Antica Trattoria Carra","categoria":"Osteria","address":"Via IX Luglio 13","latitude":44.68313,"longitude":9.93515,"facebook":"103585269257040","phone":"+39052558297","c":3735},
+{"id":"ov-0d7415e75aeb4535","name":"Ostaria Ca D'angel","categoria":"Ristorante","address":"Via Provinciale 48","latitude":44.69007,"longitude":9.99275,"tags":["italiana"],"phone":"+393397953649","c":3735},
+{"id":"osm-n2353971035","name":"500's Bar","categoria":"Bar","address":"Via provinciale 121","latitude":44.68011,"longitude":9.92494,"c":3735},
+{"id":"osm-n1441962628","name":"Ristorante Pizzeria Valceno","categoria":"Pizza","address":"via provinciale 36","latitude":44.6826,"longitude":9.9093,"tags":["regionale"],"websiteURL":"http://www.turismo.comune.parma.it/it/canali-tematici/ospitalita/dove-mangiare/ristoranti-pizzerie-agriturismi/ristorante-valceno","facebook":"507818269263488","phone":"+39052558433","c":3735}
+]

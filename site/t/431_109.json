@@ -1,0 +1,5 @@
+[
+{"id":"osm-n1326410102","name":"Ristorante La Veduta","categoria":"Ristorante","address":"SP71 37","latitude":43.14548,"longitude":10.97465,"tags":["dehor"],"instagramHandle":"laveduta_","websiteURL":"http://www.infolaveduta.it/","facebook":"431454693395358","phone":"+393335289243","c":4392,"hours":[null,"12:00-14:30","12:00-14:30",null,"12:00-14:30","12:00-20:30","12:00-14:30"],"hoursFrom":"site"},
+{"id":"ov-d2f8e0cf84c24489","name":"Pizzeria Il Gabellino","categoria":"Pizza","address":"Località Gabellino 4","latitude":43.14621,"longitude":10.97716,"tags":["pizza"],"websiteURL":"http://www.gabellino.eu","phone":"+390566998069","c":4392},
+{"id":"osm-n1326410098","name":"Circolo \"Le Cornate\"","categoria":"Bar","address":"Via Barlettai 21","latitude":43.14637,"longitude":10.97639,"facebook":"103139805567750","phone":"+393893145028","c":4392}
+]

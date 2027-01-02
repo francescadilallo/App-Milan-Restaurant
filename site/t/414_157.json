@@ -1,0 +1,5 @@
+[
+{"id":"ov-4ad18d3025b240b6","name":"Masseria Monticelli","categoria":"Ristorante","address":"Agriturismo Monticelli","latitude":41.40752,"longitude":15.73559,"facebook":"100166424753514","phone":"+393472718802","c":5841},
+{"id":"ov-b4eeab211191457e","name":"Bar Spaccio Fonterosa","categoria":"Bar","address":"Manfredonia","latitude":41.44564,"longitude":15.79392,"facebook":"1816158178692520","c":5841},
+{"id":"ov-4e0ee96d11204118","name":"La Perla Del Golfo","categoria":"Pizza","address":"Via Riviera Acqua di Cristo 4","latitude":41.40823,"longitude":15.74099,"tags":["pizza"],"instagramHandle":"laperladelgolfomanfredonia","websiteURL":"https://laperladelgolfomanfredonia.it/","phone":"+390884532240","c":5841}
+]

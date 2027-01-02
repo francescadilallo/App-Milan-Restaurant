@@ -1,0 +1,21 @@
+[
+{"id":"osm-w218363476","name":"Osteria Al Pentagono","categoria":"Osteria","address":"Piazza Tiziano Vecellio 1","latitude":45.98847,"longitude":11.8441,"tags":["italiana"],"phone":"+393283288827","hours":[null,"19:00-22:00","19:00-22:00","19:00-22:00","19:00-22:00","19:00-22:00",null],"c":3179},
+{"id":"osm-n9301465058","name":"Ristorante Pizzeria Locanda Al Cacciatore","categoria":"Pizza","address":"Via Generale Giardino 7","latitude":45.98842,"longitude":11.84315,"tags":["pizza"],"facebook":"locandaalcacciatore","phone":"+39043944101","hours":["18:30-23:30",null,null,"18:30-23:30","18:30-23:30","18:30-23:30","12:00-14:00,18:30-23:30"],"c":3179},
+{"id":"osm-n11919812602","name":"Panificio Secco","categoria":"Panetteria","latitude":45.9952,"longitude":11.83539,"c":3179},
+{"id":"osm-n11919812609","name":"Bavarian Cafè","categoria":"Caffè","latitude":45.99539,"longitude":11.83565,"c":3179},
+{"id":"osm-n1305716111","name":"Ristorante Castel Prada","categoria":"Ristorante","latitude":45.95366,"longitude":11.89603,"c":3195},
+{"id":"osm-n9981049599","name":"Bar Africa","categoria":"Bar","latitude":45.99703,"longitude":11.85926,"c":3179},
+{"id":"osm-w867791160","name":"BarH","categoria":"Bar","latitude":45.93954,"longitude":11.89091,"c":3195},
+{"id":"osm-n2277244677","name":"Bar Trattoria \"al Pian de la Cesa\"","categoria":"Osteria","address":"Piazza 4 Novembre","latitude":45.94565,"longitude":11.82521,"tags":["regionale"],"facebook":"155862354575845","phone":"+390439394814","hoursText":"Tu-Su","c":3179},
+{"id":"osm-n2807530334","name":"Caffè Vitocco","categoria":"Bar","address":"Piazza Tiziano Vecellio 14","latitude":45.98849,"longitude":11.84331,"websiteURL":"http://locator.sisal.com","facebook":"511698072251463","phone":"+39043944039","c":3179},
+{"id":"ov-de77a7b081b74f7a","name":"Osteria La Tregua","categoria":"Osteria","address":"Piazza Tiziano Vecellio, 4","latitude":45.98851,"longitude":11.84367,"facebook":"242349266653505","phone":"+3904391904187","c":3179},
+{"id":"osm-n11234230670","name":"Osteria Alla Pergola","categoria":"Pub","address":"Piazza della Regola 3","latitude":45.99775,"longitude":11.87523,"tags":["dehor"],"facebook":"pergolaporcen","phone":"+393341582880","c":3179},
+{"id":"ov-3f10b52cd1d34038","name":"Bar da Fabio","categoria":"Bar","address":"Piazza della Regola, 30","latitude":45.99778,"longitude":11.87536,"facebook":"600670193717159","phone":"+390439448296","c":3179},
+{"id":"osm-n9981036361","name":"Bar Sport","categoria":"Bar","address":"Piazza della Vittoria, 39","latitude":45.99633,"longitude":11.85794,"facebook":"721206444608694","phone":"+393472549977","c":3179},
+{"id":"ov-a1f8c8be7db8482f","name":"Pizzeria Da Tilione","categoria":"Pizza","address":"Via Cooperativa 8","latitude":45.99392,"longitude":11.84956,"tags":["pizza"],"phone":"+390439394859","c":3179},
+{"id":"osm-n1803630824","name":"Pizzeria da Tilione","categoria":"Pizza","address":"Via Cooperativa, 8","latitude":45.94833,"longitude":11.83129,"facebook":"557488897594684","phone":"+390439394859","c":3179},
+{"id":"ov-95bcf5536faf4636","name":"Rifugio Bocchette","categoria":"Ristorante","address":"Via Ex Valle 18","latitude":45.99033,"longitude":11.84575,"facebook":"115888881782827","phone":"+393386817136","c":3179},
+{"id":"ov-7be76cb945474efe","name":"BAR Ristorante Forcelletto","categoria":"Ristorante","address":"Via Feltre, 46","latitude":45.98972,"longitude":11.84431,"facebook":"592049824792735","phone":"+393207009298","c":3179},
+{"id":"ov-ca05613d5d864a75","name":"Ristorante Pizzeria Al Vecchio Mulino","categoria":"Pizza","address":"Via Margherita Rusconi Giardino, 6","latitude":45.9948,"longitude":11.83675,"tags":["italiana"],"facebook":"175883755776551","phone":"+39043944624","c":3179},
+{"id":"osm-n1937738669","name":"Malga Cason Del Sol","categoria":"Ristorante","address":"Via Sant' Andrea","latitude":45.90014,"longitude":11.8299,"tags":["regionale"],"facebook":"malgacasondelsol","phone":"+393348689761","c":3289}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"osm-n6266017427","name":"Bar Tratoria Le Quattro Laterne","categoria":"Ristorante","address":"Canaldose 8","latitude":45.1162,"longitude":12.13958,"tags":["regionale"],"facebook":"838189119636058","phone":"+390426350093","hours":["07:45-00:45","07:45-00:45","07:45-00:45","07:45-00:45","07:45-00:45","07:45-00:45","07:45-00:45"],"c":3295},
+{"id":"ov-0316ba809ff24130","name":"Da Zerman","categoria":"Bar","address":"Via 21 Maggio, 24","latitude":45.13762,"longitude":12.11823,"facebook":"100789245220951","phone":"+393315993869","c":3295},
+{"id":"ov-ceb970b9d38b47c3","name":"Panificio Zampirolo Maria","categoria":"Panetteria","address":"Via Centro, 84","latitude":45.11541,"longitude":12.18863,"facebook":"171890679660603","phone":"+390426357022","c":3295},
+{"id":"ov-99302f7ef19e4900","name":"Intrigo Café","categoria":"Caffè","address":"Via Chiara Rovelli, 22","latitude":45.1364,"longitude":12.11958,"facebook":"100817408454185","phone":"+393403959407","c":3295},
+{"id":"ov-e91e8e5820d74120","name":"Caffé all'Angolo","categoria":"Caffè","address":"Via Chiara Rovelli, 22","latitude":45.13636,"longitude":12.11939,"facebook":"329650897956475","phone":"+393348243986","c":3295},
+{"id":"ov-d74c7a70754240e6","name":"Agriturismo La Rebosola","categoria":"Ristorante","address":"Via Rebosola, 36","latitude":45.19487,"longitude":12.16465,"tags":["italiana"],"instagramHandle":"larebosola","websiteURL":"http://www.larebosola.it/","facebook":"1581688548768837","phone":"+393400797522","c":3365},
+{"id":"ov-dcfc67fbf47f4cd8","name":"Bar Pizzeria San Pietro","categoria":"Pizza","address":"Via San Pietro 62","latitude":45.1171,"longitude":12.18283,"tags":["pizza"],"phone":"+3904261931737","c":3295},
+{"id":"ov-dc21477a510e41a9","name":"Bar da Georgi","categoria":"Bar","address":"Via San Pietro di Cavarzere, 92","latitude":45.11499,"longitude":12.18823,"facebook":"627714004066765","phone":"+393343480701","c":3295},
+{"id":"ov-4bf9780ad47d4698","name":"Hotel Paola","categoria":"Ristorante","address":"strada Punta, km 2","latitude":45.10593,"longitude":12.14536,"websiteURL":"http://www.hotelpaolacarloforte.it","phone":"+390781850098","c":3295},
+{"id":"ov-3b463618aab94956","name":"Panificio bastian","categoria":"Panetteria","address":"via viola, 33","latitude":45.13159,"longitude":12.14132,"facebook":"363472403809415","phone":"+390426506119","c":3295}
+]

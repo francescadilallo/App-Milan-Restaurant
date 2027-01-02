@@ -1,0 +1,14 @@
+[
+{"id":"osm-w727182088","name":"Trattoria Cacciaconti","categoria":"Osteria","address":"Piazza Fazio Cacciaconti 14","latitude":42.72965,"longitude":11.51192,"tags":["regionale","italiana","francese","vins","vegano","vegetariano"],"instagramHandle":"trattoria_cacciaconti","websiteURL":"https://www.trattoriacacciaconti.com/","facebook":"518920251808059","phone":"+390564986173","hours":[null,null,null,"17:00-22:00","17:00-22:00","17:00-22:00","13:00-22:00"],"c":4403},
+{"id":"ov-a70af0e0dc3046db","name":"La Griglia Italia","categoria":"Ristorante","address":"strada provinciale rocchette","latitude":42.72945,"longitude":11.51175,"tags":["italiana"],"instagramHandle":"lagrigliaitalia","websiteURL":"https://lagrigliaitalia.it/","facebook":"1682588698523573","phone":"+393454305130","c":4403,"hours":["12:30-14:30,19:00-22:30","12:30-14:30,19:00-22:30","12:30-14:30,19:00-22:30","12:30-14:30,19:00-22:30","12:30-14:30,19:00-22:30","12:30-14:30,19:00-22:30","12:30-14:30,19:00-22:30"],"hoursFrom":"site"},
+{"id":"osm-n14068656104","name":"Locanda la Pieve Restaurant","categoria":"Ristorante","latitude":42.73009,"longitude":11.54122,"c":4403},
+{"id":"osm-n3984578069","name":"Circolino della Selva","categoria":"Ristorante","latitude":42.79424,"longitude":11.5986,"c":4397},
+{"id":"osm-n4230386810","name":"Bar La Rocca","categoria":"Bar","latitude":42.78654,"longitude":11.50849,"c":4395},
+{"id":"ov-5ba834c1895e46d6","name":"Il panaio di Roccalbegna","categoria":"Panetteria","address":"Via 24 Maggio, 105","latitude":42.78615,"longitude":11.50631,"facebook":"1289040007889017","phone":"+393409426260","c":4395},
+{"id":"ov-9cedfae42f5a4c69","name":"Locanda La Pietra","categoria":"Ristorante","address":"Via 24 Maggio, 69b","latitude":42.78597,"longitude":11.5068,"facebook":"324480481029319","phone":"+390564989019","c":4395},
+{"id":"osm-n5940641615","name":"La Grotta di Lorenzoni Lucia","categoria":"Ristorante","address":"Via Amiata 249","latitude":42.78639,"longitude":11.51126,"tags":["italiana"],"phone":"+390564989026","c":4395},
+{"id":"ov-fb896b80313b4ae3","name":"Bar Sport","categoria":"Bar","address":"Via Ezechia Banci, 1","latitude":42.73004,"longitude":11.53998,"facebook":"103875948601845","phone":"+393498943852","c":4403},
+{"id":"ov-da797fbb3b3b430a","name":"La vecchia cantina","categoria":"Ristorante","address":"Via Mario Luzi, 25","latitude":42.73019,"longitude":11.54128,"tags":["italiana"],"facebook":"431330703730880","phone":"+390564986150","c":4403},
+{"id":"osm-n7352467232","name":"Novecento","categoria":"Ristorante","address":"Via Toscana 4","latitude":42.72819,"longitude":11.54185,"facebook":"64434269888","phone":"+390564986334","c":4403},
+{"id":"osm-n6166829679","name":"La Posta","categoria":"Ristorante","address":"Via Verdi 9","latitude":42.70157,"longitude":11.56856,"facebook":"104679902989728","phone":"+390564986376","c":4403}
+]

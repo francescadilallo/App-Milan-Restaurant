@@ -1,0 +1,16 @@
+[
+{"id":"osm-n7684576185","name":"Tunéz","categoria":"Ristorante","latitude":35.50112,"longitude":12.59369,"c":6752},
+{"id":"osm-n9904950818","name":"Sprizzando","categoria":"Bar","latitude":35.51982,"longitude":12.51853,"c":6752},
+{"id":"ov-b2649015679440cd","name":"Sprizzando","categoria":"Cocktail Bar","address":"Contrada Albero Sole","latitude":35.52879,"longitude":12.53968,"facebook":"1731429836980243","c":6752},
+{"id":"ov-49e698d1d3c648ca","name":"Bar Chiosco Cala Madonna","categoria":"Bar","address":"Contrada Cala Croce","latitude":35.50287,"longitude":12.59109,"websiteURL":"https://widget.spiagge.it/stabilimenti-balneari/prenotazione/it-ag-92010-cala-madonna/","facebook":"110762197273311","phone":"+393314531560","c":6752},
+{"id":"ov-71fc4a23b2d447c8","name":"Pizzeria Cala Croce Club da Mimmo","categoria":"Pizza","address":"Contrada Cala Croce","latitude":35.50182,"longitude":12.59355,"tags":["pizza"],"facebook":"885196064901480","phone":"+393898770444","c":6752},
+{"id":"ov-8b469a6b4d534008","name":"Ristorante Portu 'Ntoni","categoria":"Ristorante","address":"Contrada Cala Croce","latitude":35.50167,"longitude":12.59163,"instagramHandle":"portuntoni","websiteURL":"http://www.portuntonilampedusa.it/","facebook":"231378000537293","phone":"+393501578041","c":6752},
+{"id":"ov-8a4be76694264dd6","name":"Cavalluccio Marino","categoria":"Ristorante","address":"Contrada Cala Croce 28","latitude":35.50558,"longitude":12.59275,"instagramHandle":"cavalluccio_marino_ristorante","websiteURL":"https://hotelcavallucciomarino.com/","phone":"+393382755249","c":6752},
+{"id":"ov-8a47379f47c34e1f","name":"Tunèz Lampedusa","categoria":"Caffè","address":"Contrada Calacroce","latitude":35.5027,"longitude":12.59116,"websiteURL":"http://www.tunez.it/","facebook":"259154434453094","phone":"+393319745537","c":6752},
+{"id":"ov-e2cd3caab0ba47e1","name":"Tropicana Club Lampedusa","categoria":"Bar","address":"Str. di Ponente, 100","latitude":35.50646,"longitude":12.58516,"websiteURL":"http://www.tropicanaclublampedusa.it/","facebook":"348333462358452","phone":"+393334015413","c":6752},
+{"id":"osm-n11077513343","name":"Pizzeria da Nicola","categoria":"Pizza","address":"Strada di Ponente 5","latitude":35.5169,"longitude":12.56375,"facebook":"194645530654882","phone":"+393315213402","c":6752},
+{"id":"osm-n12148394002","name":"Stelle di Ponente","categoria":"Ristorante","address":"Unnamed Road, 92010","latitude":35.52003,"longitude":12.58264,"facebook":"135164987075877","phone":"+393336042376","c":6752},
+{"id":"osm-n12197189678","name":"Onda Blu","categoria":"Ristorante","address":"Via Dante Alighieri 15","latitude":35.51769,"longitude":12.5594,"tags":["dehor"],"c":6752},
+{"id":"ov-c286ebf22d304710","name":"Ristorante Trattoria Pizzeria Bar Del Porto","categoria":"Pizza","address":"Via Madonna, 20","latitude":35.50481,"longitude":12.59458,"phone":"+393333695168","c":6752},
+{"id":"ov-7ab774f6dda740d3","name":"La lampara lampedusa trattoria tipica","categoria":"Osteria","address":"via madonna","latitude":35.5015,"longitude":12.59978,"facebook":"766442943465005","phone":"+393249558473","c":6752}
+]

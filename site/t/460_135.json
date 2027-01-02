@@ -1,0 +1,7 @@
+[
+{"id":"osm-n4421797530","name":"L' Osteria di... Delizie e Curiosità","categoria":"Osteria","address":"11","latitude":46.09325,"longitude":13.51963,"facebook":"delizieecuriosita","phone":"+390432700380","hours":[null,null,null,null,null,"08:30-18:00","08:30-18:00"],"c":3566},
+{"id":"osm-n11947788508","name":"Al Piazzale","categoria":"Ristorante","latitude":46.09338,"longitude":13.51983,"tags":["dehor"],"c":3566},
+{"id":"osm-n11947788510","name":"Casa del Pellegrino","categoria":"Bar","latitude":46.09408,"longitude":13.52007,"c":3566},
+{"id":"osm-n6681673707","name":"Okerepcevalnica Britof","categoria":"Ristorante","address":"6","latitude":46.09811,"longitude":13.5843,"tags":["mediterranean","dehor"],"phone":"+386056209875","c":3582},
+{"id":"osm-n4004359097","name":"Planina","categoria":"Ristorante","address":"loc. castelmonte","latitude":46.08483,"longitude":13.52109,"facebook":"504608826699277","hoursText":"Th-Su","c":3566}
+]

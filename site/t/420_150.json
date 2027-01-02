@@ -1,0 +1,7 @@
+[
+{"id":"osm-n9878492523","name":"O.P. San Basso","categoria":"Ristorante","latitude":42.00562,"longitude":15.00335,"c":5806},
+{"id":"osm-w182248603","name":"Caffè del Porto","categoria":"Caffè","latitude":42.0051,"longitude":15.00226,"tags":["dehor"],"c":5806},
+{"id":"osm-n9878469701","name":"Il Porto","categoria":"Ristorante","address":"Molo Nord Est","latitude":42.00552,"longitude":15.00315,"websiteURL":"https://ristoranteilporto.plateform.app/welcome","facebook":"353558008160992","phone":"+393404743979","c":5806},
+{"id":"ov-68c8b477b58a48e0","name":"Pesce Nostrum","categoria":"Ristorante","address":"Porto di Termoli Molo Nord Est","latitude":42.00568,"longitude":15.00369,"tags":["pesce"],"instagramHandle":"pescenostrum","websiteURL":"https://www.pescenostrum.it/","facebook":"313803672647731","phone":"+393883213777","c":5806},
+{"id":"osm-n9878450747","name":"Fachiro Caffè","categoria":"Caffè","address":"polo nord est","latitude":42.00539,"longitude":15.00286,"facebook":"1448372712090496","c":5806}
+]

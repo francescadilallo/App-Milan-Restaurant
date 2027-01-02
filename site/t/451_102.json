@@ -1,0 +1,20 @@
+[
+{"id":"osm-n7826361017","name":"Da Enzo","categoria":"Ristorante","latitude":45.11953,"longitude":10.27725,"c":2569},
+{"id":"osm-n7826729766","name":"I Frutti del Grano","categoria":"Panetteria","latitude":45.14355,"longitude":10.28719,"c":2569},
+{"id":"osm-n7826729769","name":"Il Bagatto","categoria":"Caffè","latitude":45.1438,"longitude":10.28707,"c":2569},
+{"id":"osm-n9118536134","name":"Il Ritrovo","categoria":"Ristorante","latitude":45.18324,"longitude":10.24851,"c":2533},
+{"id":"osm-w83650282","name":"Dell'Autista","categoria":"Ristorante","address":"SS 10 Padana Inferiore","latitude":45.16641,"longitude":10.28279,"websiteURL":"http://www.sisal.com","facebook":"198580167489988","phone":"+39037287963","c":2533},
+{"id":"ov-b0f55ff11530478f","name":"Agriturismo Il Campagnino","categoria":"Ristorante","address":"Strada Esterna Campagnino, 9","latitude":45.18843,"longitude":10.27259,"tags":["italiana"],"instagramHandle":"agriturismoilcampagnino","websiteURL":"https://www.agriturismocampagnino.it/","facebook":"1466508360339650","phone":"+393386623346","c":2533},
+{"id":"ov-49d8a860528c4022","name":"Agriturismo I Pini","categoria":"Ristorante","address":"Strada Esterna Piadena, 1","latitude":45.17501,"longitude":10.27015,"tags":["italiana"],"facebook":"290163434367787","phone":"+393343778337","c":2533},
+{"id":"ov-38153bd2af24454d","name":"Pizzeria da Bea","categoria":"Pizza","address":"Via Garibaldi, 25","latitude":45.14285,"longitude":10.28718,"tags":["pizza"],"facebook":"1039852919211391","phone":"+390375036318","c":2569},
+{"id":"ov-174ffcba3b9343c9","name":"Le Bonta' del Fornaio","categoria":"Panetteria","address":"Via Garibaldi, 3","latitude":45.1435,"longitude":10.28718,"facebook":"273046866680663","phone":"+390375395010","c":2569},
+{"id":"osm-n7826729767","name":"Bar Sport","categoria":"Caffè","address":"Via Garibaldi, 5","latitude":45.14341,"longitude":10.28719,"facebook":"154039998662417","phone":"+390375394033","c":2569},
+{"id":"ov-d50f299c60d24415","name":"Bar Trattoria \"Al Solito Posto\"","categoria":"Osteria","address":"Via Sigismondo Baroli, 14","latitude":45.1832,"longitude":10.2485,"facebook":"581914588654393","phone":"+39037287067","c":2533},
+{"id":"ov-1081ad54550247e8","name":"Bar trattoria Ripasso","categoria":"Osteria","address":"Via Sigismondo Baroli, 8","latitude":45.18326,"longitude":10.24847,"tags":["italiana"],"facebook":"581914588654393","phone":"+393520377071","c":2533},
+{"id":"ov-13f543796a544e1e","name":"La Clochette","categoria":"Ristorante","address":"Via Strada Provinciale 1","latitude":45.12068,"longitude":10.24568,"websiteURL":"http://www.ristorantelaclochette.com/","phone":"+39037591010","c":2504},
+{"id":"ov-c83a532bc32547a1","name":"Osteria Gifupalli Costantino","categoria":"Bar","address":"Via Vittorio Emanuele II 4","latitude":45.10194,"longitude":10.21119,"phone":"+393406016089","c":2492},
+{"id":"ov-3c436c04b930413c","name":"Locanda Degli Artisti","categoria":"Ristorante","address":"Via XXV Aprile, 13/1","latitude":45.15916,"longitude":10.23061,"tags":["italiana"],"websiteURL":"http://locandadegliartisti.placeweb.site","facebook":"228619183822064","phone":"+390372835576","c":2478},
+{"id":"ov-74c789b9f8d142b2","name":"Franzosi Rimorchi","categoria":"Bar","address":"Via della Rocca, 1","latitude":45.11878,"longitude":10.26071,"websiteURL":"http://www.franzosifvr.com/","facebook":"1036931919746381","phone":"+39037594937","c":2569},
+{"id":"osm-n12702111782","name":"Agriturismo Corte dei Peri","categoria":"Ristorante","address":"Vicolo Verdello, 16","latitude":45.12103,"longitude":10.2613,"tags":["tradizionale"],"websiteURL":"https://www.agriturismocortedeiperi.com/","facebook":"114193328270623","phone":"+393791623918","c":2569},
+{"id":"ov-ca9419e291bf4276","name":"Bar Plaza Cafe","categoria":"Caffè","address":"Vicolo del Portone, 1A","latitude":45.14392,"longitude":10.28693,"facebook":"1392910431033654","c":2569}
+]

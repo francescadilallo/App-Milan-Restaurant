@@ -1,0 +1,7 @@
+[
+{"id":"osm-n9269947797","name":"TERRA D'AMURI","categoria":"Street Food","address":"Contrada Musiti","latitude":37.51915,"longitude":13.30598,"hours":["00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00"],"holidayHours":"00:00-24:00","c":6738},
+{"id":"osm-n11358368801","name":"Panetteria Dolce & Salato","categoria":"Panetteria","latitude":37.57948,"longitude":13.30677,"c":6754},
+{"id":"ov-b18263628c5a4cef","name":"Rocca di Trono City","categoria":"Ristorante","address":"Via Boccaccio, 3","latitude":37.57456,"longitude":13.30465,"tags":["italiana"],"facebook":"833142766824390","phone":"+393895541019","c":6754},
+{"id":"osm-n11358713272","name":"Pizzeria Ristorante Galbasa","categoria":"Pizza","address":"Via Dante Alighieri, 9","latitude":37.57376,"longitude":13.30232,"facebook":"181738221877741","phone":"+39092560754","c":6754},
+{"id":"ov-27ce5c3741064998","name":"Gasthaus Bar","categoria":"Bar","address":"Via del Macello, 6/10","latitude":37.58145,"longitude":13.3049,"facebook":"441090889349148","phone":"+393288859956","c":6754}
+]

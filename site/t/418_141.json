@@ -1,0 +1,8 @@
+[
+{"id":"ov-63c3e1e58e9b46bc","name":"Immacolata Ranch Agriturismo","categoria":"Ristorante","address":"SP84 Nuova Sangrina","latitude":41.84195,"longitude":14.10585,"tags":["italiana"],"facebook":"879127042134992","phone":"+393383463873","c":5501},
+{"id":"osm-n9213294017","name":"Agriturismo Il Castellaccio","categoria":"Ristorante","address":"Via Pietransieri","latitude":41.84397,"longitude":14.10657,"phone":"+39086462389","c":5501},
+{"id":"osm-w554000489","name":"La Trappola Ristorante","categoria":"Ristorante","address":"Via Pineta 20","latitude":41.847,"longitude":14.11787,"tags":["italiana"],"websiteURL":"http://pietransieri.jimdo.com/attivit%C3%A0-ricettive-e-servizi/pizzerie-e-ristoranti/la-trappola/","phone":"+39086463034","c":5507},
+{"id":"ov-22931034d7da4dc7","name":"Agriturismo La Rondinella","categoria":"Ristorante","address":"Via Sopra la Fontana","latitude":41.81299,"longitude":14.12104,"tags":["italiana"],"facebook":"117645968424603","phone":"+393889397747","c":5451},
+{"id":"ov-1402f2b75dc642f3","name":"Zenit Bar Pub","categoria":"Bar","address":"Via Stazione, 6","latitude":41.85314,"longitude":14.19958,"facebook":"123990161063277","phone":"+393515370997","c":5428},
+{"id":"ov-4e91d918eeac43a8","name":"Agriturismo \" Due Mura\"","categoria":"Ristorante","address":"via vicenne","latitude":41.85044,"longitude":14.12272,"websiteURL":"http://www.duemura.it/","facebook":"535715253241844","phone":"+393401069324","c":5507}
+]

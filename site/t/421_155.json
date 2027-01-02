@@ -1,0 +1,11 @@
+[
+{"id":"osm-n2995502260","name":"Bar Nazionale","categoria":"Caffè","address":"Via Diomede 1","latitude":42.1204,"longitude":15.50357,"tags":["regionale","dehor"],"hours":["07:00-14:00,15:00-22:00","07:00-14:00,15:00-22:00","07:00-14:00,15:00-22:00","07:00-14:00,15:00-22:00","07:00-14:00,15:00-22:00","07:00-14:00,15:00-22:00","07:00-14:00,15:00-22:00"],"c":5838},
+{"id":"osm-n2995495888","name":"Bar del Marinaio","categoria":"Caffè","latitude":42.11943,"longitude":15.50272,"tags":["regionale","dehor"],"c":5838},
+{"id":"osm-n2995715769","name":"La Rosa dei Venti","categoria":"Caffè","latitude":42.1202,"longitude":15.50266,"c":5838},
+{"id":"osm-n2995544026","name":"La conchiglia","categoria":"Caffè","address":"Largo Marina 12","latitude":42.11989,"longitude":15.50197,"facebook":"351617558935921","phone":"+390882463105","c":5838},
+{"id":"osm-n10989168312","name":"Enrichetta","categoria":"Ristorante","address":"Piazza Guglielmo Marconi, 2","latitude":42.12103,"longitude":15.50387,"instagramHandle":"da.enrichetta","websiteURL":"https://www.daenrichetta.com/","facebook":"1666085220383494","phone":"+393294927525","c":5838},
+{"id":"osm-n2992256705","name":"Il Torrione","categoria":"Ristorante","address":"Piazza del Castello, 5","latitude":42.12064,"longitude":15.50454,"tags":["regionale"],"websiteURL":"http://nonnasisina.wordpress.com/","facebook":"124794931009397","phone":"+393336844870","c":5838},
+{"id":"osm-n2995523345","name":"L'Architiello","categoria":"Ristorante","address":"Via Salita delle Mura","latitude":42.11992,"longitude":15.50212,"tags":["italiana"],"facebook":"918217818228233","phone":"+393283458122","c":5838},
+{"id":"osm-n10989106177","name":"Cafè della Marina","categoria":"Bar","address":"Via Salita delle Mura, 4","latitude":42.11976,"longitude":15.5022,"facebook":"2742715042437408","phone":"+393663341546","c":5838},
+{"id":"ov-98fc2cf8dce34f5e","name":"La Torretta","categoria":"Bar","address":"Via salita delle Mura, 14","latitude":42.11979,"longitude":15.50283,"facebook":"893016904049042","phone":"+393335309096","c":5838}
+]

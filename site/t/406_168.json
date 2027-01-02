@@ -1,0 +1,12 @@
+[
+{"id":"osm-n13432248301","name":"Panificio Costantino","categoria":"Panetteria","address":"Via della Conciliazione 25/27","latitude":40.63394,"longitude":16.8034,"websiteURL":"http://www.panificiocostantino.it/","facebook":"108865878500589","phone":"+390998213586","hours":["05:00-22:00",null,"05:00-22:00","05:00-22:00",null,"05:00-21:00","16:00-22:00"],"c":5923},
+{"id":"osm-n4225008137","name":"II Casone","categoria":"Ristorante","latitude":40.61731,"longitude":16.87705,"tags":["italiana"],"c":5917},
+{"id":"osm-n5771158939","name":"Al Laghetto","categoria":"Ristorante","latitude":40.69349,"longitude":16.89561,"c":5917},
+{"id":"ov-f8b7e605010a4775","name":"Fornerie Laertine","categoria":"Panetteria","address":"SS580, Via Per Castellaneta, Km 603+600","latitude":40.64616,"longitude":16.82071,"websiteURL":"http://www.fornerielaertine.it/","facebook":"670379099813925","phone":"+390998216883","c":5923},
+{"id":"ov-52fba13d45154c9d","name":"PitStop","categoria":"Bar","address":"Ss7","latitude":40.64955,"longitude":16.84661,"facebook":"1602592620052059","phone":"+393921896863","c":5923},
+{"id":"ov-53a55337ea264149","name":"Ristorante Pizzeria Saletta Venere","categoria":"Pizza","address":"Via Don Eustachio Montemurro 25","latitude":40.63829,"longitude":16.81016,"tags":["italiana"],"phone":"+390998296909","c":5923},
+{"id":"ov-d6148d2bc39d4dde","name":"MOTYL BAR","categoria":"Bar","address":"Via Guglielmo Oberdan, 34","latitude":40.62906,"longitude":16.80077,"facebook":"1649955358581452","phone":"+393924497173","c":5923},
+{"id":"ov-bb309330c8b14a02","name":"Vito Santeramo","categoria":"Bar","address":"Via San Francesco d'Assisi, 2","latitude":40.62605,"longitude":16.80007,"facebook":"377571226112111","phone":"+393293509288","c":5923},
+{"id":"ov-648c4b684a1b4fcf","name":"Agriturismo Nigro","categoria":"Ristorante","address":"Via Selva San Vito 15","latitude":40.61961,"longitude":16.80803,"websiteURL":"http://www.agriturismonigro.it/","phone":"+393882427970","c":5923},
+{"id":"ov-0c297120dc044370","name":"La Selva N'Zaccacrist","categoria":"Ristorante","address":"Via Selva San Vito, 74014","latitude":40.61496,"longitude":16.82157,"facebook":"386212578118535","phone":"+390998296311","c":5923}
+]

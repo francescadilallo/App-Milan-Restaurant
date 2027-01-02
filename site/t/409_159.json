@@ -1,0 +1,21 @@
+[
+{"id":"osm-n14196828564","name":"Bar Evolution","categoria":"Caffè","latitude":40.93027,"longitude":15.984,"c":6116},
+{"id":"osm-n8563861564","name":"Il Rifugio","categoria":"Ristorante","latitude":40.91432,"longitude":15.95283,"c":6116},
+{"id":"ov-d2f973031e77405f","name":"Agriturismo La Loggiadel Monaco","categoria":"Ristorante","address":"C.da Loggia del Monaco","latitude":40.91403,"longitude":15.90374,"tags":["italiana"],"facebook":"386388964879855","phone":"+393312110633","c":6106},
+{"id":"ov-35121254d6b94b1d","name":"Complesso Turistico Latorraca","categoria":"Ristorante","address":"Contrada Crognale, 1","latitude":40.92766,"longitude":15.96785,"tags":["italiana"],"instagramHandle":"complesso.turistico.latorraca","websiteURL":"http://www.complessolatorraca.it/","facebook":"110988477234","phone":"+39097244583","c":6116},
+{"id":"ov-bd734ec04283406b","name":"L'olio dell'architetto","categoria":"Ristorante","address":"Contrada Crognale, 1","latitude":40.9295,"longitude":15.95913,"tags":["italiana"],"facebook":"111063354073158","c":6116},
+{"id":"ov-5f19295b89bd4e5d","name":"Pasticceria Manfredi","categoria":"Pasticceria","address":"Corso Manfredi, 100","latitude":40.93094,"longitude":15.9859,"websiteURL":"http://birrificioremanfredi.jimdo.com/","facebook":"493075674224361","phone":"+39097244327","c":6116},
+{"id":"ov-b27916465b7b4ca8","name":"Express Coffee","categoria":"Caffè","address":"Corso Manfredi, 113","latitude":40.9311,"longitude":15.98619,"facebook":"1693348730980298","phone":"+393385224107","c":6116},
+{"id":"ov-fd1f38793a404ce6","name":"Olantini Resort","categoria":"Pub","address":"Località \"Marascione\" sulla s.p. 79 a 2 km. da Palazzo S. G. (PZ) 85026","latitude":40.93227,"longitude":15.97569,"phone":"+393285667139","c":6116},
+{"id":"ov-9fe965cfd24c457e","name":"Coffee Time","categoria":"Gelateria","address":"Piazzale D'Errico, 3","latitude":40.92936,"longitude":15.98826,"websiteURL":"http://www.complessolatorraca.it/","facebook":"357871199221","phone":"+390972206979","c":6116},
+{"id":"ov-97642e7d281e4845","name":"Panino E Vai","categoria":"Street Food","address":"Piazzale D'Errico, 54-82","latitude":40.92926,"longitude":15.99038,"tags":["panini"],"instagramHandle":"paninoevai","facebook":"102051115807874","phone":"+393477575609","c":6116},
+{"id":"ov-a4262d28f2914208","name":"SoutheRn Bar","categoria":"Bar","address":"Piazzale D'Errico, 89","latitude":40.92902,"longitude":15.9884,"instagramHandle":"southern__bar","facebook":"104456742001855","phone":"+393349370786","c":6116},
+{"id":"ov-7ba04ba9ce9f419c","name":"Bar Tango","categoria":"Bar","address":"Via Guglielmo Marconi","latitude":40.93066,"longitude":15.98137,"facebook":"130415837664689","c":6116},
+{"id":"ov-6d809b6eb80a46fb","name":"Echi Antichi Ristorante - Wine Bar","categoria":"Vineria","address":"Via Sebenico","latitude":40.93009,"longitude":15.98406,"instagramHandle":"echi_antichi","facebook":"208045512585834","phone":"+39097244125","c":6116},
+{"id":"ov-37d49d21ae684671","name":"Joy Division Pub","categoria":"Ristorante","address":"Via Sebenico 6","latitude":40.92979,"longitude":15.98375,"phone":"+393209279182","c":6116},
+{"id":"ov-fe11d996c2bf44d6","name":"Panificio Lagreca di Tafuni Teresa","categoria":"Panetteria","address":"Viale Europa Iii Traversa 30","latitude":40.93146,"longitude":15.97849,"phone":"+39097244874","c":6116},
+{"id":"ov-ff6d87d477974866","name":"Bar Europa","categoria":"Bar","address":"Viale Europa, 73","latitude":40.93235,"longitude":15.97534,"facebook":"316577222459396","c":6116},
+{"id":"ov-051266ec649e4e3b","name":"Joy Division","categoria":"Bar","address":"Viale Martiri Di Via Fani, 9","latitude":40.93169,"longitude":15.97083,"websiteURL":"https://aperolspritz.mycontactlessmenu.mycia.it/r/q/7435","facebook":"642305862579105","phone":"+393427053060","c":6116},
+{"id":"ov-3837c4d0a1624e53","name":"Bramea","categoria":"Ristorante","address":"Viale Villa D'Errico, 10","latitude":40.93771,"longitude":15.97294,"instagramHandle":"bramea_","websiteURL":"http://www.bramearistorante.it/","facebook":"102385208198815","phone":"+390972209498","c":6116},
+{"id":"osm-n5041266323","name":"Da Canio","categoria":"Pizza","address":"Viale Villa d'Errico","latitude":40.93803,"longitude":15.9736,"tags":["italiana","pizza"],"c":6116}
+]

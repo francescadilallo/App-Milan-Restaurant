@@ -1,0 +1,18 @@
+[
+{"id":"osm-n10980436408","name":"Bar American","categoria":"Bar","latitude":44.94497,"longitude":12.12126,"c":3436},
+{"id":"ov-c7ad137232f34c35","name":"Ristorante pizzeria Silvia","categoria":"Pizza","address":"Corso del Popolo, 1-5","latitude":44.94523,"longitude":12.12075,"tags":["italiana"],"facebook":"364474787673710","phone":"+39042671064","c":3894},
+{"id":"ov-66e2add72f494205","name":"Change Cafe Ariano Polesine di Ratka","categoria":"Caffè","address":"Corso del Popolo, 30","latitude":44.9458,"longitude":12.12009,"instagramHandle":"change_cafe2024","facebook":"479735918555698","phone":"+393209008573","c":3894},
+{"id":"ov-10bdff6c7ffe4f95","name":"Dream Cafe","categoria":"Caffè","address":"Piazza Garibaldi, 15","latitude":44.94243,"longitude":12.11866,"facebook":"181193412069376","c":3894},
+{"id":"ov-f43ed14fbecb47c0","name":"Pizzeria Al Ponte","categoria":"Pizza","address":"Piazza Giuseppe Garibaldi 17","latitude":44.9445,"longitude":12.12227,"tags":["pizza"],"phone":"+390426372255","c":3436},
+{"id":"ov-aa1c937170474ec2","name":"Panificio Pasticceria Zanella Pierino Odino","categoria":"Pasticceria","address":"Via Fuochi 5","latitude":44.94638,"longitude":12.11982,"facebook":"121530821234082","phone":"+390426372123","c":3894},
+{"id":"ov-940c89bfead149a9","name":"Dolci Tentazioni","categoria":"Gelateria","address":"Via Giacomo Matteotti, 1","latitude":44.94527,"longitude":12.12095,"facebook":"471186346344790","phone":"+393407698566","c":3894},
+{"id":"ov-86ba7477600f4d60","name":"Porcospino","categoria":"Pub","address":"Via Giacomo Matteotti, 17","latitude":44.94546,"longitude":12.12132,"facebook":"210701902393172","phone":"+393282199756","c":3436},
+{"id":"osm-n10980436556","name":"Café Naïf","categoria":"Caffè","address":"Via Giacomo Matteotti, 34","latitude":44.94558,"longitude":12.12264,"facebook":"1106756689345932","phone":"+393407183642","c":3436},
+{"id":"ov-d0dd8dfa529e44ef","name":"Café Bistrot","categoria":"Caffè","address":"Via Giacomo Matteotti, 47","latitude":44.94578,"longitude":12.12217,"facebook":"119441134847092","phone":"+393476458618","c":3436},
+{"id":"ov-5a6f8e01584848f3","name":"Country House","categoria":"Ristorante","address":"Via Pilastri 5600","latitude":44.99053,"longitude":12.15965,"facebook":"107689404862184","phone":"+393332765431","c":3450},
+{"id":"ov-1b4d80ecbbcc41f7","name":"Antico Delta","categoria":"Ristorante","address":"Via S. Basilio, 139","latitude":44.98357,"longitude":12.19275,"tags":["italiana"],"facebook":"144836609504004","phone":"+390426378403","c":3436},
+{"id":"osm-n3803296370","name":"Ristorante Trattoria San Basilio","categoria":"Osteria","address":"Via S. Basilio, 3","latitude":44.94539,"longitude":12.17669,"facebook":"353930211370051","phone":"+39042671709","c":3436},
+{"id":"ov-31c8d5b309064435","name":"Mr. Hog Burger Ariano","categoria":"Hamburgheria","address":"Via S. Francesco, 7","latitude":44.94436,"longitude":12.12133,"tags":["burger"],"facebook":"103572745757496","phone":"+393497728795","c":3894},
+{"id":"ov-c552cef2a55e4a6b","name":"Restaurant Romanesc","categoria":"Ristorante","address":"Via della Liberazione 114","latitude":44.92429,"longitude":12.18855,"phone":"+393533806484","c":3894},
+{"id":"ov-fc0c099ca59a4ce0","name":"Al Cason di Valle","categoria":"Ristorante","address":"via S. Gaetano, 81","latitude":44.9455,"longitude":12.11969,"facebook":"148178195258881","phone":"+39042682060","c":3894}
+]

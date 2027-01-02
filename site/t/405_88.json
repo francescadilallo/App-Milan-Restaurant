@@ -1,0 +1,14 @@
+[
+{"id":"ov-b0b11be3e66f4fd0","name":"Ristorante Pizzeria Su Lumarzu Di Carta Giovanna Rita","categoria":"Pizza","latitude":40.55006,"longitude":8.83527,"tags":["pizza"],"facebook":"200095840194337","phone":"+39079867933","c":7550},
+{"id":"ov-3197a02d36d94614","name":"Ninety nine 99","categoria":"Cocktail Bar","address":"Corso Vittorio Emanuele, 144","latitude":40.54913,"longitude":8.83252,"facebook":"327975731244990","phone":"+390797079000","c":7550},
+{"id":"ov-f988255c37ca433b","name":"Central Bar Mores","categoria":"Bar","address":"Corso Vittorio Emanuele, 152","latitude":40.54921,"longitude":8.83302,"facebook":"448633169222116","phone":"+393518511273","c":7550},
+{"id":"osm-n1395285599","name":"Janas Country Resort","categoria":"Ristorante","address":"SP 63","latitude":40.57742,"longitude":8.88615,"tags":["accessibile"],"instagramHandle":"janas_country_resort","websiteURL":"https://www.janashotel.it/","phone":"+39348783420","c":7558},
+{"id":"ov-64f2e1d517f24859","name":"Bar Italia","categoria":"Bar","address":"SS128bis, 101","latitude":40.54924,"longitude":8.83329,"facebook":"913015652116739","phone":"+39079707012","c":7550},
+{"id":"ov-310c3d82819e4e32","name":"Pasticceria Macioni Salvatore","categoria":"Pasticceria","address":"Via Pola, 34","latitude":40.54655,"longitude":8.83132,"facebook":"1446695045577261","phone":"+393394015577","c":7550},
+{"id":"ov-0f5815e11b024574","name":"Il Pozzo Antico Ristorante Pizzeria","categoria":"Pizza","address":"Via San Giovanni, 33","latitude":40.54715,"longitude":8.83038,"websiteURL":"http://www.ilgiardinodegliaranci.eu/","facebook":"722077951248811","phone":"+390797079922","c":7550},
+{"id":"ov-d8909e7440d54b57","name":"Su Licantzu","categoria":"Ristorante","address":"Via Trieste 5","latitude":40.54866,"longitude":8.8332,"instagramHandle":"su_licantzu","websiteURL":"http://www.sulicantzu.com/","phone":"+390792074026","c":7550},
+{"id":"ov-9331543c3a8e4e00","name":"Ristorante Pizzeria Le Arcate","categoria":"Pizza","address":"Via Trieste, 5","latitude":40.54866,"longitude":8.83318,"facebook":"1560581900841127","phone":"+39079706034","c":7550},
+{"id":"ov-ef3d50b25102436c","name":"Charlotte - Pasticceria e Gelateria","categoria":"Gelateria","address":"Via Vittorio Emanuele, 69","latitude":40.54974,"longitude":8.83425,"facebook":"322985124867208","phone":"+390799661356","c":7550},
+{"id":"ov-24650b96c5fe4bdc","name":"Sa Pazza Moresa","categoria":"Pizza","address":"Via Vittorio Emanuele, 91","latitude":40.54941,"longitude":8.83354,"tags":["pizza"],"facebook":"101242474701762","phone":"+393517016175","c":7550},
+{"id":"osm-w304015578","name":"Francy Bar","categoria":"Bar","address":"Viale Europa 4","latitude":40.54533,"longitude":8.89926,"c":7544}
+]

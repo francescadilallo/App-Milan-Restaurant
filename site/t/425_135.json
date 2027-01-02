@@ -1,0 +1,20 @@
+[
+{"id":"osm-n3611252762","name":"Grand Sasso","categoria":"Caffè","latitude":42.52312,"longitude":13.55396,"c":5565},
+{"id":"osm-n7817353580","name":"Rifugio Cima alta","categoria":"Ristorante","latitude":42.50099,"longitude":13.57929,"tags":["dehor"],"c":5565},
+{"id":"osm-w1308961783","name":"La Tana del Lupo","categoria":"Ristorante","latitude":42.57092,"longitude":13.56464,"websiteURL":"https://www.agriturismo.it/fr/agritourisme/abruzzes/teramo/LaTanadelLupo-6850926/index.html","phone":"+393471098700","c":5554},
+{"id":"ov-3a590565494a4f0a","name":"Rifugio Cima Alta","categoria":"Bar","latitude":42.52417,"longitude":13.5538,"facebook":"1484318511702127","phone":"+3908611725436","c":5565},
+{"id":"ov-fae014001e7c405a","name":"trattoria il porcellino","categoria":"Osteria","address":"Contrada Venaquila Cusciano 4","latitude":42.56965,"longitude":13.58468,"tags":["italiana"],"websiteURL":"http://www.aminoutdoor.it","c":5559},
+{"id":"ov-809786d2678a4bf3","name":"La Casa di Cura","categoria":"Pub","address":"Frazione Senarica snc","latitude":42.54837,"longitude":13.50806,"instagramHandle":"birracasadicura","websiteURL":"http://www.birrificiolacasadicura.it/","facebook":"635425846505691","phone":"+393288977652","c":5554},
+{"id":"ov-dfe05d7fae5e4faf","name":"Prato Selva 2.0","categoria":"Ristorante","address":"Localita' Prato Selva","latitude":42.55233,"longitude":13.53822,"facebook":"670499840076655","phone":"+39086195112","c":5555},
+{"id":"ov-c72fcccb1f1940c4","name":"Erba Luna Ristorante","categoria":"Ristorante","address":"Parco della Rimembranza 7","latitude":42.5514,"longitude":13.54071,"tags":["italiana"],"instagramHandle":"ristoranteerbaluna","websiteURL":"http://www.erbalunaristorante.com/","phone":"+393356752488","c":5555},
+{"id":"osm-n5083623135","name":"Ristoro Venacquaro","categoria":"Ristorante","address":"Piazza Piano, 36","latitude":42.53356,"longitude":13.54298,"tags":["regionale","italiana"],"facebook":"239249963419457","phone":"+393495078619","c":5565},
+{"id":"osm-w96207219","name":"Bar Prati di Tivo","categoria":"Bar","address":"Piazzale Amorocchi","latitude":42.5,"longitude":13.55841,"facebook":"278826519446782","phone":"+393452385230","c":5565},
+{"id":"ov-882a2a71e36347b3","name":"La Bottega Del Parco","categoria":"Ristorante","address":"Piazzale Amorocchi 1","latitude":42.52333,"longitude":13.55408,"websiteURL":"http://www.pratiditivo.it/","phone":"+390861959637","c":5565},
+{"id":"ov-a4cb7730443849a7","name":"Il Mulino di Poggio Umbricchio","categoria":"Ristorante","address":"SP42a Frazione di","latitude":42.56162,"longitude":13.53805,"tags":["griglia"],"instagramHandle":"mulino_puje","websiteURL":"https://www.poggioumbricchio.com/mulino","facebook":"701275633641505","phone":"+393519965421","c":5554},
+{"id":"ov-3744ea27b845488c","name":"Da Loreta","categoria":"Bar","address":"San Giorgio","latitude":42.59325,"longitude":13.53647,"facebook":"171890603010687","phone":"+39086195106","c":5554},
+{"id":"ov-c20b7dd205d54129","name":"Bar Pizzeria Cosciotti","categoria":"Pizza","address":"Via Nazionale, 1/A","latitude":42.54529,"longitude":13.50174,"facebook":"282392898598210","phone":"+390861950148","c":5554},
+{"id":"ov-66b28ee25f714adb","name":"Trentini Dario Panificio","categoria":"Panetteria","address":"Via Xxv Luglio","latitude":42.52321,"longitude":13.554,"phone":"+390861955124","c":5565},
+{"id":"ov-4929c2d1853b450d","name":"Mom Cucina Vegetale Creativa","categoria":"Ristorante","address":"Via della Cannalecchia 10","latitude":42.55183,"longitude":13.53947,"tags":["vegetariano"],"instagramHandle":"momcucinavegetalecreativa","websiteURL":"http://www.momcucinavegetale.it/","phone":"+390861968015","c":5555},
+{"id":"ov-407bbb87276e44b1","name":"Taverna 7 Effe","categoria":"Ristorante","address":"Via di Villa Moreni 2","latitude":42.55392,"longitude":13.53381,"phone":"+39086195269","c":5555},
+{"id":"osm-n3070426128","name":"Antica Locanda","categoria":"Ristorante","address":"Vicolo Stretto, 1","latitude":42.52324,"longitude":13.55402,"tags":["regionale"],"websiteURL":"http://www.anticalocanda.eu/","facebook":"231355420235814","phone":"+390861955120","c":5565}
+]

@@ -1,0 +1,18 @@
+[
+{"id":"osm-n12105806901","name":"Locanda Ca’ Mari","categoria":"Ristorante","address":"Frazione Valbona Centro, 5","latitude":44.49871,"longitude":9.94547,"tags":["italiana"],"facebook":"756321201176873","phone":"+39052564764","hours":["12:00-14:30,19:30-21:00",null,"12:00-14:30,19:30-21:00","12:00-14:30,19:30-21:00","12:00-14:30,19:30-21:00","12:00-14:30,19:30-21:00","12:00-14:30,19:30-21:00"],"c":3699},
+{"id":"osm-n1495980000","name":"Ristorante La Borella","categoria":"Ristorante","latitude":44.46369,"longitude":9.91998,"tags":["italiana"],"phone":"+390187836556","c":4151},
+{"id":"osm-n5261960720","name":"Bar Cisa","categoria":"Bar","latitude":44.47171,"longitude":9.92896,"c":3699},
+{"id":"osm-n5455044427","name":"Ristorante Appennino","categoria":"Ristorante","latitude":44.4478,"longitude":9.90846,"c":4151},
+{"id":"osm-n5455044428","name":"La Locanda del Pellegrino","categoria":"Ristorante","latitude":44.44765,"longitude":9.90824,"phone":"+390187436135","c":4151},
+{"id":"osm-w696032412","name":"Musetti Dina","categoria":"Ristorante","latitude":44.42437,"longitude":9.92206,"tags":["italiana","traditional"],"c":4151},
+{"id":"ov-da1bf5afb0e14495","name":"Tugo Ovest (A15)","categoria":"Caffè","latitude":44.48671,"longitude":9.9395,"facebook":"114521452034943","c":3699},
+{"id":"osm-n1362336560","name":"wey Sarni","categoria":"Caffè","address":"A15, AdS Tugo Ovest","latitude":44.48684,"longitude":9.93944,"facebook":"2172838932927774","phone":"+393457604877","c":3699},
+{"id":"ov-ef2b935087a842f1","name":"Ristorante Il Tugo","categoria":"Ristorante","address":"Berceto 45","latitude":44.49172,"longitude":9.96593,"facebook":"1642238022587416","c":3699},
+{"id":"osm-n951338885","name":"Trattoria Corchia","categoria":"Pizza","address":"Frazione Corchia Centro, 19","latitude":44.49997,"longitude":9.9293,"tags":["pizza","local"],"websiteURL":"http://www.valditaro.net/ristoranti/corchia.htm","facebook":"244290909766437","phone":"+39052561814","c":3699},
+{"id":"osm-w696030973","name":"maffei","categoria":"Ristorante","address":"Localita molinello, 13","latitude":44.42378,"longitude":9.91972,"facebook":"1829751820387642","phone":"+390187765074","c":4151},
+{"id":"ov-5a4966571b534ecc","name":"Bar Iasoni Madia","categoria":"Bar","address":"Località Corchia Centro 19","latitude":44.49997,"longitude":9.92963,"instagramHandle":"pizzeria.capolinea14","websiteURL":"http://www.pizzeriacapolinea.com","phone":"+39052561814","c":3699},
+{"id":"ov-ba31aa6ff91946af","name":"Ristorante da Marietta","categoria":"Ristorante","address":"Località Gravagna S. Rocco, 24","latitude":44.45219,"longitude":9.93592,"tags":["italiana"],"facebook":"609372805774472","phone":"+393286247754","c":4151},
+{"id":"ov-8dc46c8a4c3e403a","name":"Autogrill","categoria":"Ristorante","address":"Località Tugo","latitude":44.4866,"longitude":9.93963,"facebook":"146467825426164","phone":"+39052560049","c":3699},
+{"id":"ov-3af24e2847c34d33","name":"Montelungo Terme","categoria":"Ristorante","address":"Pontremoli 52","latitude":44.44765,"longitude":9.90967,"facebook":"394303403962175","c":4151},
+{"id":"ov-fb90733b79424c59","name":"Bar snack","categoria":"Bar","address":"Via Volontari del Sangue, 23","latitude":44.48674,"longitude":9.93962,"websiteURL":"http://www.vyaggio.com/","facebook":"523465191502556","c":3699}
+]

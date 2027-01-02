@@ -1,0 +1,15 @@
+[
+{"id":"osm-n2519809027","name":"Bar Gelateria - Vineria","categoria":"Gelateria","latitude":39.92099,"longitude":9.52827,"c":7751},
+{"id":"ov-5300afe305724407","name":"Fattoria Nuraghe Murtarba","categoria":"Ristorante","address":"Diga Santa Lucia","latitude":39.9619,"longitude":9.59431,"tags":["italiana"],"facebook":"413070018716940","phone":"+393286983126","c":7772},
+{"id":"ov-db8897690ef94bc2","name":"Ristorante Pizzeria IL BOSCO","categoria":"Pizza","address":"Loc. Parco di Santa Barbara","latitude":39.96087,"longitude":9.5061,"facebook":"134611669958135","phone":"+39078232505","c":7772},
+{"id":"ov-a992a945809e4b10","name":"Su Forru Di Rais","categoria":"Panetteria","address":"Via Angioi, 46","latitude":39.95365,"longitude":9.51099,"facebook":"104923411016938","phone":"+39078232818","c":7772},
+{"id":"ov-2699feaa7e514f35","name":"Pizzeria La Tavernetta","categoria":"Pizza","address":"Via Azuni 5","latitude":39.96073,"longitude":9.50641,"tags":["pizza"],"phone":"+39078232852","c":7772},
+{"id":"ov-49dc42142fe34c47","name":"Panificio Demurtas","categoria":"Panetteria","address":"Via Dante Alighieri 140","latitude":39.95914,"longitude":9.50458,"websiteURL":"http://www.panificiodemurtas.it","phone":"+39078232124","c":7772},
+{"id":"ov-c425a84f067a48aa","name":"Ristorante La Pineta di Claudio Nieddu","categoria":"Ristorante","address":"Via Don Luigi Orione, 7","latitude":39.9187,"longitude":9.5223,"tags":["italiana"],"facebook":"168478173338385","phone":"+39078237435","c":7751},
+{"id":"osm-n10245040143","name":"Corrias' Bar","categoria":"Caffè","address":"Via Grazia Deledda 2","latitude":39.90035,"longitude":9.53132,"facebook":"1419775171584659","phone":"+393470342573","c":7755},
+{"id":"ov-f2542da635b64197","name":"Zona Blu Bar","categoria":"Bar","address":"Via Roma 146","latitude":39.96048,"longitude":9.50623,"phone":"+3933202175485","c":7772},
+{"id":"ov-a11be505176642a3","name":"BAR Centrale","categoria":"Caffè","address":"Via Roma, 141","latitude":39.9605,"longitude":9.50637,"facebook":"417904841634830","phone":"+393200343108","c":7772},
+{"id":"ov-7258a5bbb01a4920","name":"Pizzeria Sa Palia","categoria":"Pizza","address":"Via Roma, 236","latitude":39.95865,"longitude":9.50717,"tags":["pizza"],"websiteURL":"http://www.tecnodanceogliastra.org/","facebook":"439276322838439","phone":"+39078232781","c":7772},
+{"id":"ov-b61883e88b8549ca","name":"Pizzeria Santu Giaccu","categoria":"Pizza","address":"Via Roma, 45","latitude":39.96158,"longitude":9.50602,"tags":["pizza"],"facebook":"1059286984102961","phone":"+393801085365","c":7772},
+{"id":"ov-963cde5f92144ab9","name":"Pizzeria S'Arcu e Forru","categoria":"Pizza","address":"Via Sardegna, 2","latitude":39.91685,"longitude":9.52763,"tags":["pizza"],"facebook":"141029739095434","phone":"+39078237921","c":7751}
+]

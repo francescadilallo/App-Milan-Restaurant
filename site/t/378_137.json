@@ -1,0 +1,15 @@
+[
+{"id":"ov-6561cb61a5a44ac9","name":"Bar Degli Amici","categoria":"Bar","address":"Corso Re Galantuomo, 121","latitude":37.84786,"longitude":13.75952,"websiteURL":"http://locator.sisal.com","facebook":"2569129993126513","phone":"+390918993870","c":6593},
+{"id":"ov-88a2c96cf6034a47","name":"Prosit","categoria":"Pizza","address":"Piazza Comitato, 6","latitude":37.84727,"longitude":13.76165,"tags":["pizza"],"facebook":"111726817067902","phone":"+393290840593","c":6593},
+{"id":"ov-bdf742e5cb324406","name":"A' Ficurinnia","categoria":"Ristorante","address":"Strada Provinciale 21 90012","latitude":37.84919,"longitude":13.75507,"tags":["italiana"],"phone":"+390918123080","c":6593},
+{"id":"ov-6c89221241204590","name":"Elite Bar","categoria":"Bar","address":"Via Grisanti Generale, 51/A","latitude":37.86407,"longitude":13.78199,"facebook":"228558553962704","phone":"+393281770338","c":6545},
+{"id":"ov-4f2b6b845b3647e5","name":"Panverde","categoria":"Panetteria","address":"Via Lucio Drago, 1","latitude":37.8445,"longitude":13.76276,"facebook":"113343287239454","phone":"+393895069290","c":6593},
+{"id":"ov-9229739751034993","name":"Panificio Spiga D'oro","categoria":"Panetteria","address":"Via Lucio Drago, 1","latitude":37.84449,"longitude":13.76272,"instagramHandle":"spigadoro1981","websiteURL":"http://Www.biscottificioscaccia.it/","facebook":"1801616220099504","phone":"+393895069290","c":6593},
+{"id":"ov-373fda926f75460f","name":"Blue Moon di Massimo Rotolo","categoria":"Pizza","address":"Via Piersanti Mattarella","latitude":37.85032,"longitude":13.76576,"tags":["pizza"],"facebook":"348020018633036","phone":"+393294258321","c":6593},
+{"id":"ov-817db86f5a2b4638","name":"Snack Bar","categoria":"Bar","address":"Via Piersanti Mattarella, 42","latitude":37.85048,"longitude":13.76586,"websiteURL":"http://snackbar18.placeweb.site","facebook":"488098664600712","phone":"+393894392434","c":6593},
+{"id":"ov-9ae1bc60c54148d2","name":"IL Pentagono","categoria":"Vineria","address":"Via Piersanti Mattarella, 43","latitude":37.85033,"longitude":13.76577,"facebook":"302506186624173","c":6593},
+{"id":"ov-21c0d50fbca94c48","name":"Tenute La Rocca","categoria":"Ristorante","address":"Via Scillato 7","latitude":37.86512,"longitude":13.7818,"tags":["italiana"],"facebook":"tenutelaroccacollesano","phone":"+393334912299","c":6545},
+{"id":"ov-904b408d7a264d49","name":"Caffè E Delizie","categoria":"Caffè","address":"Via Tenente Salvatore Militello 14","latitude":37.84801,"longitude":13.76197,"phone":"+390918993894","c":6593},
+{"id":"ov-7fbedaa92bdd4e8a","name":"Bar Pasticceria Bisesi","categoria":"Pasticceria","address":"Via Tenente Salvatore Militello, 28","latitude":37.84761,"longitude":13.76205,"facebook":"108936893793893","phone":"+390917739447","c":6593},
+{"id":"ov-ff50120b9bc7477e","name":"Il Buco Food And Grocery","categoria":"Hamburgheria","address":"Via Tripi 56","latitude":37.84946,"longitude":13.76321,"tags":["burger"],"phone":"+390918995590","c":6593}
+]

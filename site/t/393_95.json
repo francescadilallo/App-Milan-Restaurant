@@ -1,0 +1,18 @@
+[
+{"id":"osm-n12546520701","name":"Su Grogallu - Super Bar Giornalí","categoria":"Pizza","latitude":39.35867,"longitude":9.5602,"tags":["italiana","italian pizza","pizza"],"c":7846},
+{"id":"osm-n12546716503","name":"Number One","categoria":"Caffè","latitude":39.35844,"longitude":9.56057,"c":7846},
+{"id":"osm-w224621999","name":"Sarrabus Cafè","categoria":"Caffè","latitude":39.38779,"longitude":9.53881,"c":7846},
+{"id":"osm-w228240438","name":"Il Moro","categoria":"Bar","latitude":39.36044,"longitude":9.59905,"c":7830},
+{"id":"ov-5dc28cb1e66e4359","name":"Rio Molas","categoria":"Ristorante","latitude":39.3975,"longitude":9.59432,"facebook":"284818046732","phone":"+390709930176","c":7830},
+{"id":"ov-ae8008b17945459e","name":"Del Sarrabus Agroturismo Restaurant","categoria":"Ristorante","address":"Centro Ippico Agrituristico del Sarrabus, Località S' Ollasteddu, 09043 Muravera CA, Itálie","latitude":39.35366,"longitude":9.57288,"websiteURL":"https://hotelmania.net/hotel/san-priamo/agriturismo-sarrabus/","phone":"+39070999078","c":7830},
+{"id":"osm-n430256442","name":"La Quercia","categoria":"Ristorante","address":"Loc. Camisa","latitude":39.31024,"longitude":9.52105,"tags":["regionale"],"facebook":"103857088964787","c":7809},
+{"id":"osm-w172323680","name":"Ittiturismo Peschiera di Feraxi","categoria":"Ristorante","address":"Loc. Feraxi","latitude":39.33505,"longitude":9.59341,"tags":["regionale"],"websiteURL":"http://ittiturismopeschieradiferaxi.jimdo.com/","facebook":"571974236265319","phone":"+393714901100","c":7830},
+{"id":"ov-277c05562ee14f80","name":"4 Mori Bar & Restaurant","categoria":"Ristorante","address":"Loc. Is Perdigonis ex ss 125 km 58","latitude":39.38035,"longitude":9.59254,"instagramHandle":"4morifamilyvillage","websiteURL":"https://www.4mori.it/","facebook":"542191115654256","phone":"+393450105602","c":7830},
+{"id":"ov-094d4911306e4763","name":"Ristorante Torre Salinas","categoria":"Pizza","address":"Loc. Torre Salinas","latitude":39.36681,"longitude":9.59641,"tags":["pizza"],"instagramHandle":"campingtorresalinas","websiteURL":"https://www.campingvillagetorresalinas.it/ristorante/","phone":"+393383919833","c":7830},
+{"id":"ov-ea2a8aab786a46cf","name":"Pizzeria Su Tostoini","categoria":"Pizza","address":"Località San Pietro","latitude":39.33716,"longitude":9.5899,"tags":["pizza"],"websiteURL":"https://www.barpizzeriasutostoini.it/","facebook":"112282848135360","phone":"+39070995009","c":7830},
+{"id":"ov-c1e11f13af2945a3","name":"Nicla Beach Bar","categoria":"Bar","address":"Strada Comunale Colostrai","latitude":39.36042,"longitude":9.59908,"facebook":"622465788229593","phone":"+393480013686","c":7830},
+{"id":"ov-3e9d4d25a5524d69","name":"Il Falconiere - B&B","categoria":"Pizza","address":"Vecchia Strada Statale N°125, KM 57,400","latitude":39.37611,"longitude":9.58848,"tags":["pizza"],"facebook":"1576789259242241","phone":"+39070999156","c":7830},
+{"id":"ov-6945aae6e6d84bf0","name":"Meloni Luciano","categoria":"Pizza","address":"Via Indipendenza 24","latitude":39.3587,"longitude":9.56039,"tags":["pizza"],"websiteURL":"http://arst.sardegna.it/index.html","c":7846},
+{"id":"ov-0d5e179342a54123","name":"Su Crogallu","categoria":"Ristorante","address":"Via Indipendenza, 24","latitude":39.35864,"longitude":9.56023,"tags":["italiana"],"facebook":"266772710099207","phone":"+390706493441","c":7846},
+{"id":"osm-w295899376","name":"Agriturismo il Nuraghe","categoria":"Ristorante","address":"Via Nuragus, 17","latitude":39.31781,"longitude":9.53194,"tags":["regionale","accessibile"],"websiteURL":"https://www.agriturismoilnuraghe.it/","facebook":"188789504645603","phone":"+390709948020","c":7830}
+]

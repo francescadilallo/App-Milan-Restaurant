@@ -1,0 +1,6 @@
+[
+{"id":"osm-n3614931562","name":"Osteria al Colovrat","categoria":"Osteria","address":"8a","latitude":46.17256,"longitude":13.65278,"phone":"+390432721104","hours":[null,null,null,null,null,"10:30-18:00","10:30-18:00"],"c":3517},
+{"id":"osm-n355555982","name":"Alla Rosa dei Venti","categoria":"Caffè","latitude":46.14153,"longitude":13.61888,"c":3591},
+{"id":"ov-61e9bb5d88744261","name":"Hosteria Kolovrat","categoria":"Osteria","address":"Clabuzzaro 8A","latitude":46.17267,"longitude":13.65264,"tags":["italiana"],"facebook":"430669660306038","phone":"+390432721104","c":3517},
+{"id":"osm-n355556391","name":"Agriturismo Casa delle Rondini","categoria":"Ristorante","address":"Frazione Dughe 14","latitude":46.14177,"longitude":13.60341,"tags":["regionale"],"phone":"+390432724177","c":3591}
+]

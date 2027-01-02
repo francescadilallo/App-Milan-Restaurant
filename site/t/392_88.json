@@ -1,0 +1,9 @@
+[
+{"id":"ov-ebc2ba69814a40da","name":"Pizzeria Ristorante Su Centru","categoria":"Pizza","address":"Corso Repubblica 35","latitude":39.29976,"longitude":8.81171,"tags":["pizza"],"phone":"+393296537250","c":7856},
+{"id":"ov-e7cca8c70fc54ad5","name":"Enoteca Su Stabi Siliqua","categoria":"Vineria","address":"Corso Repubblica, 31","latitude":39.29982,"longitude":8.81199,"facebook":"546593915754546","phone":"+393478886043","c":7856},
+{"id":"osm-n13710594188","name":"La Piazzetta","categoria":"Caffè","address":"Piazza Martiri, 8","latitude":39.29982,"longitude":8.81112,"facebook":"288478497851295","phone":"+3907812222","c":7856},
+{"id":"ov-aa90e78be859406f","name":"Su Niu Agriturismo","categoria":"Ristorante","address":"S.P.2 Km 17,200 Loc. Pughedda Uta","latitude":39.26078,"longitude":8.8943,"facebook":"1502188409796630","phone":"+393477014250","c":7863},
+{"id":"ov-fae0dc1b478d4bbf","name":"Sa Forredda","categoria":"Ristorante","address":"Via Cixerri, 11","latitude":39.29924,"longitude":8.814,"tags":["italiana"],"websiteURL":"https://sa-forredda-bar-ristorante-pizzeria-siliqua.eatbu.com/","facebook":"1844327812276246","phone":"+390781807229","c":7856},
+{"id":"ov-c0ca86adc8ee4a5f","name":"Dodò Bar","categoria":"Pub","address":"Via Cixerri, 35/A","latitude":39.29879,"longitude":8.81295,"facebook":"1630696563647522","phone":"+390781779018","c":7856},
+{"id":"ov-292f2a3020344c6c","name":"La Locomotiva","categoria":"Ristorante","address":"Viale Marconi, 26","latitude":39.29759,"longitude":8.8132,"facebook":"152591071986315","phone":"+393296090115","c":7856}
+]

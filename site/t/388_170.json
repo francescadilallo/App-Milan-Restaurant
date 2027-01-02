@@ -1,0 +1,6 @@
+[
+{"id":"osm-n3012660483","name":"L'Ancora","categoria":"Ristorante","address":"Via Faro","latitude":38.89414,"longitude":17.0928,"tags":["pesce"],"facebook":"Seafood-Restaurant","phone":"+390962799253","c":7275},
+{"id":"ov-bf254f0801214566","name":"Agape Al Faro - Ristorante, Pizzeria","categoria":"Pizza","address":"Via Golfo Squillace , via Faro","latitude":38.89348,"longitude":17.09385,"facebook":"111658421340258","phone":"+393896238948","c":7275},
+{"id":"osm-w306039858","name":"El Cocos","categoria":"Ristorante","address":"Via Torre Nuova, 144","latitude":38.89381,"longitude":17.09374,"instagramHandle":"el_cocos_ristorante_pizzeria","websiteURL":"http://elcocos.it/","facebook":"108323924234424","phone":"+393934589260","c":7275},
+{"id":"ov-848f285113f5478d","name":"La Brasserie Capo Rizzuto","categoria":"Ristorante","address":"via Golfo di Squillace","latitude":38.89375,"longitude":17.09364,"facebook":"1777592839134356","phone":"+393285907720","c":7275}
+]

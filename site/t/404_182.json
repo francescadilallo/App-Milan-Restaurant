@@ -1,0 +1,13 @@
+[
+{"id":"osm-w300000639","name":"OneCoffee","categoria":"Ristorante","latitude":40.42743,"longitude":18.24292,"c":5997},
+{"id":"ov-dd1e6aea3c894d24","name":"Cafè Aurora Frigole","categoria":"Bar","address":"Piazza Cosimo Bertacchi","latitude":40.42588,"longitude":18.24102,"facebook":"909139735945982","c":5997},
+{"id":"ov-59bb144758474179","name":"Braci & Abbracci","categoria":"Ristorante","address":"Provinciale, Str. Lecce Frigole, 11","latitude":40.42593,"longitude":18.2394,"websiteURL":"https://salentovip.it/","facebook":"680641988983963","phone":"+393791232296","c":5997},
+{"id":"ov-beca307294244fa1","name":"Zio Vinci","categoria":"Pizza","address":"Str. Lecce Frigole, 5","latitude":40.42576,"longitude":18.23946,"tags":["pizza"],"facebook":"104057806018971","phone":"+393386419786","c":5997},
+{"id":"ov-619db334d94444cb","name":"Friggitoria Fratelli Lubelli","categoria":"Ristorante","address":"Str. Lecce Frigole, 7","latitude":40.42604,"longitude":18.23936,"tags":["pesce"],"facebook":"1146893252077393","phone":"+39368984399","c":5997},
+{"id":"ov-b971905b396f49d5","name":"Star Beach","categoria":"Ristorante","address":"Strada Provinciale Frigole S. Cataldo","latitude":40.45087,"longitude":18.22659,"facebook":"271180202987594","phone":"+393296459036","c":5997},
+{"id":"osm-n4767061067","name":"La Torre","categoria":"Ristorante","address":"Via Filicudi, 27","latitude":40.46294,"longitude":18.20965,"facebook":"1610251972547758","phone":"+393288885808","c":5997},
+{"id":"ov-66a51eeab39d420e","name":"Da Ciccio - Ristorante dal 1964","categoria":"Ristorante","address":"Via Giuseppe della Vedova, 247","latitude":40.44391,"longitude":18.21985,"tags":["italiana"],"facebook":"779942978805784","phone":"+393793533860","c":5997},
+{"id":"ov-4c571ccd069e434b","name":"Lu Furnu Te La Masseria","categoria":"Panetteria","address":"Via delle Poiane","latitude":40.43056,"longitude":18.21067,"websiteURL":"http://lufurnutelamasseria.placeweb.site","facebook":"291773778418924","phone":"+393389384252","c":5997},
+{"id":"ov-335061a2062548b1","name":"Racar Brasserie","categoria":"Bar","address":"Viale Racar, 25","latitude":40.43059,"longitude":18.2447,"facebook":"622612597940255","phone":"+393288244520","c":5997},
+{"id":"osm-w715042796","name":"Da Oronzino","categoria":"Ristorante","address":"Viale Santa Barbara, 5/A","latitude":40.42791,"longitude":18.24447,"websiteURL":"http://www.ristorantedaoronzino.it/","facebook":"569028809799411","phone":"+393395822263","c":5997}
+]

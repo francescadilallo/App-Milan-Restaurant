@@ -1,0 +1,12 @@
+[
+{"id":"osm-n4639353698","name":"Guarnaccia","categoria":"Panetteria","latitude":37.96007,"longitude":16.09869,"c":6434},
+{"id":"ov-2aff7a60b49c4442","name":"chiosco bar priolo","categoria":"Bar","latitude":37.93714,"longitude":16.07518,"facebook":"411593575565244","phone":"+393481349651","c":6434},
+{"id":"ov-20433f40acdf42e5","name":"Aguni Agriturismo e Locanda","categoria":"Ristorante","address":"Contrada Gunì, snc","latitude":37.9438,"longitude":16.00132,"instagramHandle":"agriturismoaguni","websiteURL":"http://www.aguni.it/","facebook":"266121416830537","phone":"+393428249708","c":6476},
+{"id":"ov-fba821ece3224014","name":"Valle Armenia","categoria":"Caffè","address":"Contrada Pantano Grande","latitude":37.98862,"longitude":16.09946,"instagramHandle":"_vallearmenia2021","websiteURL":"http://www.vallearmenia.it","facebook":"782477765254964","phone":"+393802615070","c":6434},
+{"id":"ov-3bacd4d37b414009","name":"pasticceriacriseo","categoria":"Pasticceria","address":"Corso Umberto I, 161","latitude":37.96135,"longitude":16.09966,"facebook":"496695514406953","phone":"+393293283946","c":6434},
+{"id":"ov-2eb045d9e2384579","name":"BAR 2001","categoria":"Bar","address":"Rione zelante","latitude":37.95955,"longitude":16.09808,"facebook":"120872085968271","phone":"+390964933842","c":6434},
+{"id":"ov-c745c85ed3564b6e","name":"L'incontro","categoria":"Ristorante","address":"Traversa IV Contrada Caldara, 13","latitude":37.94613,"longitude":16.08422,"tags":["italiana"],"websiteURL":"https://www.menuelettronico.it/client/?p=884","facebook":"213649275452016","phone":"+393381199236","c":6434},
+{"id":"ov-63638525a051402c","name":"Il Chiosco","categoria":"Bar","address":"Via Altalia","latitude":37.9558,"longitude":16.09542,"facebook":"658873924543470","phone":"+393287222268","c":6434},
+{"id":"ov-ff963b15e8fa4365","name":"Il padreterno","categoria":"Ristorante","address":"Via Marafioti","latitude":37.93232,"longitude":16.0678,"facebook":"244927392840930","phone":"+393204962393","c":6434},
+{"id":"ov-138a62aba6ed470e","name":"La Taverna dei Santi","categoria":"Ristorante","address":"Vico I Piazza Vittoria, 12","latitude":37.99973,"longitude":16.03246,"tags":["italiana"],"instagramHandle":"tavernadeisanti","facebook":"305443906582267","phone":"+393889729914","c":6510}
+]

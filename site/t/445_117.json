@@ -1,0 +1,7 @@
+[
+{"id":"osm-n11151102947","name":"Patuelli","categoria":"Ristorante","address":"Via Cardinala, 11/A","latitude":44.57244,"longitude":11.79493,"facebook":"158027494224777","phone":"+390532808314","c":3884},
+{"id":"osm-n2427779599","name":"Bar Due Ponti","categoria":"Bar","address":"Via Cardinala, 17 A","latitude":44.57216,"longitude":11.79477,"facebook":"102412851468076","phone":"+390532808050","c":3884},
+{"id":"osm-n14108139693","name":"Trattoria M'attira","categoria":"Osteria","address":"Via Cardinala, 36/a","latitude":44.52659,"longitude":11.78081,"facebook":"231884160171813","phone":"+39054277057","c":3856},
+{"id":"ov-9607e22ac28949cf","name":"Tenuta Principe Agriturismo","categoria":"Ristorante","address":"Via Romagne, 25","latitude":44.59202,"longitude":11.72889,"tags":["italiana"],"websiteURL":"https://www.agriturismotenutaprincipe.it/","facebook":"245155022009139","phone":"+393488954367","c":3863},
+{"id":"ov-cfd8aa23dec9402c","name":"Bar Jolly","categoria":"Bar","address":"Via dell Idice, 13","latitude":44.5607,"longitude":11.72102,"websiteURL":"https://wa.me/390510862306","facebook":"106440407724519","phone":"+390510862306","c":3861}
+]

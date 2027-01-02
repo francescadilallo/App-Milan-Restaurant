@@ -1,0 +1,22 @@
+[
+{"id":"osm-n8816450279","name":"La Pinta","categoria":"Hamburgheria","latitude":37.32616,"longitude":14.44218,"tags":["pizza","burger"],"phone":"+393802674327","c":6845},
+{"id":"osm-n8871458126","name":"Parco degli Ulivi","categoria":"Ristorante","latitude":37.33364,"longitude":14.44594,"tags":["dehor"],"websiteURL":"https://parcoulivi.it/","phone":"+390933993438","c":6845},
+{"id":"osm-n9114708138","name":"Frantoi Berretta","categoria":"Ristorante","latitude":37.33053,"longitude":14.43812,"tags":["regionale","italiana"],"hoursText":"Sa-Su 12:15+","c":6845},
+{"id":"osm-n9114708139","name":"Tenuta Berretta","categoria":"Ristorante","latitude":37.33515,"longitude":14.43876,"tags":["regionale","italiana","dehor"],"instagramHandle":"tenutaberretta","websiteURL":"https://www.tenutaberretta.com/","phone":"+390933991611","c":6845},
+{"id":"osm-n9114708141","name":"Bar Aurora","categoria":"Caffè","latitude":37.32431,"longitude":14.44721,"c":6845},
+{"id":"osm-n9114708144","name":"Harley Pub","categoria":"Pub","latitude":37.32577,"longitude":14.44323,"c":6845},
+{"id":"ov-17eec5341579412b","name":"Tenuta Berretta","categoria":"Ristorante","address":"Contrada Bosco","latitude":37.32383,"longitude":14.4426,"instagramHandle":"tenutaberretta","websiteURL":"https://www.tenutaberretta.com","phone":"+390933991611","c":6845},
+{"id":"osm-n8871483041","name":"Paradise","categoria":"Ristorante","address":"Contrada Cacici, 1","latitude":37.33471,"longitude":14.44668,"tags":["dehor"],"facebook":"96352357105","phone":"+390933991168","c":6845},
+{"id":"ov-906d02d21b024fcc","name":"Ristorante Pizzeria Belvedere","categoria":"Pizza","address":"Contrada Chinnici","latitude":37.32519,"longitude":14.4376,"tags":["italiana"],"websiteURL":"https://www.ristorantebelvederemirabella.it/","facebook":"492174794244436","phone":"+393276525979","c":6845},
+{"id":"osm-n9114708140","name":"U Curtigghiu","categoria":"Hamburgheria","address":"Cortile Inforna","latitude":37.32476,"longitude":14.44652,"tags":["regionale","burger","italiana"],"websiteURL":"http://www.ucurtigghiu.com/","facebook":"232181006822487","phone":"+393496670134","c":6845},
+{"id":"osm-w724174619","name":"La Rondine Ricevimenti","categoria":"Ristorante","address":"Mirabella Imbaccari 82","latitude":37.31916,"longitude":14.44222,"facebook":"337946130340769","c":6811},
+{"id":"osm-n9114708143","name":"Bar dei Vespri","categoria":"Caffè","address":"Piazza Vespri Siciliani","latitude":37.32387,"longitude":14.44642,"phone":"+393275507908","c":6845},
+{"id":"osm-n6791563091","name":"La Rustica","categoria":"Pizza","address":"Via Eugenio Curiel, 2","latitude":37.32513,"longitude":14.44309,"tags":["pizza"],"facebook":"229264823779325","phone":"+393286826720","c":6845},
+{"id":"ov-e4cc05467a39408a","name":"Panificio Sacro Cuore","categoria":"Panetteria","address":"Via Giuseppe Garibaldi, 112","latitude":37.32707,"longitude":14.44745,"websiteURL":"https://panificio-sacro-cuore.webnode.it/","facebook":"446073949456858","phone":"+393892318431","c":6845},
+{"id":"ov-3d953765454b4709","name":"Frantoi Berretta","categoria":"Ristorante","address":"Via Provinciale 25","latitude":37.32547,"longitude":14.44677,"instagramHandle":"frantoiberretta","websiteURL":"http://www.frantoiberretta.com/","phone":"+390933992385","c":6845},
+{"id":"ov-2dfb30664adb487a","name":"Al Canale","categoria":"Ristorante","address":"Via Roma, 122","latitude":37.32765,"longitude":14.44696,"tags":["italiana"],"instagramHandle":"al_canale_rasaelga","websiteURL":"https://www.alcanale.com/","facebook":"105286698650122","phone":"+390933991441","c":6845},
+{"id":"ov-5f7bb019c2d64e34","name":"Panificio Germano di Germano Giuseppe e Fratelli","categoria":"Panetteria","address":"Via Taragnino 7 9","latitude":37.3248,"longitude":14.44485,"phone":"+390933991571","c":6845},
+{"id":"osm-n6790241804","name":"Bar Amedeus","categoria":"Caffè","address":"Via Ugo la Malfa, 2","latitude":37.32612,"longitude":14.44264,"facebook":"1020579498023675","phone":"+393298115850","c":6845},
+{"id":"osm-n9114708142","name":"Bar Sport","categoria":"Caffè","address":"Via Vittorio Emanuele 3","latitude":37.32441,"longitude":14.44661,"phone":"+393248027936","c":6845},
+{"id":"osm-n10239198250","name":"J&B","categoria":"Pizza","address":"nr., V. Toniolo, 38","latitude":37.32198,"longitude":14.44263,"tags":["pizza"],"facebook":"191346494802442","phone":"+390933992592","c":6845}
+]

@@ -1,0 +1,10 @@
+[
+{"id":"osm-n7751952584","name":"Villa Argenzio","categoria":"Ristorante","address":"SS 598 Val D'Agri km 71","latitude":40.2672,"longitude":16.16154,"websiteURL":"http://villaargenzio.placeweb.site","facebook":"189668171208078","phone":"+390971955263","hoursText":"We-Mo","c":6108},
+{"id":"osm-n2719435867","name":"Bar da Mimì","categoria":"Caffè","address":"Via Papa Giovanni XXIII 41","latitude":40.28872,"longitude":16.13831,"c":6094},
+{"id":"ov-24a87935cbc24ac7","name":"Bar Agorà - Racioppi Senatro","categoria":"Bar","address":"Via Persecuzione, 9","latitude":40.28166,"longitude":16.16575,"facebook":"501148813562078","phone":"+390971955088","c":6108},
+{"id":"ov-41b2a12af5b24a81","name":"Specialità Gallicchiesi","categoria":"Panetteria","address":"Via S. Rocco, 206","latitude":40.29312,"longitude":16.13624,"instagramHandle":"specialita_gallicchiesi","websiteURL":"https://specialitagallicchiesi.it/","facebook":"275598952589027","phone":"+393477582533","c":6094},
+{"id":"ov-68b69e8ccfd243dc","name":"Osteria pizzeria Sami","categoria":"Pizza","address":"Via S. Rocco, 226","latitude":40.29386,"longitude":16.13618,"tags":["italiana"],"facebook":"743729555733283","phone":"+393773966123","c":6094},
+{"id":"ov-d9847be585d140b7","name":"Enjoy Matera","categoria":"Ristorante","address":"Via XX Settembre, 21","latitude":40.27821,"longitude":16.1693,"tags":["italiana"],"facebook":"221881669832804","phone":"+393484931670","c":6108},
+{"id":"ov-e9c41625c12147c4","name":"V Lounge Food & Drink","categoria":"Bar","address":"Villa Argenzio C.da Piano Argenzio ss598 km71","latitude":40.27022,"longitude":16.1786,"facebook":"166638690189660","phone":"+393408488992","c":6108},
+{"id":"ov-59be2016c5384bb0","name":"Ristorante Villa Argenzio","categoria":"Ristorante","address":"s.s. 598 Val d'Agri km 71","latitude":40.2812,"longitude":16.16602,"tags":["italiana"],"facebook":"139148279443925","phone":"+393791749557","c":6108}
+]

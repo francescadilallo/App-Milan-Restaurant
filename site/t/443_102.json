@@ -1,0 +1,14 @@
+[
+{"id":"osm-n1943359724","name":"Bar Ristorante Dalla Maddalena","categoria":"Ristorante","latitude":44.3474,"longitude":10.27623,"c":3781},
+{"id":"osm-n3036853091","name":"Bar Pizzeria 'da Triglia'","categoria":"Pizza","latitude":44.34762,"longitude":10.27614,"c":3781},
+{"id":"osm-n3711524202","name":"Bar Il Faggio","categoria":"Caffè","latitude":44.38502,"longitude":10.27524,"c":3781},
+{"id":"ov-fee094f9db9e42cd","name":"Bar Ristorante \"Passo del Cerreto\"","categoria":"Ristorante","address":"Passo del Cerreto","latitude":44.30402,"longitude":10.21682,"phone":"+390522898146","c":4144},
+{"id":"ov-82de75a75e2f4054","name":"Locanda Il Gigante","categoria":"Ristorante","address":"Piazza Martiri della Resistenza","latitude":44.34755,"longitude":10.27618,"tags":["italiana"],"facebook":"1660351880883640","phone":"+390522897180","c":3781},
+{"id":"ov-8b20ecb43a554721","name":"Meffi's","categoria":"Caffè","address":"Piazza Martiri della Resistenza, 11","latitude":44.34735,"longitude":10.27622,"facebook":"682433425221732","phone":"+393387546611","c":3781},
+{"id":"osm-n1943359685","name":"Trattoria Del Barone","categoria":"Osteria","address":"Strada Statale 63 del Valico del Cerreto 63/15","latitude":44.31911,"longitude":10.23823,"c":3781},
+{"id":"osm-n3716555614","name":"Caffè 1207","categoria":"Caffè","address":"Via Lago Calamone 69","latitude":44.3611,"longitude":10.26918,"tags":["dehor"],"c":3781},
+{"id":"osm-w824875836","name":"Lago Pranda pizzeria,griglia","categoria":"Pizza","address":"Via Lago Pranda, 1","latitude":44.30365,"longitude":10.2429,"tags":["regionale","pizza","dehor","asporto"],"instagramHandle":"lagopranda1988","websiteURL":"http://www.lagopranda.it/","facebook":"534796880053391","phone":"+393332124236","c":3781},
+{"id":"osm-w168390954","name":"Ristorante Andrella","categoria":"Ristorante","address":"Via Lugolo 19","latitude":44.39171,"longitude":10.22226,"phone":"+390522892202","c":3781},
+{"id":"ov-4700b2eb22ef4465","name":"Bar ristorante “ Il bosco”","categoria":"Caffè","address":"Via Monte Nuda","latitude":44.32233,"longitude":10.25229,"facebook":"1189121794448167","c":3781},
+{"id":"ov-f29836750d744f9b","name":"Rio Bianco","categoria":"Ristorante","address":"Via Provinciale 2 1","latitude":44.34749,"longitude":10.27702,"websiteURL":"https://campingriobianco.it/","c":3781}
+]

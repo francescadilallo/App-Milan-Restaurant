@@ -1,0 +1,14 @@
+[
+{"id":"osm-w812664039","name":"River Oglio Bike Bar","categoria":"Caffè","address":"Via Arca dei Salici 1","latitude":45.89993,"longitude":10.20922,"tags":["dehor","asporto","accessibile"],"instagramHandle":"river.ogliobikebar","websiteURL":"https://www.riverogliobikebar.it","facebook":"107542077311896","phone":"+393455931144","hours":["08:00-18:00","08:00-18:00","08:00-18:00","08:00-18:00","08:00-18:00","08:00-18:00","08:00-18:00"],"c":2140},
+{"id":"osm-w291819269","name":"Bassinale Fun Park","categoria":"Bar","address":"Via Plan di Montecampione","latitude":45.8384,"longitude":10.24049,"instagramHandle":"bassinale_fun_park","websiteURL":"https://www.bassinalefunpark.it","phone":"+393454264548","hours":[null,null,null,null,null,"08:30-16:30","08:30-16:30"],"holidayHours":"08:30-16:30","c":2082},
+{"id":"osm-n10123307722","name":"Rifugio Dosso Rotondo","categoria":"Ristorante","latitude":45.81635,"longitude":10.22048,"c":2082},
+{"id":"osm-w196593827","name":"Rifugio Monte Cimosco","categoria":"Ristorante","latitude":45.84368,"longitude":10.23903,"phone":"+390364560949","c":2154},
+{"id":"ov-48001095c80b4323","name":"Ristorante La Storia","categoria":"Ristorante","address":"Località Fontanelli 1","latitude":45.88882,"longitude":10.20919,"tags":["italiana"],"websiteURL":"http://www.ristorantelastoria.net","phone":"+39364538787","c":2140},
+{"id":"osm-w1187679087","name":"Bar 2000","categoria":"Bar","address":"Località corniolo","latitude":45.81549,"longitude":10.20666,"facebook":"127457774092640","phone":"+393382003194","c":2082},
+{"id":"ov-14fed2366a7b4ff9","name":"White Montecampione","categoria":"Caffè","address":"V. Plan di Montecampione","latitude":45.83792,"longitude":10.23854,"facebook":"349433504930033","c":2082},
+{"id":"ov-b4307e2a19364cff","name":"La Marmotta Ristorante - Pizzeria","categoria":"Pizza","address":"V. Plan di Montecampione, 69","latitude":45.83798,"longitude":10.23865,"facebook":"1714978608746795","phone":"+393701326817","c":2082},
+{"id":"osm-n2953350190","name":"Ristorante Pizzeria La Tana Dell'Orso","categoria":"Pizza","address":"Via Fassole 70","latitude":45.80183,"longitude":10.26739,"phone":"+393285612413","c":2099},
+{"id":"osm-n2527266166","name":"Bar Trattoria Al Tiratarde","categoria":"Osteria","address":"Via Graticelle 48","latitude":45.80383,"longitude":10.27148,"phone":"+390309220873","c":2099},
+{"id":"osm-n4923002058","name":"Baita dello Sciatore","categoria":"Ristorante","address":"Via Plan di Montecampione 110","latitude":45.83633,"longitude":10.21755,"facebook":"185515901474242","phone":"+390364563008","c":2082},
+{"id":"ov-a543a3644330463b","name":"Trattoria Figaro","categoria":"Osteria","address":"Via Santa Maria, 9 25040","latitude":45.89663,"longitude":10.2178,"tags":["italiana"],"instagramHandle":"trattoria_figaro_ristorante","websiteURL":"https://trattoriafigaro.it/","facebook":"107561979275225","phone":"+390364360320","c":2145}
+]

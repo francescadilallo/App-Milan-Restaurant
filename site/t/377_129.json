@@ -1,0 +1,10 @@
+[
+{"id":"ov-8c44c1322c3d43bf","name":"Bar Elios","categoria":"Bar","address":"Corso del Popolo, 1","latitude":37.70237,"longitude":12.9914,"websiteURL":"https://bar-elios.webnode.it/","facebook":"1032990783392980","phone":"+393271849440","c":6757,"hours":["05:30-13:00","05:30-24:00","05:30-24:00","05:30-24:00","05:30-24:00","05:30-24:00","05:30-24:00"],"hoursFrom":"site"},
+{"id":"osm-n11653366186","name":"Lo Stagno","categoria":"Ristorante","address":"Contrada stagno cusumano, SP19","latitude":37.7697,"longitude":12.99354,"facebook":"582311628948270","phone":"+393391868933","c":6534},
+{"id":"ov-8524f4cc610c4d20","name":"Bar Cafe' Italia Di Ignoffo Maria Rita","categoria":"Caffè","address":"Corso Ferdinando Magellano 74","latitude":37.7034,"longitude":12.98941,"phone":"+39092538056","c":6757},
+{"id":"ov-065531ad7bd24a94","name":"Caffe Italia Montevago","categoria":"Caffè","address":"Corso Magellano","latitude":37.70327,"longitude":12.98934,"facebook":"292759910885765","c":6757},
+{"id":"osm-n11652894146","name":"Castello di Rampinzeri","categoria":"Ristorante","address":"Ss119","latitude":37.78095,"longitude":12.91319,"tags":["italiana"],"facebook":"677096679048842","phone":"+393477357751","c":6536},
+{"id":"ov-0b2a85eba8d048ac","name":"La Terrazza di Giò","categoria":"Bar","address":"Via Alessandro Volta 14","latitude":37.70173,"longitude":12.98806,"facebook":"204901086030326","phone":"+393421405915","c":6757},
+{"id":"osm-n11417840013","name":"Panificio Paolo Rini","categoria":"Panetteria","address":"Via Enrico Fermi 24","latitude":37.70062,"longitude":12.98688,"phone":"+393391161530","c":6757},
+{"id":"ov-0bfbf9d7cc634824","name":"Bar La Torre Di Santannera Salvatore","categoria":"Caffè","address":"Viale 15 Gennaio 60","latitude":37.70009,"longitude":12.98983,"phone":"+39092538105","c":6757}
+]

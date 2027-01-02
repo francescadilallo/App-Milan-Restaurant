@@ -1,0 +1,14 @@
+[
+{"id":"osm-n3270187748","name":"Agriturismo Carale","categoria":"Ristorante","latitude":40.08554,"longitude":9.09982,"tags":["regionale"],"facebook":"agriturismo.caraleaustis","c":7613},
+{"id":"osm-n4596038695","name":"Agriturismo Da Valore","categoria":"Ristorante","latitude":40.06879,"longitude":9.07399,"websiteURL":"http://web.tiscali.it/","facebook":"agrituridavalore","phone":"+39078467333","c":7613},
+{"id":"ov-2e4f14851f294dd2","name":"Agriturismo Tourane","categoria":"Ristorante","address":"40.075671,9.074684","latitude":40.07103,"longitude":9.08831,"tags":["italiana"],"facebook":"305470616473581","phone":"+393385229911","c":7613},
+{"id":"ov-94822502502548d0","name":"Agriturismo Tourane","categoria":"Ristorante","address":"40.075671,9.074684","latitude":40.07564,"longitude":9.07419,"tags":["italiana"],"facebook":"305470616473581","phone":"+393385229911","c":7613},
+{"id":"osm-w296060239","name":"Bar Ristorante Pizzeria da Fabrizio","categoria":"Pizza","address":"Corso IV Novembre 12","latitude":40.02085,"longitude":9.09928,"tags":["italiana","pizza","regionale"],"phone":"+393489348591","c":7659},
+{"id":"ov-35a097afe124476f","name":"Agriturismo S'Argalasi","categoria":"Ristorante","address":"LOC S’Argalasi, Corso Vittorio Emanuele, 61","latitude":40.04812,"longitude":9.03424,"tags":["italiana"],"facebook":"102096469167146","phone":"+393336698770","c":7613},
+{"id":"ov-ab1da40bd943411b","name":"Agriturismo da Valore","categoria":"Ristorante","address":"Loc. Sa Paule","latitude":40.07173,"longitude":9.08885,"facebook":"514178142102080","phone":"+39078467333","c":7613},
+{"id":"ov-5583c9051e6040c6","name":"Agriturismo San Mauro","categoria":"Ristorante","address":"Loc. San Mauro","latitude":40.00305,"longitude":9.04603,"facebook":"874232996021560","phone":"+393887431923","c":7659},
+{"id":"ov-30e79a4cf6c94e17","name":"Agriturismo Su connottu","categoria":"Ristorante","address":"Località Pardu 'e Cresia","latitude":40.00536,"longitude":9.07133,"tags":["italiana"],"instagramHandle":"suconnottuagriturismo","websiteURL":"https://agriturismosuconno.wixsite.com/suconnottu","facebook":"326015400802716","phone":"+393403261495","c":7659},
+{"id":"osm-w296582008","name":"Pizzeria Sueddane","categoria":"Pizza","address":"Via Giuseppe Mazzini, 40C","latitude":40.06691,"longitude":9.08437,"tags":["pizza"],"facebook":"centrosportivosueddane.austis","phone":"+39078467010","c":7613},
+{"id":"ov-a971db51f5f941cc","name":"Panificio Cossu","categoria":"Panetteria","address":"Via Piemonte, 16","latitude":40.0714,"longitude":9.08899,"facebook":"114248976937917","phone":"+39078467286","c":7613},
+{"id":"ov-9b5807ef41854ad9","name":"discobar di arru pietro","categoria":"Bar","address":"Via Roma, 2","latitude":40.071,"longitude":9.09049,"facebook":"104713121257400","phone":"+39078467109","c":7613}
+]

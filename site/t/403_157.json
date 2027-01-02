@@ -1,0 +1,11 @@
+[
+{"id":"ov-1d3a5a928bbc4ae3","name":"Bar Arturo Di Todisco Elena","categoria":"Bar","address":"Largo Vittorio Veneto, 35","latitude":40.31666,"longitude":15.78887,"facebook":"100439989407329","phone":"+390975353079","c":6150},
+{"id":"ov-33077f4221ee46ed","name":"Levat' o sfizio","categoria":"Pizza","address":"Largo Vittorio Veneto, 41","latitude":40.31674,"longitude":15.78874,"tags":["pizza"],"facebook":"220119374804129","phone":"+390975356022","c":6150},
+{"id":"ov-e2794553659a4740","name":"Il Mulino dei Sapori","categoria":"Panetteria","address":"Ss276, 21","latitude":40.37338,"longitude":15.73142,"facebook":"235312199665883","phone":"+393420683223","c":6159},
+{"id":"ov-8562292a81ac424c","name":"Pasticceria Masi","categoria":"Pasticceria","address":"Via Castagne, 1","latitude":40.37647,"longitude":15.72976,"facebook":"689340681100609","phone":"+390975341134","c":6159},
+{"id":"ov-bb8f7eb6d8a94824","name":"Pasticceria Tiffany","categoria":"Pasticceria","address":"Via Giacomo Matteotti 24","latitude":40.3188,"longitude":15.78901,"facebook":"722144407842840","phone":"+393311818230","c":6150},
+{"id":"ov-c07a432f57034bf0","name":"Andiamo Da Gino","categoria":"Street Food","address":"Via Mario Pagano, 14","latitude":40.37534,"longitude":15.73203,"tags":["panini"],"facebook":"1087946141248125","phone":"+390975207383","c":6159},
+{"id":"ov-3028091a0a8742f4","name":"Loco Bar di Romeo Gianluca","categoria":"Bar","address":"Via Mario Pagano, 22","latitude":40.3761,"longitude":15.73225,"facebook":"385986708176133","phone":"+393408669454","c":6159},
+{"id":"ov-85659da1588d45f9","name":"Masseria Aghia","categoria":"Ristorante","address":"Via Pecci, 10","latitude":40.35363,"longitude":15.75186,"tags":["italiana"],"websiteURL":"http://www.aghia.it/","facebook":"201127613626816","phone":"+39336848178","c":6159},
+{"id":"ov-168845a78884480b","name":"Mulnar","categoria":"Ristorante","address":"Via Rocco Scotellaro, 46","latitude":40.37788,"longitude":15.73504,"tags":["italiana"],"facebook":"103390412719011","phone":"+390975203278","c":6159}
+]

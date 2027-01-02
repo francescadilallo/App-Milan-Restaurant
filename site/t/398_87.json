@@ -1,0 +1,11 @@
+[
+{"id":"osm-n13175117728","name":"Christopher bar","categoria":"Caffè","latitude":39.88623,"longitude":8.77926,"c":7748},
+{"id":"osm-n13607394135","name":"Sa Massaia","categoria":"Panetteria","latitude":39.88635,"longitude":8.77881,"c":7748},
+{"id":"osm-w294226292","name":"Sennisceddu","categoria":"Ristorante","latitude":39.80299,"longitude":8.77097,"c":7710},
+{"id":"ov-9115f842b84a4fa7","name":"BPark - Villaurbana","categoria":"Bar","address":"Via S'arrieddu","latitude":39.88508,"longitude":8.77915,"facebook":"794983843702823","phone":"+393895682142","c":7748},
+{"id":"osm-n13175117708","name":"Clan Best","categoria":"Pizza","address":"Via V.Emanuele, 45/47","latitude":39.88578,"longitude":8.7789,"tags":["pizza"],"facebook":"paninotecaclanbest","phone":"+393516041482","c":7748},
+{"id":"osm-n13607394129","name":"Daniel Bar","categoria":"Pizza","address":"Via V.Emanuele, 66","latitude":39.88517,"longitude":8.77903,"tags":["pizza"],"facebook":"1946408305595136","phone":"+39078344411","c":7748},
+{"id":"ov-f286b9ec002b4aa4","name":"Bar Pizzeria L'alibi","categoria":"Pizza","address":"Via Vittorio Emanuele 45","latitude":39.88586,"longitude":8.77878,"tags":["pizza"],"phone":"+393470069366","c":7748},
+{"id":"ov-f76b764e2c884d43","name":"Laboratorio Artigianale Sa Massaia Filiera corta","categoria":"Panetteria","address":"Via Vittorio Emanuele, 25","latitude":39.88448,"longitude":8.78017,"facebook":"1607441299581939","phone":"+393200859224","c":7748},
+{"id":"ov-01fb344c46f245d9","name":"Panificio Paintau","categoria":"Panetteria","address":"Zona Artigianale","latitude":39.89441,"longitude":8.77484,"instagramHandle":"pintau_supanifattuindomu","websiteURL":"http://www.pintau.it/","facebook":"946095308762608","phone":"+393405109362","c":7748}
+]

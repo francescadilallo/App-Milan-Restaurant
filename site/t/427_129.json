@@ -1,0 +1,13 @@
+[
+{"id":"osm-n14155790895","name":"Ristorante Margherita","categoria":"Ristorante","latitude":42.71375,"longitude":12.96226,"websiteURL":"https://hotelroccaporena.com","c":4410},
+{"id":"osm-n14346042301","name":"Ristorante dei Cacciatori","categoria":"Ristorante","latitude":42.79193,"longitude":12.99293,"c":4438},
+{"id":"osm-n2876048169","name":"Panini Porchetta","categoria":"Street Food","latitude":42.71471,"longitude":12.9636,"c":4410},
+{"id":"osm-n2876061836","name":"Bar - Pizza","categoria":"Pizza","latitude":42.71469,"longitude":12.96293,"tags":["pizza"],"c":4410},
+{"id":"osm-n2876061855","name":"Roccaporena rist.","categoria":"Ristorante","latitude":42.71483,"longitude":12.96108,"tags":["regionale"],"c":4410},
+{"id":"ov-9ab90fd147754cb3","name":"Cacciatore","categoria":"Ristorante","latitude":42.79174,"longitude":12.99307,"facebook":"483051625516131","c":4438},
+{"id":"ov-b7eaddb4e5f3436d","name":"Ristorante Villa Patrizia","categoria":"Ristorante","address":"Frazione Roccaporena 4","latitude":42.71482,"longitude":12.96384,"phone":"+39074376209","c":4410},
+{"id":"osm-n2876048170","name":"La Porrina","categoria":"Ristorante","address":"Frazione Roccaporena, 29","latitude":42.71477,"longitude":12.96329,"websiteURL":"http://roccaporena.it/","facebook":"1732708703618615","phone":"+393396209884","c":4410},
+{"id":"osm-n2876061837","name":"La Pergola","categoria":"Caffè","address":"Frazione Roccaporena, 40","latitude":42.71466,"longitude":12.96268,"facebook":"1758401987798261","phone":"+39074376256","c":4410},
+{"id":"osm-n14159406580","name":"Villa Patrizia","categoria":"Ristorante","address":"Strada per Roccaporena","latitude":42.71982,"longitude":12.98324,"facebook":"ristorantevillapatriziacascia","phone":"+393515122613","c":4410},
+{"id":"ov-0571ca4d2603469b","name":"Norcia Pizzeria","categoria":"Pizza","address":"Via Guglielmo Marconi 5","latitude":42.71142,"longitude":12.93429,"tags":["pizza"],"phone":"+393391570297","c":4445}
+]

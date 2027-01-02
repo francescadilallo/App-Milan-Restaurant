@@ -1,0 +1,11 @@
+[
+{"id":"osm-n6403072451","name":"Caffe Hausbrandt","categoria":"Caffè","address":"Via Cagliari 4","latitude":40.09228,"longitude":9.50646,"phone":"+393473450300","hours":[null,"00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00","00:00-24:00"],"c":7770},
+{"id":"osm-n10051680016","name":"Bar The Best","categoria":"Caffè","latitude":40.09285,"longitude":9.50554,"c":7770},
+{"id":"osm-n10054495741","name":"La Ruota","categoria":"Ristorante","latitude":40.09507,"longitude":9.51036,"c":7770},
+{"id":"osm-n5094261703","name":"Agriturismo Munduge","categoria":"Ristorante","latitude":40.00014,"longitude":9.57739,"tags":["regionale"],"facebook":"Agriturismo-Munduge-534532540077897","phone":"+393284548360","c":7765},
+{"id":"osm-w297833606","name":"Ristorante Sant'Anghelu","categoria":"Ristorante","latitude":40.07144,"longitude":9.51272,"tags":["regionale"],"phone":"+390782649016","c":7770},
+{"id":"osm-n6721677287","name":"Il Gufo","categoria":"Ristorante","address":"Piazza Fontana 1","latitude":40.09344,"longitude":9.5068,"facebook":"107008641462453","phone":"+393807366855","c":7770},
+{"id":"osm-w297833901","name":"Bäbbäi","categoria":"Ristorante","address":"SS 125 Orientale Sarda","latitude":40.09962,"longitude":9.52952,"tags":["italiana"],"websiteURL":"http://www.babbai.it/","facebook":"289953107815361","phone":"+393489261588","c":7770},
+{"id":"ov-ef29c5ae91c54467","name":"Paninoteca Rosticceria Gorropu","categoria":"Street Food","address":"Via S. Giorgio 50","latitude":40.09396,"longitude":9.50664,"tags":["panini"],"phone":"+393486098337","c":7770},
+{"id":"ov-a8c026237be841e2","name":"Bar Ristorante la Ruota","categoria":"Ristorante","address":"via san giorgio","latitude":40.09393,"longitude":9.50794,"tags":["italiana"],"facebook":"560720340629580","phone":"+390782649094","c":7770}
+]

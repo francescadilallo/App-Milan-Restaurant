@@ -1,0 +1,7 @@
+[
+{"id":"osm-n258992619","name":"Osteria del Cacciatore","categoria":"Osteria","latitude":43.33371,"longitude":11.67571,"c":4327},
+{"id":"osm-n7952065092","name":"La Scuderia","categoria":"Ristorante","address":"14a","latitude":43.35509,"longitude":11.64391,"tags":["local","carne"],"facebook":"lascuderiaristorante","phone":"+390575847014","c":4327},
+{"id":"ov-38c59608e82641a8","name":"Casalrosso","categoria":"Ristorante","address":"Località Somboli, 231","latitude":43.31968,"longitude":11.69173,"tags":["italiana"],"facebook":"202706996889668","phone":"+390575849556","c":4327},
+{"id":"ov-f78c72cd51244dd0","name":"Ristorante La Torre","categoria":"Ristorante","address":"Strada Comunale di Gargonza 2","latitude":43.34035,"longitude":11.67451,"tags":["italiana"],"websiteURL":"http://www.ristorantelatorredigargonza.it","phone":"+393484988344","c":4327},
+{"id":"ov-5542edb5a3c341a2","name":"La Casina del Conte (reservation only)","categoria":"Ristorante","address":"Via Sogna","latitude":43.38416,"longitude":11.60837,"tags":["italiana"],"websiteURL":"https://www.lacasinadelconte.com/","facebook":"110464874857303","phone":"+393402879707","c":4309}
+]

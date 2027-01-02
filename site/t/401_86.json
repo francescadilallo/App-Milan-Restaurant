@@ -1,0 +1,18 @@
+[
+{"id":"osm-n14101156179","name":"La Bocca del Vulcano","categoria":"Ristorante","latitude":40.14214,"longitude":8.64844,"tags":["italiana","regionale","sardinian"],"c":7720},
+{"id":"osm-n2675708696","name":"S'Olostrighe","categoria":"Ristorante","latitude":40.17505,"longitude":8.65633,"tags":["regionale"],"c":7720},
+{"id":"osm-n3284494383","name":"Agriturismo Francadu","categoria":"Ristorante","latitude":40.15121,"longitude":8.66014,"tags":["regionale"],"c":7720},
+{"id":"osm-w1013345615","name":"Pizzeria \"Eli e Fra\"","categoria":"Pizza","latitude":40.14431,"longitude":8.65049,"tags":["pizza"],"c":7720},
+{"id":"osm-w1013345616","name":"Su Montigu Di Chessa Maria Pina","categoria":"Ristorante","latitude":40.14158,"longitude":8.65086,"c":7720},
+{"id":"ov-f5397a70a3024a42","name":"IL Quadrifoglio","categoria":"Bar","address":"Corso Italia, 118, 09070 Bonarcado OR, Italia","latitude":40.10005,"longitude":8.6548,"facebook":"1327223797305225","phone":"+393406118817","c":7678},
+{"id":"osm-n9064137417","name":"Raju Ruju","categoria":"Caffè","address":"Piazza Bartolomeo Meloni, 13","latitude":40.1423,"longitude":8.65191,"facebook":"1153640954505723","phone":"+393391715744","c":7720},
+{"id":"osm-w1013345614","name":"Pizzeria La Locanda del Convento","categoria":"Pizza","address":"Via Borgo del Convento, 3","latitude":40.14296,"longitude":8.65202,"tags":["pizza"],"facebook":"116376658820681","phone":"+393479118403","c":7720},
+{"id":"osm-w1013345612","name":"Ristorante \"Sas Benas\"","categoria":"Ristorante","address":"Via Cambosu, 6","latitude":40.14105,"longitude":8.6541,"instagramHandle":"sasbenas","websiteURL":"http://www.sasbenas.com/","facebook":"1560048027560491","phone":"+390783550870","c":7720},
+{"id":"ov-3fa8d24477d248ad","name":"Sa Butteghedda di Girolamo Schirra","categoria":"Panetteria","address":"Via Luigi Cherchi, 11","latitude":40.14146,"longitude":8.65248,"facebook":"109007060831208","phone":"+393478043891","c":7720},
+{"id":"ov-5120521d63414833","name":"Ibelle Bistrot - Ristorante","categoria":"Ristorante","address":"Via Strada Provinciale, 15","latitude":40.14227,"longitude":8.65067,"tags":["italiana"],"facebook":"2141399949416891","phone":"+393451149219","c":7720},
+{"id":"osm-n4890136578","name":"Bar Pizzeria Griglieria da Francesco","categoria":"Pizza","address":"Via degli Olmi 1","latitude":40.17815,"longitude":8.66409,"tags":["italiana","pizza"],"c":7720},
+{"id":"osm-w298875337","name":"Ristorante Pizzeria Le Sorgenti","categoria":"Pizza","address":"Via dei Pisani","latitude":40.17734,"longitude":8.6649,"tags":["italiana","pizza"],"websiteURL":"http://www.ristorantelesorgenti.it/","c":7720},
+{"id":"ov-f3a0b040442f4b15","name":"Le Sorgenti","categoria":"Ristorante","address":"Via dei Pisani 1","latitude":40.18017,"longitude":8.66507,"websiteURL":"https://www.ristorantelesorgenti.it","phone":"+393792737826","c":7720},
+{"id":"osm-w298875369","name":"Ristorante Pizzeria Bellavista","categoria":"Pizza","address":"Viale Domenico Alberto Azuni 106","latitude":40.14236,"longitude":8.65067,"tags":["pizza"],"facebook":"106073924702659","phone":"+390783550940","c":7720},
+{"id":"ov-0ad05b932bcf4290","name":"Deiana Pizzeria","categoria":"Pizza","address":"Vicolo II Montiferru, 7","latitude":40.14111,"longitude":8.65145,"tags":["pizza"],"facebook":"887309847794535","phone":"+393486826822","c":7720}
+]

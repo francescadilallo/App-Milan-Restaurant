@@ -1,0 +1,11 @@
+[
+{"id":"osm-n9891585120","name":"Caraibi Beach","categoria":"Ristorante","latitude":38.95491,"longitude":8.61524,"tags":["italiana","pesce","panini"],"websiteURL":"https://caraibibeach.it/","phone":"+393336680340","c":7895},
+{"id":"osm-n9962382290","name":"Oasi Azzurra","categoria":"Ristorante","latitude":38.95357,"longitude":8.61653,"c":7895},
+{"id":"ov-6e634499c04f4956","name":"Papero Giallo di Aldo Porcu","categoria":"Ristorante","address":"Loc. Porto Pino Prima Spiaggia","latitude":38.96308,"longitude":8.6015,"facebook":"1588734001375759","phone":"+393456647744","c":7890},
+{"id":"ov-8899ab44dc304ff8","name":"Butterfly Beach Club","categoria":"Bar","address":"Seconda Spiaggia","latitude":38.96106,"longitude":8.60975,"instagramHandle":"butterflybeachclub","websiteURL":"https://butterflybeachclub.com/","facebook":"105412235493855","phone":"+393755214454","c":7890},
+{"id":"ov-c320ec5dc2d54bfe","name":"La casa del Pescatore","categoria":"Ristorante","address":"Via Cavour Località Is Spigas Sant'Anna Arresi","latitude":38.98557,"longitude":8.63177,"tags":["pesce"],"facebook":"618469868268427","phone":"+393498662700","c":7890},
+{"id":"ov-648e4cd98b1a42f8","name":"Panificio Manca","categoria":"Panetteria","address":"Via Is Pigas, 19","latitude":38.98593,"longitude":8.62981,"facebook":"511766615616082","phone":"+393516702058","c":7890},
+{"id":"ov-4498b533f2674adf","name":"Il Tramonto Bar, Pizzeria e Braceria","categoria":"Pizza","address":"Via del Mare, 4","latitude":38.96826,"longitude":8.6002,"facebook":"106309521122609","c":7890},
+{"id":"ov-d6d798dfae284773","name":"Ristorante la Barchetta da Sandro","categoria":"Ristorante","address":"Via del Mare, 4","latitude":38.9682,"longitude":8.60033,"websiteURL":"https://www.labarchettadasandro.it","facebook":"1012026495650391","phone":"+393409724013","c":7890},
+{"id":"ov-c2c5ff5231124b1a","name":"White Lion Lounge Bar & Restaurant Porto Pino","categoria":"Ristorante","address":"Via del Mare, 6","latitude":38.9682,"longitude":8.60017,"facebook":"859115230866754","phone":"+393514929644","c":7890}
+]

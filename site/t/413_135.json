@@ -1,0 +1,12 @@
+[
+{"id":"osm-n3018804678","name":"Agriturismo Campello","categoria":"Ristorante","latitude":41.35755,"longitude":13.55591,"c":4759},
+{"id":"osm-w728828202","name":"area sosta Bellavista","categoria":"Ristorante","latitude":41.30487,"longitude":13.59333,"c":4757},
+{"id":"osm-w79424345","name":"Bar L'inglese","categoria":"Caffè","latitude":41.39262,"longitude":13.52019,"c":4752},
+{"id":"osm-w165188332","name":"La Valle del Re","categoria":"Ristorante","address":"Contrada Marciano, 37","latitude":41.30812,"longitude":13.5396,"facebook":"41215772642","phone":"+390771729025","c":4759},
+{"id":"osm-w60543568","name":"Lo Stuzzichino","categoria":"Ristorante","address":"Contrada Taverna","latitude":41.39351,"longitude":13.5207,"websiteURL":"http://www.ristorantelostuzzichino.com/","facebook":"167579323279043","phone":"+390771598099","c":4752},
+{"id":"osm-n2172017924","name":"Caffè Dell'Olmo","categoria":"Caffè","address":"Piazza Municipio, 2","latitude":41.38986,"longitude":13.53015,"facebook":"425543997462676","phone":"+393533227233","c":4752},
+{"id":"ov-96dac44b6964454e","name":"La Clessidra","categoria":"Ristorante","address":"Ss 82 km 108.740, Contrada Taverna, 2","latitude":41.39261,"longitude":13.52013,"facebook":"662219807613349","phone":"+390771598020","c":4752},
+{"id":"osm-w60690664","name":"E... Spunta la Luna","categoria":"Ristorante","address":"Via Meroli 4","latitude":41.38987,"longitude":13.53106,"phone":"+390771598104","c":4752},
+{"id":"osm-w335577154","name":"Tana del Lepre","categoria":"Ristorante","address":"Via Monte Redentore","latitude":41.30282,"longitude":13.59631,"websiteURL":"http://www.tavernadellepre.com/","facebook":"374359802773178","phone":"+393271846101","c":4757},
+{"id":"osm-n12694728489","name":"Ristorante Bar La Taverna","categoria":"Bar","address":"Via Taverna 27","latitude":41.3938,"longitude":13.51936,"facebook":"250899832446498","phone":"+393805092024","c":4752}
+]

@@ -1,0 +1,11 @@
+[
+{"id":"osm-n13005109508","name":"Ristorante Deona","categoria":"Ristorante","address":"Passo Cibiana, Via Pianezze, 61","latitude":46.37376,"longitude":12.25961,"tags":["regionale"],"websiteURL":"https://www.baitadeona.it/#cucina","facebook":"477060469078851","phone":"+390435540169","hours":[null,"09:30-23:00","09:30-23:00","09:30-23:00","09:30-23:00","09:30-23:00","09:30-23:00"],"c":3146},
+{"id":"osm-n618599345","name":"Insonnia","categoria":"Ristorante","address":"Via Canale, 7","latitude":46.33899,"longitude":12.20656,"tags":["dehor"],"facebook":"548585485208599","phone":"+390437787243","hours":[null,"09:00-23:00","09:00-23:00","09:00-23:00","09:00-23:00","09:00-23:00","09:00-23:00"],"c":3193},
+{"id":"osm-n3857674673","name":"Panificio Bianchi","categoria":"Panetteria","latitude":46.39225,"longitude":12.29163,"c":3146},
+{"id":"osm-n3958284262","name":"da Mara","categoria":"Bar","latitude":46.39372,"longitude":12.29358,"c":3146},
+{"id":"ov-825fb2bc5cdb4a44","name":"Trattoria Da Ninetta","categoria":"Osteria","latitude":46.34037,"longitude":12.21781,"tags":["italiana"],"facebook":"302583790336846","c":3193},
+{"id":"ov-74e2e42a9019436e","name":"Rifugio Dolomites - Monte Rite 2183","categoria":"Ristorante","address":"Passo Cibiana monte Rite","latitude":46.37461,"longitude":12.25992,"websiteURL":"http://rifugiomonterite.it/","facebook":"137709857070023","phone":"+393485658675","c":3146},
+{"id":"ov-533a5ef48ab141c8","name":"Bikers' Bos","categoria":"Bar","address":"Sp347, 162","latitude":46.39319,"longitude":12.29198,"facebook":"150725050064035","phone":"+393472518985","c":3146},
+{"id":"osm-n3958282081","name":"Taulà dei Bos","categoria":"Ristorante","address":"Via Masariè 51","latitude":46.39398,"longitude":12.2946,"tags":["italiana"],"phone":"+390435450157","c":3146},
+{"id":"ov-7766a50c4e514b35","name":"Tequila Ka","categoria":"Bar","address":"Via Masariè, 163","latitude":46.39296,"longitude":12.29165,"facebook":"1232487193519984","phone":"+393203824159","c":3146}
+]

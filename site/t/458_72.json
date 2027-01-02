@@ -1,0 +1,20 @@
+[
+{"id":"osm-w145774762","name":"Trattoria Marietty","categoria":"Osteria","address":"Hameau De Echevennoz 3","latitude":45.80897,"longitude":7.24227,"websiteURL":"https://www.trattoriamarietty.it","facebook":"303359010509453","phone":"+39016578225","c":1057,"hours":["12:00-15:00,19:00-21:00","12:00-15:00,19:00-21:00","12:00-15:00,19:00-21:00","12:00-15:00,19:00-21:00","12:00-15:00,19:00-21:00","12:00-15:00,19:00-21:00","12:00-15:00,19:00-21:00"],"hoursFrom":"site"},
+{"id":"osm-n13046280385","name":"Le Coin Gourmand","categoria":"Ristorante","latitude":45.82042,"longitude":7.23144,"c":1057},
+{"id":"osm-n14068840301","name":"Bar du tennis","categoria":"Caffè","latitude":45.82061,"longitude":7.22806,"c":1057},
+{"id":"osm-n910361187","name":"Col Serena","categoria":"Ristorante","latitude":45.82074,"longitude":7.22907,"c":1057},
+{"id":"osm-w145511837","name":"Beau Sejour","categoria":"Ristorante","latitude":45.81903,"longitude":7.22951,"c":1057},
+{"id":"ov-92f918a9dc234cf8","name":"Echevennoz","categoria":"Ristorante","latitude":45.80894,"longitude":7.24246,"tags":["italiana"],"facebook":"163688457662302","c":1057},
+{"id":"ov-866758e17a5948fc","name":"St Oyen","categoria":"Ristorante","address":"Etroubles","latitude":45.82526,"longitude":7.21958,"tags":["asiatica"],"facebook":"421539744547944","c":1093},
+{"id":"ov-203b99b62e03427d","name":"Rifugio Champillon A. LETEY","categoria":"Ristorante","address":"Frazione Di Champillon, 1","latitude":45.85014,"longitude":7.27976,"websiteURL":"http://www.rifugio-champillon.it/","facebook":"264889517197333","phone":"+393202253348","c":1055},
+{"id":"osm-n13887801288","name":"Bar La Rencontre","categoria":"Caffè","address":"Le Plan de Clavel 1","latitude":45.80826,"longitude":7.27173,"tags":["dehor"],"phone":"+393404932902","c":1032},
+{"id":"ov-b7a174dfa46e41af","name":"Agriturismo Les Vieux Alpages","categoria":"Ristorante","address":"Località Vorbè, 1","latitude":45.83598,"longitude":7.2901,"websiteURL":"http://www.lovevda.it/","facebook":"107908604860256","phone":"+393477313358","c":1055},
+{"id":"ov-2f2dae75d4224392","name":"Le Gite aux Marroniers","categoria":"Ristorante","address":"Rue Albert Deffeyes, 22","latitude":45.82069,"longitude":7.23099,"facebook":"222271721726359","phone":"+390165068020","c":1057},
+{"id":"ov-a4592adee20f4f03","name":"Brasserie du Saint Bernard","categoria":"Ristorante","address":"Rue Du Grand Saint Bernard, 13","latitude":45.82451,"longitude":7.21337,"instagramHandle":"labrasseriedustbernard","websiteURL":"http://www.hotelmontvelan.com/","facebook":"1740405682851729","phone":"+39016578339","c":1093},
+{"id":"osm-n6237552896","name":"Le Vieux Bourg","categoria":"Ristorante","address":"Rue abbé François Martinet, 1","latitude":45.82129,"longitude":7.22879,"instagramHandle":"levieuxbourg","websiteURL":"https://www.levieuxbourg.it/","facebook":"148100369231171","phone":"+390165789642","c":1057},
+{"id":"ov-b8a6a724f5084679","name":"Ristorante Vecchio Mulino St.Oyen","categoria":"Ristorante","address":"Rue de Flassin, 13","latitude":45.82135,"longitude":7.20846,"facebook":"102528974579856","phone":"+393489809603","c":1093},
+{"id":"ov-f54dd6be99c444db","name":"Tennis bar etroubles","categoria":"Ristorante","address":"Rue des Vergers, 14","latitude":45.82057,"longitude":7.22812,"facebook":"755866767784060","phone":"+393314314200","c":1057},
+{"id":"osm-n2385643317","name":"Maison de la Polenta","categoria":"Ristorante","address":"Rue du Grand Saint-Bernard 1","latitude":45.82479,"longitude":7.21418,"tags":["regionale"],"facebook":"1997657427131806","c":1093},
+{"id":"osm-n1531070726","name":"La Clusaz","categoria":"Ristorante","address":"SS27, 1/a","latitude":45.80306,"longitude":7.26203,"websiteURL":"http://www.laclusaz.it/","facebook":"101374622364727","phone":"+39016556075","c":1061},
+{"id":"osm-n910361198","name":"La Croix Blanche","categoria":"Ristorante","address":"Strada Statale Gran San Bernardo 10","latitude":45.82008,"longitude":7.23011,"tags":["italiana","mediterranean"],"websiteURL":"https://www.croixblanche.it/","phone":"+39016578238","c":1057}
+]

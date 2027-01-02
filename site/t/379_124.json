@@ -1,0 +1,11 @@
+[
+{"id":"ov-c4edaba69f494d55","name":"Saline Culcasi","categoria":"Ristorante","address":"Via Chiusa snc","latitude":37.98298,"longitude":12.49762,"websiteURL":"http://www.salineculcasi.it/","facebook":"1696105247281919","phone":"+393669002098","c":6530,"hours":["09:00-13:00,15:00-20:00","09:00-13:00,15:00-20:00","09:00-13:00,15:00-20:00","09:00-13:00,15:00-20:00","09:00-13:00,15:00-20:00","09:00-13:00,15:00-20:00","09:00-13:00,15:00-20:00"],"hoursFrom":"site"},
+{"id":"osm-n11930318469","name":"Baia dei Fenici","categoria":"Bar","latitude":37.91108,"longitude":12.46293,"c":6528},
+{"id":"ov-6456daca64124092","name":"Lido Playa De Rio","categoria":"Ristorante","address":"Contrada S. Teodoro","latitude":37.91559,"longitude":12.46855,"facebook":"lidoplayaderio","phone":"+39092329134","c":6528},
+{"id":"ov-6c83137e5f1b4e0f","name":"La Rotonda","categoria":"Ristorante","address":"Contrada S. Teodoro","latitude":37.91168,"longitude":12.46382,"tags":["italiana"],"facebook":"895189103893589","phone":"+393282614180","c":6528},
+{"id":"ov-e47f55e85bd24399","name":"Ristorante La Torre","categoria":"Ristorante","address":"Marsala 82","latitude":37.90764,"longitude":12.45904,"facebook":"227999840584211","phone":"+390923966110","c":6528},
+{"id":"osm-n6635709108","name":"Trattoria del Sale","categoria":"Osteria","address":"Via Chiusa","latitude":37.98289,"longitude":12.49766,"tags":["italiana"],"websiteURL":"https://www.trattoriadelsale.com","facebook":"170081099732436","phone":"+393383915967","c":6530},
+{"id":"ov-445865e302b04ad0","name":"Beach Bar","categoria":"Pub","address":"Via Scilla, 2","latitude":37.94035,"longitude":12.48555,"facebook":"500179420007849","phone":"+390923842478","c":6542},
+{"id":"ov-ba4a85dd8fde452a","name":"La Locanda sul Mare","categoria":"Ristorante","address":"Via Scilla, 2","latitude":37.94031,"longitude":12.48568,"facebook":"231741780175148","phone":"+393385364212","c":6542},
+{"id":"ov-ee7ac0616f154ceb","name":"Albaria Osteria del Mare","categoria":"Osteria","address":"via San Teodoro, 271","latitude":37.91038,"longitude":12.46154,"tags":["pesce"],"websiteURL":"https://www.nautisubclub.it/","facebook":"516248621766458","phone":"+393444144267","c":6528}
+]

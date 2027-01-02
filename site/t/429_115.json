@@ -1,0 +1,18 @@
+[
+{"id":"osm-n12301933790","name":"Pescina seggiano","categoria":"Ristorante","latitude":42.92257,"longitude":11.58429,"c":4400},
+{"id":"osm-n1234704156","name":"Scottiglia","categoria":"Ristorante","latitude":42.91693,"longitude":11.58632,"c":4400},
+{"id":"osm-n13259930585","name":"Osteria Bassomondo","categoria":"Osteria","latitude":42.99484,"longitude":11.52012,"c":4375},
+{"id":"ov-c02b4e6dae654cc4","name":"Ristorante Non Solo Eat Art s","categoria":"Ristorante","latitude":42.91954,"longitude":11.54345,"facebook":"957669224565015","phone":"+393469444869","c":4400},
+{"id":"ov-593aa5d6282f4184","name":"Serendipity a Farmhouse Patio","categoria":"Ristorante","address":"Località Le Ripi C/O Podere le Ripi, just below Podere le Ripi winery","latitude":42.99935,"longitude":11.54411,"instagramHandle":"serendipity_a_farmhouse_patio","websiteURL":"https://serendipitypatio.com/","facebook":"659787067217499","phone":"+390577835641","c":4375},
+{"id":"osm-w93332963","name":"Osteria Santa Caterina","categoria":"Osteria","address":"Località Poggio Rosa 15","latitude":42.97369,"longitude":11.59038,"tags":["carne"],"facebook":"159240034592379","phone":"+393281231289","c":4347},
+{"id":"ov-b467ce454cf54acb","name":"Antico Borgo Taverna","categoria":"Ristorante","address":"Piazza Umberto I 12","latitude":42.92963,"longitude":11.55748,"websiteURL":"https://www.anticoborgoseggiano.it/menu-ristorante-taverna","phone":"+390564950000","c":4400},
+{"id":"ov-0aca19d425de4a8d","name":"Silene","categoria":"Ristorante","address":"Strada Provinciale Altore 9","latitude":42.93044,"longitude":11.59723,"websiteURL":"http://www.ilsilene.it/","phone":"+390564950805","c":4400},
+{"id":"osm-n1234704150","name":"Silene","categoria":"Ristorante","address":"Strada Provinciale Altore, 9","latitude":42.91954,"longitude":11.58781,"websiteURL":"http://www.ilsilene.it/","facebook":"460296180647837","phone":"+390564950805","c":4400},
+{"id":"ov-95ec5f4a5a174f54","name":"La Radica Ristoro","categoria":"Ristorante","address":"Strada Vicinale Podere dei Nobili, Parco Faunistico","latitude":42.91062,"longitude":11.56155,"facebook":"110889675209598","phone":"+393792266105","c":4400},
+{"id":"osm-n1147317212","name":"Locanda di Sant'Antimo","categoria":"Pizza","address":"Via Bassomondo, 1","latitude":42.99472,"longitude":11.51928,"tags":["pizza"],"instagramHandle":"locandasantantimo","websiteURL":"https://locandasantantimo.it/","facebook":"337667836435885","phone":"+390577572858","c":4375},
+{"id":"osm-n13259930589","name":"Vineria Aperta","categoria":"Vineria","address":"Via Bassomondo, 3","latitude":42.99437,"longitude":11.5193,"instagramHandle":"vineria_aperta_montalcino","websiteURL":"https://vineriaaperta.com/","facebook":"111890245195232","phone":"+390577557083","c":4375},
+{"id":"osm-n4047918499","name":"Ristorante Pizzeria Da Luca","categoria":"Pizza","address":"Via Case Sor Checco, 8/A","latitude":42.92037,"longitude":11.58836,"tags":["asporto"],"facebook":"403202753125523","phone":"+390564950621","c":4400},
+{"id":"ov-5ea618e68eb64696","name":"Caffè 60","categoria":"Ristorante","address":"Via Grossetana, 6","latitude":42.92854,"longitude":11.56063,"tags":["italiana"],"facebook":"289666621133907","phone":"+390564950903","c":4400},
+{"id":"ov-6fedb96b78d94955","name":"Il Grifo Ristorante e Pizzeria","categoria":"Pizza","address":"Via Mazzini 18","latitude":42.98281,"longitude":11.5363,"tags":["italiana"],"phone":"+390577847070","c":4375},
+{"id":"ov-45910d0074274e2e","name":"Il Miccio","categoria":"Pizza","address":"Via del Ponte, 28","latitude":42.90972,"longitude":11.51827,"tags":["pizza"],"facebook":"116357783463038","phone":"+3905641640749","c":4379}
+]

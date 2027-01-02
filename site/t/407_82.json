@@ -1,0 +1,8 @@
+[
+{"id":"osm-n2968725399","name":"Bar Sport","categoria":"Caffè","latitude":40.73569,"longitude":8.27783,"c":7568},
+{"id":"ov-3cee19a915744cff","name":"Bar Li Piani","categoria":"Bar","address":"Bar Tabacchi Li Piani, Via Li Piani, 4","latitude":40.786,"longitude":8.25758,"facebook":"140166700011225","phone":"+393457379093","c":7568},
+{"id":"ov-c9ae250be555487d","name":"Agriturismo - Z.A.C. \"La Corte del Cacciatore\"","categoria":"Ristorante","address":"Strada Provinciale Corte-Scala Erre, 7","latitude":40.75211,"longitude":8.25708,"tags":["italiana"],"facebook":"133133980089731","phone":"+393388342689","c":7568},
+{"id":"ov-dfa12ed4db0446e3","name":"Pozzo d'ussi","categoria":"Ristorante","address":"Strada Vicinale Pozzo D'Ussi","latitude":40.78142,"longitude":8.26251,"tags":["italiana"],"facebook":"278594312188101","phone":"+393279146230","c":7568},
+{"id":"ov-f8b01f504ef54b70","name":"Pizzeria La Cantoniera","categoria":"Pizza","address":"Via Fausto Coppi, 17","latitude":40.73512,"longitude":8.28028,"tags":["pizza"],"facebook":"288789914587588","phone":"+393421279931","c":7568},
+{"id":"ov-d7a511f407024b93","name":"Agriturismo il Canneto","categoria":"Ristorante","address":"Via dei Larici, 16","latitude":40.78225,"longitude":8.22698,"facebook":"260593364125854","phone":"+39079531033","c":7568}
+]

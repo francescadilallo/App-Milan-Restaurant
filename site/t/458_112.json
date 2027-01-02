@@ -1,0 +1,22 @@
+[
+{"id":"osm-n12084033843","name":"Malga Melegna Zonta","categoria":"Ristorante","latitude":45.8663,"longitude":11.22864,"tags":["dehor"],"c":2810},
+{"id":"osm-n9536977926","name":"Bar-H","categoria":"Bar","latitude":45.87507,"longitude":11.22656,"c":2810},
+{"id":"osm-w176151908","name":"Malga Valle delle Lanze Baiti Tomasella","categoria":"Caffè","latitude":45.88193,"longitude":11.26187,"c":3066},
+{"id":"osm-w176151921","name":"Baiti Par Via","categoria":"Ristorante","latitude":45.87961,"longitude":11.25346,"c":3066},
+{"id":"osm-w67103426","name":"Ai Camini","categoria":"Ristorante","latitude":45.88058,"longitude":11.20643,"tags":["regionale"],"c":2810},
+{"id":"osm-w694307556","name":"Hangar Bar Lago Coe","categoria":"Caffè","latitude":45.87107,"longitude":11.23165,"tags":["dehor"],"c":2810},
+{"id":"ov-185daa67ae2c4c16","name":"Ristorante Al Lago Di Posina","categoria":"Ristorante","address":"Contrà Molini 14","latitude":45.83202,"longitude":11.25664,"tags":["griglia"],"phone":"+393384100443","c":3065},
+{"id":"osm-n3728871126","name":"il giglio rosso","categoria":"Ristorante","address":"Contrà Zoari, 7","latitude":45.81849,"longitude":11.28449,"tags":["aggriturismo"],"facebook":"302282269950690","phone":"+393407172572","c":3029},
+{"id":"ov-06a5ab07a5b34eda","name":"Chiosco Laghi","categoria":"Bar","address":"Laghetti di Laghi","latitude":45.82414,"longitude":11.27333,"facebook":"115730054940289","phone":"+393456973288","c":3065},
+{"id":"osm-w73879471","name":"Ski-Bar Schneider","categoria":"Caffè","address":"Passo Coe","latitude":45.8766,"longitude":11.21787,"facebook":"101088092129662","phone":"+393477079057","c":2810},
+{"id":"osm-n12738878412","name":"Trattoria al Sole Risorto","categoria":"Bar","address":"Piazza Libertà 5","latitude":45.80025,"longitude":11.29039,"phone":"+390445748012","c":3092},
+{"id":"osm-w59475042","name":"Malga Borcola","categoria":"Ristorante","address":"Sp138","latitude":45.83199,"longitude":11.20406,"facebook":"1753340784957895","phone":"+393403237151","c":2883},
+{"id":"osm-w225333422","name":"Malga Ortesino","categoria":"Ristorante","address":"Sp142","latitude":45.89834,"longitude":11.20532,"facebook":"150482261677322","phone":"+393925840145","c":2810},
+{"id":"ov-81ca3462c8424513","name":"Rifugio Valbona Bar-Trattoria al Curvone","categoria":"Osteria","address":"Sp92","latitude":45.87072,"longitude":11.26055,"tags":["italiana"],"instagramHandle":"rifugiovalbona","facebook":"1859421744272522","phone":"+393475681396","c":3029},
+{"id":"osm-w334473719","name":"Baita Dos Del Gal","categoria":"Ristorante","address":"Unnamed Road, 36040","latitude":45.88423,"longitude":11.25648,"websiteURL":"http://www.baitadosdelgal.it/","facebook":"180020199561817","phone":"+39042477838","c":3066},
+{"id":"osm-w73879474","name":"La Stua","categoria":"Ristorante","address":"Via Caduti Malga Zonta 11","latitude":45.87594,"longitude":11.21833,"tags":["regionale"],"facebook":"443019653170642","phone":"+390464720410","c":2810},
+{"id":"osm-w73879491","name":"Osteria Coe","categoria":"Osteria","address":"Via Caduti Malga Zonta, 7","latitude":45.8763,"longitude":11.21781,"tags":["regionale"],"instagramHandle":"osteria_coe","websiteURL":"http://www.osteriacoe.it","facebook":"154309024606113","phone":"+390464720384","c":2810},
+{"id":"ov-9cc49562e2bf4a1d","name":"Birrificio Due Valli","categoria":"Pub","address":"Via Ganna 7","latitude":45.80145,"longitude":11.23422,"instagramHandle":"due_valli","websiteURL":"http://birraduevalli.com/","phone":"+393463612527","c":3092},
+{"id":"ov-bfa076b14e5041de","name":"Trattoria Dalla Santa","categoria":"Osteria","address":"Via Piazza, 46","latitude":45.82405,"longitude":11.27228,"facebook":"145884188776910","phone":"+390445714223","c":3065},
+{"id":"osm-n1867092212","name":"Baita Coston","categoria":"Ristorante","address":"Via Villaggio Fiorentini","latitude":45.89534,"longitude":11.25704,"facebook":"215957955090287","phone":"+39336364010","c":3066}
+]

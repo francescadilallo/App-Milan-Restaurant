@@ -1,0 +1,9 @@
+[
+{"id":"osm-n5036859404","name":"Ristorante il Nido dell'Acquila","categoria":"Ristorante","latitude":39.95769,"longitude":9.44064,"websiteURL":"http://www.ilnidodellaquila.it/","c":7772},
+{"id":"osm-n6574583986","name":"Il Bosco","categoria":"Ristorante","latitude":39.94287,"longitude":9.49997,"c":7772},
+{"id":"osm-w273743555","name":"S'arvescidorgiu","categoria":"Ristorante","latitude":39.91977,"longitude":9.47495,"c":7751},
+{"id":"osm-n761139934","name":"Santa Barbara","categoria":"Ristorante","address":"Località parco Santa Barbara, SP27","latitude":39.94338,"longitude":9.49597,"tags":["italiana"],"instagramHandle":"bar_santabarbara","facebook":"195910824075860","phone":"+39078232520","c":7772},
+{"id":"osm-n10248827879","name":"L'altura Bar","categoria":"Caffè","address":"Strada Statale 389 Var Nuoro Lanusei Km 46+300","latitude":39.9714,"longitude":9.44301,"facebook":"150912208403248","c":7772},
+{"id":"ov-d6eca795e6b84342","name":"Panificio Orru' Maria Paola","categoria":"Panetteria","address":"Via Monte Olinie","latitude":39.96226,"longitude":9.46377,"facebook":"255776047781252","phone":"+393393306012","c":7772},
+{"id":"ov-d20657304f164c6b","name":"Bar e stazione di servizio l'Altura","categoria":"Bar","address":"ss 389 km 46,300","latitude":39.9845,"longitude":9.43382,"facebook":"251625829058591","phone":"+393890008588","c":7772}
+]

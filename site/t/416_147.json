@@ -1,0 +1,11 @@
+[
+{"id":"osm-n4430641816","name":"Il Tratturo","categoria":"Ristorante","address":"Contrada Stazione 98","latitude":41.64125,"longitude":14.76505,"facebook":"495635473955602","phone":"+39087452112","hours":["07:00-23:00","07:00-23:00","07:00-23:00","07:00-23:00","07:00-23:00","07:00-23:00","07:00-23:00"],"c":5737},
+{"id":"osm-n2724236374","name":"Sivilla","categoria":"Bar","latitude":41.61264,"longitude":14.71095,"c":5765},
+{"id":"osm-w266933666","name":"Panificio Petrella","categoria":"Panetteria","latitude":41.61545,"longitude":14.70894,"c":5765},
+{"id":"osm-w261211665","name":"La Quiete del Re","categoria":"Pub","address":"C.da Colle Melaino","latitude":41.63759,"longitude":14.71425,"facebook":"107527508261247","phone":"+393494658035","c":5765},
+{"id":"ov-5813938f29cb40f2","name":"Il Chiosco","categoria":"Bar","address":"Cda Colle Melaino","latitude":41.61343,"longitude":14.71122,"facebook":"1807284816265356","c":5765},
+{"id":"osm-n11155856826","name":"Bar \"La Piazzetta\"","categoria":"Caffè","address":"Piazza San Giovanni in Galdo 2","latitude":41.63477,"longitude":14.76609,"facebook":"928384387217060","phone":"+393890986467","c":5737},
+{"id":"osm-n876232969","name":"Bar Capocefalo","categoria":"Caffè","address":"Piazzale Donatori di Sangue 1","latitude":41.69631,"longitude":14.70269,"tags":["dehor"],"facebook":"373401546150463","phone":"+390874745430","c":5780},
+{"id":"ov-a5f73286cc81456c","name":"Il Pane di Matrice","categoria":"Panetteria","address":"Via Calvario, 55","latitude":41.61532,"longitude":14.70907,"instagramHandle":"ilpanedimatrice","websiteURL":"http://www.ilpanedimatrice.com/","facebook":"1620236538248663","phone":"+390874453228","c":5765},
+{"id":"osm-n11155841734","name":"Bar Centrale","categoria":"Pub","address":"Via Olmo San Bernardino 10","latitude":41.63403,"longitude":14.76618,"facebook":"634475410216792","phone":"+393394049188","c":5737}
+]

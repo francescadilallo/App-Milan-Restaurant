@@ -1,0 +1,16 @@
+[
+{"id":"osm-n3217075864","name":"Old Mill","categoria":"Caffè","latitude":39.99265,"longitude":9.07673,"tags":["dehor"],"hours":["07:00-24:00","07:00-24:00","07:00-24:00","07:00-24:00","07:00-24:00","07:00-24:00","07:00-24:00"],"c":7612},
+{"id":"ov-026a1e3d8cc34df2","name":"Blackout Caffè","categoria":"Caffè","address":"Corso Giovanni Mura Agus, 16","latitude":39.94525,"longitude":9.07205,"instagramHandle":"blackoutcaffe","websiteURL":"https://blackoutcaffe.it/","facebook":"112002134834631","phone":"+390782482060","c":7635,"hours":[null,"08:00-01:00","08:00-01:00","08:00-01:00","08:00-01:00","08:00-01:00","08:00-01:00"],"hoursFrom":"site"},
+{"id":"osm-n13287733201","name":"Central Pub","categoria":"Caffè","latitude":39.94499,"longitude":9.0721,"c":7635},
+{"id":"osm-n3217075261","name":"Da Pinna","categoria":"Caffè","latitude":39.992,"longitude":9.07648,"c":7612},
+{"id":"ov-db0eb23005bc43ef","name":"La Tartana Pizzeria","categoria":"Pizza","address":"Piazza Generale Incani, 4","latitude":39.94464,"longitude":9.07259,"phone":"+39070791789","c":7635},
+{"id":"ov-391383dff2974ce4","name":"Albachiara","categoria":"Pizza","address":"SS 128 Centrale Sarda","latitude":39.93986,"longitude":9.08514,"tags":["pizza"],"facebook":"222002131843687","phone":"+390784648008","c":7635},
+{"id":"ov-b784a1a75105450a","name":"L'Oasi Del Dolce","categoria":"Panetteria","address":"Via Antonio Gramsci, 10","latitude":39.99023,"longitude":9.07359,"facebook":"951229828306542","phone":"+39078465103","c":7612},
+{"id":"ov-f9408ff1542642ce","name":"Bar Peppe & Giulia","categoria":"Caffè","address":"Via C. Colombo","latitude":39.9452,"longitude":9.07272,"facebook":"503701799660030","phone":"+39078464231","c":7635},
+{"id":"ov-650e42ee7a644510","name":"Trattoria antichi sapori","categoria":"Osteria","address":"Via Guglielmo Marconi, 3","latitude":39.94555,"longitude":9.07296,"facebook":"1454163518175650","phone":"+393395625020","c":7635},
+{"id":"ov-41ed9f238cb54758","name":"Bar Spagna '82","categoria":"Bar","address":"Via Regina Elena, 3","latitude":39.99261,"longitude":9.07677,"facebook":"1796458397083661","phone":"+39078465077","c":7612},
+{"id":"ov-43d54dbdbacb4d68","name":"Bar Caffè Chighini di Marco Antonio","categoria":"Ristorante","address":"Via Roma 85","latitude":39.94606,"longitude":9.0737,"phone":"+390784648022","c":7635},
+{"id":"osm-w981625833","name":"Ristorante Pizzeria Al Vecchio Mulino","categoria":"Pizza","address":"Via Santa Maria 4","latitude":39.99271,"longitude":9.07686,"tags":["italiana","regionale","pizza","senza glutine"],"facebook":"pizzeriaatzara","phone":"+39078465400","c":7612},
+{"id":"osm-n3217067230","name":"La Piazzetta","categoria":"Caffè","address":"Via Vittorio Emanuele, 18","latitude":39.99131,"longitude":9.07658,"facebook":"429696007151871","phone":"+393491746924","c":7612},
+{"id":"ov-bf140cfa1f3a4c7d","name":"Sa Pintadera","categoria":"Bar","address":"Via Vittorio Emanuele, 20","latitude":39.99577,"longitude":9.07798,"facebook":"398388720225854","c":7612}
+]

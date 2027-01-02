@@ -1,0 +1,16 @@
+[
+{"id":"ov-20c359f8a4c24bde","name":"La Pinetina","categoria":"Ristorante","address":"Contrada Pinta, 1","latitude":37.80243,"longitude":14.10649,"tags":["italiana"],"facebook":"1033283010023144","phone":"+393294008986","c":6597},
+{"id":"osm-n3444751203","name":"I Quacinara - Cucina Madonita","categoria":"Ristorante","address":"Contrada Quacinara Snc","latitude":37.82021,"longitude":14.15808,"tags":["regionale"],"facebook":"103363156395594","c":6579},
+{"id":"ov-38cc99bdcfd748d4","name":"I Quacinara","categoria":"Ristorante","address":"Contrada Quacinara Snc","latitude":37.821,"longitude":14.1615,"facebook":"103363156395594","c":6579},
+{"id":"ov-73e9fade15504f83","name":"Delizie di Grano","categoria":"Panetteria","address":"Via Francesco Morvillo","latitude":37.86696,"longitude":14.15474,"websiteURL":"https://deliziedigrano.com/","facebook":"485732738246711","phone":"+393298852855","c":6579},
+{"id":"ov-31ca74f0b7614c84","name":"Yerax","categoria":"Ristorante","address":"Via Greci, 16","latitude":37.85683,"longitude":14.15393,"websiteURL":"http://www.yerax.it/","facebook":"554031304786989","phone":"+393398815530","c":6579},
+{"id":"ov-af9c3ec02df74496","name":"Bar Pasticceria Marramà","categoria":"Pasticceria","address":"Via Madonna della Neve, 5","latitude":37.80083,"longitude":14.10582,"facebook":"526029034114987","phone":"+393334906445","c":6597},
+{"id":"osm-n11085727096","name":"Rifugio dell'Aquila","categoria":"Pizza","address":"Via Nazionale","latitude":37.85478,"longitude":14.15031,"tags":["regionale","pizza","italiana","pasta","dehor","accessibile"],"facebook":"164637124107175","phone":"+393335228312","c":6579},
+{"id":"ov-34f47f4f486c4366","name":"Alla Vucciria","categoria":"Pub","address":"Via Vittorio Emanuele, 45","latitude":37.85661,"longitude":14.15363,"facebook":"1892165931068032","phone":"+390921580072","c":6579},
+{"id":"ov-9435ad28aed24b3a","name":"La Perla Del Borgo","categoria":"Ristorante","address":"Via dell'Agrifoglio","latitude":37.86839,"longitude":14.15446,"tags":["italiana"],"facebook":"116451381456428","phone":"+393757343801","c":6579},
+{"id":"ov-d63d8f0faa064a33","name":"Avenue's Bar","categoria":"Bar","address":"Viale Parco delle Madonie","latitude":37.85165,"longitude":14.15285,"phone":"+390921643240","c":6579},
+{"id":"ov-3a3cc31f616b4019","name":"Pit Stop Bar","categoria":"Bar","address":"Viale del Parco delle Madonie, 33","latitude":37.85752,"longitude":14.15347,"facebook":"2182939675359066","c":6579},
+{"id":"ov-b61642a4adf741b3","name":"Bar Al Bevaio","categoria":"Bar","address":"Viale del Parco delle Madonie, 44","latitude":37.85501,"longitude":14.15386,"facebook":"1676401002621802","phone":"+390921643240","c":6579},
+{"id":"ov-52940dce1c1e419e","name":"PinetaResort Petralia Sottana","categoria":"Ristorante","address":"pineta comunale","latitude":37.80259,"longitude":14.10628,"websiteURL":"http://www.pinetaresort.it/","facebook":"970582439671553","phone":"+393285876813","c":6597},
+{"id":"osm-n4791419623","name":"bar al bevaio","categoria":"Pizza","address":"viale parco delle Madonie","latitude":37.85146,"longitude":14.15279,"tags":["caffetteria","donut","breakfast","deli","pizza","tea"],"facebook":"1676401002621802","phone":"+390921643240","c":6579}
+]

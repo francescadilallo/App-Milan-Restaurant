@@ -1,0 +1,21 @@
+[
+{"id":"osm-n3632586034","name":"Bar Gli Archi","categoria":"Bar","latitude":41.49634,"longitude":14.35165,"tags":["dehor"],"instagramHandle":"bar_gliarchi","c":6998},
+{"id":"osm-n3632587501","name":"Forno Masucci","categoria":"Panetteria","latitude":41.49627,"longitude":14.35173,"c":6998},
+{"id":"osm-n3632930919","name":"Flores Caffé","categoria":"Bar","latitude":41.494,"longitude":14.35076,"tags":["dehor"],"c":6998},
+{"id":"osm-n3632943263","name":"Bar Centrale","categoria":"Bar","latitude":41.4928,"longitude":14.34942,"tags":["dehor"],"c":6998},
+{"id":"osm-w193311017","name":"La tana del lupo","categoria":"Caffè","latitude":41.46152,"longitude":14.38907,"c":5798},
+{"id":"osm-w195543371","name":"Campo di Ciello","categoria":"Bar","latitude":41.49986,"longitude":14.38511,"phone":"3474308191","c":6998},
+{"id":"osm-w358875706","name":"Rifugio Valle Piana","categoria":"Ristorante","latitude":41.48592,"longitude":14.31819,"phone":"+3908651813010","c":6998},
+{"id":"osm-w711495419","name":"colle del Caprio","categoria":"Bar","latitude":41.44937,"longitude":14.37909,"facebook":"104218221388697","c":5798},
+{"id":"osm-w777228122","name":"Ristorante da Carmela","categoria":"Ristorante","latitude":41.40786,"longitude":14.39019,"tags":["regionale"],"phone":"+393334147720","c":4949},
+{"id":"osm-w956050666","name":"La Rocca","categoria":"Bar","latitude":41.49472,"longitude":14.34436,"tags":["panini","regionale"],"c":6998},
+{"id":"osm-w1501965764","name":"Agriturismo Enoteca La Curea","categoria":"Vineria","address":"Cont Curea","latitude":41.49584,"longitude":14.37531,"facebook":"100044946995492","phone":"+393400868596","c":6998},
+{"id":"ov-de83b487c5224c4f","name":"Rifugio Valle Piana - Roccamandolfi","categoria":"Ristorante","address":"Contrada Valle Piana","latitude":41.49503,"longitude":14.3521,"facebook":"921355257722438","phone":"+3908651813010","c":6998},
+{"id":"osm-w280403158","name":"Il Rifugio Dei Briganti","categoria":"Ristorante","address":"Guado la Melfa","latitude":41.47663,"longitude":14.32309,"tags":["regionale"],"facebook":"102592102532047","phone":"+393200360213","c":6998},
+{"id":"ov-a3fca6d1637a4fbd","name":"Il Rifugio Dei Briganti","categoria":"Bar","address":"Guado la Melfa","latitude":41.49503,"longitude":14.3521,"facebook":"102592102532047","phone":"+393200360213","c":6998},
+{"id":"osm-n11093291988","name":"Il Giardino Segreto","categoria":"Ristorante","address":"Loc.le Secine, via rava la noce, 7","latitude":41.45041,"longitude":14.31005,"facebook":"noiosti","phone":"+393494527431","c":4917},
+{"id":"osm-n13749467059","name":"Casale Maginulfo","categoria":"Ristorante","address":"Strada Provinciale Volturno Pentrica","latitude":41.4964,"longitude":14.35294,"websiteURL":"https://www.casalemaginulfo.com/","facebook":"casalemaginulfo","phone":"0865814521","c":6998},
+{"id":"ov-4cc82649a05c4da4","name":"Rifugio Oasi Le Pianelle","categoria":"Ristorante","address":"Strada provinciale campitello matese","latitude":41.46236,"longitude":14.3954,"facebook":"916893228481470","phone":"+393386319913","c":5798},
+{"id":"osm-n13749492619","name":"Topolino","categoria":"Pizza","address":"Via Castelluccio","latitude":41.49688,"longitude":14.3545,"tags":["pizza"],"phone":"3899225368","c":6998},
+{"id":"osm-w505633883","name":"agriturismo addo Zi Luigino","categoria":"Ristorante","address":"località Raspato-Campobraca a 4 km dal Lago Matese","latitude":41.40191,"longitude":14.36219,"facebook":"114533865840340","phone":"+3908231608016","c":4949}
+]

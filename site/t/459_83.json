@@ -1,0 +1,19 @@
+[
+{"id":"osm-n8375778207","name":"Circulin","categoria":"Caffè","latitude":45.90685,"longitude":8.32685,"c":7404},
+{"id":"osm-n8380208695","name":"Circolo Operaio Luzzognese","categoria":"Caffè","latitude":45.91464,"longitude":8.345,"c":7404},
+{"id":"osm-w313424166","name":"Locanda Alpe Quaggione","categoria":"Ristorante","address":"1","latitude":45.9091,"longitude":8.38766,"tags":["dehor"],"phone":"+390323861970","c":7368},
+{"id":"ov-68dd758908544a08","name":"Osteria Bros'","categoria":"Osteria","address":"Frazione Migiandone 81","latitude":45.98283,"longitude":8.38423,"phone":"+390323837436","c":7387},
+{"id":"osm-n7029067751","name":"Ristorante - Braceria - Pizzeria Sottosale","categoria":"Pizza","address":"Piazza Municipio 4","latitude":45.99627,"longitude":8.37151,"c":7393},
+{"id":"osm-n8375732255","name":"Ristorante Da Libero","categoria":"Ristorante","address":"Salita Beltrami 7","latitude":45.90546,"longitude":8.33246,"phone":"+39032387123","c":7404},
+{"id":"osm-w311955750","name":"Hostaria Funicolare","categoria":"Ristorante","address":"Via Case Sparse 7","latitude":45.90311,"longitude":8.36559,"facebook":"204536246269801","phone":"+39032362083","c":7374},
+{"id":"osm-n9355992707","name":"Il Birrificio di Anzola","categoria":"Pub","address":"Via Fratelli Borghini","latitude":45.9893,"longitude":8.34327,"facebook":"201009763257818","phone":"+39032383031","c":7341},
+{"id":"osm-n2663543784","name":"le Griffon","categoria":"Caffè","address":"Via Monte Rosa 9","latitude":45.9962,"longitude":8.37099,"tags":["panini","regionale","dehor"],"facebook":"2247626468859177","phone":"+39032480261","c":7393},
+{"id":"osm-n7028215067","name":"Electrobar","categoria":"Caffè","address":"Via Nazionale","latitude":45.99501,"longitude":8.36903,"tags":["dehor"],"phone":"+390324840880","c":7393},
+{"id":"osm-n7280144820","name":"Trattoria Asprimonti","categoria":"Osteria","address":"Via Repubblica dell'Ossola 5","latitude":45.99522,"longitude":8.39592,"phone":"+390323880105","c":7380},
+{"id":"osm-n5776966652","name":"Il Gatto e la Volpe","categoria":"Bar","address":"Via Roma 8","latitude":45.90868,"longitude":8.34563,"facebook":"1658103567771609","phone":"+39032387025","c":7404},
+{"id":"osm-n9358624486","name":"Circolo Operaio ARCI","categoria":"Caffè","address":"Via San Giuseppe 18","latitude":45.99071,"longitude":8.3084,"tags":["dehor"],"phone":"+39032486193","c":7390},
+{"id":"ov-b142faab93304c73","name":"Bar Pizzeria Barlafuse Anzola D'Ossola","categoria":"Pizza","address":"Via Traversa, 1","latitude":45.98916,"longitude":8.344,"tags":["pizza"],"facebook":"1852955728059482","phone":"+393493716528","c":7341},
+{"id":"ov-ce854eefef884f21","name":"Gout de Bouchon","categoria":"Pub","address":"Via dei Martiri, 52","latitude":45.98922,"longitude":8.34492,"facebook":"2025543667748356","phone":"+393936129307","c":7341},
+{"id":"ov-0b147de531504c72","name":"Cerutti Inox","categoria":"Ristorante","address":"Via della Resistenza, 10","latitude":45.99646,"longitude":8.37999,"websiteURL":"https://www.metro.it/marketplace/product/15e78f20-7a9e-4d01-a6da-6aeaad484349?fromSimilarProducts=1","facebook":"578621532313442","phone":"+393751315500","c":7393},
+{"id":"ov-6c6fbee35db0438e","name":"Promassiola","categoria":"Ristorante","address":"via martiri","latitude":45.91204,"longitude":8.32049,"facebook":"427522200757568","phone":"+39032387122","c":7379}
+]

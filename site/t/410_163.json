@@ -1,0 +1,10 @@
+[
+{"id":"ov-397bfda9785f416e","name":"Masseria San Giuseppe","categoria":"Ristorante","latitude":41.09462,"longitude":16.32966,"facebook":"324095581052690","c":5889},
+{"id":"ov-4499da90fdf44ff4","name":"San Giuseppe agriturismo e circolo ippico","categoria":"Ristorante","address":"Contrada San Giuseppe, 50","latitude":41.08809,"longitude":16.31942,"tags":["italiana"],"facebook":"1613678818850314","phone":"+393386153813","c":5889},
+{"id":"ov-f3cfb1e08f2a49a6","name":"Agriturismo San Giuseppe","categoria":"Ristorante","address":"Sp234, 40","latitude":41.09462,"longitude":16.3298,"tags":["italiana"],"facebook":"657296971389959","phone":"+393386153813","c":5889},
+{"id":"ov-a737f11489a641fa","name":"Villa Bianca","categoria":"Ristorante","address":"Strada Est. Monte Cotugno, 9","latitude":41.09642,"longitude":16.38165,"phone":"+393895150328","c":5889},
+{"id":"ov-99919cc5fa6b4534","name":"Francesco Martucci Pizza Farm - Posta Mangieri","categoria":"Pizza","address":"Strada Esterna Piede Piccolo, 7","latitude":41.09486,"longitude":16.34575,"tags":["pizza"],"websiteURL":"http://www.pizzeriaimasanielli.it/","facebook":"101755734906258","c":5889},
+{"id":"osm-n13076243728","name":"Posta Mangieri","categoria":"Ristorante","address":"Strada Esterna Piede Piccolo, Km. 7/41","latitude":41.04995,"longitude":16.31441,"tags":["regionale","dehor","asporto","accessibile"],"instagramHandle":"postamangieri","websiteURL":"https://agriturismopostamangieri.com","facebook":"postamangieri","phone":"+390802149988","c":5889},
+{"id":"osm-n4124964602","name":"Torre Sansanello","categoria":"Ristorante","address":"Strada Esterna Piede Piccolo,17","latitude":41.07802,"longitude":16.32978,"instagramHandle":"borgosansanello","websiteURL":"https://www.torresansanello.com/","facebook":"135639733212267","phone":"+393495603828","c":5889},
+{"id":"ov-b602e062c68842ac","name":"L'Escargot","categoria":"Ristorante","address":"Via San Magno, Km 6,400","latitude":41.06921,"longitude":16.36801,"tags":["italiana"],"websiteURL":"http://www.ristoranteescargot.it/","facebook":"1547587472197201","phone":"+393476441313","c":5889}
+]

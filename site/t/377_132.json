@@ -1,0 +1,15 @@
+[
+{"id":"ov-c216f9731b8b4147","name":"Underleap","categoria":"Ristorante","latitude":37.7204,"longitude":13.25954,"facebook":"1449237048478514","phone":"+390918486242","c":6552},
+{"id":"ov-b90f7efffeb34449","name":"Bar Sunlight","categoria":"Bar","address":"Bisacquino, Sicilia, Italia","latitude":37.70069,"longitude":13.26176,"facebook":"104434677967750","c":6552},
+{"id":"ov-0f8e6780a45f4a6b","name":"Giardinello Ristorante Pizzeria","categoria":"Pizza","address":"Contrada Giardinello SNC, 90034 Corleone, Sicilia, Italia","latitude":37.75941,"longitude":13.29825,"facebook":"1590857787630823","phone":"+393385922425","c":6576},
+{"id":"ov-8755bce5c2994b3b","name":"Caffe Prezioso","categoria":"Caffè","address":"Piazza Triona","latitude":37.70534,"longitude":13.25857,"websiteURL":"https://caffeprezioso.wordpress.com/","facebook":"106038495055788","phone":"+390916537076","c":6552},
+{"id":"ov-a20833af89184a3a","name":"Giordano Food","categoria":"Ristorante","address":"Via Antonio Gramsci, 32","latitude":37.75245,"longitude":13.26834,"tags":["italiana"],"facebook":"509909645797504","phone":"+393669934415","c":6560},
+{"id":"ov-d666d1d012e34a7c","name":"Pizza in corso","categoria":"Pizza","address":"Via Decano Don Calogero Di Vincenti, 3","latitude":37.70277,"longitude":13.25896,"tags":["pizza"],"facebook":"247374802076576","phone":"+393312354613","c":6552},
+{"id":"ov-d5cff07aeaf04862","name":"Antonella Di Maria Torte & Design","categoria":"Pasticceria","address":"Via Decano Don Calogero di Vincenti 6","latitude":37.70265,"longitude":13.25888,"instagramHandle":"antonelladimariatortedesign","websiteURL":"http://www.antonelladimaria.it/","phone":"+393356063060","c":6552},
+{"id":"ov-85423127ac214158","name":"Passio","categoria":"Pub","address":"Via Decano Don Calogero di Vincenti 60","latitude":37.70141,"longitude":13.26,"phone":"+393381652469","c":6552},
+{"id":"ov-959d0aa56d2a41aa","name":"Walk Bar","categoria":"Cocktail Bar","address":"Via Decano Don Calogero di Vincenti, 74","latitude":37.70152,"longitude":13.26194,"facebook":"1639587672988270","phone":"+390918352900","c":6552},
+{"id":"ov-a23780ef5c8c4233","name":"Country Pub Pub-Pizzeria","categoria":"Pizza","address":"Via Frank Capra","latitude":37.70575,"longitude":13.25924,"facebook":"1573531689576721","phone":"+393802607894","c":6552},
+{"id":"ov-dc1039060fee4af4","name":"Country Pub Bisacquino","categoria":"Pizza","address":"Viale Frank Capra","latitude":37.71162,"longitude":13.25886,"tags":["pizza"],"facebook":"1573531689576721","phone":"+393802607894","c":6552},
+{"id":"osm-n11217677255","name":"Guarino Francesco","categoria":"Panetteria","address":"Viale Ventiquattro Maggio 27","latitude":37.70335,"longitude":13.2602,"c":6552},
+{"id":"ov-18693959575643bd","name":"Agriturismo RIdocco","categoria":"Ristorante","address":"contrada Ridocco. s.s, 188c/km 15,500","latitude":37.77998,"longitude":13.26975,"tags":["italiana"],"websiteURL":"http://www.ridocco.com/","facebook":"122456402084","phone":"+393491527971","c":6560}
+]

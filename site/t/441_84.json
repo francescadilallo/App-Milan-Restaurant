@@ -1,0 +1,12 @@
+[
+{"id":"osm-n13770176607","name":"Bar Bagni Nuova","categoria":"Bar","latitude":44.18126,"longitude":8.40417,"c":1200},
+{"id":"osm-n2293582622","name":"Al Fico Bianco","categoria":"Ristorante","latitude":44.18189,"longitude":8.40187,"tags":["italiana"],"c":1200},
+{"id":"ov-ce82cc3a39d14751","name":"Spiaggia del Malpasso","categoria":"Bar","latitude":44.18785,"longitude":8.40992,"websiteURL":"http://it.wikipedia.org/wiki/Varigotti","facebook":"206187266065615","phone":"+393319064172","c":1200},
+{"id":"ov-75d952761dd644b2","name":"Bagni Sci Nautico","categoria":"Ristorante","address":"Lungomare Brignole","latitude":44.19988,"longitude":8.41733,"facebook":"440976429660295","phone":"+393515526601","c":1213},
+{"id":"ov-d14920b6baf540e3","name":"Bagni Conchiglia d'Oro Varigotti beach restaurant","categoria":"Ristorante","address":"Strada Statale 1","latitude":44.1817,"longitude":8.40005,"facebook":"102185951287693","phone":"+393500312741","c":1200},
+{"id":"osm-n1488595361","name":"Al Saraceno","categoria":"Ristorante","address":"Via del Capo 2","latitude":44.18199,"longitude":8.40154,"phone":"+390196988182","c":1200},
+{"id":"osm-n1711610695","name":"La Gelateria Yogurt","categoria":"Gelateria","address":"Via del Capo 2a","latitude":44.18189,"longitude":8.40178,"facebook":"479483412080035","c":1200},
+{"id":"osm-n2293749678","name":"Lilo","categoria":"Ristorante","address":"Via del Capo 39","latitude":44.18171,"longitude":8.40335,"tags":["italiana","dehor"],"instagramHandle":"lilo_bar_ristorante_varigotti","phone":"+39019698085","c":1200},
+{"id":"osm-n12002236360","name":"Focaccia e Caffè","categoria":"Caffè","address":"Via del Capo 8","latitude":44.18185,"longitude":8.40216,"facebook":"233397693532842","phone":"+393347011868","c":1200},
+{"id":"osm-n13770176606","name":"Bar H del MoLo","categoria":"Bar","address":"Vico Barbarea","latitude":44.18135,"longitude":8.40437,"facebook":"246036055437355","phone":"+393275854051","c":1200}
+]

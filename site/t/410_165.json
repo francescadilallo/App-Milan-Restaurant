@@ -1,0 +1,11 @@
+[
+{"id":"osm-n2449191588","name":"Al-Gino-87","categoria":"Pizza","latitude":41.05026,"longitude":16.5623,"tags":["pizza"],"phone":"+393270544417","c":5881},
+{"id":"osm-n4110797395","name":"Park Hotel Elizabeth","categoria":"Ristorante","latitude":41.03108,"longitude":16.53831,"c":5881},
+{"id":"ov-0f785eba40784925","name":"Agriturismo bella Veduta","categoria":"Ristorante","address":"41, 0140700, 16, 5396860","latitude":41.01418,"longitude":16.53968,"facebook":"326950254368691","phone":"+393396833808","c":5881},
+{"id":"ov-9a74d2ad25414f7f","name":"Donna Nora Agriturismo Masseria","categoria":"Ristorante","address":"41.054525, 16.605915","latitude":41.0667,"longitude":16.6,"websiteURL":"http://www.masseriadonnanora.it/index.html","facebook":"1046818401998645","phone":"+393273174503","c":5881},
+{"id":"ov-67820cd6267f4225","name":"Dolce Equilibrio","categoria":"Panetteria","address":"Piazza Roma, 27","latitude":41.05028,"longitude":16.56218,"facebook":"336696179832244","phone":"+393890421063","c":5881},
+{"id":"ov-ef26792459b64de5","name":"Pizzeria ares","categoria":"Pizza","address":"Piazza Roma, 30","latitude":41.04986,"longitude":16.56207,"tags":["pizza"],"websiteURL":"https://www.leggimenu.it/menu/arespizzeria?v=855212","facebook":"457483920966189","phone":"+393337348481","c":5881},
+{"id":"ov-f1707d0304de40fe","name":"Ristorante Villa De Napoli","categoria":"Ristorante","address":"Sp22","latitude":41.08086,"longitude":16.56048,"tags":["italiana"],"facebook":"198843910179808","phone":"+393477763018","c":5910},
+{"id":"ov-35a63d452b0e434c","name":"Pizzeria Dal Torinese","categoria":"Pizza","address":"Via Mazzini, 11","latitude":41.05181,"longitude":16.56107,"tags":["pizza"],"facebook":"770274906645777","phone":"+393420182550","c":5881},
+{"id":"ov-82d1f2cbc3f54e8c","name":"Pizzeria Vesuvio","categoria":"Pizza","address":"Via Tommaso Traetta 46","latitude":41.05102,"longitude":16.56494,"tags":["pizza"],"phone":"+393662563361","c":5881}
+]

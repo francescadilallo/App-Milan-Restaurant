@@ -1,0 +1,17 @@
+[
+{"id":"osm-n5427067532","name":"Villa Fortugno","categoria":"Ristorante","latitude":36.89287,"longitude":14.68512,"c":6884},
+{"id":"osm-w276752005","name":"Bon","categoria":"Ristorante","latitude":36.88867,"longitude":14.69301,"c":6884},
+{"id":"osm-w284765334","name":"Pit Stop Cimillà","categoria":"Caffè","latitude":36.8859,"longitude":14.68541,"c":6884},
+{"id":"osm-n10981357177","name":"Gramole","categoria":"Ristorante","address":"C.da Gisolfo, SP81 Km 7, 4","latitude":36.83763,"longitude":14.64158,"instagramHandle":"tenutachiaramonte","websiteURL":"https://www.tenutachiaramonte.com/le-gramole/","facebook":"2245058109073595","phone":"+3909321680001","c":6884},
+{"id":"ov-d7c5b02a39614259","name":"Balcone Mediterraneo Agriturismo","categoria":"Ristorante","address":"Contrada Monsovile - Ficazza","latitude":36.82707,"longitude":14.62293,"facebook":"284168631426981","phone":"+390932664046","c":6884},
+{"id":"osm-w1104488207","name":"Country West Argentinian Steak House","categoria":"Ristorante","address":"SP. 25 Km. 11,700 Ragusa","latitude":36.83925,"longitude":14.6049,"phone":"+393711659398","c":6884},
+{"id":"ov-0ff97148b1b5405a","name":"Pop Caffe","categoria":"Caffè","address":"Simfed Srl - Zona Ind.le III Fase, Viale 24 n.5 – – ITALY","latitude":36.88647,"longitude":14.69471,"instagramHandle":"popcaffe_","websiteURL":"https://www.popcaffe.it/","facebook":"1440373472765555","phone":"+390932990915","c":6884},
+{"id":"ov-38e63dd99f824b3d","name":"Azienda Agrituristica Monsovile","categoria":"Ristorante","address":"Sp37","latitude":36.82539,"longitude":14.63385,"facebook":"362923853904852","phone":"+390932664051","c":6884},
+{"id":"ov-9fa472e221704d0e","name":"I Cortili - Bistrot del Poggio","categoria":"Ristorante","address":"Strada Provinciale 25 Ragusa, Km 5\\u002F7","latitude":36.86922,"longitude":14.65785,"instagramHandle":"poggiodelsolehotel","websiteURL":"https://www.icortilidelpoggio.it","phone":"+393400758158","c":6884},
+{"id":"ov-98ba9c2898f34c54","name":"Villa Fortugno","categoria":"Ristorante","address":"Strada Provinciale Marina di Ragusa Km 4","latitude":36.88329,"longitude":14.68261,"websiteURL":"http://www.villafortugno.it","phone":"+390932667134","c":6884},
+{"id":"ov-94795359b8ee4e96","name":"La Palazzola Country West Saloon","categoria":"Ristorante","address":"Strada Provinciale, 24","latitude":36.83934,"longitude":14.60504,"tags":["carne"],"websiteURL":"http://ristorante-argentino.com/","facebook":"2018393861708509","phone":"+393711659398","c":6884},
+{"id":"ov-4e18e2ed9d1e4768","name":"25 Cafè","categoria":"Bar","address":"Strada provinciale Ragusa-Marina di Ragusa km 2,550","latitude":36.88822,"longitude":14.69393,"facebook":"108460425083977","phone":"+393804747211","c":6884},
+{"id":"ov-6c7152059c204570","name":"I Cortili Bistrot del Poggio","categoria":"Ristorante","address":"Via Paestum, 25","latitude":36.89194,"longitude":14.69603,"tags":["griglia"],"instagramHandle":"poggiodelsolehotel","websiteURL":"https://www.icortilidelpoggio.it/","facebook":"105737451168663","phone":"+393400758158","c":6884},
+{"id":"ov-b9c1a04f965541f2","name":"Boscarino Cucine","categoria":"Ristorante","address":"Zona Industriale Terza Fase, Viale 16, n. 9","latitude":36.89153,"longitude":14.69339,"tags":["italiana"],"facebook":"106094110773033","phone":"+390932667903","c":6884},
+{"id":"ov-7bc18ec9a1fc41e9","name":"agriturismo Tumino","categoria":"Ristorante","address":"c.da cinque vie (gilestra)","latitude":36.88129,"longitude":14.62546,"facebook":"261721350357901","phone":"+393339811007","c":6884}
+]

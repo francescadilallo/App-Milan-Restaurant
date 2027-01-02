@@ -1,0 +1,9 @@
+[
+{"id":"osm-n14088321314","name":"Agriturismo Parlongo","categoria":"Ristorante","latitude":46.55032,"longitude":12.33806,"hours":["09:30-17:30","09:30-17:30","09:30-17:30","09:30-17:30","09:30-17:30","09:30-17:30","09:30-17:30"],"c":3139},
+{"id":"ov-18686c1a6aa64656","name":"Corte's Ranch Azienda Agrituristica","categoria":"Ristorante","address":"Loc.Palus San Marco","latitude":46.54224,"longitude":12.31181,"websiteURL":"http://www.cortesranch.com","c":3139},
+{"id":"ov-71f5877eee5f4b37","name":"Rifugio La Zopa","categoria":"Ristorante","address":"Località Malon","latitude":46.54693,"longitude":12.3884,"websiteURL":"http://www.lazopa.com/","facebook":"173921149143080","phone":"+393476184780","c":3139},
+{"id":"ov-9073eb7bcd7e459e","name":"Agriturismo Tre Cime di Lavaredo","categoria":"Ristorante","address":"Via Ligonto, 19","latitude":46.57436,"longitude":12.392,"phone":"+393894322676","c":3139},
+{"id":"ov-e00a4642a7724726","name":"Ristorante Chalet La Rotonda","categoria":"Ristorante","address":"Via Val da Rin 3","latitude":46.56614,"longitude":12.39722,"phone":"+39043597038","c":3139},
+{"id":"ov-1381c0a3039d4b19","name":"Albergo Ristorante al Mughetto","categoria":"Ristorante","address":"Via Valle Ansiei, 62","latitude":46.54207,"longitude":12.31193,"websiteURL":"http://www.albergomughetto.it/","facebook":"451671718234635","phone":"+390435497031","c":3139},
+{"id":"ov-4d6c38ae355d4490","name":"Agriturismo Fattoria Bombassei","categoria":"Ristorante","address":"Via Valle Ansiei, 7","latitude":46.55255,"longitude":12.33432,"facebook":"1382120892045674","phone":"+390435340503","c":3139}
+]

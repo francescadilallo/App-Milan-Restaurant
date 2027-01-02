@@ -1,0 +1,22 @@
+[
+{"id":"ov-34c370c6974a4616","name":"Hortus Natural Living","categoria":"Ristorante","address":"Vocabolo San Valentino, 06059 Todi PG, Italia","latitude":42.82315,"longitude":12.3923,"instagramHandle":"hortus_natural_living","websiteURL":"http://www.hortustodi.it/","facebook":"108564335259406","phone":"+393464928732","c":4455,"hours":[null,"19:45-22:00","19:45-22:00","19:45-22:00","19:45-22:00","12:30-14:00,19:45-22:00","12:30-14:00"],"hoursFrom":"site"},
+{"id":"osm-n2302233541","name":"Planet Bar","categoria":"Bar","latitude":42.85596,"longitude":12.36843,"c":4423},
+{"id":"ov-3e2b7fd6c6ff423e","name":"Pasticceria Cerquiglini","categoria":"Pasticceria","latitude":42.89999,"longitude":12.3333,"facebook":"348865635233245","phone":"+390758749777","c":4430},
+{"id":"osm-n687511493","name":"Paola Fratini","categoria":"Caffè","address":"4","latitude":42.80947,"longitude":12.32489,"phone":"+390758749632","c":4432},
+{"id":"osm-w338420809","name":"Agriturismo Campo al Vento","categoria":"Ristorante","address":"61","latitude":42.83271,"longitude":12.32934,"tags":["*"],"c":4432},
+{"id":"ov-04c986601e34426f","name":"Autogrill Todi e IP benzina e Metano","categoria":"Ristorante","address":"E45, 06059","latitude":42.87915,"longitude":12.39514,"facebook":"150463511746069","phone":"+390758950038","c":4455},
+{"id":"ov-f6760735304d4657","name":"Il Grottino","categoria":"Ristorante","address":"Piazza Giuseppe Garibaldi 9","latitude":42.84001,"longitude":12.35166,"websiteURL":"https://ilgrottino.eatbu.com","phone":"+393347228565","c":4432},
+{"id":"osm-n13230197182","name":"Adagio","categoria":"Ristorante","address":"Piazza Teatro della Concordia 1","latitude":42.84087,"longitude":12.35209,"phone":"+390756217185","c":4432},
+{"id":"ov-05423a4366374949","name":"Caffè Centrale","categoria":"Caffè","address":"Piazza Vittorio Emanuele II, 9","latitude":42.84012,"longitude":12.35245,"facebook":"109721935391108","phone":"+390756218938","c":4432},
+{"id":"osm-n13033519492","name":"Bar Dell'Angolo","categoria":"Caffè","address":"Sp383, 269","latitude":42.87119,"longitude":12.39416,"facebook":"148430115367815","phone":"+393394520264","c":4455},
+{"id":"ov-71ef9c7962114e78","name":"Ristorante Le Terrazze","categoria":"Ristorante","address":"Via 1 Maggio","latitude":42.84098,"longitude":12.37493,"facebook":"634301780241490","phone":"+393899993848","c":4432},
+{"id":"ov-d65d00c687f840a8","name":"Diamond Cafè","categoria":"Pizza","address":"Via 1 Maggio 3","latitude":42.84079,"longitude":12.37401,"tags":["pizza"],"phone":"+393407842922","c":4432},
+{"id":"osm-n4570800780","name":"Giardino estivo \"La Torraccia\"","categoria":"Bar","address":"Via Carosino","latitude":42.84099,"longitude":12.35324,"facebook":"176352885754752","phone":"+39335324030","c":4432},
+{"id":"osm-n2302258314","name":"Bar 2000","categoria":"Bar","address":"Via Circonvallazione, 19","latitude":42.85748,"longitude":12.36683,"facebook":"652882895176866","phone":"+390758745339","c":4423},
+{"id":"ov-d456613cf7134bdf","name":"Mastro Focaio","categoria":"Ristorante","address":"Via Roma, 14","latitude":42.85778,"longitude":12.36482,"facebook":"554700754884095","phone":"+393921919204","c":4423},
+{"id":"ov-d51cb3d7af044410","name":"Panificio Pasticceria Duemila","categoria":"Pasticceria","address":"Via Tuderte, 14","latitude":42.8566,"longitude":12.36817,"websiteURL":"https://img.italiaonline.it/0WO0N000000JieGWAS_Panificio%20pasticceria%202000%20logo.png","facebook":"105856825376264","phone":"+390758745344","c":4423},
+{"id":"ov-b0f61dde514046b9","name":"App Bar","categoria":"Bar","address":"Via Tuderte, 22 H","latitude":42.85578,"longitude":12.36839,"facebook":"109692773735761","phone":"+393487062896","c":4423},
+{"id":"ov-da9b3df91d1047ff","name":"Locanda di Campo Al Vento","categoria":"Ristorante","address":"Via le Fornaci","latitude":42.83789,"longitude":12.34807,"phone":"+393924949493","c":4432},
+{"id":"ov-b021d6339dca4ce0","name":"Agriturismo Biologico I Larghi","categoria":"Pizza","address":"Vocabolo I Larghi 52, Frazione Collelungo","latitude":42.86414,"longitude":12.31828,"tags":["pizza"],"websiteURL":"http://www.ilarghi.it/","facebook":"338573146228660","phone":"+390758743459","c":4492},
+{"id":"ov-a107c57052124119","name":"Agriturismo Agrincontri","categoria":"Ristorante","address":"www.agrincontri.com","latitude":42.80901,"longitude":12.32529,"facebook":"165545240145616","phone":"+390758749610","c":4432}
+]

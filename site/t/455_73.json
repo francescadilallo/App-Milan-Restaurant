@@ -1,0 +1,23 @@
+[
+{"id":"osm-n7900639885","name":"Agroturismo Pra-Su-Piaz","categoria":"Ristorante","address":"Cogne","latitude":45.57594,"longitude":7.33133,"websiteURL":"https://www.cogneturismo.it/","facebook":"235168597118993","phone":"+393407845339","hours":["12:00-16:00","12:00-16:00","12:00-16:00","12:00-16:00","12:00-16:00","12:00-16:00","12:00-16:00"],"c":1052},
+{"id":"osm-w129924215","name":"Bar du Village","categoria":"Bar","address":"Frazione Valnontey","latitude":45.58749,"longitude":7.34107,"hours":["09:00-18:00","09:00-18:00","09:00-18:00","09:00-18:00","09:00-18:00","09:00-18:00",null],"c":1052},
+{"id":"osm-n11196283838","name":"Bar cascate","categoria":"Ristorante","latitude":45.59432,"longitude":7.39148,"tags":["dehor"],"c":1052},
+{"id":"osm-n12152388482","name":"L'Onorato ristoro","categoria":"Ristorante","latitude":45.59557,"longitude":7.39774,"phone":"+390165210881","c":1052},
+{"id":"osm-n1909898979","name":"Bar del Rifugio Vittorio Sella","categoria":"Bar","latitude":45.58009,"longitude":7.30398,"websiteURL":"https://www.rifugiosella.com/","phone":"+39016574310","c":1052},
+{"id":"osm-n2400501929","name":"Hotel Arolla","categoria":"Bar","latitude":45.59475,"longitude":7.39017,"c":1052},
+{"id":"osm-n9829093509","name":"Bar Ristorante Paradisia","categoria":"Ristorante","latitude":45.58598,"longitude":7.33974,"c":1052},
+{"id":"osm-w130075672","name":"Bar Montseuc","categoria":"Caffè","latitude":45.59601,"longitude":7.36117,"c":1052},
+{"id":"ov-252950ff6b074b03","name":"L'Onorato Ristoro","categoria":"Ristorante","address":"Bar Cascate, Frazione Lillaz, 83","latitude":45.59427,"longitude":7.39145,"facebook":"296407620232911","phone":"+390165210881","c":1052},
+{"id":"ov-e2fd6013e912431a","name":"Agriturismo Prasupiaz","categoria":"Ristorante","address":"Cogne","latitude":45.58336,"longitude":7.33791,"facebook":"235168597118993","c":1052},
+{"id":"osm-n11101832278","name":"La maison di gout","categoria":"Caffè","address":"Frazione Lillaz 33","latitude":45.5955,"longitude":7.39085,"tags":["regionale","dehor"],"websiteURL":"http://www.lamaisondugout.it/","phone":"+3901651845271","c":1052},
+{"id":"osm-n8960351017","name":"Gelateria Artigianale dolce natura","categoria":"Gelateria","address":"Frazione Lillaz 68","latitude":45.59433,"longitude":7.39055,"c":1052},
+{"id":"osm-n2400501571","name":"Ristorante Lou Tchappé","categoria":"Ristorante","address":"Frazione Lilliaz 126","latitude":45.59315,"longitude":7.39007,"instagramHandle":"ristorante_lou_tchappe","websiteURL":"https://www.loutchappe.it/","facebook":"125002827656175","phone":"+39016574379","c":1052},
+{"id":"osm-n1909860986","name":"Restaurant \"Valnontey\"","categoria":"Ristorante","address":"Frazione Valnontey","latitude":45.58669,"longitude":7.33932,"facebook":"179341712096823","phone":"+390165749692","c":1052},
+{"id":"osm-n1909860997","name":"Bar Lauson","categoria":"Bar","address":"Frazione Valnontey","latitude":45.58655,"longitude":7.34077,"facebook":"1428867300771255","phone":"+39016574188","c":1052},
+{"id":"osm-n1909860985","name":"Pizzeria \"Lou Talapen\"","categoria":"Pizza","address":"Frazione Valnontey 26","latitude":45.58689,"longitude":7.3409,"tags":["italiana"],"phone":"+390165749681","c":1052},
+{"id":"osm-n1909860979","name":"Bar \"La Clicca\"","categoria":"Bar","address":"Frazione Valnontey 31","latitude":45.58686,"longitude":7.34075,"websiteURL":"https://affittacamerelacli.wixsite.com/laclicca","facebook":"1691991641032011","phone":"+39016574157","c":1052},
+{"id":"ov-8b7066f3a91547ff","name":"La Ferme du Grand Paradis","categoria":"Ristorante","address":"Frazione Valnontey, 32","latitude":45.58527,"longitude":7.33911,"websiteURL":"https://lafermedugrandparadis.it/","facebook":"1723697511243158","phone":"+393482589500","c":1052},
+{"id":"osm-n2400501883","name":"Anaïs Bar","categoria":"Bar","address":"Frazione lillaz","latitude":45.59422,"longitude":7.3906,"facebook":"1718756051751712","phone":"+390165749232","hoursText":"Aug 01-31 Mo-Fr 08:00-18:00","c":1052},
+{"id":"ov-9f6ac017ddf442b7","name":"Ristorante Valnontey di Perret Paola","categoria":"Ristorante","address":"Località Valnontey 42","latitude":45.58608,"longitude":7.33955,"phone":"+390165749692","c":1052},
+{"id":"ov-1e73bb7d41864ad6","name":"Lauson","categoria":"Bar","address":"frazione valnontey","latitude":45.59472,"longitude":7.34779,"facebook":"583417251761481","phone":"+39016574188","c":1052}
+]

@@ -1,0 +1,16 @@
+[
+{"id":"osm-n6434518434","name":"Bar dei gemelli","categoria":"Bar","address":"Via A. Lincoln","latitude":37.75492,"longitude":13.01094,"hours":["05:45-23:00","05:45-23:00","05:45-23:00","05:45-23:00","05:45-23:00","05:45-23:00","05:45-23:00"],"c":6534},
+{"id":"ov-cde29fb67f464afd","name":"La Bella Caruana","categoria":"Bar","address":"C.da Dagala della Donna snc","latitude":37.76532,"longitude":13.03352,"facebook":"1653690221580664","phone":"+39092475402","c":6533},
+{"id":"ov-269e8cc69d6b42e0","name":"J Pub","categoria":"Pub","address":"P.za Elimo, 6","latitude":37.76233,"longitude":13.03461,"facebook":"2244931459107662","phone":"+393209281045","c":6533},
+{"id":"osm-w1298684533","name":"Coffee and Go","categoria":"Caffè","address":"SS624 km 51+370","latitude":37.79849,"longitude":13.0541,"facebook":"101762802009945","phone":"+393297439280","c":6533},
+{"id":"ov-8be78df3f03d4407","name":"Opuntia","categoria":"Ristorante","address":"Ss188","latitude":37.70065,"longitude":13.00204,"facebook":"2360181537344603","phone":"+393392717380","c":6770},
+{"id":"ov-0a2bfae6dcef4c20","name":"Pizza Express di Messina Maria","categoria":"Pizza","address":"Via Giovanni Boccaccio, 50","latitude":37.75552,"longitude":13.01099,"tags":["pizza"],"facebook":"536552373109680","phone":"+393396258685","c":6534},
+{"id":"osm-n5072467982","name":"Ristorante-Pizzeria #DoppioZero","categoria":"Pizza","address":"Via Giovanni Pascoli 45","latitude":37.75594,"longitude":13.01127,"c":6534},
+{"id":"ov-65e3fcdab2e24a5d","name":"Mamapè Pizzeria Trattoria","categoria":"Pizza","address":"Via Giuseppe Garibaldi, 8","latitude":37.76292,"longitude":13.03511,"tags":["italiana"],"facebook":"103669754733898","phone":"+393204653968","c":6533},
+{"id":"ov-ec035450c5c246c4","name":"le_delizie_bar_vella","categoria":"Bar","address":"Via P. Morso Naselli, 46","latitude":37.76289,"longitude":13.03243,"facebook":"109563217410481","phone":"+393338992742","c":6533},
+{"id":"ov-530440342b6e4223","name":"Panificio Augello","categoria":"Panetteria","address":"Via Principe Morso Naselli","latitude":37.76243,"longitude":13.03266,"facebook":"101030088915868","phone":"+393348037482","c":6533},
+{"id":"osm-n11398033575","name":"Caffè Degli Archi","categoria":"Bar","address":"Via Principe Morso Naselli 8","latitude":37.76226,"longitude":13.03338,"websiteURL":"https://www.tripadvisor.it/Restaurant_Review-g6819047-d10844957-Reviews-Caffe_Degli_Archi-Poggioreale_Province_of_Trapani_Sicily.html","facebook":"300761526771051","phone":"+393897903100","c":6533},
+{"id":"osm-n5072470247","name":"Central Bar","categoria":"Bar","address":"Via Puglia 1","latitude":37.75441,"longitude":13.01014,"facebook":"888772564480028","phone":"+39092475136","c":6534},
+{"id":"ov-9ab0ee29a2dc4b2a","name":"L'Officina della Pizza","categoria":"Pizza","address":"Via Tomasi di Lampedusa, 24","latitude":37.76237,"longitude":13.03302,"tags":["pizza"],"facebook":"268303757180620","phone":"+393286846679","c":6533},
+{"id":"ov-e213867bdf41442f","name":"Frantoio Dagala della Donna","categoria":"Ristorante","address":"contrada Dagala della Donna","latitude":37.76511,"longitude":13.04556,"facebook":"414307958766366","phone":"+393351259676","c":6533}
+]

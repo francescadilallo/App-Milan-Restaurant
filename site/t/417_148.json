@@ -1,0 +1,12 @@
+[
+{"id":"osm-n11207384237","name":"Il Casale di Clesilde","categoria":"Ristorante","latitude":41.79924,"longitude":14.80026,"phone":"+390874840243","c":5755},
+{"id":"osm-w251890132","name":"Villa Continelli","categoria":"Ristorante","latitude":41.74776,"longitude":14.84746,"c":5739},
+{"id":"ov-3b1141e14db84176","name":"Agriturismo Fontemazzocca","categoria":"Ristorante","address":"Contrada Macchia Puzzo, 1","latitude":41.72119,"longitude":14.86878,"tags":["italiana"],"facebook":"433696943414350","phone":"+390874841041","c":5739},
+{"id":"osm-n11155952305","name":"Bar Mabel","categoria":"Bar","address":"Corso Alcide De Gasperi 42","latitude":41.73444,"longitude":14.84569,"tags":["dehor"],"facebook":"443709212857948","phone":"+393276335704","c":5739},
+{"id":"osm-n11155943574","name":"Barcellona Café Kalena","categoria":"Caffè","address":"Corso Roma 24","latitude":41.74056,"longitude":14.84826,"facebook":"227769011313711","phone":"+393240892237","c":5739},
+{"id":"ov-48bc4a6d2f874101","name":"Bistrot corso Roma","categoria":"Ristorante","address":"Corso Roma, 32","latitude":41.74045,"longitude":14.84812,"facebook":"530965743741482","phone":"+393495742032","c":5739},
+{"id":"osm-n11155943575","name":"Roxy Bar","categoria":"Pub","address":"Corso Vittorio Emanuele Terzo 9","latitude":41.74118,"longitude":14.85036,"facebook":"1074397012575527","phone":"+390874841039","c":5739},
+{"id":"ov-dd93ce0474594961","name":"Ristorante Oasi","categoria":"Ristorante","address":"Sp65","latitude":41.71717,"longitude":14.82738,"facebook":"107646767782879","phone":"+390874846082","c":5784},
+{"id":"ov-937ed2caac74456b","name":"By Street","categoria":"Ristorante","address":"Via Alcide De Gasperi, 14/16","latitude":41.73778,"longitude":14.84606,"tags":["italiana"],"facebook":"192526794114565","phone":"+3908741951714","c":5739},
+{"id":"ov-b868f0e35e504b88","name":"Panificio San Michele di Lallitto Roberto - Pasticceria","categoria":"Pasticceria","address":"Via Scuole 1","latitude":41.73998,"longitude":14.84618,"phone":"+390874842135","c":5739}
+]

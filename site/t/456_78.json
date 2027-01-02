@@ -1,0 +1,20 @@
+[
+{"id":"osm-n11305460568","name":"Mansio 1695","categoria":"Ristorante","address":"65","latitude":45.61329,"longitude":7.80762,"tags":["regionale","italiana"],"websiteURL":"https://www.thefork.it/ristorante/osteria-mansio-1695-r579361","facebook":"319983088910293","phone":"+393714131458","hours":["12:00-23:00","12:00-23:00",null,"12:00-23:00","12:00-23:00","12:00-23:00","12:00-23:00"],"c":1079},
+{"id":"osm-n13095044401","name":"Le Petit Coin","categoria":"Caffè","address":"Via Roma 47","latitude":45.63263,"longitude":7.84445,"tags":["breakfast","caffetteria","donut","italiana","panini","tea"],"facebook":"729825330411404","phone":"+390125361469","hours":["05:30-22:00","05:30-22:00","05:30-22:00","05:30-22:00","05:30-22:00","05:30-22:00","06:00-22:00"],"c":1073},
+{"id":"osm-n10230983538","name":"C’era una volta - I biscotti di Wanda","categoria":"Pasticceria","latitude":45.64506,"longitude":7.84915,"instagramHandle":"biscottiwanda_._","websiteURL":"https://www.biscottisenzaglutine-aosta.it","c":1059},
+{"id":"osm-n4141060243","name":"L'elfo","categoria":"Caffè","latitude":45.68592,"longitude":7.85401,"c":1067},
+{"id":"osm-n5525725624","name":"L'étoile du Berger","categoria":"Ristorante","latitude":45.62199,"longitude":7.86301,"tags":["regionale"],"facebook":"letoileduberger.it","phone":"+393405206774","c":1073},
+{"id":"osm-w348561914","name":"Bar Ristoro Coumarial","categoria":"Ristorante","address":"Coumarial, 10","latitude":45.63997,"longitude":7.87744,"websiteURL":"http://www.montmars.it/","facebook":"coumarial","phone":"+393463764448","c":1059},
+{"id":"ov-b7442a95192c40e7","name":"Osteria Ca Du For","categoria":"Osteria","address":"Frazione Capoluogo","latitude":45.61371,"longitude":7.8086,"phone":"+390125809114","c":1079},
+{"id":"ov-18a4af702dfe4238","name":"Bar/ristorante Oropa","categoria":"Ristorante","address":"Frazione Capoluogo, 79","latitude":45.63226,"longitude":7.84411,"facebook":"278345585842440","phone":"+390125832105","c":1073},
+{"id":"osm-n13536946193","name":"Ristorante Bar Arquibus","categoria":"Pizza","address":"Frazione Tour D'Hereraz 31","latitude":45.6176,"longitude":7.81818,"tags":["pizza"],"phone":"+393514461603","c":1079},
+{"id":"ov-4d165e2315854461","name":"Italian Alps","categoria":"Ristorante","address":"Italy","latitude":45.62635,"longitude":7.8354,"tags":["italiana"],"facebook":"173073409545284","c":1073},
+{"id":"ov-1c40d71d2a764685","name":"Base Camp Bar & Pizza Restaurant","categoria":"Ristorante","address":"Località Capoluogo 1","latitude":45.61289,"longitude":7.80821,"phone":"+393450889353","c":1079},
+{"id":"osm-n3561510710","name":"Vea Bistrot","categoria":"Ristorante","address":"Località Capoluogo 13","latitude":45.61454,"longitude":7.80856,"phone":"+393519028129","c":1079},
+{"id":"ov-b1e2898f6e9342d1","name":"Osteria Mansio 1695","categoria":"Osteria","address":"Località Capoluogo, 65","latitude":45.61342,"longitude":7.81463,"tags":["italiana"],"phone":"+393714131458","c":1079},
+{"id":"ov-d9dfe8de9d384cf9","name":"Vista Bistrot","categoria":"Ristorante","address":"Località Crest","latitude":45.65386,"longitude":7.86319,"phone":"+390125307197","c":1059},
+{"id":"ov-426a2a7ec4dc4590","name":"Chalet They","categoria":"Bar","address":"Località They, 2","latitude":45.63684,"longitude":7.84862,"facebook":"1392313647717013","phone":"+393478209043","c":1073},
+{"id":"osm-n3326663214","name":"Il Ritrovo","categoria":"Bar","address":"Strada Regionale 44 della Valle del Lys","latitude":45.6467,"longitude":7.85966,"c":1059},
+{"id":"osm-n3543959179","name":"Bar - Ristorante Oropa","categoria":"Ristorante","address":"Strada Regionale 44 della Valle del Lys","latitude":45.64906,"longitude":7.86018,"websiteURL":"http://www.lovevda.it/it/banca-dati/16/ristorante/fontainemore/ristorante-oropa/1865","facebook":"117016319004094","phone":"+390125832105","c":1059},
+{"id":"ov-873dc431d61e4c15","name":"Freedom Lounge Bar","categoria":"Cocktail Bar","address":"Via Perloz, 58","latitude":45.60278,"longitude":7.80244,"facebook":"539361772773848","phone":"+393472381389","c":1083}
+]

@@ -1,0 +1,13 @@
+[
+{"id":"osm-n2899234733","name":"La Kambusa","categoria":"Pizza","latitude":39.68046,"longitude":8.45145,"tags":["italiana","pizza"],"facebook":"lakambusa.centrocommerciale","phone":"+393495196547","c":7774},
+{"id":"osm-n8929275817","name":"Lo scoglio bianco","categoria":"Pizza","latitude":39.67113,"longitude":8.45481,"tags":["pesce","italiana","italian pizza","local","pasta","pizza"],"c":7774},
+{"id":"osm-n8936124517","name":"Beach and Sea","categoria":"Caffè","latitude":39.68619,"longitude":8.44966,"c":7774},
+{"id":"osm-n8953752217","name":"Caffè della Torre","categoria":"Caffè","latitude":39.68089,"longitude":8.45048,"c":7774},
+{"id":"osm-w294435902","name":"Ristorante Pizzeria Front'e mari","categoria":"Pizza","address":"Località pistis","latitude":39.6988,"longitude":8.45456,"tags":["regionale","pizza"],"facebook":"frontemari.pistis","phone":"+390707730920","c":7774},
+{"id":"osm-n4279221018","name":"Ristorante Maestrale","categoria":"Ristorante","address":"Sp4.21","latitude":39.60001,"longitude":8.47188,"facebook":"maestralegutturueflumini","phone":"+393493691953","c":7774},
+{"id":"ov-2bb0bf98083b4187","name":"Ristorante Villa Belfiori","categoria":"Ristorante","address":"Via Amerigo Vespucci, 51","latitude":39.67677,"longitude":8.44976,"tags":["italiana"],"instagramHandle":"villabelfioriristorante","websiteURL":"https://www.ristorantevillabelfiori.com/","facebook":"858353630960968","phone":"+393311317777","c":7774},
+{"id":"osm-w294436053","name":"Ristorante Mates","categoria":"Ristorante","address":"Via Scirocco","latitude":39.68483,"longitude":8.44937,"tags":["italiana","pesce"],"facebook":"Mates-Sardinia-355134807926250","phone":"+393495115744","c":7774},
+{"id":"osm-w294436466","name":"Ristorante Torre dei corsari","categoria":"Pizza","address":"Via della Torre 36","latitude":39.68047,"longitude":8.45645,"tags":["italiana","pizza"],"facebook":"416354968462571","phone":"+39070977028","c":7774},
+{"id":"ov-84175a3a4c364888","name":"Stella Maris","categoria":"Pizza","address":"Viale della Torre","latitude":39.68116,"longitude":8.45065,"tags":["pizza"],"facebook":"240231262790014","phone":"+393791152510","c":7774},
+{"id":"ov-6d68fe82da074b13","name":"Porta 1918 Torre dei Corsari","categoria":"Panetteria","address":"Viale della Torre, 95","latitude":39.68054,"longitude":8.45038,"facebook":"100368778893239","phone":"+393440274169","c":7774}
+]

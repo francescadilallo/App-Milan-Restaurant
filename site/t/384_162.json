@@ -1,0 +1,6 @@
+[
+{"id":"ov-d829ac5ab69c4be8","name":"Panificio Antichi Sapori","categoria":"Panetteria","address":"Via Barco, 220","latitude":38.498,"longitude":16.29458,"facebook":"881572358554239","phone":"+390963314469","c":7299},
+{"id":"ov-750afcd848eb4516","name":"Charleston Pub","categoria":"Pub","address":"Via Barco, 55","latitude":38.4915,"longitude":16.29521,"facebook":"678499268960759","phone":"+393793507943","c":7299},
+{"id":"ov-9a82fccd89b74354","name":"La Piccola Stella Bar,Ristorante,Pizzeria a Fabrizia","categoria":"Pizza","address":"Via Boccaccio","latitude":38.48906,"longitude":16.2978,"tags":["pizza"],"facebook":"561106413926139","phone":"+390963314131","c":7299},
+{"id":"ov-27adf025b6464b1b","name":"Latavernadelgatto Bar-pizzeria","categoria":"Pizza","address":"Via Capocasale","latitude":38.49052,"longitude":16.29613,"tags":["pizza"],"facebook":"1374604949255121","phone":"+393207231552","c":7299}
+]

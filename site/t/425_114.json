@@ -1,0 +1,10 @@
+[
+{"id":"osm-n1936452596","name":"L'etruska","categoria":"Ristorante","latitude":42.57643,"longitude":11.44349,"c":4389},
+{"id":"ov-5daec86f06c44daf","name":"Panificio B&B di Andrea Bigiarini","categoria":"Panetteria","address":"Loc. La Sgrilla, snc","latitude":42.57517,"longitude":11.4438,"facebook":"395075874019931","phone":"+393491083950","c":4389},
+{"id":"ov-b7a1263b875349e6","name":"Agriturismo Marruchetone Vecchio","categoria":"Ristorante","address":"Loc. Marruchetone Vecchio, 13","latitude":42.55211,"longitude":11.41462,"tags":["italiana"],"websiteURL":"https://www.marruchetonevecchio.com/","facebook":"238713092933956","phone":"+390564609058","c":4389},
+{"id":"ov-a14100e761454013","name":"Trattoria L'Etrusca","categoria":"Osteria","address":"Località La Sgrilla","latitude":42.57634,"longitude":11.44346,"facebook":"921489957933883","phone":"+39056609072","c":4389},
+{"id":"ov-ad0ffdf65b184fdf","name":"Bar Trattoria La Vallerana","categoria":"Osteria","address":"Str. Monte Forcato, 1","latitude":42.51745,"longitude":11.43492,"tags":["italiana"],"facebook":"175115406550669","phone":"+393405336126","c":4378},
+{"id":"ov-fb002914d47d4007","name":"Vallerana","categoria":"Ristorante","address":"Strada Vallerana Alta","latitude":42.52076,"longitude":11.42156,"facebook":"1028775087316837","phone":"+390564896050","c":4378},
+{"id":"ov-61df769174524c45","name":"La Godenda Ristorante Tipico Toscano- gluten free - Capalbio","categoria":"Ristorante","address":"Strada della Sgrilla, 16A","latitude":42.51487,"longitude":11.4465,"tags":["italiana"],"websiteURL":"https://www.ristorantecapalbio.it/","facebook":"187642891871728","phone":"+393201548716","c":4378},
+{"id":"ov-f95b17973a434f5f","name":"La Godenda","categoria":"Ristorante","address":"della Sgrilla 16","latitude":42.51146,"longitude":11.45238,"tags":["italiana"],"phone":"+390564609090","c":4378}
+]

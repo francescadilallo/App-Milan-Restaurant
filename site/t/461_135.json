@@ -1,0 +1,19 @@
+[
+{"id":"osm-n1009087999","name":"Melo Innamorato","categoria":"Ristorante","address":"Frazione Clastra, 1, A","latitude":46.13131,"longitude":13.52172,"facebook":"464553520243476","phone":"+390432723532","hours":[null,null,null,null,"18:00-22:00","18:00-22:00","18:00-22:00"],"c":3582},
+{"id":"osm-w36159679","name":"Ristorante Vartacia","categoria":"Ristorante","latitude":46.17592,"longitude":13.55641,"phone":"+390432714168","c":3588},
+{"id":"osm-n354616807","name":"Bar Centrale","categoria":"Caffè","address":"20","latitude":46.1211,"longitude":13.52181,"c":3582},
+{"id":"osm-n3605033693","name":"Qualizza","categoria":"Panetteria","address":"21","latitude":46.12207,"longitude":13.52656,"phone":"+390432723009","c":3582},
+{"id":"osm-n3605033740","name":"Trattoria Da Walter","categoria":"Osteria","address":"26","latitude":46.11169,"longitude":13.54759,"tags":["regionale"],"phone":"+390432723321","hoursText":"Fr-We","c":3582},
+{"id":"osm-n3617177825","name":"Trattoria alla Cascata","categoria":"Osteria","address":"28","latitude":46.15581,"longitude":13.59529,"tags":["regionale","vegano","vegetariano"],"phone":"+390432725034","hoursText":"Sa-Th","c":3527},
+{"id":"osm-n3605034123","name":"Trattoria Da NaTi","categoria":"Osteria","address":"60","latitude":46.12542,"longitude":13.5236,"tags":["regionale"],"facebook":"376273039106018","phone":"+390432723553","hoursText":"Tu-Su","c":3582},
+{"id":"ov-aa14fb89f65342f5","name":"Bar Trattoria Da Walter","categoria":"Osteria","address":"Altana, 26","latitude":46.1147,"longitude":13.55148,"facebook":"370843886882581","phone":"+390432723321","c":3582},
+{"id":"ov-3d6d1421df4442da","name":"Osteria Baldovino","categoria":"Osteria","address":"Case Sparse Rocca Bernarda 38","latitude":46.13695,"longitude":13.59258,"tags":["italiana"],"websiteURL":"https://osteriabaldovino.it/","phone":"+393914938604","c":3591},
+{"id":"osm-w36164613","name":"Locanda al Trivio","categoria":"Ristorante","address":"Frazione Iainich 20","latitude":46.10122,"longitude":13.53311,"tags":["italiana"],"facebook":"368978989888523","phone":"+390432723549","c":3582},
+{"id":"ov-758c43f73c3b4561","name":"Bar Trattoria Masha E L'orso","categoria":"Osteria","address":"Frazione Osgnetto 60","latitude":46.12542,"longitude":13.52317,"tags":["italiana"],"phone":"+390432723553","c":3582},
+{"id":"ov-40bee2944a7842ee","name":"Sale e Pepe","categoria":"Ristorante","address":"Frazione Stregna, 19","latitude":46.12693,"longitude":13.57729,"tags":["italiana"],"facebook":"153575878034277","phone":"+390432724118","c":3591},
+{"id":"osm-n9089301706","name":"Azienda Agrituristica Péstrofa","categoria":"Ristorante","address":"Strada Provinciale della Val Alberone 1","latitude":46.15345,"longitude":13.52368,"tags":["pesce","regionale"],"websiteURL":"https://friuli.vimado.it/","facebook":"pestrofa.it","phone":"+390432714172","c":3583},
+{"id":"osm-n356755113","name":"Bar da Crisnaro","categoria":"Caffè","address":"Via Kennedy, 21","latitude":46.15874,"longitude":13.53366,"facebook":"168006827057076","phone":"+390432714000","c":3588},
+{"id":"osm-n3605033699","name":"Al Buongustaio","categoria":"Ristorante","address":"Via Merso di Sotto 22","latitude":46.11667,"longitude":13.50095,"tags":["regionale"],"phone":"+393386787101","c":3582},
+{"id":"osm-n354616819","name":"Trattoria alla Posta","categoria":"Osteria","address":"Via Scrutto 10","latitude":46.12205,"longitude":13.5225,"c":3582},
+{"id":"ov-ce98e7556ad3475c","name":"ZAMIR","categoria":"Bar","address":"via Zamir","latitude":46.12576,"longitude":13.56192,"facebook":"362969173749210","c":3582}
+]

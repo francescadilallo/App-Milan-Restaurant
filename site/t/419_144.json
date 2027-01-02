@@ -1,0 +1,14 @@
+[
+{"id":"ov-d2f17e5aa0bf499a","name":"Ristorante le Due Querce","categoria":"Ristorante","address":"Via del Sole, 33","latitude":41.93868,"longitude":14.47355,"tags":["italiana"],"instagramHandle":"le_2_querce","websiteURL":"https://www.ristoranteleduequerce.it/","facebook":"122456137850188","phone":"+390873959446","c":5700,"hours":["12:30-14:30,19:30-21:30",null,"12:30-14:30,19:30-21:30","12:30-14:30,19:30-21:30","12:30-14:30,19:30-21:30","12:30-14:30,19:30-21:30","12:30-14:30,19:30-21:30"],"hoursFrom":"site"},
+{"id":"ov-c043d5fc757040ff","name":"Bar Naboo","categoria":"Bar","address":"Corso Umberto I","latitude":41.94687,"longitude":14.4291,"facebook":"1303421439767299","phone":"+393473967578","c":5675},
+{"id":"ov-0769baf2cf884a0f","name":"Bar Enon Solo","categoria":"Bar","address":"Corso Umberto I, 71","latitude":41.93641,"longitude":14.46631,"facebook":"872734926081154","phone":"+393274484945","c":5700},
+{"id":"ov-f2c47fad9f024f92","name":"Bar Capoccina","categoria":"Bar","address":"Piazza Roma, 21","latitude":41.93775,"longitude":14.47084,"facebook":"118302666628317","phone":"+390873959300","c":5700},
+{"id":"ov-888e90654f214d95","name":"Bar Il Grottino","categoria":"Bar","address":"Piazza Roma, 28","latitude":41.93785,"longitude":14.47097,"facebook":"1588580791459302","c":5700},
+{"id":"osm-n6008602940","name":"La Collinetta","categoria":"Ristorante","address":"Via Aldo Moro 51","latitude":41.93541,"longitude":14.42333,"websiteURL":"https://ristorante-pizzeria-albergo-la-collinetta.eatbu.com/","facebook":"1037694449611724","phone":"+390872947109","c":5675},
+{"id":"ov-3bd190a4580c42cd","name":"Bar Ristorante Il Pino","categoria":"Ristorante","address":"Via Circonvallazione, 14","latitude":41.99638,"longitude":14.47686,"facebook":"294445747338958","phone":"+390872869279","c":5668},
+{"id":"ov-2a1161223068496e","name":"Vendita e lavorazione ventricine e salumi vari bar ristorante pizzeria","categoria":"Pizza","address":"Via Roma 12","latitude":41.99668,"longitude":14.47808,"phone":"+393406653209","c":5668},
+{"id":"ov-4fb54013ee7c4bc2","name":"Bar e non solo","categoria":"Bar","address":"Via Roma, 40","latitude":41.93665,"longitude":14.47034,"facebook":"872734926081154","phone":"+393274484945","c":5700},
+{"id":"ov-c9bee9c7fc28493f","name":"Ristorante Vecchia Cantina","categoria":"Ristorante","address":"Via Tripaldi, 1","latitude":41.99675,"longitude":14.47617,"phone":"+393209527913","c":5668},
+{"id":"ov-88fae000021d4173","name":"La Vecchia Cantina","categoria":"Bar","address":"Via Vittorio Emanuele, 10","latitude":41.9464,"longitude":14.43025,"facebook":"2158921037699074","c":5675},
+{"id":"ov-33f30795e06e4043","name":"Odissea Bar","categoria":"Bar","address":"Via del Sole, 24","latitude":41.90736,"longitude":14.48774,"facebook":"101151651717333","phone":"+390873953237","c":5658}
+]

@@ -1,0 +1,6 @@
+[
+{"id":"osm-n5001243075","name":"Ristorante Boazzo","categoria":"Ristorante","address":"Località Boazzo","latitude":46.00552,"longitude":10.51764,"websiteURL":"https://www.ristoranteboazzo.it/","facebook":"176165225878518","phone":"+393283697487","c":2902},
+{"id":"osm-w63585168","name":"Bar Alla Diga","categoria":"Caffè","address":"Via G. Verdi 15","latitude":46.05225,"longitude":10.51351,"phone":"+390465299494","c":2902},
+{"id":"osm-n2683658998","name":"Ristorante da Pierino","categoria":"Ristorante","address":"località malga Bissina","latitude":46.04586,"longitude":10.51198,"tags":["accessibile"],"facebook":"1105194122871758","phone":"+390465674625","c":2902},
+{"id":"ov-87310e5c84644c65","name":"Rifugio val di fumo","categoria":"Bar","address":"val di fumo","latitude":46.08439,"longitude":10.56269,"facebook":"192766054230802","phone":"+390465674525","c":2902}
+]

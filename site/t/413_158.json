@@ -1,0 +1,7 @@
+[
+{"id":"osm-n4666085632","name":"Torre Giulia","categoria":"Ristorante","latitude":41.30079,"longitude":15.84959,"c":5832},
+{"id":"ov-e31e4432ce1f4d37","name":"Sarni Le Saline Ovest","categoria":"Ristorante","address":"A14 Km.587+200","latitude":41.32836,"longitude":15.87639,"facebook":"2048154868789234","phone":"+393498866923","c":5832},
+{"id":"ov-287bd5beba854c87","name":"Tenuta Santa Maria dei Manzi","categoria":"Ristorante","address":"Sp77","latitude":41.32155,"longitude":15.89996,"tags":["italiana"],"facebook":"100880558718629","phone":"+393441510118","c":5832},
+{"id":"osm-n1098074224","name":"Al Vecchio Casello","categoria":"Ristorante","address":"Via Manfredonia","latitude":41.30572,"longitude":15.89918,"websiteURL":"https://www.deliziedinonnofranco.it/","facebook":"1447078978915593","phone":"+390885441088","c":5832},
+{"id":"ov-01ad1ac071454216","name":"MokaMokaCaffè","categoria":"Caffè","address":"Via Manfredonia, 7","latitude":41.3154,"longitude":15.89982,"facebook":"100420248788731","phone":"+393496188837","c":5832}
+]

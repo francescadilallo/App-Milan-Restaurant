@@ -1,0 +1,14 @@
+[
+{"id":"osm-n12471012587","name":"Bar Bellavista","categoria":"Caffè","address":"Piazza Cappellini, 3","latitude":42.64561,"longitude":11.22353,"facebook":"116913001343257","phone":"+393479231620","hours":["06:00-22:00","06:00-22:00","06:00-22:00","06:00-22:00","06:00-22:00","06:00-22:00","06:00-22:00"],"c":4388},
+{"id":"ov-217f78b3f1424b89","name":"Ristorante La Gioia","categoria":"Ristorante","address":"Località Podere Lucchese, 96","latitude":42.66917,"longitude":11.28654,"facebook":"388272484980568","c":4398},
+{"id":"ov-e99a6a3a074e4321","name":"Da Ghigo","categoria":"Ristorante","address":"Piazza Cappellini 3","latitude":42.64564,"longitude":11.22363,"tags":["italiana"],"websiteURL":"http://www.ristorantedaghigo.it/","phone":"+390564589643","c":4388},
+{"id":"ov-f45e284bc9784c64","name":"Rummeria Bar El Nino Da Tony Cuba","categoria":"Cocktail Bar","address":"Piazza del Mercato 1","latitude":42.64555,"longitude":11.22467,"phone":"+3905641794492","c":4388},
+{"id":"ov-11425314aa524d15","name":"Agriturismo la Fattoria","categoria":"Ristorante","address":"Strada Provinciale 16 di Montiano N 64","latitude":42.64598,"longitude":11.22019,"phone":"+390292861491","c":4388},
+{"id":"osm-n3562736193","name":"Trattoria Le Mandorlaie","categoria":"Osteria","address":"Strada Provinciale Amiatina","latitude":42.67718,"longitude":11.28397,"tags":["regionale"],"facebook":"126242387482161","phone":"+390564507149","c":4398},
+{"id":"ov-acf191c7fbb84045","name":"Ristorante Trattoria IL Poderone Da Carla","categoria":"Osteria","address":"Strada Provinciale di Montiano, 30","latitude":42.61346,"longitude":11.24005,"facebook":"103620231120115","phone":"+393331616903","c":4388},
+{"id":"ov-ebf8d45d93ec43ab","name":"Nettare E Ambrosia","categoria":"Vineria","address":"Via Belvedere Guido Santini, 8","latitude":42.6462,"longitude":11.22452,"facebook":"212244078882130","phone":"+390564589082","c":4388},
+{"id":"ov-616b966532384fce","name":"Ristorante Il Rialto","categoria":"Ristorante","address":"Via Provinciale, 13","latitude":42.64336,"longitude":11.2262,"tags":["italiana"],"websiteURL":"http://ristoranteilrialto.wordpress.com/","facebook":"473151229417797","phone":"+390564599210","c":4388},
+{"id":"ov-508fbce537a64121","name":"PRO LOCO Montiano","categoria":"Bar","address":"Via guido santini","latitude":42.64646,"longitude":11.22391,"facebook":"345326169010684","c":4388},
+{"id":"osm-n10820278463","name":"Le Piccole Macie","categoria":"Ristorante","address":"Vicolo Carcas Ettore Regnaud 29","latitude":42.66749,"longitude":11.25777,"tags":["regionale"],"instagramHandle":"lepiccolemacie","websiteURL":"https://lepiccolemacie.com/","phone":"+3905641834176","c":4388},
+{"id":"ov-0eb7199a6e644c9a","name":"Ristorante Trattoria IL Poderone Da Carla","categoria":"Osteria","address":"Zona Corso 28 Montiano","latitude":42.63165,"longitude":11.22597,"facebook":"103620231120115","phone":"+393331616903","c":4388}
+]

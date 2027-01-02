@@ -1,0 +1,19 @@
+[
+{"id":"osm-n13992813295","name":"Bar New Wave","categoria":"Caffè","latitude":40.08587,"longitude":16.32756,"c":6114},
+{"id":"osm-n7795228668","name":"Bar Sport","categoria":"Bar","latitude":40.04674,"longitude":16.34886,"c":6086},
+{"id":"osm-n7795228669","name":"Forno La bontà del pane","categoria":"Panetteria","latitude":40.04677,"longitude":16.34889,"c":6086},
+{"id":"osm-n7795228670","name":"Panificio La Spiga","categoria":"Panetteria","latitude":40.04797,"longitude":16.35157,"c":6086},
+{"id":"ov-fc73d7134d5845c8","name":"Il Fosso","categoria":"Ristorante","address":"Contrada Fosso Acqua Bona","latitude":40.07837,"longitude":16.32304,"tags":["italiana"],"facebook":"108909146196759","phone":"+39097392413","c":6114},
+{"id":"ov-13e16d2cdda14c1a","name":"Tre Querce","categoria":"Ristorante","address":"Contrada Pantano","latitude":40.08733,"longitude":16.32804,"facebook":"100509975026035","phone":"+393791543056","c":6114},
+{"id":"osm-n538992970","name":"Tre Kartuce","categoria":"Ristorante","address":"Piazza Unità d'Italia","latitude":40.03642,"longitude":16.30604,"tags":["regionale"],"facebook":"Restaurant","phone":"+39097391285","c":6134},
+{"id":"ov-6ca8c0c1976a4187","name":"Bar Trew Cartucce di Tufaro Filomena","categoria":"Bar","address":"Piazza del Plebiscito, 9","latitude":40.03632,"longitude":16.3058,"facebook":"482380761855166","phone":"+39097391285","c":6134},
+{"id":"osm-w1178694728","name":"Bar Ristorante Il Giardino delle Rose","categoria":"Bar","address":"Via A. Diaz","latitude":40.03677,"longitude":16.33423,"facebook":"108629970524503","phone":"+393200986258","c":6079},
+{"id":"ov-1e7b3c48ed884316","name":"Panificio Larocca Annunziata","categoria":"Panetteria","address":"Via Coronei, 8","latitude":40.03487,"longitude":16.30408,"facebook":"133506226783285","phone":"+393474874177","c":6134},
+{"id":"ov-7beb30ada0d141dd","name":"Ristorante Pizzeria al Grottino","categoria":"Pizza","address":"Via Enea, 9","latitude":40.03698,"longitude":16.30604,"facebook":"IlGrottinoSancostantino","phone":"+393401731663","c":6134},
+{"id":"osm-n13991136004","name":"Antico Panificio Cirigliano Gabriele Ricciardi","categoria":"Panetteria","address":"Via Europa, 70","latitude":40.08903,"longitude":16.32885,"facebook":"100337322755217","phone":"+393281914160","c":6114},
+{"id":"ov-203e6d88f65d4969","name":"Ristorante Tipico Luna Rossa","categoria":"Ristorante","address":"Via Guglielmo Marconi 18","latitude":40.03619,"longitude":16.3044,"websiteURL":"http://www.federicovalicenti.it","phone":"+39097393254","c":6134},
+{"id":"ov-ce60413440c848d3","name":"Ristorante Lombardi","categoria":"Ristorante","address":"Via Roma 32","latitude":40.08843,"longitude":16.32947,"tags":["italiana"],"phone":"+393760201527","c":6114},
+{"id":"ov-606d28571e9f4afa","name":"Rinaldi Pietro Panificio","categoria":"Panetteria","address":"Via Roma 38","latitude":40.08496,"longitude":16.32649,"websiteURL":"http://paci5555.wixsite.com/website","phone":"+39097392057","c":6114},
+{"id":"ov-af2d354f9b6e4bd7","name":"Torretta-Noepoli","categoria":"Ristorante","address":"Via Roma, 1","latitude":40.08743,"longitude":16.32861,"facebook":"240579125981837","c":6114},
+{"id":"osm-n13991908299","name":"Bar La Dolce Vita","categoria":"Caffè","address":"Via Roma, 64","latitude":40.08783,"longitude":16.32958,"facebook":"1185512138229820","phone":"+393773783415","c":6114}
+]

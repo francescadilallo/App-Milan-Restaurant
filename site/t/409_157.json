@@ -1,0 +1,11 @@
+[
+{"id":"ov-b11c2bc5e1f54000","name":"Pizzeria Itinerante","categoria":"Pizza","address":"Contrada Macchia 17","latitude":40.91494,"longitude":15.73183,"tags":["pizza"],"phone":"+393891729685","c":6126},
+{"id":"ov-474095688f5f4adc","name":"Bar Centrale","categoria":"Bar","address":"Piazza Raffaele ciriello","latitude":40.93089,"longitude":15.73514,"facebook":"1902748703311949","c":6158},
+{"id":"ov-69463ef6ee1f42ef","name":"Bus Stop Cafe","categoria":"Pub","address":"Via Candida 139","latitude":40.91244,"longitude":15.72507,"phone":"+393283458198","c":6126},
+{"id":"ov-859373f580e2421a","name":"Sapore Lucano","categoria":"Bar","address":"Via Candida 91","latitude":40.91168,"longitude":15.72468,"phone":"+390972470227","c":6126},
+{"id":"ov-e649cf3257654446","name":"Ristorante Pizzeria \"La Panoramica\"","categoria":"Pizza","address":"Via Don Luca Garripoli, 10","latitude":40.94864,"longitude":15.78806,"facebook":"282629228580424","phone":"+393335397329","c":6154},
+{"id":"ov-dca790d3d3fd499b","name":"Braceria-paninoteca","categoria":"Ristorante","address":"Via Francesco Virgilio, 50","latitude":40.91222,"longitude":15.7293,"facebook":"769526853424041","phone":"+393896919892","c":6126},
+{"id":"ov-5b8543c1cbd7494e","name":"Pizzeria Caffè Giardino","categoria":"Pizza","address":"Via Giardini 59","latitude":40.93108,"longitude":15.73321,"tags":["pizza"],"phone":"+390972724352","c":6158},
+{"id":"ov-c72b173bf6c14e58","name":"La Casereccia","categoria":"Ristorante","address":"Via Giorgio Castriota Skanderbeg, 3","latitude":40.92988,"longitude":15.73462,"phone":"+390972670030","c":6158},
+{"id":"ov-6c3bc2e0bdd1402d","name":"Bar Sport San Donato","categoria":"Ristorante","address":"Via R, Viale Regina Margherita 232","latitude":40.91268,"longitude":15.72908,"phone":"+393456951278","c":6126}
+]

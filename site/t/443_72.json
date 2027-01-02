@@ -1,0 +1,22 @@
+[
+{"id":"osm-n1727057976","name":"Bar Miramonti","categoria":"Caffè","address":"Piazza Renzo Spada 17","latitude":44.31512,"longitude":7.29468,"hours":["05:00-22:00","05:00-14:00",null,"05:00-22:00","05:00-24:00","05:00-24:00","05:00-22:00"],"c":557},
+{"id":"osm-n1387487259","name":"Route 21","categoria":"Pub","latitude":44.31509,"longitude":7.29844,"c":557},
+{"id":"osm-n1727057996","name":"Ristorante Moderno","categoria":"Ristorante","latitude":44.31628,"longitude":7.2981,"c":557},
+{"id":"osm-n1782118436","name":"Locanda Occitana","categoria":"Ristorante","latitude":44.30835,"longitude":7.26969,"c":557},
+{"id":"osm-n6202956449","name":"Taverna delle Grotte","categoria":"Caffè","latitude":44.3136,"longitude":7.22127,"c":482},
+{"id":"osm-n7875065185","name":"Bottega del pane da Sergio","categoria":"Panetteria","latitude":44.31513,"longitude":7.2972,"c":557},
+{"id":"osm-n7875091985","name":"Bottega del pane da Mario","categoria":"Panetteria","latitude":44.31515,"longitude":7.29796,"c":557},
+{"id":"ov-5fede4d47f634bbb","name":"Il Sole","categoria":"Ristorante","address":"Frazione Perosa 3","latitude":44.32262,"longitude":7.29219,"websiteURL":"http://www.camping.it/it/piemonte/scheda-2578.aspx","c":557},
+{"id":"osm-n2789264869","name":"Lou Stau","categoria":"Ristorante","address":"Frazione Trinitá","latitude":44.3357,"longitude":7.23375,"tags":["okzitanisch","dehor"],"facebook":"424317287709284","phone":"+390171955825","hoursText":"Mo-Tu off; \"auf Anfrage\"","c":557},
+{"id":"osm-n13423583843","name":"Max Pizza","categoria":"Pizza","address":"Piazza Renzo Spada, 18/a","latitude":44.31524,"longitude":7.2949,"tags":["pizza"],"facebook":"124404614915340","phone":"+393382117678","c":557},
+{"id":"osm-n1387468096","name":"Ristorante Da Renzo","categoria":"Ristorante","address":"Regione Ruinas, 1","latitude":44.31344,"longitude":7.21347,"facebook":"377159655653489","phone":"+39017195752","c":482},
+{"id":"ov-18b8a6c54dc64a71","name":"La Randoulina","categoria":"Ristorante","address":"Via Gena, 12","latitude":44.30832,"longitude":7.26962,"websiteURL":"http://www.larandoulina.com","facebook":"298149387747430","phone":"+390171955737","c":557},
+{"id":"osm-n1387487258","name":"La rustica del 900","categoria":"Pizza","address":"Via I Maggio, 5","latitude":44.31403,"longitude":7.29326,"tags":["italiana","pizza","dehor","asporto"],"facebook":"101501885180199","phone":"+39017155220","c":557},
+{"id":"ov-e11afbd1db4340b6","name":"Orso Mine Pub","categoria":"Pub","address":"Via Martiri e Caduti per La Libertà, 36/B","latitude":44.31517,"longitude":7.29734,"phone":"+393459351421","c":557},
+{"id":"osm-n1387487255","name":"Bar Pasticceria Gelateria Agnello","categoria":"Gelateria","address":"Via Martiri e Caduti per la Libertà, 11/a","latitude":44.31523,"longitude":7.2973,"tags":["accessibile"],"facebook":"301952243253358","phone":"+390171955632","c":557},
+{"id":"osm-n1722362498","name":"Bar Centro Fondo","categoria":"Pub","address":"Via Ponte 1","latitude":44.30758,"longitude":7.22177,"instagramHandle":"bar_centro_fondo_aisone","websiteURL":"http://www.barcentrofondo.it/","facebook":"412983572095196","phone":"+39017195717","c":482},
+{"id":"osm-n1449591698","name":"Lou Pontet","categoria":"Bar","address":"Via Roma 39","latitude":44.31315,"longitude":7.21934,"facebook":"1265877750118322","phone":"+393334561460","c":482},
+{"id":"ov-1790f5dea786404f","name":"Lou pountet bar gelateria","categoria":"Gelateria","address":"Via Roma 39","latitude":44.31343,"longitude":7.2217,"phone":"+393891865523","c":482},
+{"id":"ov-411527b6431a4676","name":"Pastificio Grosso","categoria":"Bar","address":"Via Roma, 42","latitude":44.31345,"longitude":7.22085,"facebook":"102495651524898","phone":"+393387981957","c":482},
+{"id":"ov-502ead9421db40e9","name":"Osteria Vecchio Borgo","categoria":"Osteria","address":"via martiri e caduti per la liberta","latitude":44.31519,"longitude":7.29798,"instagramHandle":"ristoranteosteriavecchioborgo","websiteURL":"https://osteriavecchioborgo.it/","phone":"+390171950609","c":557}
+]

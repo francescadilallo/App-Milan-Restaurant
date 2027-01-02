@@ -1,0 +1,10 @@
+[
+{"id":"osm-n1647213430","name":"Offshore","categoria":"Ristorante","latitude":45.68127,"longitude":6.92362,"facebook":"385755395325704","phone":"+393355320597","c":1072},
+{"id":"osm-n1647213442","name":"Roxy Bar","categoria":"Ristorante","latitude":45.69906,"longitude":6.90501,"c":1072},
+{"id":"osm-w136209065","name":"La Suche de Chantamont","categoria":"Ristorante","latitude":45.69829,"longitude":6.93665,"c":1072},
+{"id":"ov-c4a3d78e41974335","name":"TH2200","categoria":"Bar","latitude":45.69811,"longitude":6.93925,"facebook":"1695469287430650","phone":"+393483996507","c":1072},
+{"id":"ov-ec1584d2838e4a01","name":"Chalet Cantamont","categoria":"Ristorante","latitude":45.69761,"longitude":6.93443,"facebook":"130555723730949","c":1072},
+{"id":"ov-6c32c26c153e4e8f","name":"Maison Carrel","categoria":"Ristorante","address":"Località Alpe Argillien","latitude":45.69364,"longitude":6.9432,"websiteURL":"http://www.maisoncarrel.com/","facebook":"503851072991680","phone":"+393343660162","c":1072},
+{"id":"osm-n11508168442","name":"Lo Ratrak","categoria":"Ristorante","address":"Località Entreves, 136","latitude":45.69898,"longitude":6.93834,"instagramHandle":"loratrak","websiteURL":"https://www.loratrak.it/","facebook":"388057224703493","phone":"+393466094102","c":1072},
+{"id":"osm-w136209081","name":"Le Foyer","categoria":"Hamburgheria","address":"Localitá Les Suches","latitude":45.69339,"longitude":6.92523,"tags":["pizza","italiana","burger","panini","vegetariano","dehor"],"websiteURL":"http://Www.avalancheguard.it/","facebook":"1776142555946613","phone":"+393286326180","c":1072}
+]

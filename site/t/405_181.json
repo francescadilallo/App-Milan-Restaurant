@@ -1,0 +1,10 @@
+[
+{"id":"osm-n6682036064","name":"Chiara Spalluto Gelateria","categoria":"Gelateria","address":"Via Lungomare Nord 59","latitude":40.50091,"longitude":18.1178,"tags":["dehor"],"instagramHandle":"chiaraspalluto_gelato","websiteURL":"http://chiaraspalluto.it/","facebook":"153792178163197","phone":"+393407255471","c":6040,"hours":[null,null,null,null,null,"10:00-24:00","10:00-21:30"],"hoursFrom":"site"},
+{"id":"osm-n6715050438","name":"Felix","categoria":"Pizza","latitude":40.50046,"longitude":18.11838,"tags":["pizza"],"c":6040},
+{"id":"ov-9a5f5c8f23a34782","name":"Vittoria Beach","categoria":"Caffè","address":"Lungomare Nord","latitude":40.501,"longitude":18.11785,"websiteURL":"https://www.vittoriapasticceria.it","facebook":"294396927833972","phone":"+393407255471","c":6040},
+{"id":"osm-n9127809799","name":"Ristorante pizzeria Parco degli ulivi","categoria":"Pizza","address":"Via Litoranea Salentina Nord, 102","latitude":40.50278,"longitude":18.11082,"facebook":"1473849532828179","phone":"+390832317248","c":6040},
+{"id":"osm-n3918739674","name":"Bar Marulli","categoria":"Bar","address":"Via Lungomare Nord","latitude":40.50038,"longitude":18.1184,"facebook":"118731354989487","c":6040},
+{"id":"osm-n6715050437","name":"Mar de Plata","categoria":"Ristorante","address":"Via Lungomare Nord 61","latitude":40.50099,"longitude":18.11824,"tags":["pesce","dehor","accessibile"],"c":6040},
+{"id":"osm-w425578246","name":"Bahia Negra","categoria":"Ristorante","address":"Via Lungomare Nord, 100","latitude":40.50381,"longitude":18.11645,"websiteURL":"https://bahianegra.it/","facebook":"bahianegra","phone":"+393473781054","c":6040},
+{"id":"osm-w425577033","name":"Bar Mosquito","categoria":"Caffè","address":"Via Pesce Auriga, Sn","latitude":40.51269,"longitude":18.10062,"facebook":"680010935460841","phone":"+393477313521","c":6040}
+]

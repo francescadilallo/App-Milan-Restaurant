@@ -1,0 +1,10 @@
+[
+{"id":"osm-n3665761305","name":"Hippocampus","categoria":"Ristorante","latitude":38.56046,"longitude":14.58208,"tags":["italiana"],"phone":"+390909889088","c":6665},
+{"id":"osm-n3665863353","name":"Villa La Rosa","categoria":"Ristorante","latitude":38.56226,"longitude":14.57752,"tags":["italiana"],"instagramHandle":"villa_larosa_filicudi","websiteURL":"https://villalarosa.it/","phone":"+390909889965","c":6665},
+{"id":"osm-n4220361023","name":"La Canna","categoria":"Ristorante","latitude":38.5622,"longitude":14.57806,"tags":["italiana"],"c":6665},
+{"id":"osm-n5781898864","name":"La Scofgliera","categoria":"Ristorante","latitude":38.55918,"longitude":14.56548,"tags":["regionale"],"c":6665},
+{"id":"ov-16b57e5a7381435d","name":"Saloon Filicudi","categoria":"Bar","address":"Frazione Filicudi , Località Pecorini","latitude":38.55881,"longitude":14.56545,"facebook":"110713590614471","phone":"+393928084755","c":6665},
+{"id":"ov-1a6bcd76e0f747e5","name":"Saloon Filicudi","categoria":"Bar","address":"Frazione Filicudi , Località Pecorini","latitude":38.56313,"longitude":14.57477,"facebook":"110713590614471","phone":"+393928084755","c":6665},
+{"id":"osm-n3665863351","name":"La Sirena","categoria":"Ristorante","address":"Isola di Filicudi , Località Pecorini a mare","latitude":38.55906,"longitude":14.56504,"tags":["italiana"],"websiteURL":"http://www.pensionelasirena.it","facebook":"136452889828855","phone":"+390909889997","c":6665},
+{"id":"osm-n3665761304","name":"Da Nino sul mare","categoria":"Ristorante","address":"Via Porto","latitude":38.56119,"longitude":14.58115,"tags":["italiana","accessibile"],"websiteURL":"http://www.filicudieolie.it/","facebook":"145922652431578","phone":"+390909889984","c":6665}
+]

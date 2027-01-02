@@ -1,0 +1,22 @@
+[
+{"id":"osm-n12149316487","name":"Bar Morabito","categoria":"Pasticceria","address":"Corso Giosuè Carducci 96","latitude":38.17424,"longitude":16.20516,"facebook":"1183217708478100","phone":"+390964313698","hours":["06:00-01:00","06:00-01:00","06:00-01:00","06:00-01:00","06:00-01:00","06:00-01:00","06:00-01:00"],"c":6425},
+{"id":"osm-n2696244562","name":"Bar del Corso","categoria":"Caffè","latitude":38.17533,"longitude":16.2066,"c":6425},
+{"id":"osm-n2696244565","name":"Bar del Corso","categoria":"Caffè","latitude":38.17597,"longitude":16.20728,"c":6425},
+{"id":"osm-n7589836956","name":"Il ritrovo","categoria":"Bar","latitude":38.19881,"longitude":16.22501,"c":6502},
+{"id":"ov-c78af4a593ee422d","name":"Lungomare Reggio Calabria","categoria":"Bar","latitude":38.17241,"longitude":16.20146,"facebook":"256599497794988","c":6425},
+{"id":"ov-5437c01f50554bae","name":"Papi Caffè","categoria":"Caffè","address":"Corso Giosuè Carducci","latitude":38.17359,"longitude":16.2047,"facebook":"162493274384088","phone":"+390964237948","c":6425},
+{"id":"ov-b7bda809a589467c","name":"Bar Tropical","categoria":"Panetteria","address":"Corso Giosuè Carducci, 127","latitude":38.17537,"longitude":16.2066,"facebook":"422656131114673","phone":"+393393683532","c":6425},
+{"id":"ov-9b9bc2cd6ba84ace","name":"Red Crystal","categoria":"Pizza","address":"Corso Giosuè Carducci, 7","latitude":38.17064,"longitude":16.20189,"tags":["pizza"],"websiteURL":"https://www.redcrystal.it","facebook":"111437656899692","phone":"+3909641960057","c":6425},
+{"id":"ov-89f9b17449b34271","name":"Pizzeria Del Corso","categoria":"Pizza","address":"Corso Giosuè Carducci, 81","latitude":38.17438,"longitude":16.20537,"tags":["pizza"],"facebook":"999011036920608","phone":"+393275463992","c":6425},
+{"id":"osm-n2696245227","name":"Il Muretto","categoria":"Ristorante","address":"E90","latitude":38.17947,"longitude":16.2105,"tags":["regionale"],"facebook":"1973889712867587","phone":"+393339951122","c":6425},
+{"id":"ov-433964bb6bd8456e","name":"Blue Sky","categoria":"Bar","address":"E90, 3","latitude":38.19776,"longitude":16.23025,"facebook":"797297040418903","c":6502},
+{"id":"ov-c580e74400d14f84","name":"Lido Luna Matata","categoria":"Bar","address":"Marina di Ardore","latitude":38.17717,"longitude":16.21039,"facebook":"90300229004","phone":"+393299868260","c":6425},
+{"id":"ov-339ab47b1d5142d2","name":"Piazza Dante Café","categoria":"Caffè","address":"Piazza Dante Alighieri, n°4","latitude":38.1763,"longitude":16.20674,"facebook":"411561412682721","phone":"+393297158934","c":6425},
+{"id":"ov-22c649a11d5f4574","name":"Antica Pasticceria Panduria","categoria":"Pasticceria","address":"Piazza della Concordia","latitude":38.1744,"longitude":16.20447,"facebook":"107537845264535","phone":"+393466094034","c":6425},
+{"id":"ov-700d7c68e6cc4bcc","name":"Hashtag","categoria":"Ristorante","address":"Via Marina","latitude":38.1712,"longitude":16.2045,"tags":["italiana"],"facebook":"104956531744962","phone":"+393335000223","c":6425},
+{"id":"ov-d72bcd6c6b014e87","name":"Franco E Ciccio A Mare","categoria":"Ristorante","address":"Via Marina, 33","latitude":38.17394,"longitude":16.20698,"facebook":"483624375803522","phone":"+393512979727","c":6425},
+{"id":"ov-9a5ccc6be0614dae","name":"Ristorante O Pantanu","categoria":"Ristorante","address":"Via Piani D'Area N, 57","latitude":38.18601,"longitude":16.21465,"facebook":"231462360791660","phone":"+393420693603","c":6425},
+{"id":"ov-6d36f9843d334a01","name":"Ristorante O Pantanu","categoria":"Ristorante","address":"Via Piani d'Area, 41","latitude":38.18806,"longitude":16.21885,"facebook":"105303805982527","phone":"+393420693603","c":6425},
+{"id":"osm-n7589836913","name":"Bar il portico","categoria":"Bar","address":"Via nazionale, S.da Statale 106 Jonica","latitude":38.19684,"longitude":16.22692,"tags":["dehor","accessibile"],"facebook":"1111053852385538","phone":"+393292960597","c":6502},
+{"id":"ov-03c1fa3fe3e44715","name":"Le Arcate","categoria":"Pizza","address":"s.s.106","latitude":38.19743,"longitude":16.22762,"tags":["pizza"],"facebook":"1749283265362512","phone":"+393473541633","c":6502}
+]

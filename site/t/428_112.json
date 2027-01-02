@@ -1,0 +1,17 @@
+[
+{"id":"osm-n5096717595","name":"Il Paraponzi","categoria":"Ristorante","latitude":42.82417,"longitude":11.26731,"c":4377},
+{"id":"osm-w727166756","name":"Il Pratone","categoria":"Ristorante","latitude":42.87849,"longitude":11.21532,"c":4377},
+{"id":"ov-7413fe2f4f6a4386","name":"Ristorante La Veranda Di Brugnoni Natalina","categoria":"Ristorante","address":"Loc, Centro commerciale Sama, Cerro Sughero, 24","latitude":42.88893,"longitude":11.22696,"tags":["pesce"],"facebook":"134207753763791","phone":"+390564997302","c":4377},
+{"id":"ov-cdb8a5ad06e04630","name":"Agriturismo Fonte di Braca","categoria":"Ristorante","address":"Localita Poggio Caiano76","latitude":42.88555,"longitude":11.2472,"tags":["italiana"],"facebook":"456129484542683","phone":"+393395994328","c":4377},
+{"id":"ov-760ea280b49c4aa2","name":"Osteria Il Braciere","categoria":"Osteria","address":"Localita' Marrucheti, 1","latitude":42.8269,"longitude":11.22128,"facebook":"940688129438162","phone":"+393911618750","c":4377},
+{"id":"ov-022f846100b64fd4","name":"Ristorante Fratelli Serafini","categoria":"Ristorante","address":"Località Casa Migliorini","latitude":42.87965,"longitude":11.21557,"phone":"+390564996448","c":4377},
+{"id":"osm-w727166891","name":"Casa Migliorini","categoria":"Ristorante","address":"Migliorini, 1","latitude":42.87854,"longitude":11.21402,"facebook":"302547396744991","phone":"+390564996448","c":4377},
+{"id":"osm-n12769771701","name":"Caffè & Bar La Piazza","categoria":"Caffè","address":"Piazza Dante Alighieri, 11","latitude":42.88264,"longitude":11.27551,"facebook":"1611828572406666","phone":"+393792156407","c":4377},
+{"id":"ov-1f898ae935094695","name":"Caffe Dell'arco","categoria":"Caffè","address":"Piazza Giuseppe Garibaldi 15","latitude":42.88291,"longitude":11.27493,"phone":"+393351346283","c":4377},
+{"id":"ov-3f40f56902df4107","name":"Come Mai - Pizza & Food","categoria":"Pizza","address":"Piazza della Repubblica 1","latitude":42.82551,"longitude":11.221,"tags":["pizza"],"phone":"+393339521469","c":4377},
+{"id":"ov-452c319480bf4580","name":"Agriturismo Il Feudo","categoria":"Ristorante","address":"Podere Casettina Località","latitude":42.82108,"longitude":11.2222,"tags":["italiana"],"websiteURL":"http://www.agriturismoilfeudo.net/","facebook":"892625794173578","phone":"+393388920419","c":4377},
+{"id":"osm-w727166630","name":"Agriristoro La Casalinga","categoria":"Ristorante","address":"Strada Comunale Fontemarina","latitude":42.86747,"longitude":11.23847,"facebook":"1474084369497800","phone":"+393312800953","c":4377},
+{"id":"ov-b0eabb9cf35b4227","name":"Osteria La Rimessa","categoria":"Osteria","address":"Via Aiottola, 2","latitude":42.89087,"longitude":11.20275,"tags":["italiana"],"facebook":"410091182513582","phone":"+393892388287","c":4377},
+{"id":"osm-n12769762701","name":"La Vecchia Oliviera","categoria":"Ristorante","address":"Via Trieste, 1","latitude":42.88385,"longitude":11.27338,"tags":["italiana","local","pasta","regionale"],"instagramHandle":"vecchiaoliviera","websiteURL":"https://www.lavecchiaoliviera.it/","facebook":"296401050376683","phone":"+390564996462","c":4377},
+{"id":"ov-8de1e87a575f41d0","name":"Bar Trattoria La Campagnola","categoria":"Osteria","address":"Via di Paganico, 23","latitude":42.8893,"longitude":11.23406,"tags":["italiana"],"facebook":"288559335416881","phone":"+390564996442","c":4377}
+]

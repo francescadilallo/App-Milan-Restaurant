@@ -1,0 +1,7 @@
+[
+{"id":"ov-48230c3bcb184f27","name":"L'Osteria di Alpe","categoria":"Osteria","address":"Località Alpe, 112","latitude":44.47028,"longitude":9.55949,"facebook":"260341834534838","phone":"+39052588125","c":3698},
+{"id":"ov-2e022240288b4eeb","name":"I Bordighi","categoria":"Ristorante","address":"Località Cassego, 64","latitude":44.40854,"longitude":9.50864,"tags":["italiana"],"websiteURL":"https://ristoranteibordighi.it/","facebook":"2138426629521497","phone":"+39052588321","c":1336},
+{"id":"osm-n12879255063","name":"Agriturismo A Föndega","categoria":"Ristorante","address":"Località Cerosa 12","latitude":44.43063,"longitude":9.51004,"tags":["regionale","dehor"],"facebook":"862120600797379","phone":"+393395696853","c":3731},
+{"id":"osm-n4397601790","name":"I Bordighi","categoria":"Ristorante","address":"Via Case Fazzi 12","latitude":44.42849,"longitude":9.53923,"websiteURL":"https://ristoranteibordighi.it/","phone":"+39052588321","c":3731},
+{"id":"ov-92f88f84ac7f40ce","name":"Agriturismo Il Boschetto","categoria":"Ristorante","address":"Via Chiesa-Scurtabo 141","latitude":44.40394,"longitude":9.53508,"websiteURL":"https://agriturismoilboschetto.it/","phone":"+390187843081","c":1336}
+]

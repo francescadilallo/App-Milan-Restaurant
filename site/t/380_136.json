@@ -1,0 +1,22 @@
+[
+{"id":"osm-n11543280067","name":"La Vela","categoria":"Caffè","latitude":38.00845,"longitude":13.62944,"c":6615},
+{"id":"ov-d36c4c82df14414a","name":"Chioschetto San Nicola L'arena","categoria":"Caffè","latitude":38.0168,"longitude":13.61384,"facebook":"135281029873920","c":6615},
+{"id":"ov-477090218ba94556","name":"Aquila Reale","categoria":"Ristorante","address":"Contrada Cozzo Corvo","latitude":38.00615,"longitude":13.61747,"tags":["italiana"],"facebook":"171546866269822","phone":"+393278276871","c":6615},
+{"id":"ov-36090c6e1a874acf","name":"MOLO 13 ristopescheria","categoria":"Ristorante","address":"Corso Umberto I","latitude":38.01462,"longitude":13.61451,"tags":["pesce"],"facebook":"291912864004857","phone":"+393806591598","c":6615},
+{"id":"osm-n5446640019","name":"Altro Che Pizza","categoria":"Pizza","address":"Corso Umberto I, 107","latitude":38.0156,"longitude":13.61388,"tags":["pizza"],"facebook":"475448729268823","phone":"+390918125993","c":6615},
+{"id":"ov-849eb6ab2fe44785","name":"Cantiere_3","categoria":"Ristorante","address":"Corso Umberto I, 111","latitude":38.01566,"longitude":13.61374,"facebook":"837042956153666","phone":"+393756131178","c":6615},
+{"id":"osm-n5446640017","name":"Covo del Brigante","categoria":"Ristorante","address":"Corso Umberto I, 82","latitude":38.01542,"longitude":13.61376,"tags":["dehor"],"facebook":"352443175362970","phone":"+390918101124","c":6615},
+{"id":"ov-1e36cddb1f9a4b6a","name":"Il Nespolo Trabia","categoria":"Ristorante","address":"Litoranea Giardini, 18","latitude":38.00385,"longitude":13.64127,"tags":["italiana"],"facebook":"256936437672259","phone":"+390918125355","c":6615},
+{"id":"ov-e17a289f871f42e9","name":"Al Forno Tuzzolino Roberto","categoria":"Panetteria","address":"Via Cloos, 1","latitude":38.01474,"longitude":13.61461,"facebook":"940270362654578","phone":"+390918439390","c":6615},
+{"id":"ov-b2290d0e0aa6451e","name":"Al Nespolo","categoria":"Pizza","address":"Via Piani 14","latitude":38.0076,"longitude":13.63009,"tags":["pizza"],"instagramHandle":"al_nespolo_ristorante","websiteURL":"http://www.alnespolo.it/","facebook":"101742331381216","phone":"+390918117407","c":6615},
+{"id":"ov-d56278c692744d3b","name":"Al Nespolo - Ristorante Pizzeria","categoria":"Pizza","address":"Via Piani 14","latitude":38.00077,"longitude":13.64628,"instagramHandle":"al_nespolo_ristorante","websiteURL":"http://www.alnespolo.it","phone":"+390918117407","c":6615},
+{"id":"ov-5fdb012cfbd7467a","name":"Canoa's Bar","categoria":"Bar","address":"Via Piani 22","latitude":38.00833,"longitude":13.62759,"facebook":"384139124771624","phone":"+393273343002","c":6615},
+{"id":"ov-174660fc336a4d29","name":"Onda Del Mare — Bar","categoria":"Cocktail Bar","address":"Via Scalo Marittimo 1","latitude":38.01657,"longitude":13.61391,"phone":"+393397387570","c":6615},
+{"id":"ov-c7a04ff738774e4d","name":"Chiosco Mare Sud","categoria":"Bar","address":"Via Scalo Marittimo, 21","latitude":38.01689,"longitude":13.61369,"facebook":"383131228531942","phone":"+393514117886","c":6615},
+{"id":"ov-b5d5d15d658d48f2","name":"Da Maccarrone","categoria":"Ristorante","address":"Via Scalo Marittimo, 23","latitude":38.01586,"longitude":13.61438,"tags":["pesce"],"facebook":"405482036311240","phone":"+393299779230","c":6615},
+{"id":"ov-1452c280473b4929","name":"LODA sunset bar","categoria":"Cocktail Bar","address":"Via Scalo Marittimo, 33","latitude":38.01564,"longitude":13.61458,"facebook":"684627324730441","phone":"+393299878266","c":6615},
+{"id":"ov-7a3ee85c80864148","name":"Madosa","categoria":"Pizza","address":"Via Scalo Marittimo, 33","latitude":38.01576,"longitude":13.61446,"tags":["pizza"],"facebook":"336533709807602","phone":"+393246198664","c":6615},
+{"id":"ov-80672e9e3b73421b","name":"Nicholascafe","categoria":"Caffè","address":"Via Umberto I, 30","latitude":38.01476,"longitude":13.6144,"facebook":"433305597063038","phone":"+393299779230","c":6615},
+{"id":"ov-fdc7547666a34811","name":"Note di caffè di Francesca D'India","categoria":"Caffè","address":"Via Umberto I, 54","latitude":38.01507,"longitude":13.61421,"facebook":"111728697280815","phone":"+393513710652","c":6615},
+{"id":"ov-0e24dee489174f12","name":"M'arricriu","categoria":"Bar","address":"strada piani sn","latitude":38.00881,"longitude":13.62522,"facebook":"121018937651699","phone":"+390916935253","c":6615}
+]

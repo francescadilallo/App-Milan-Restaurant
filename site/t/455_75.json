@@ -1,0 +1,12 @@
+[
+{"id":"osm-n13991876128","name":"Ristorante Aquila Bianca","categoria":"Ristorante","latitude":45.5549,"longitude":7.57459,"phone":"+390124812993","c":282},
+{"id":"osm-n3842834405","name":"Lanterna del Gran Paradiso","categoria":"Ristorante","latitude":45.50737,"longitude":7.55138,"c":219},
+{"id":"osm-n4120123894","name":"Bar/Ristorante Phoenix","categoria":"Ristorante","latitude":45.54017,"longitude":7.53408,"c":282},
+{"id":"osm-n12603425144","name":"Lileto Home Restaurant","categoria":"Ristorante","address":"Frazione Campiglia Soana","latitude":45.54008,"longitude":7.53307,"facebook":"112720711809387","phone":"+393939430896","c":282},
+{"id":"ov-e8766d4497c743d2","name":"Locanda Aquila Bianca","categoria":"Ristorante","address":"Frazione Piamprato 1","latitude":45.53953,"longitude":7.57642,"websiteURL":"http://www.locandaaquilabianca.it/","phone":"+390124812993","c":282},
+{"id":"ov-d1912d376514440c","name":"Rifugio Escursionistico Ciavanassa","categoria":"Ristorante","address":"Piamprato","latitude":45.5556,"longitude":7.57445,"facebook":"123440991602330","phone":"+393773983070","c":282},
+{"id":"osm-w389832732","name":"Beive e Mangè","categoria":"Pizza","address":"Piazza Unità D'Italia","latitude":45.52404,"longitude":7.54906,"tags":["pizza"],"facebook":"beivemange","c":282},
+{"id":"osm-w391517935","name":"Trattoria ALPINA","categoria":"Osteria","address":"Via Roma 22","latitude":45.52159,"longitude":7.54909,"phone":"+390124812929","c":282},
+{"id":"ov-0c787714c436413a","name":"Ristorante Ramo Verde","categoria":"Ristorante","address":"Via Roma 41","latitude":45.50765,"longitude":7.55116,"websiteURL":"http://www.pianeta-neve.it","c":219},
+{"id":"ov-d6e78d1dff6441e5","name":"Rifugio Ciavanassa","categoria":"Ristorante","address":"località Piamprato 10080 Valprato","latitude":45.56559,"longitude":7.56998,"facebook":"103072339088224","phone":"+393773983070","c":282}
+]

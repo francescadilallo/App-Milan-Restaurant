@@ -1,0 +1,11 @@
+[
+{"id":"osm-n12177903633","name":"Panificio Rampini","categoria":"Panetteria","address":"Stretto del Vicolo 12","latitude":42.28906,"longitude":13.30111,"websiteURL":"http://tornimparte.infoisinfo.it/cerca/materiale-per-la-produzione-di-tessuti","phone":"086272148","hours":["08:00-20:00","08:00-20:00","08:00-20:00","08:00-20:00","08:00-20:00","08:00-20:00","08:00-20:00"],"c":5524},
+{"id":"osm-n12111612712","name":"La Castella","categoria":"Pub","address":"Via Cerasolo 72","latitude":42.28468,"longitude":13.30097,"tags":["dehor"],"facebook":"280426098666794","phone":"+393922954848","hours":["11:00-01:00","11:00-01:00","11:00-01:00","11:00-01:00","11:00-01:00","11:00-01:00","11:00-01:00"],"c":5524},
+{"id":"osm-n3881245505","name":"Angel's Bar","categoria":"Caffè","address":"Piazza Saturnino Gatti","latitude":42.28802,"longitude":13.30123,"tags":["caffetteria","italiana","dehor"],"facebook":"108862605504583","c":5524},
+{"id":"ov-5445c3ad39174f5b","name":"Pasqualina Ristorante","categoria":"Ristorante","address":"Via Della Montagna","latitude":42.25952,"longitude":13.39337,"websiteURL":"http://www.gineprodabruzzo.com/","facebook":"1678626102360030","phone":"+39086273548","c":5475},
+{"id":"ov-3157276ace534681","name":"La Taverna dei Frati","categoria":"Ristorante","address":"Via Terra dei Frati 1 3","latitude":42.29004,"longitude":13.30082,"phone":"+3908621820904","c":5524},
+{"id":"ov-9e06b057590b45e3","name":"Moon Village Lucoli","categoria":"Pizza","address":"Via del Biancospino, 4","latitude":42.27978,"longitude":13.35946,"tags":["pizza"],"websiteURL":"http://www.moonvillage.it/","phone":"+39086273871","c":5475},
+{"id":"osm-n4829754160","name":"Bar il Corso","categoria":"Bar","address":"Via del Corso 121","latitude":42.29023,"longitude":13.30082,"facebook":"104014144764545","phone":"3444025957","c":5524},
+{"id":"ov-b3fa803d22564852","name":"Bar Ristorante Macondo","categoria":"Ristorante","address":"Via dell'Aquila 4","latitude":42.29538,"longitude":13.33018,"phone":"+39086273636","c":5475},
+{"id":"ov-c4e3aeefbb8d41d4","name":"Ristorante Il Brigante Maino","categoria":"Ristorante","address":"Via della Montagna, 60","latitude":42.25821,"longitude":13.39168,"tags":["italiana"],"facebook":"588439137990565","phone":"+39086273932","c":5475}
+]

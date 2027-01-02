@@ -1,0 +1,7 @@
+[
+{"id":"osm-n265522866","name":"Gostilna Mojmir","categoria":"Ristorante","address":"Ratece 88","latitude":46.49752,"longitude":13.71221,"tags":["regionale"],"websiteURL":"https://www.gostilna-mojmir.si/","phone":"+38645887222","hours":["10:00-22:00","10:00-22:00",null,"10:00-22:00","10:00-22:00","10:00-22:00","10:00-22:00"],"c":3596},
+{"id":"osm-n5834843052","name":"Godec Pub","categoria":"Bar","latitude":46.49746,"longitude":13.71715,"c":3596},
+{"id":"osm-n683572268","name":"Gostilna pri Žerjavu","categoria":"Ristorante","latitude":46.49789,"longitude":13.71646,"tags":["regionale"],"c":3596},
+{"id":"osm-n8961014074","name":"Gostilna Šurc","categoria":"Ristorante","latitude":46.4981,"longitude":13.71292,"tags":["regionale"],"c":3596},
+{"id":"osm-w1249002246","name":"Gostilna Ponca","categoria":"Ristorante","address":"Rateče 97B","latitude":46.49683,"longitude":13.70626,"c":3596}
+]

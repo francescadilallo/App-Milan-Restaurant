@@ -1,0 +1,12 @@
+[
+{"id":"osm-n7364296441","name":"Bubbo","categoria":"Caffè","address":"Piazza Olmi 29","latitude":41.86754,"longitude":13.62427,"c":5529},
+{"id":"osm-n13063145948","name":"Bar Bianchi","categoria":"Caffè","address":"Piazza Quattro Novembre 12","latitude":41.86695,"longitude":13.62428,"facebook":"193798710493870","phone":"+390863949385","c":5529},
+{"id":"ov-d1532bf5a99b47f5","name":"Bar Benny","categoria":"Caffè","address":"V. Serafini, 311/315","latitude":41.87112,"longitude":13.62138,"websiteURL":"https://negozi.sisal.com/punto-vendita/villavallelonga-via-roma-311-bar-benny-2","facebook":"656201544470037","phone":"+390863949134","c":5529},
+{"id":"osm-n9024252628","name":"C'è pane per te","categoria":"Panetteria","address":"Via Due Cone","latitude":41.87268,"longitude":13.62046,"facebook":"1479026382182778","phone":"+393270838866","c":5529},
+{"id":"osm-w840207814","name":"Il giardino d'inverno","categoria":"Pizza","address":"Via Fonte Vecchia","latitude":41.87267,"longitude":13.61499,"tags":["pizza"],"c":5529},
+{"id":"ov-2bc04ed981d34f98","name":"Wild West Pub","categoria":"Pub","address":"Via Fonte Vecchia","latitude":41.87292,"longitude":13.61862,"facebook":"443101579785597","c":5529},
+{"id":"osm-w772491732","name":"La Pineta","categoria":"Ristorante","address":"Via Fonte Vecchia 27","latitude":41.87277,"longitude":13.6154,"websiteURL":"https://www.ristorantepineta.com/","facebook":"1610265192530155","phone":"+390863949174","c":5529},
+{"id":"osm-w787643946","name":"La Fenice del Parco","categoria":"Pizza","address":"Via Marsicana, 202","latitude":41.87765,"longitude":13.61101,"tags":["regionale","italiana","pizza"],"facebook":"327803751244061","phone":"+390863949287","c":5529},
+{"id":"osm-n522153016","name":"Bar Eufemia","categoria":"Caffè","address":"via Giuseppe Palozzi 3","latitude":41.86709,"longitude":13.62406,"websiteURL":"https://goo.gl/maps/vko2cTR82HNdpya39","facebook":"1159967390743657","phone":"+390863949200","c":5529},
+{"id":"osm-w787639293","name":"Pizzeria Trattoria Al Torrente Rosa","categoria":"Pizza","address":"via Tratturo Comunale","latitude":41.87795,"longitude":13.61837,"tags":["regionale","italiana","pizza"],"facebook":"altorrenterosa","phone":"+390863949530","c":5529}
+]

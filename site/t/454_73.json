@@ -1,0 +1,6 @@
+[
+{"id":"osm-n3770368936","name":"Osteria dei Viaggiatori","categoria":"Osteria","address":"Frazione FRERA SUPERIORE 8","latitude":45.4367,"longitude":7.35536,"tags":["regionale","italiana"],"websiteURL":"http://www.osteriaviaggiatori.it","facebook":"779193569092658","phone":"+393491652182","c":161},
+{"id":"osm-n4493099591","name":"Trattoria Bianco Cavallo","categoria":"Osteria","address":"Frazione Fornolosa 14","latitude":45.43044,"longitude":7.39586,"phone":"+390124800141","c":132},
+{"id":"ov-50fc1f12c36d49d8","name":"Ristorante Gran Paradiso","categoria":"Ristorante","address":"Frazione Gera","latitude":45.45369,"longitude":7.31321,"facebook":"446101029509946","phone":"+393404729334","c":161},
+{"id":"osm-n12091422001","name":"Bar Trattoria Caccia Reale","categoria":"Osteria","address":"Via Roma 14","latitude":45.45409,"longitude":7.31467,"tags":["italiana","regionale"],"facebook":"TrattoriaCacciaReale","phone":"+393492318586","c":161}
+]

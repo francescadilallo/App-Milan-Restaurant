@@ -1,0 +1,17 @@
+[
+{"id":"osm-n13614014658","name":"Le Ginestri","categoria":"Ristorante","latitude":40.95946,"longitude":8.98526,"c":7585},
+{"id":"ov-eb0116e758644509","name":"Ristorante Il Geranio","categoria":"Ristorante","address":"\"88, Trinità D'Agultu E Vignola\"","latitude":40.98413,"longitude":8.91869,"websiteURL":"https://www.ristoranteilgeranio.it/","facebook":"355285724592888","phone":"+39079681008","c":7610},
+{"id":"ov-71b4f22bfc3849e2","name":"Agriturismo La Capanna","categoria":"Ristorante","address":"Badas","latitude":40.97216,"longitude":8.96065,"tags":["italiana"],"websiteURL":"https://agriturismolacapanna.com/","facebook":"108596467180712","phone":"+393489819604","c":7610},
+{"id":"ov-7d36433749774a69","name":"Le Nuove Ginestre","categoria":"Ristorante","address":"Bivio Juncu","latitude":40.95918,"longitude":8.98558,"tags":["italiana"],"facebook":"2058160670910524","phone":"+390790976813","c":7585},
+{"id":"ov-1e9da3c3d0f14910","name":"Pasticceria La Dolce Magia","categoria":"Pasticceria","address":"Corso Vittorio Emanuele, 22","latitude":40.98562,"longitude":8.91545,"facebook":"465723366926773","phone":"+393389495964","c":7610},
+{"id":"ov-0d4fc2ee76264266","name":"Agriturismo Santu Petru","categoria":"Ristorante","address":"Localita' Capruleddu","latitude":40.99209,"longitude":8.90824,"tags":["italiana"],"websiteURL":"http://www.agriturismosantupetru.com/","facebook":"825307727493454","phone":"+393393617833","c":7610},
+{"id":"ov-9fa2406e9d9845cc","name":"CalYpso Lounge Beach Bar Restaurant","categoria":"Bar","address":"Località Baia delle Mimose, Badesi","latitude":40.98529,"longitude":8.9116,"phone":"+393391608465","c":7610},
+{"id":"ov-8e99c491fcce462d","name":"Ristorante Da Michele","categoria":"Ristorante","address":"Lungomare S. Cottoni 20","latitude":40.98397,"longitude":8.9128,"tags":["pesce"],"phone":"+393979694059","c":7610},
+{"id":"ov-7c7e1f85c1284255","name":"Bar E Bistrot Millenario","categoria":"Bar","address":"Sp39, 25","latitude":40.99822,"longitude":8.90093,"facebook":"543040829477987","phone":"+393270625869","c":7610},
+{"id":"ov-b5e5f208bd614ff7","name":"Ohana Bar","categoria":"Ristorante","address":"Sp58, 50","latitude":40.93584,"longitude":8.94633,"phone":"+393406915715","c":7583},
+{"id":"ov-656faf80933c4296","name":"Trattoria da Paolino","categoria":"Osteria","address":"Via 24 Maggio, 8","latitude":40.98603,"longitude":8.91455,"tags":["italiana"],"websiteURL":"http://www.hoteltrattoriadapolino.com/","facebook":"602809913151147","phone":"+393396740890","c":7610},
+{"id":"ov-fb676ae612fb4f07","name":"Insomnia Lounge Bar","categoria":"Cocktail Bar","address":"Via Aglientu, 07038 Trinità d'Agultu e Vignola SS, Italia","latitude":40.988,"longitude":8.91456,"facebook":"106094461762879","phone":"+393299518205","c":7610},
+{"id":"osm-w305320793","name":"Capoliinea Music Pub","categoria":"Pub","address":"Via Sassari, 35","latitude":40.98477,"longitude":8.91337,"facebook":"507217096107555","phone":"+393471996378","c":7610},
+{"id":"osm-n13481445232","name":"Pizzeria Ristorante Il Saggitario","categoria":"Pizza","address":"Via al Mare, 10","latitude":40.98584,"longitude":8.91303,"tags":["pizza"],"facebook":"1644323049202178","phone":"+39079681469","c":7610},
+{"id":"ov-35be2f720c9e48aa","name":"Pizzeria d'asporto da Palitta Isola Rossa","categoria":"Pizza","address":"via Li Rosi Marini","latitude":40.98594,"longitude":8.91211,"tags":["pizza"],"facebook":"131582470864758","phone":"+393391986528","c":7610}
+]
